@@ -1,0 +1,107 @@
+# u04 | Az én családom | A0 | 2
+goal: Bemutatod a saját családodat, fényképeket mutatsz, és a másik családjáról kérdezel.
+
+## grammar
+title: Az „enyém” négyféle: мій, моя́, моє́, мої́
+rule: A birtokos szó ahhoz igazodik, amid van, nem hozzád. A він szavak előtt мій, a вона́ szavak előtt моя́, a воно́ szavak előtt моє́, többes számban мої́. A твій, a наш és a ваш ugyanígy változik, a його́ és a її́ soha.
+table: az enyém | a tiéd | a miénk
+row: мій брат | твій брат | наш брат
+row: моя́ ма́ма | твоя́ ма́ма | на́ша ма́ма
+row: моє́ фо́то | твоє́ фо́то | на́ше фо́то
+row: мої́ ді́ти | твої́ ді́ти | на́ші ді́ти
+ex: Це мій та́то, а це моя́ ма́ма. = Ő az apukám, ő pedig az anyukám.
+ex: Це твоє́ фо́то? = Ez a te fotód?
+ex: Це Оле́на і її́ брат. = Ők Olena és a bátyja.
+trap: Hiába vagy férfi, nem minden мій: az anyukád моя́ ма́ма.
+
+## items
+мій | az én ; enyém | pron | моя́, моє́, мої́ | Мій друг теж з Уго́рщини. | A barátom is magyarországi. | |
+Це моя́ сім’я́. | Ez a családom. | phr | | Ма́ма, та́то і я. Це моя́ сім’я́. | Anya, apa és én. Ez a családom. | 👨‍👩‍👦 |
+Це мій та́то. | Ő az apukám. ; Ő az apám. | phr | | А це мій та́то, він ду́же весе́лий. | Ő pedig az apukám, nagyon vidám. | |
+Це мої́ батьки́. | Ők a szüleim. | phr | | Познайо́мтеся, це мої́ батьки́. | Ismerkedjetek meg, ők a szüleim. | |
+Мої́ батьки́ в Уго́рщині. | A szüleim Magyarországon vannak. ; A szüleim Magyarországon élnek. | phr | | Я тут, а мої́ батьки́ в Уго́рщині. | Én itt vagyok, a szüleim Magyarországon. | 🇭🇺 |
+Це моя́ ді́вчина. | Ő a barátnőm. | phr | | Її́ зва́ти Оле́на. Це моя́ ді́вчина. | Olenának hívják. Ő a barátnőm. | ❤️ |
+Я не одру́жений. | Nem vagyok nős. ; Nőtlen vagyok. | phr | | Ні, я не одру́жений. А ти? | Nem, nem vagyok nős. És te? | | nő így mondja: Я не замі́жня.
+У ме́не є сестра́. | Van egy nővérem. ; Van egy húgom. ; Van egy lánytestvérem. | phr | | У ме́не є сестра́, вона́ теж вчи́телька. | Van egy nővérem, ő is tanár. | | szó szerint: „nálam van nővér”
+теж | is ; szintén | adv | | Я теж не зна́ю. | Én sem tudom. | | теж не: sem
+а | pedig ; és (szembeállítva) ; hanem | conj | | Я Марк, а це Оле́на. | Márk vagyok, ő pedig Olena. | | szembeállít; sima felsorolásnál: і
+фо́то | fotó ; fénykép ; kép | n.n | мн. фо́то | Яке́ га́рне фо́то! | De jó kép! | 📷 | sosem ragozod
+Ось на́ше фо́то. | Itt egy közös képünk. ; Itt a fotónk. | phr | | Диви́сь, ось на́ше фо́то. | Nézd, itt egy közös képünk. | 🤳 |
+А хто це на фо́то? | És ki ez a képen? ; És ki van a képen? | phr | | Оле́но, а хто це на фо́то? | Olena, és ki ez a képen? | |
+твій | a te ; tiéd | pron | твоя́, твоє́, твої́ | Богда́не, це твій чай? | Bohdan, ez a te teád? | |
+Це твій брат? | Ő a bátyád? ; Ő az öcséd? ; Ő a testvéred? | phr | | Хло́пець на фо́то – це твій брат? | A srác a képen a testvéred? | |
+наш | a mi ; miénk | pron | на́ша, на́ше, на́ші | Пан Іва́н – наш сусі́д. | Ivan bácsi a szomszédunk. | |
+На́ша сім’я́ вели́ка. | A mi családunk nagy. ; Nagy családunk van. | phr | | На́ша сім’я́ вели́ка, а ва́ша? | A mi családunk nagy, és az önöké? | 👨‍👩‍👧‍👦 |
+роди́на | rokonság ; család (tágabb) | n.f | мн. роди́ни | В Оле́ни вели́ка роди́на. | Olenának nagy a rokonsága. | | tágabb, mint a сім’я́: a rokonok is
+ваш | az ön ; az önök ; a ti | pron | ва́ша, ва́ше, ва́ші | Ва́ша ка́ва, па́ні Марі́є! | A kávéja, Marija néni! | |
+Це ваш син? | Ő az ön fia? | phr | | Яки́й весе́лий хло́пець! Це ваш син? | De vidám fiú! Ő az ön fia? | |
+У вас є ді́ти? | Vannak gyerekei? ; Van gyereke? ; Vannak gyerekeitek? | phr | | Па́ні Ната́лко, у вас є ді́ти? | Natalka néni, vannak gyerekei? | | tőled is meg fogják kérdezni
+У ме́не нема́є діте́й. | Nincs gyerekem. ; Nincsenek gyerekeim. | phr | | Я не одру́жений, у ме́не нема́є діте́й. | Nem vagyok nős, nincs gyerekem. | |
+його́ | az ő (férfié) ; őt (férfit) | pron | | Це пан Іва́н і його́ соба́ка. | Ő Ivan bácsi, ez meg a kutyája. | | sosem változik: його́ та́то, його́ ма́ма
+її́ | az ő (nőé) ; őt (nőt) | pron | | Це Ната́лка і її́ чолові́к. | Ők Natalka és a férje. | | sosem változik: її́ та́то, її́ ма́ма
+Він схо́жий на та́та. | Az apjára hasonlít. (férfi) | phr | | Богда́н? Він схо́жий на та́та. | Bohdan? Az apjára hasonlít. | |
+Вона́ схо́жа на ма́му. | Az anyjára hasonlít. (nő) | phr | | Оле́на га́рна, вона́ схо́жа на ма́му. | Olena szép, az anyjára hasonlít. | | az anyukája is örülni fog neki
+жі́нка | nő ; asszony ; feleség | n.f | мн. жінки́ | Жі́нка на фо́то – моя́ ті́тка. | A nő a képen a nagynéném. | 👩 |
+ті́тка | nagynéni ; néni | n.f | мн. тітки́ | Як твоя́ ті́тка? | Hogy van a nagynénéd? | |
+дя́дько | nagybácsi ; bácsi | n.m | мн. дядьки́ | У ме́не є дя́дько в Украї́ні. | Van egy nagybátyám Ukrajnában. | |
+двою́рідний брат | unokatestvér (fiú) | phr | | Іва́н – мій двою́рідний брат. | Ivan az unokatestvérem. | |
+двою́рідна сестра́ | unokatestvér (lány) | phr | | В Оле́ни є двою́рідна сестра́. | Olenának van egy unokatestvére. | |
+ону́к | unoka (fiú) ; fiúunoka | n.m | мн. ону́ки | Богда́н – ону́к Степа́на. | Bohdan Sztepan nagypapa unokája. | | a magyar „unoka” rokona
+ону́ка | unoka (lány) ; lányunoka | n.f | мн. ону́ки | Оле́на – ону́ка ба́би Га́нни. | Olena Hanna nagymama unokája. | |
+сусі́д | szomszéd | n.m | мн. сусі́ди | Мій сусі́д – теж Іва́н. | Az én szomszédom is Ivan. | 🏘️ | a magyar „szomszéd” rokona; nő: сусі́дка
+те́ща | anyós (a feleség anyja) | n.f | мн. те́щі | Марі́я – моя́ те́ща? Ще ні! | Marija az anyósom? Még nem! | | csak férfi mondja a felesége anyjára
+тесть | após (a feleség apja) | n.m | мн. те́сті | Мій друг і його́ тесть – сусі́ди. | A barátom és az apósa szomszédok. | | a те́ща férje
+соба́ка | kutya | n.m | мн. соба́ки | До́брий соба́ка! Як його́ зва́ти? | Jó kutya! Hogy hívják? | 🐕 | hímnemű, hiába -а a vége
+Чий це соба́ка? | Kié ez a kutya? | phr | | Яки́й вели́кий! Чий це соба́ка? | De nagy! Kié ez a kutya? | |
+кіт | macska ; kandúr | n.m | мн. коти́; род. кота́ | Кіт теж на фо́то! | A macska is rajta van a képen! | 🐈 |
+Вони́ живу́ть ра́зом. | Együtt laknak. ; Együtt élnek. | phr | | Мої́ батьки́? Вони́ живу́ть ра́зом. | A szüleim? Együtt élnek. | 🏠 |
+Віта́ємо в на́шій роди́ні! | Isten hozott a családban! ; Üdv a családunkban! | phr | | Ма́рку, віта́ємо в на́шій роди́ні! | Márk, Isten hozott a családunkban! | 🥂 | ha ezt hallod, befogadtak
+
+## patterns
+Це мій {та́то}. = Ő {az apukám}. | брат = a bátyám ; друг = a barátom ; сусі́д = a szomszédom ; дя́дько = a nagybátyám ; діду́сь = a nagypapám
+Це моя́ {ма́ма}. = Ő {az anyukám}. | сестра́ = a nővérem ; ді́вчина = a barátnőm ; ті́тка = a nagynéném ; бабу́ся = a nagymamám
+Це мої́ {батьки́}. = Ők {a szüleim}. | дру́зі = a barátaim ; сусі́ди = a szomszédaim ; ді́ти = a gyerekeim ; брати́ = a fiútestvéreim
+Це {мій} кіт. = Ez {az én macskám}. | твій = a te macskád ; наш = a mi macskánk ; ваш = az ön macskája ; його́ = az ő macskája (férfié) ; її́ = az ő macskája (nőé)
+Ось {моя́ сім’я́}. = Itt van {a családom}. | моє́ фо́то = a fotóm ; мій соба́ка = a kutyám ; твоя́ ка́ва = a kávéd ; ваш чай = az ön teája
+У ме́не є {сестра́}. = Van {egy nővérem}. | брат = egy bátyám ; соба́ка = egy kutyám ; кіт = egy macskám ; ді́вчина = barátnőm ; вели́ка роди́на = egy nagy rokonságom
+
+## drills
+Це {моя́} ма́ма. = Ő az anyukám. | мій ; моє́ | ма́ма nőnemű: моя́
+Це {мій} та́то. = Ő az apukám. | моє́ ; моя́ | та́то férfi: мій
+Ось {на́ше} фо́то. = Itt a fotónk. | на́ша ; наш | фо́то semleges: на́ше
+Це {мої́} батьки́. = Ők a szüleim. | мій ; моя́ | többen vannak: мої́
+Це {твоя́} сестра́? = Ő a nővéred? | твій ; твоє́ | сестра́ nőnemű: твоя́
+Це Яри́на і {її́} ма́ма. = Ők Jarina és az anyukája. | його́ ; вона́ | Jarináé, tehát nőé: її́
+Це Васи́ль і {його́} дружи́на. = Ők Vaszil és a felesége. | її́ ; він | Vaszilé, tehát férfié: його́
+Па́не Іва́не, це {ваш} соба́ка? = Ivan bácsi, ez az ön kutyája? | твій ; ва́ше | magázod, és соба́ка hímnemű
+
+## dialog | Képek a telefonodon | Vaszillal, Olena apukájával kávéztok. Kíváncsi a családodra, te előveszed a telefonodat. | Mondd el, ki van a képeken! | m
+P: Ма́рку, а що це? Твоє́ фо́то? = Márk, hát ez mi? A te fotód?
+M: Mondd, hogy igen, és ez a családod! => Так, це моя́ сім’я́. = Igen, ez a családom. | сім’я́ >> Ду́же га́рне фо́то! = Nagyon jó kép!
+P: А чолові́к на фо́то – це твій та́то? = És a férfi a képen az apukád?
+M: Mondd, hogy igen! => Так, це мій та́то. = Igen, ő az apukám. | та́то
+O: Mondd, hogy nem, ő a nagybátyád! => Ні, це мій дя́дько. = Nem, ő a nagybátyám. | дя́дько
+P: Ха, ви як дві кра́плі води́! = Ha, olyanok vagytok, mint két tojás!
+M: Ezt nem értetted. Kérdezd meg, mit jelent! => Ви́бачте, що це зна́чить? = Elnézést, ez mit jelent? | зна́чить >> Ти ду́же схо́жий на ньо́го! = Nagyon hasonlítasz rá!
+P: А в те́бе є брат чи сестра́? = És van testvéred?
+M: Mondd, hogy van egy nővéred! => Так, у ме́не є сестра́. = Igen, van egy nővérem. | сестра́
+O: Mondd, hogy van egy bátyád! => Так, у ме́не є брат. = Igen, van egy bátyám. | брат
+P: А твої́ батьки́ теж в Украї́ні? = És a szüleid is Ukrajnában vannak?
+M: Mondd, hogy nem, Magyarországon! => Ні, мої́ батьки́ в Уго́рщині. = Nem, a szüleim Magyarországon vannak. | уго́рщині
+P: О, а хто ця га́рна ді́вчина? = Ó, és ki ez a szép lány?
+M: Olena van a képen. Mondd, hogy ő a barátnőd! => Це Оле́на, моя́ ді́вчина. = Ő Olena, a barátnőm. | ді́вчина >> Я зна́ю, Ма́рку! Це моя́ до́нька! = Tudom, Márk! Ő az én lányom!
+
+## story | A régi fotó | f
+Марк і ба́ба Га́нна п’ють чай. = Márk és Hanna nagymama teázik.
+Ба́ба ка́же: «Ось на́ше фо́то!» = A nagymama azt mondja: „Itt egy közös képünk!”
+На фо́то хло́пець і ді́вчина. = A képen egy fiú és egy lány van.
+«О, це моя́ Оле́на!» – ка́же Марк. = „Ó, ez az én Olenám!” – mondja Márk.
+«Вона́ ду́же га́рна. А хто цей хло́пець?» = „Nagyon szép. És ki ez a fiú?”
+«Це мій чолові́к, Степа́н.» = „A férjem, Sztepan.”
+«Що? А ді́вчина?» = „Micsoda? És a lány?”
+«А ді́вчина – це я!» = „A lány pedig én vagyok!”
+«Ой, ви́бачте! Оле́на ду́же схо́жа на вас!» = „Jaj, elnézést! Olena nagyon hasonlít önre!”
+«Дя́кую, Ма́рку! Віта́ємо в на́шій роди́ні!» = „Köszönöm, Márk! Isten hozott a családban!”
+q: Kinek nézi Márk a lányt a képen? | Olenának | Jarinának | Marijkának
+q: Ki a fiú a képen? | Sztepan | Bohdan | Vaszil
+q: Ki a lány valójában? | Hanna nagymama | Marija | a szomszéd lánya

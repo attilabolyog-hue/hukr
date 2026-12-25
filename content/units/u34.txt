@@ -1,0 +1,105 @@
+# u34 | Autóval, taxival | A2 | 17
+goal: Taxit hívsz, megadod az úti célt, tankolsz, parkolsz, és szólsz, ha baj van az autóval.
+
+## grammar
+title: Igekötők: при-, ви-, за-, пере-
+rule: A mozgást jelentő ige elé tett előtag irányt ad. при-: megérkezik (приї́хати). ви-: kimegy, elindul (ви́йти, ви́їхати). за-: bemegy, beugrik (зайти́). пере-: átmegy, átköltözik (перейти́, переї́хати). Gyalog -йти, járművel -ї́хати.
+table: gyalog | járművel
+row: прийти́ (megjön) | приї́хати (megérkezik)
+row: ви́йти (kimegy) | ви́їхати (elindul)
+row: зайти́ (beugrik) | заї́хати (beugrik)
+row: перейти́ (átmegy) | переї́хати (átköltözik)
+ex: Ми вже приї́хали. = Már megérkeztünk.
+ex: Зайди́ до нас! = Ugorj be hozzánk!
+trap: A ви́йти nem „bejönni”, hanem „kimenni”; ha behívsz valakit, azt mondd: зайди́ vagy захо́дьте.
+
+## items
+таксі́ | taxi | n.n | | Таксі́ чека́є бі́ля буди́нку. | A taxi a ház előtt vár. | 🚕 | nem ragozzuk
+Ви́кличте таксі́, будь ла́ска. | Hívjon taxit, kérem. | phr | | Вже пі́зно. Ви́кличте таксі́, будь ла́ска. | Már késő van. Hívjon taxit, kérem. | 📞 |
+Таксі́ вже приї́хало. | Megjött a taxi. | phr | | Оле́но, таксі́ вже приї́хало. | Olena, megjött a taxi. | 🚕 |
+За ціє́ю адре́сою, будь ла́ска. | Erre a címre, kérem. | phr | | До́брий ве́чір! За ціє́ю адре́сою, будь ла́ска. | Jó estét! Erre a címre, kérem. | 📍 |
+Скі́льки бу́де до вокза́лу? | Mennyi lesz az állomásig? | phr | | Перепро́шую, скі́льки бу́де до вокза́лу? | Elnézést, mennyi lesz az állomásig? | 💰 | az árat kérdezed, nem a távolságot
+Зупині́ться тут, будь ла́ска. | Itt álljon meg, kérem. | phr | | Ось наш дім. Зупині́ться тут, будь ла́ска. | Ez a házunk. Itt álljon meg, kérem. | 🛑 |
+зупиня́тися | megállni | v | я зупиня́юся, ти зупиня́єшся, вони́ зупиня́ються; док. зупини́тися | Авто́бус тут не зупиня́ється. | A busz itt nem áll meg. | ✋ |
+приїжджа́ти | megérkezni (járművel) ; eljönni | v | я приїжджа́ю, ти приїжджа́єш, вони́ приїжджа́ють; док. приї́хати | Брат приїжджа́є ко́жну субо́ту. | A bátyám minden szombaton eljön. | |
+Ми вже приї́хали! | Megérkeztünk! | phr | | Прокида́йся, ми вже приї́хали! | Ébredj, megérkeztünk! | 🏁 |
+Коли́ ти приї́деш? | Mikor jössz? | phr | | Ма́рку, коли́ ти приї́деш? | Márk, mikor jössz? | 📅 | járművel
+виїжджа́ти | elindulni (járművel) ; kihajtani | v | я виїжджа́ю, ти виїжджа́єш, вони́ виїжджа́ють; док. ви́їхати | За́втра ми виїжджа́ємо ра́но. | Holnap korán indulunk. | |
+Вони́ вже ви́їхали. | Már elindultak. | phr | | Ма́ма дзвони́ла: вони́ вже ви́їхали. | Anya telefonált: már elindultak. | 🚗 |
+вихо́дити | kimenni ; kiszállni ; leszállni | v | я вихо́джу, ти вихо́диш, вони́ вихо́дять; док. ви́йти | Ви вихо́дите на насту́пній? | A következőnél leszáll? | 🚪 |
+Він ви́йшов на хвили́нку. | Kiment egy percre. | phr | | Васи́ль? Він ви́йшов на хвили́нку. | Vaszil? Kiment egy percre. | |
+захо́дити | bemenni ; beugrani | v | я захо́джу, ти захо́диш, вони́ захо́дять; док. зайти́ | Я ча́сто захо́джу в це кафе́. | Gyakran beugrom ebbe a kávézóba. | |
+Зайди́ до нас уве́чері! | Ugorj be hozzánk este! | phr | | Ти вдо́ма? Зайди́ до нас уве́чері! | Otthon vagy? Ugorj be hozzánk este! | 👋 |
+перехо́дити | átmenni | v | я перехо́джу, ти перехо́диш, вони́ перехо́дять; док. перейти́ | Тут мо́жна перехо́дити ву́лицю. | Itt át lehet menni az utcán. | 🚸 |
+переїжджа́ти | átköltözni ; áthajtani | v | я переїжджа́ю, ти переїжджа́єш, вони́ переїжджа́ють; док. переї́хати | Богда́н переїжджа́є в нову́ кварти́ру. | Bohdan új lakásba költözik. | 📦 |
+Вони́ переї́хали до Льво́ва. | Lvivbe költöztek. | phr | | Вони́ тепе́р не тут, вони́ переї́хали до Льво́ва. | Már nincsenek itt, Lvivbe költöztek. | 🏙️ |
+маши́на | autó ; gép | n.f | мн. маши́ни | Та́това маши́на вже стара́. | Apa autója már öreg. | 🚗 |
+Підвезти́ тебе́? | Elvigyelek? | phr | | Я ї́ду в мі́сто. Підвезти́ тебе́? | Megyek a városba. Elvigyelek? | 🚗 |
+Пристебни́ся, будь ла́ска. | Kapcsold be az övet, légy szíves. | phr | | Ми ї́демо. Пристебни́ся, будь ла́ска. | Indulunk. Kapcsold be az övet, légy szíves. | 🔒 |
+впере́д | előre | adv | | Ї́дьте ще тро́хи впере́д. | Menjen még egy kicsit előre. | ⬆️ |
+наза́д | hátra ; vissza | adv | | Тре́ба ї́хати наза́д. | Vissza kell mennünk. | ⬇️ |
+поворо́т | kanyar ; lekanyarodás | n.m | мн. поворо́ти, род. поворо́ту | Наш поворо́т пі́сля це́ркви. | A templom után kell lekanyarodnunk. | ↪️ |
+шви́дкість | sebesség | n.f | род. шви́дкості | У селі́ шви́дкість – п’ятдеся́т. | A faluban ötven a megengedett sebesség. | |
+зана́дто | túl ; túlságosan | adv | | Ти ї́деш зана́дто шви́дко. | Túl gyorsan hajtasz. | |
+Їдь пові́льніше! | Menj lassabban! | phr | | Та́ту, їдь пові́льніше! | Apa, menj lassabban! | 🐢 |
+Обере́жно на доро́зі! | Óvatosan az úton! | phr | | Щасли́во! Обере́жно на доро́зі! | Szerencsés utat! Óvatosan az úton! | ⚠️ |
+Ми стоїмо́ в зато́рі. | Dugóban állunk. | phr | | Ми бу́демо пі́зно: ми стоїмо́ в зато́рі. | Késni fogunk: dugóban állunk. | |
+зато́р | forgalmi dugó | n.m | мн. зато́ри, род. зато́ру | Вра́нці в мі́сті вели́кий зато́р. | Reggel nagy dugó van a városban. | 🚦 |
+запра́вка | benzinkút ; tankolás | n.f | мн. запра́вки | Запра́вка бу́де право́руч. | A benzinkút jobbra lesz. | ⛽ |
+бензи́н | benzin | n.m | род. бензи́ну | Бензи́н тепе́р дороги́й. | Most drága a benzin. | ⛽ |
+По́вний бак, будь ла́ска. | Tele kérem a tankot. | phr | | До́брий день! По́вний бак, будь ла́ска. | Jó napot! Tele kérem. | ⛽ |
+стоя́нка | parkoló | n.f | мн. стоя́нки | Бі́ля вокза́лу є стоя́нка. | Az állomásnál van parkoló. | 🅿️ |
+Тут мо́жна паркува́тися? | Szabad itt parkolni? | phr | | Перепро́шую, тут мо́жна паркува́тися? | Elnézést, szabad itt parkolni? | 🅿️ |
+кермо́ | kormány (járműé) | n.n | род. керма́ | Сього́дні за кермо́м Оле́на. | Ma Olena vezet. | |
+Я за кермо́м, не п’ю. | Vezetek, nem iszom. | phr | | Ні, дя́кую, я за кермо́м, не п’ю. | Nem, köszönöm, vezetek, nem iszom. | 🚫 |
+ко́лесо | kerék | n.n | мн. коле́са | У маши́ни нове́ ко́лесо. | Új kereke van az autónak. | 🛞 |
+Маши́на не заво́диться. | Nem indul az autó. | phr | | Та́ту, допоможи́, маши́на не заво́диться. | Apa, segíts, nem indul az autó. | 🔧 |
+воді́йські права́ | jogosítvány | phr | | Ось мої́ воді́йські права́. | Tessék, a jogosítványom. | 🪪 |
+
+## patterns
+Зайди́ до нас {уве́чері}! = Ugorj be hozzánk {este}! | за́втра = holnap ; у субо́ту = szombaton ; пі́сля робо́ти = munka után ; на ка́ву = egy kávéra
+Ми вже приї́хали {до Мука́чева}. = Már megérkeztünk {Munkácsra}. | додо́му = haza ; на вокза́л = az állomásra ; в село́ = a faluba ; до ба́би = a nagyihoz
+Вони́ переї́хали {до Льво́ва}. = {Lvivbe} költöztek. | в У́жгород = Ungvárra ; в село́ = Falura ; в Уго́рщину = Magyarországra ; в нову́ кварти́ру = Új lakásba
+Скі́льки бу́де до {вокза́лу}? = Mennyi lesz {az állomásig}? | це́нтру = a központig ; апте́ки = a gyógyszertárig ; ліка́рні = a kórházig ; це́ркви = a templomig
+Він ви́йшов {на хвили́нку}. = {Egy percre} ment ki. | на годи́ну = Egy órára ; у двір = Az udvarra ; у магази́н = A boltba ; на ву́лицю = Az utcára
+
+## drills
+Ми вже {приї́хали}, ось наш дім. = Megérkeztünk, ez a házunk. | ви́їхали ; переї́хали | при-: megérkezés
+О дев’я́тій вони́ {ви́їхали} з до́му. = Kilenckor elindultak otthonról. | приї́хали ; заї́хали | ви-: el, ki
+{Зайди́} до нас на ча́шку ка́ви! = Ugorj be hozzánk egy kávéra! | Ви́йди ; Перейди́ | за-: beugrani
+Богда́н {переї́хав} у нову́ кварти́ру. = Bohdan új lakásba költözött. | приї́хав ; ви́їхав | пере-: átköltözni
+Обере́жно, {перейди́} ву́лицю тут. = Vigyázz, itt menj át az utcán. | зайди́ ; прийди́ | пере-: át
+Васи́ль {ви́йшов} на хвили́нку у двір. = Vaszil kiment egy percre az udvarra. | зайшо́в ; прийшо́в | ви-: ki
+Ма́ма {прийшла́} з це́ркви пі́шки. = Anya gyalog jött meg a templomból. | приї́хала ; переїжджа́ла | gyalog: -йшла
+Брат {приї́хав} зі Льво́ва по́тягом. = A bátyám vonattal érkezett Lvivből. | прийшо́в ; зайшо́в | járművel: -ї́хав
+
+## dialog | Taxiban | Este taxival mész Olena szüleihez a faluba. | Add meg a címet, érdeklődj az árról, és állítsd meg a megfelelő helyen. | m
+P: До́брий ве́чір! Куди́ ї́демо? = Jó estét! Hová megyünk?
+M: Köszönj, és mutasd a telefonod: erre a címre! => До́брий ве́чір! За ціє́ю адре́сою, будь ла́ска. = Jó estét! Erre a címre, kérem. | адре́сою
+P: Ага́, це село́ бі́ля Ху́ста. Пристебні́ться. = Aha, ez egy falu Huszt mellett. Kapcsolja be az övét.
+M: Kérdezd meg, mennyi lesz odáig! => А скі́льки туди́ бу́де? = És mennyi lesz odáig? | скі́льки
+P: Три́ста п’ятдеся́т. Ка́рткою чи готі́вкою бу́дете розрахо́вуватися? = Háromszázötven. Kártyával vagy készpénzzel fog fizetni?
+M: Nem értetted a kérdés végét. Kérd meg, hogy mondja lassabban! => Ви́бачте, пові́льніше, будь ла́ска. = Elnézést, lassabban, kérem. | пові́льніше
+P: Ка́ртка чи готі́вка? = Kártya vagy készpénz?
+M: Kártyával fizetnél. => Ка́рткою, будь ла́ска. = Kártyával, kérem. | ка́рткою >> До́бре, нема́є пробле́м. = Rendben, nem gond.
+O: Készpénzzel fizetsz. => Готі́вкою. Ось гро́ші. = Készpénzzel. Itt a pénz. | готі́вкою >> Чудо́во. = Remek.
+P: Ось уже́ ва́ша ву́лиця. Де зупини́тися? = Ez már az ön utcája. Hol álljak meg?
+M: Mondd, hogy a templom után, és kérd, hogy itt álljon meg! => Пі́сля це́ркви. Зупині́ться тут, будь ла́ска. = A templom után. Itt álljon meg, kérem. | зупині́ться ; тут
+P: Про́шу. Приї́хали! = Parancsoljon. Megérkeztünk!
+M: Köszönd meg, és mondd, hogy óvatosan az úton! => Дя́кую! Обере́жно на доро́зі! = Köszönöm! Óvatosan az úton! | дя́кую ; доро́зі
+
+## story | A vendég, aki nem indul | m
+У неді́лю Марк хо́че ї́хати додо́му. = Vasárnap Márk haza akar indulni.
+Він проща́ється і сіда́є в маши́ну. = Elköszön, és beszáll az autóba.
+Але́ маши́на не заво́диться. = De az autó nem indul.
+Васи́ль вихо́дить і ди́виться на ко́лесо. = Vaszil kijön, és megnézi a kereket.
+«Ко́лесо до́бре», – сміє́ться Богда́н. = „A kerék jó” – nevet Bohdan.
+По́тім прихо́дить сусі́д пан Іва́н. = Aztán átjön a szomszéd, Ivan bácsi.
+Всі стоя́ть бі́ля маши́ни і до́вго гово́рять. = Mindenki az autó körül áll, és sokáig tanácskozik.
+Ра́птом мале́нька Марі́йка ка́же: «Нема́є бензи́ну!» = Egyszer csak a kis Marijka megszólal: „Nincs benne benzin!”
+І вона́ ма́є ра́цію. = És igaza van.
+Марк іде́ на запра́вку пі́шки. = Márk gyalog megy a benzinkútra.
+Уве́чері він ще вече́ряє в Марі́ї. = Este még mindig Marijánál vacsorázik.
+q: Mi a baj Márk autójával? | Nincs benne benzin. | Rossz a kereke. | Elveszett a kulcsa.
+q: Ki jön rá a megoldásra? | Marijka | Ivan bácsi | Bohdan
+q: Hogyan jut el Márk a benzinkútra? | gyalog | taxival | Vaszil autójával

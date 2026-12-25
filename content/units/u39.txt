@@ -1,0 +1,104 @@
+# u39 | Időjárás és évszakok | A2 | 20
+goal: Beszélgetsz az időjárásról, és megmondod, mit vegyen fel valaki.
+
+## grammar
+title: Alany nélküli mondatok; hónap: у + -і
+rule: A „hideg van”, „meleg van” mondatoknak ukránul nincs alanya: Хо́лодно. Ha valaki fázik, részes eset: Мені́ хо́лодно. Múltban було́, jövőben бу́де. „Melyik hónapban?”: у + -і (у тра́вні, у листопа́ді); kivétel a лю́тий: у лю́тому.
+table: alap | múlt, jövő / melyik hónapban
+row: Хо́лодно. | Було́ хо́лодно.
+row: Жа́рко. | Бу́де жа́рко.
+row: тра́вень | у тра́вні
+row: лю́тий | у лю́тому
+ex: Сього́дні ду́же хо́лодно. = Ma nagyon hideg van.
+ex: У ли́пні тут жа́рко. = Júliusban itt hőség van.
+trap: Ne mondd, hogy Я холо́дний, ha fázol: a helyes Мені́ хо́лодно.
+
+## items
+Яка́ сього́дні пого́да? | Milyen ma az idő? | phr | | Оле́но, яка́ сього́дні пого́да? | Olena, milyen ma az idő? | 🌤️ |
+пого́да | időjárás ; idő | n.f | | За́втра бу́де га́рна пого́да. | Holnap szép idő lesz. | |
+Сього́дні ду́же хо́лодно. | Ma nagyon hideg van. | phr | | Ой, сього́дні ду́же хо́лодно. | Jaj, ma nagyon hideg van. | 🥶 |
+На ву́лиці жа́рко. | Kint hőség van. ; Kint nagyon meleg van. | phr | | Не йди, на ву́лиці жа́рко. | Ne menj, kint hőség van. | 🥵 | szó szerint: „az utcán”
+Іде́ дощ. | Esik az eső. | phr | | Подиви́ся, зно́ву йде дощ. | Nézd, megint esik az eső. | 🌧️ | szó szerint: „megy az eső”
+дощ | eső | n.m | мн. дощі́, род. дощу́ | Пі́сля дощу́ тут бага́то грибі́в. | Eső után sok itt a gomba. | |
+Іде́ сніг. | Havazik. ; Esik a hó. | phr | | Ді́ти, іде́ сніг! | Gyerekek, havazik! | 🌨️ |
+сніг | hó | n.m | мн. сніги́, род. сні́гу | Бі́лий сніг лежи́ть у дворі́. | Fehér hó borítja az udvart. | ❄️ |
+Сві́тить со́нце. | Süt a nap. | phr | | Наре́шті сві́тить со́нце! | Végre süt a nap! | ☀️ |
+со́нце | nap (égitest) | n.n | | Со́нце вже висо́ко. | A nap már magasan jár. | 🌞 |
+Ві́є си́льний ві́тер. | Erős szél fúj. | phr | | Зачини́ вікно́, ві́є си́льний ві́тер. | Csukd be az ablakot, erős szél fúj. | 🌬️ |
+ві́тер | szél | n.m | род. ві́тру | Сього́дні холо́дний ві́тер. | Ma hideg a szél. | 💨 |
+моро́з | fagy | n.m | мн. моро́зи, род. моро́зу | Вночі́ був си́льний моро́з. | Éjjel kemény fagy volt. | 🧊 |
+Надво́рі мі́нус п’ять. | Kint mínusz öt fok van. | phr | | Одягни́ ша́пку, надво́рі мі́нус п’ять. | Vegyél sapkát, kint mínusz öt van. | 🌡️ |
+плюс два́дцять гра́дусів | plusz húsz fok | phr | | За́втра бу́де плюс два́дцять гра́дусів. | Holnap plusz húsz fok lesz. | |
+Напе́вно, бу́де гроза́. | Valószínűleg zivatar lesz. | phr | | Не́бо те́мне. Напе́вно, бу́де гроза́. | Sötét az ég. Biztos zivatar lesz. | ⛈️ |
+Візьми́ парасо́льку! | Vidd az esernyőt! | phr | | Ма́рку, візьми́ парасо́льку! | Márk, vidd az esernyőt! | ☂️ |
+Одягни́ся те́пло! | Öltözz fel melegen! | phr | | Там моро́з, одягни́ся те́пло! | Fagy van, öltözz melegen! | 🧣 |
+Я зо́всім змерз. | Teljesen átfagytam. | phr | | Да́йте ча́ю, я зо́всім змерз. | Adjatok teát, teljesen átfagytam. | 🥶 | nő: зме́рзла
+Я весь мо́крий. | Csuromvizes vagyok. | phr | | Дай рушни́к, я весь мо́крий. | Adj törülközőt, csuromvizes vagyok. | 💦 | nő: Я вся мо́кра
+Обере́жно, сли́зько! | Vigyázat, csúszik! | phr | | Ба́бо, обере́жно, сли́зько! | Nagyi, vigyázz, csúszik! | ⚠️ |
+Яка́ твоя́ улю́блена пора́ ро́ку? | Melyik a kedvenc évszakod? | phr | | А яка́ твоя́ улю́блена пора́ ро́ку? | És neked melyik a kedvenc évszakod? | |
+весна́ | tavasz | n.f | мн. ве́сни | Цього́ ро́ку весна́ ра́ння. | Idén korai a tavasz. | 🌷 |
+Навесні́ все цвіте́. | Tavasszal minden virágzik. | phr | | У нас у селі́ навесні́ все цвіте́. | Nálunk a faluban tavasszal minden virágzik. | 🌸 |
+лі́то | nyár | n.n | мн. літа́ | Лі́то тут те́пле й до́вге. | Itt a nyár meleg és hosszú. | 🏖️ |
+Улі́тку тут ду́же те́пло. | Nyáron itt nagyon meleg van. | phr | | Приї́дь, улі́тку тут ду́же те́пло. | Gyere el, nyáron itt nagyon meleg van. | |
+о́сінь | ősz | n.f | род. о́сені | Я люблю́ те́плу о́сінь. | Szeretem a meleg őszt. | 🍂 |
+Восени́ ча́сто йде дощ. | Ősszel gyakran esik. | phr | | У Льво́ві восени́ ча́сто йде дощ. | Lvivben ősszel gyakran esik. | |
+зима́ | tél | n.f | род. зими́ | Зима́ в Карпа́тах холо́дна. | A Kárpátokban hideg a tél. | ⛄ |
+Узи́мку бага́то сні́гу. | Télen sok a hó. | phr | | Там узи́мку бага́то сні́гу. | Ott télen sok a hó. | 🏔️ |
+у сі́чні та лю́тому | januárban és februárban | phr | | Найхолодні́ше в сі́чні та лю́тому. | Januárban és februárban van a leghidegebb. | |
+лю́тий | február | n.m | род. лю́того | Лю́тий цього́ ро́ку сні́жний. | Idén havas a február. | | melléknévként ragozódik: у лю́тому
+бе́резень | március | n.m | род. бе́резня | У бе́резні ще хо́лодно. | Márciusban még hideg van. | 🌱 |
+кві́тень | április | n.m | род. кві́тня | Вели́кдень ча́сто у кві́тні. | A húsvét gyakran áprilisban van. | | a кві́тка (virág) szóból
+тра́вень | május | n.m | род. тра́вня | У тра́вні в ме́не день наро́дження. | Májusban van a születésnapom. | | a трава́ (fű) szóból
+че́рвень | június | n.m | род. че́рвня | У че́рвні вже жа́рко. | Júniusban már hőség van. | 🍓 |
+ли́пень | július | n.m | род. ли́пня | Весі́лля бу́де в ли́пні. | Az esküvő júliusban lesz. | | a ли́па (hársfa) szóból
+се́рпень | augusztus | n.m | род. се́рпня | У се́рпні ми ї́демо на мо́ре. | Augusztusban a tengerhez megyünk. | |
+ве́ресень | szeptember | n.m | род. ве́ресня | У ве́ресні ді́ти йдуть до шко́ли. | Szeptemberben a gyerekek iskolába mennek. | 🏫 |
+жо́втень | október | n.m | род. жо́втня | У жо́втні ли́стя жо́вте. | Októberben sárga a lomb. | 🍁 | a жо́втий (sárga) szóból
+листопа́д | november | n.m | род. листопа́да | У листопа́ді ча́сто тума́н. | Novemberben gyakori a köd. | 🌫️ | szó szerint: „levélhullás”
+
+## patterns
+Сього́дні ду́же {хо́лодно}. = Ma nagyon {hideg} van. | жа́рко = meleg ; те́пло = kellemes meleg ; си́ро = nyirkos idő ; прохоло́дно = hűvös idő
+Мені́ {хо́лодно}. = {Fázom}. | жа́рко = Melegem van ; те́пло = Nem fázom ; до́бре = Jól érzem magam ; пога́но = Rosszul vagyok
+Мій день наро́дження в {тра́вні}. = A születésnapom {májusban} van. | сі́чні = januárban ; лю́тому = februárban ; ли́пні = júliusban ; листопа́ді = novemberben
+Учо́ра було́ {те́пло}. = Tegnap {meleg volt}. | хо́лодно = hideg volt ; жа́рко = hőség volt ; сли́зько = csúszós volt az út ; ві́тряно = fújt a szél
+Візьми́ {парасо́льку}! = Vidd {az esernyőt}! | ку́ртку = a dzsekit ; ша́пку = a sapkát ; шарф = a sálat ; рукави́чки = a kesztyűt
+
+## drills
+Мені́ ду́же {хо́лодно}. = Nagyon fázom. | холо́дний ; холо́дна | alany nélkül: -но alak
+{Мені́} жа́рко. = Melegem van. | Я ; Мене́ | aki érzi: részes eset
+Учо́ра {було́} хо́лодно. = Tegnap hideg volt. | був ; була́ | alany nélkül mindig було́
+За́втра {бу́де} те́пло. = Holnap meleg lesz. | бу́дуть ; було́ | jövő idő: бу́де
+Весі́лля бу́де в {ли́пні}. = Az esküvő júliusban lesz. | ли́пень ; ли́пня | у + -і: melyik hónapban
+У {лю́тому} бага́то сні́гу. = Februárban sok a hó. | лю́тий ; лю́того | лю́тий melléknévként ragozódik
+Вели́кдень цього́ ро́ку в {кві́тні}. = Idén a húsvét áprilisban van. | кві́тень ; кві́тня | у + -і végződés
+Іде́ {дощ}. = Esik az eső. | дощу́ ; доще́м | az eső az alany: alapalak
+
+## dialog | Séta mínusz ötben | Reggel Olena apja, Vaszil a konyhában ül. Ki akarsz menni sétálni. | Kérdezz az időről, és beszélgess róla! | m
+P: До́брий ра́нок, Ма́рку! Ти куди́ так ра́но? = Jó reggelt, Márk! Hová ilyen korán?
+M: Mondd, hogy sétálni, és kérdezd meg, milyen az idő! => Гуля́ти. Яка́ сього́дні пого́да? = Sétálni. Milyen ma az idő? | пого́да
+P: Норма́льна. Со́нце сві́тить, але́ надво́рі мі́нус п’ять. = Elmegy. Süt a nap, de kint mínusz öt van.
+M: Mondd, hogy az nagyon hideg! => Ого́, це ду́же хо́лодно! = Hű, az nagyon hideg! | хо́лодно
+O: Kérdezd meg, lesz-e hó! => А сніг бу́де? = És hó lesz? | сніг
+P: Уве́чері обіця́ють сніг і си́льний ві́тер. = Estére havat és erős szelet ígérnek.
+M: Kérdezd meg, mit vegyél fel! => Що мені́ одягну́ти? = Mit vegyek fel? | одягну́ти
+P: Візьми́ мою́ ку́ртку, ша́пку й рукави́чки. = Vedd fel a dzsekimet, a sapkámat és a kesztyűmet.
+M: Mondd, hogy köszönöd, és nálatok télen nincs ennyire hideg! => Дя́кую. У нас узи́мку не так хо́лодно. = Köszönöm. Nálunk télen nincs ennyire hideg. | узи́мку
+P: Ха! Це ще не моро́з. А яку́ по́ру ро́ку ти лю́биш? = Hah! Ez még nem igazi fagy. És melyik évszakot szereted?
+M: Mondd, hogy a nyarat szereted! => Я люблю́ лі́то. = A nyarat szeretem. | лі́то >> Тоді́ приїжджа́й у ли́пні! = Akkor gyere júliusban!
+O: Mondd, hogy a tavaszt, mert akkor minden virágzik! => Весну́, бо навесні́ все цвіте́. = A tavaszt, mert tavasszal minden virágzik. | весну́ >> Га́рно ка́жеш! = Szépen mondod!
+P: І обере́жно, на схо́дах сли́зько! = És vigyázz, a lépcső csúszik!
+
+## story | A napos reggel | f
+Була́ субо́та, і світи́ло со́нце. = Szombat volt, és sütött a nap.
+Марк сказа́в: «Сього́дні те́пло, як улі́тку!» = Márk azt mondta: „Ma olyan meleg van, mint nyáron!”
+Оле́на відповіла́: «Візьми́ парасо́льку». = Olena azt felelte: „Vigyél esernyőt!”
+Марк ті́льки засмія́вся й пішо́в у футбо́лці. = Márk csak nevetett, és pólóban ment el.
+Він купи́в хліб і молоко́. = Vett kenyeret és tejet.
+Ра́птом поду́в си́льний ві́тер. = Hirtelen erős szél támadt.
+А тоді́ пішо́в дощ і сніг. = Aztán eleredt az eső meg a hó.
+Марк прийшо́в додо́му зо́всім мо́крий. = Márk csuromvizesen ért haza.
+Хліб теж був мо́крий. = A kenyér is vizes lett.
+Оле́на не сказа́ла ні сло́ва, ті́льки показа́ла на парасо́льку. = Olena nem szólt semmit, csak az esernyőre mutatott.
+q: Mit tanácsolt Olena? | vigyen esernyőt | vegyen sapkát | maradjon otthon
+q: Mit vett Márk? | kenyeret és tejet | esernyőt | gombát
+q: Hogy ért haza? | csuromvizesen | autóval | esernyő alatt

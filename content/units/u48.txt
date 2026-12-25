@@ -1,0 +1,103 @@
+# u48 | Az öregek mesélnek | B1 | 24
+goal: Régi családi történetekről kérdezel, és meg is érted a választ.
+
+## grammar
+title: Régi szokások: folyamatos múlt
+rule: Ami rendszeresen történt, azt folyamatos igével mondod: Щолі́та ми ї́здили до ба́би. Jelzőszavai: коли́сь, рані́ше, щолі́та, ко́жного ра́зу. Az egyszeri eseményhez befejezett ige kell: Одного́ ра́зу ми пої́хали.
+table: rendszeresen | egyszer
+row: Щолі́та ми ї́здили. | Одного́ ра́зу ми пої́хали.
+row: Вона́ співа́ла щове́чора. | Вона́ заспіва́ла.
+row: Він ча́сто розповіда́в. | Він розпові́в.
+ex: Рані́ше ми жили́ в селі́. = Régebben falun laktunk.
+ex: Ко́жного ра́зу, коли́ він прихо́див, ми співа́ли. = Valahányszor eljött, énekeltünk.
+trap: A „régen mindig jártunk” nem ми пішли́, hanem folyamatos ige: ми ходи́ли.
+
+## items
+Коли́сь тут було́ іна́кше. | Régen itt minden más volt. ; Valaha itt minden másképp volt. | phr | | Ба́чиш цю ву́лицю? Коли́сь тут було́ іна́кше. | Látod ezt az utcát? Régen itt minden más volt. | 🏚️ |
+рані́ше | régebben ; korábban | adv | | Рані́ше тут була́ шко́ла. | Régebben itt iskola volt. | ⏪ |
+Рані́ше ми жили́ про́сто. | Régebben egyszerűen éltünk. | phr | | Бабу́ся ка́же: «Рані́ше ми жили́ про́сто». | A nagyi azt mondja: „Régebben egyszerűen éltünk.” | |
+коли́ я був молоди́м | amikor fiatal voltam | phr | | Коли́ я був молоди́м, я до́бре танцюва́в. | Amikor fiatal voltam, jól táncoltam. | 🕺 | nő: коли́ я була́ молодо́ю
+у ті часи́ | azokban az időkben ; akkoriban | phr | | У ті часи́ не було́ телефо́нів. | Akkoriban nem voltak telefonok. | |
+Розкажі́ть про ва́ше дити́нство. | Meséljen a gyerekkoráról. | phr | | Ба́бо, розкажі́ть про ва́ше дити́нство. | Nagyi, meséljen a gyerekkoráról. | 🧒 | ezzel biztosan örömet szerzel
+дити́нство | gyerekkor | n.n | | Моє́ дити́нство пройшло́ в селі́. | A gyerekkorom falun telt. | 🧒 |
+Як ви жили́ тоді́? | Hogyan éltek akkoriban? | phr | | Ді́ду, як ви жили́ тоді́? | Nagypapa, hogyan éltek akkoriban? | ❓ |
+Ким був ваш дід? | Mi volt a nagyapja? ; Mivel foglalkozott a nagyapja? | phr | | А ким був ваш дід? | És mi volt a nagyapja? | | szó szerint: „ki volt”
+пра́дід | dédapa | n.m | мн. пра́діди | Мій пра́дід був ковале́м. | A dédapám kovács volt. | 👴 |
+щолі́та | minden nyáron ; nyaranta | adv | | Щолі́та ми купа́лися в рі́чці. | Nyaranta a folyóban fürödtünk. | ☀️ |
+Щолі́та ми ї́здили до ба́би. | Minden nyáron a nagyihoz jártunk. | phr | | Коли́ я був мали́м, щолі́та ми ї́здили до ба́би. | Kicsi koromban minden nyáron a nagyihoz jártunk. | |
+щора́зу | minden alkalommal ; mindannyiszor | adv | | Він щора́зу розповіда́є цю істо́рію. | Minden alkalommal elmeséli ezt a történetet. | 🔁 |
+ко́жного ра́зу, коли́ | valahányszor ; minden alkalommal, amikor | phr | | Ко́жного ра́зу, коли́ я прихо́див, вона́ пекла́ пирі́г. | Valahányszor odamentem, pitét sütött. | |
+Бува́ло, співа́ли до ра́нку. | Megesett, hogy reggelig énekeltünk. | phr | | На весі́ллях, бува́ло, співа́ли до ра́нку. | A lakodalmakban megesett, hogy reggelig énekeltünk. | 🎶 |
+Ми ходи́ли до шко́ли пі́шки. | Gyalog jártunk iskolába. | phr | | Узи́мку ми теж ходи́ли до шко́ли пі́шки. | Télen is gyalog jártunk iskolába. | 🚶 |
+Було́ ва́жко, але́ ве́село. | Nehéz volt, de vidám. | phr | | У нас було́ п’я́теро діте́й: було́ ва́жко, але́ ве́село. | Öt gyerekünk volt: nehéz volt, de vidám. | |
+піч | kemence | n.f | род. пе́чі, мн. пе́чі | Ба́ба пекла́ хліб у печі́. | A nagyi kemencében sütötte a kenyeret. | 🔥 |
+го́лод | éhínség ; éhség | n.m | | Мій дід пам’ята́в го́лод. | A nagyapám emlékezett az éhínségre. | |
+радя́нський | szovjet | adj | радя́нська, радя́нське, радя́нські | Це було́ ще за радя́нських часі́в. | Ez még a szovjet időkben volt. | |
+а́рмія | hadsereg ; katonaság | n.f | мн. а́рмії | Дід два ро́ки служи́в в а́рмії. | Nagypapa két évig volt katona. | 🪖 |
+Вона́ народи́лася пе́ред війно́ю. | A háború előtt született. (nő) | phr | | Моя́ ба́ба стара́, вона́ народи́лася пе́ред війно́ю. | A nagyim öreg, a háború előtt született. | |
+Тоді́ всі одне́ о́дного зна́ли. | Akkoriban mindenki ismert mindenkit. | phr | | Село́ було́ мале́, тоді́ всі одне́ о́дного зна́ли. | Kicsi volt a falu, akkoriban mindenki ismert mindenkit. | 🏘️ |
+ба́тько | apa ; édesapa | n.m | мн. батьки́ | Мій ба́тько все життя́ працюва́в у селі́. | Apám egész életében falun dolgozott. | 👨 | батьки́: szülők
+Ти впізнає́ш, хто це? | Felismered, ki ez? | phr | | Подиви́ся на фо́то. Ти впізнає́ш, хто це? | Nézd meg a fotót. Felismered, ki ez? | 🔍 |
+мій покі́йний чолові́к | néhai férjem ; megboldogult férjem | phr | | Цей буди́нок збудува́в мій покі́йний чолові́к. | Ezt a házat a néhai férjem építette. | 🕯️ |
+Я до́бре це пам’ята́ю. | Jól emlékszem rá. | phr | | Це було́ давно́, але́ я до́бре це пам’ята́ю. | Régen volt, de jól emlékszem rá. | |
+Я цього́ ніко́ли не забу́ду. | Ezt sosem felejtem el. | phr | | Яки́й ве́чір! Я цього́ ніко́ли не забу́ду. | Micsoda este! Ezt sosem felejtem el. | ❤️ |
+зга́дувати | felidézni ; emlegetni | v | я зга́дую, ти зга́дуєш, вони́ зга́дують; док. згада́ти | Дід ча́сто зга́дує свою́ мо́лодість. | Nagypapa gyakran emlegeti a fiatalkorát. | 💭 |
+мо́лодість | fiatalkor ; ifjúság | n.f | род. мо́лодості | У мо́лодості вона́ га́рно співа́ла. | Fiatalkorában szépen énekelt. | |
+спо́гад | emlék | n.m | мн. спо́гади | У ме́не про це лише́ до́брі спо́гади. | Erről csak jó emlékeim vannak. | |
+па́м’ять | emlékezet ; memória | n.f | род. па́м’яті | У ба́би ще до́бра па́м’ять. | A nagyinak még jó az emlékezete. | 🧠 |
+мину́ле | múlt | n.n | род. мину́лого | Не люблю́ говори́ти про мину́ле. | Nem szeretek a múltról beszélni. | |
+зберіга́ти | őrizni ; megőrizni | v | я зберіга́ю, ти зберіга́єш, вони́ зберіга́ють; док. зберегти́ | Ба́ба зберіга́є всі старі́ листи́. | A nagyi minden régi levelet megőriz. | 🗃️ |
+ні́би | mintha | conj | | Він розповіда́є так, ні́би це було́ вчо́ра. | Úgy meséli, mintha tegnap történt volna. | |
+до́ля | sors | n.f | мн. до́лі | У ко́жного своя́ до́ля. | Mindenkinek megvan a maga sorsa. | |
+зви́чка | szokás | n.f | мн. зви́чки | У ді́да є зви́чка встава́ти о п’я́тій. | Nagypapának szokása ötkor kelni. | |
+поколі́ння | nemzedék ; generáció | n.n | мн. поколі́ння | У цій ха́ті жили́ три поколі́ння. | Ebben a házban három nemzedék lakott. | 👨‍👩‍👧‍👦 |
+Як шви́дко лети́ть час! | Hogy repül az idő! | phr | | Марі́йка вже в шко́лі? Як шви́дко лети́ть час! | Marijka már iskolás? Hogy repül az idő! | ⏳ |
+Дай Бог здоро́в’я! | Adjon Isten egészséget! | phr | | Дя́кую вам, дай Бог здоро́в’я! | Köszönöm, adjon Isten egészséget! | 🙏 | idősek hálája, jókívánsága
+Старі́ лю́ди ка́жуть. | Az öregek azt mondják. | phr | | Бу́де дощ, старі́ лю́ди ка́жуть. | Eső lesz, azt mondják az öregek. | |
+
+## patterns
+Щолі́та ми {ї́здили до ба́би}. = Nyaranta {a nagyihoz jártunk}. | купа́лися в рі́чці = a folyóban fürödtünk ; ходи́ли в го́ри = a hegyekbe jártunk ; збира́ли гриби́ = gombát szedtünk ; спали́ на сі́ні = szénán aludtunk
+Рані́ше я {жив у селі́}. = Régebben {falun laktam}. | бага́то кури́в = sokat dohányoztam ; грав у футбо́л = fociztam ; працюва́в учи́телем = tanárként dolgoztam ; не люби́в борщ = nem szerettem a borscsot
+Коли́ я був молоди́м, я {до́бре танцюва́в}. = Amikor fiatal voltam, {jól táncoltam}. | бага́то ї́здив = sokat utaztam ; грав на гіта́рі = gitároztam ; мав до́вге воло́сся = hosszú hajam volt ; ніко́ли не вто́млювався = sosem fáradtam el
+Ко́жного ра́зу, коли́ він прихо́див, ми {співа́ли}. = Valahányszor eljött, {énekeltünk}. | смія́лися = nevettünk ; пили́ чай = teáztunk ; гра́ли в ка́рти = kártyáztunk ; розмовля́ли до но́чі = éjszakáig beszélgettünk
+Розкажі́ть про {ва́ше дити́нство}. = Meséljen {a gyerekkoráról}. | ва́шу мо́лодість = a fiatalkoráról ; ва́ше весі́лля = az esküvőjéről ; ва́шого чолові́ка = a férjéről ; ва́ше село́ = a falujáról
+
+## drills
+Щолі́та ми {ї́здили} до ба́би. = Nyaranta a nagyihoz jártunk. | пої́хали ; пої́демо | rendszeres múlt: folyamatos ige
+Одного́ ра́зу ми {пої́хали} до Льво́ва. = Egyszer elutaztunk Lvivbe. | пої́демо ; ї́здимо | egyszeri múltbeli esemény: befejezett múlt
+Рані́ше вона́ щове́чора {співа́ла}. = Régebben minden este énekelt. | заспіва́ла ; співа́є | щове́чора a múltban: folyamatos
+Коли́ я був {молоди́м}, я до́бре танцюва́в. = Amikor fiatal voltam, jól táncoltam. | молодо́го ; молодо́ю | був után -им, férfiról
+Ким {був} ваш дід? = Mi volt a nagyapja? | була́ ; були́ | дід hímnemű: був
+Бува́ло, ми {співа́ли} до ра́нку. = Megesett, hogy reggelig énekeltünk. | заспіва́ли ; співа́ти | бува́ло: ismétlődő, folyamatos ige
+Розкажі́ть про ва́ше {дити́нство}. = Meséljen a gyerekkoráról. | дити́нства ; дити́нстві | про után tárgyeset
+Вона́ народи́лася пе́ред {війно́ю}. = A háború előtt született. | війна́ ; війну́ | пе́ред után -ою
+
+## dialog | Hanna nagyi albuma | Hanna nagymama elővesz egy régi fényképalbumot. | Kérdezd ki a régi időkről! | f
+P: Сіда́й, Ма́рку, я покажу́ тобі́ стари́й альбо́м. = Ülj le, Márk, mutatok neked egy régi albumot.
+M: Örülsz neki. Kérd meg, hogy meséljen a gyerekkoráról! => З ра́дістю! Розкажі́ть про ва́ше дити́нство. = Örömmel! Meséljen a gyerekkoráról. | дити́нство
+P: Ой, це було́ так давно́... Ми жили́ про́сто, але́ дру́жно. = Jaj, az olyan régen volt... Egyszerűen éltünk, de összetartottunk.
+M: Kérdezd meg, hogyan éltek akkoriban! => А як ви жили́ тоді́? = És hogyan éltek akkoriban? | жили́ ; тоді́
+P: Коро́ва, горо́д, піч. Бува́ло, і хлі́ба не вистача́ло. = Tehén, kert, kemence. Megesett, hogy kenyér se volt elég.
+M: Ezt nem értetted jól. Kérd, hogy mondja még egyszer, lassabban! => Ви́бачте, повторі́ть пові́льніше, будь ла́ска. = Bocsánat, mondja el még egyszer lassabban, kérem. | повторі́ть
+P: Кажу́: і́ноді не було́ хлі́ба. А тепе́р диви́сь: хто це на фо́то? = Azt mondom: néha nem volt kenyér. És most nézd: ki van a képen?
+M: Tippelj: ön az? => Це ви? = Ez ön? | ви >> Я! Мені́ тут вісімна́дцять. = Én! Itt tizennyolc éves vagyok.
+O: Mondd, hogy nem ismered fel, és kérdezd meg, ki az! => Не впізнаю́. Хто це? = Nem ismerem fel. Ki ez? | хто >> Це я! Мені́ тут вісімна́дцять. = Ez én vagyok! Itt tizennyolc éves vagyok.
+P: А оце́ мій покі́йний брат, Петро́. = Ez meg a néhai bátyám, Petro.
+M: Kérdezd meg, mivel foglalkozott! => А ким він був? = És mivel foglalkozott? | ким ; був
+P: Ковале́м. І співа́в найкра́ще в селі́. = Kovács. És ő énekelt a legszebben a faluban.
+M: Mondd, hogy ezt az estét sosem felejted el! => Я цього́ ве́чора ніко́ли не забу́ду. = Ezt az estét sosem felejtem el. | ніко́ли ; забу́ду
+
+## story | A fénykép | f
+Уве́чері ба́ба Га́нна діста́ла стари́й альбо́м. = Este Hanna nagyi elővett egy régi albumot.
+Вона́ показа́ла Ма́ркові фо́то молодо́го солда́та. = Mutatott Márknak egy képet egy fiatal katonáról.
+«Оце́ був га́рний хло́пець», — сказа́ла вона́. = „Na, ez szép fiú volt” – mondta.
+«Щосубо́ти він прихо́див під моє́ вікно́ і співа́в». = „Minden szombaton eljött az ablakom alá, és énekelt.”
+«Ко́жного ра́зу та́то вилива́в на ньо́го відро́ води́». = „Apám minden alkalommal ráöntött egy vödör vizet.”
+«Але́ він усе́ одно́ прихо́див». = „De ő akkor is eljött.”
+Марк запита́в: «Це дід Степа́н?» = Márk megkérdezte: „Ő Sztepan nagypapa?”
+Ба́ба до́вго смія́лася. = A nagyi sokáig nevetett.
+«Ні, це був його́ друг!» = „Nem, ez a barátja volt!”
+«Мій Степа́н стоя́в за ро́гом і трима́в суху́ соро́чку». = „Az én Sztepanom a sarok mögött állt, és tartotta a száraz inget.”
+q: Mikor jött a fiú az ablak alá? | minden szombaton | minden reggel | csak egyszer
+q: Mit csinált Hanna apja? | vizet öntött rá | behívta vacsorára | énekelt vele
+q: Mit csinált Sztepan? | a sarok mögött várt egy száraz inggel | az ablak alatt énekelt | vizet öntött a barátjára

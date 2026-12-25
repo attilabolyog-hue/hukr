@@ -1,0 +1,109 @@
+# u02 | Mentőmondatok | A0 | 1
+goal: Szólsz, ha nem érted, ismétlést vagy lassítást kérsz, és megkérdezed, mit jelent egy szó.
+
+## grammar
+title: Te vagy ön: ти és ви
+rule: Barátnak, gyereknek ти jár, idősebbnek, idegennek és több embernek ви. Kéréskor a ви alak végén -те vagy -іть áll: ви́бач helyett ви́бачте, повтори́ helyett повторі́ть. Olena szüleit magázd, amíg nem kérik, hogy tegezd őket.
+table: tegezve | magázva
+row: ви́бач | ви́бачте
+row: повтори́ | повторі́ть
+row: напиши́ | напиші́ть
+row: покажи́ | покажі́ть
+row: ти розумі́єш? | ви розумі́єте?
+ex: Ви́бач, Богда́не! = Bocs, Bohdan!
+ex: Ви́бачте, па́не Іва́не! = Elnézést, Ivan bácsi!
+ex: Повторі́ть, будь ла́ска. = Ismételje meg, kérem.
+trap: Ha magázol, ne maradjon le a végződés: nem повтори́, hanem повторі́ть.
+
+## items
+ви́бачте | elnézést (bocsásson meg) ; bocsánat | intj | | Ви́бачте, ви Іва́н? | Elnézést, ön Ivan? | | tegezve: ви́бач
+Я не розумі́ю. | Nem értem. | phr | | Ви́бачте, я не розумі́ю. | Elnézést, nem értem. | 🤷 | erre lesz a legtöbbször szükséged
+Ще раз, будь ла́ска. | Még egyszer, kérem. | phr | | Як? Ще раз, будь ла́ска. | Hogy? Még egyszer, kérem. | 🔁 |
+ще | még | adv | | Оле́на ще не зна́є. | Olena még nem tudja. | |
+раз | egyszer ; alkalom | n.m | мн. рази́ | Ще раз: як вас зва́ти? | Még egyszer: hogy hívják? | |
+Повторі́ть, будь ла́ска. | Ismételje meg, kérem. | phr | | Повторі́ть, будь ла́ска, це сло́во. | Ismételje meg ezt a szót, kérem. | | tegezve: повтори́
+пові́льно | lassan | adv | | Пові́льно, будь ла́ска, я ще вчу́ся. | Lassan, kérem, még tanulok. | 🐌 |
+Говорі́ть пові́льніше, будь ла́ска. | Beszéljen lassabban, kérem. | phr | | Я не розумі́ю. Говорі́ть пові́льніше, будь ла́ска. | Nem értem. Beszéljen lassabban, kérem. | 🐢 | tegezve: говори́
+шви́дко | gyorsan | adv | | Ой, це ду́же шви́дко! | Jaj, ez nagyon gyors! | ⚡ |
+сло́во | szó | n.n | мн. слова́ | «Дя́кую» – га́рне сло́во. | A „köszönöm” szép szó. | |
+Що це зна́чить? | Ez mit jelent? ; Mit jelent ez? | phr | | Оле́но, що це зна́чить? | Olena, ez mit jelent? | ❓ |
+що | mi (kérdőszó) ; mit ; hogy | pron | | Що? Це не чай? | Mi? Ez nem tea? | | kötőszóként: „hogy”
+Як це украї́нською? | Hogy van ez ukránul? | phr | | Богда́не, як це украї́нською? | Bohdan, hogy van ez ukránul? | 🇺🇦 | mutass rá valamire, és kérdezd ezt
+як | hogyan ; hogy | adv | | Я не зна́ю, як сказа́ти. | Nem tudom, hogy mondjam. | |
+Як пра́вильно сказа́ти? | Hogy kell helyesen mondani? | phr | | Перепро́шую, як пра́вильно сказа́ти? | Bocsánat, hogy kell helyesen mondani? | | így kérhetsz javítást
+Напиші́ть, будь ла́ска. | Írja le, kérem. | phr | | Напиші́ть, будь ла́ска, ва́ше ім’я́. | Írja le a nevét, kérem. | ✍️ | tegezve: напиши́
+Покажі́ть, будь ла́ска. | Mutassa meg, kérem. | phr | | Що це? Покажі́ть, будь ла́ска. | Mi az? Mutassa meg, kérem. | 👉 | tegezve: покажи́
+Я ще вчу́ся. | Még tanulok. ; Még csak tanulom. | phr | | Перепро́шую, я ще вчу́ся. | Bocsánat, még tanulok. | 📚 | mosolyogva mondd, segíteni fognak
+Я не зна́ю. | Nem tudom. | phr | | Хто це? – Я не зна́ю. | Ki ez? – Nem tudom. | |
+не | nem (mondatban) | part | | Вона́ не Марі́я, вона́ Яри́на. | Ő nem Marija, hanem Jarina. | | szó előtt áll; önálló válasz: ні
+і | és | conj | | Це Богда́н і Оле́на. | Ők Bohdan és Olena. | ➕ |
+тро́хи | egy kicsit ; kicsit | adv | | Я тро́хи розумі́ю. | Egy kicsit értem. | 🤏 |
+ті́льки | csak | part | | Я зна́ю ті́льки це сло́во. | Csak ezt a szót ismerem. | |
+ду́же | nagyon | adv | | Це ду́же до́бре! | Ez nagyon jó! | |
+до́бре | jól ; jó ; rendben | adv | | До́бре, до за́втра! | Jó, akkor holnap! | 👍 | beleegyezésre is ezt mondják
+гара́зд | rendben ; jó | part | | Гара́зд, одну́ хвили́нку! | Rendben, egy pillanat! | 👌 |
+Ви розумі́єте? | Érti? ; Értik? ; Értitek? | phr | | Я ще вчу́ся. Ви розумі́єте? | Még tanulok. Érti? | |
+Ти розумі́єш? | Érted? | phr | | Ти розумі́єш? Чи ще раз? | Érted? Vagy még egyszer? | | ezt sokszor hallod majd
+Тепе́р розумі́ю. | Most már értem. | phr | | Дя́кую, Богда́не! Тепе́р розумі́ю. | Köszi, Bohdan! Most már értem. | 💡 |
+тепе́р | most már ; most | adv | | А тепе́р ще раз, пові́льно. | És most még egyszer, lassan. | |
+зрозумі́ло | értem (világos) | adv | | Зрозумі́ло! Це не ка́ва. | Értem! Ez nem kávé. | | önmagában is teljes válasz
+пита́ння | kérdés | n.n | мн. пита́ння | До́бре пита́ння! Я не зна́ю. | Jó kérdés! Nem tudom. | | többes száma ugyanez
+Мо́жна пита́ння? | Kérdezhetek valamit? | phr | | Ви́бачте, мо́жна пита́ння? | Elnézést, kérdezhetek valamit? | 🙋 | szó szerint: „lehet kérdés?”
+перепро́шую | elnézést (kérek) ; bocsánat | intj | | Перепро́шую, це ка́ва чи чай? | Elnézést, ez kávé vagy tea? | | megszólításnak is jó
+Одну́ хвили́нку! | Egy pillanat! ; Egy perc! | phr | | Одну́ хвили́нку, я ще не зна́ю. | Egy pillanat, még nem tudom. | ⏳ |
+Вам допомогти́? | Segíthetek? ; Segítsek önnek? | phr | | До́брий день! Вам допомогти́? | Jó napot! Segíthetek? | | boltban ezt kérdezik tőled
+Допоможі́ть, будь ла́ска! | Segítsen, kérem! | phr | | Па́не Іва́не, допоможі́ть, будь ла́ска! | Ivan bácsi, segítsen, kérem! | 🆘 | tegezve: допоможи́
+Ду́же дя́кую! | Nagyon köszönöm! | phr | | Ду́же дя́кую за ка́ву! | Nagyon köszönöm a kávét! | 🙏 |
+Нема́ за що. | Nincs mit. ; Szívesen. | phr | | Дя́кую! – Нема́ за що, Ма́рку. | Köszönöm! – Nincs mit, Márk. | | szó szerint: „nincs miért”
+Нічо́го страшно́го. | Semmi baj. ; Nem gond. | phr | | Ви́бачте! – Нічо́го страшно́го. | Elnézést! – Semmi baj. | | szó szerint: „semmi szörnyű”
+ну | hát (töltelékszó) ; na | part | | Ну, до за́втра, Богда́не! | Na, holnap találkozunk, Bohdan! | | időt nyersz vele, mint a „hát”-tal
+
+## patterns
+{Повторі́ть}, будь ла́ска. = {Ismételje meg}, kérem. | Напиші́ть = Írja le ; Покажі́ть = Mutassa meg ; Допоможі́ть = Segítsen ; Говорі́ть пові́льно = Beszéljen lassan ; Ще раз = Még egyszer
+Богда́не, {повтори́}, будь ла́ска. = Bohdan, {ismételd meg}, légy szíves. | напиши́ = írd le ; покажи́ = mutasd meg ; допоможи́ = segíts ; говори́ пові́льно = beszélj lassan
+{Ви розумі́єте} це сло́во? = {Érti} ezt a szót? | Ти розумі́єш = Érted ; Ви зна́єте = Ismeri ; Ти зна́єш = Ismered ; Вона́ зна́є = Ő (nő) ismeri
+Я {тро́хи} розумі́ю. = {Egy kicsit} értem. | до́бре = Jól ; ду́же до́бре = Nagyon jól ; тепе́р = Most már ; не = Nem ; ще не = Még nem
+{Ви́бачте}, мо́жна пита́ння? = {Elnézést}, kérdezhetek valamit? | Перепро́шую = Elnézést kérek ; Па́не Іва́не = Ivan bácsi ; Оле́но = Olena ; Богда́не = Bohdan
+Ви́бачте, я {ще вчу́ся}. = Elnézést, {még tanulok}. | не розумі́ю = nem értem ; не зна́ю = nem tudom ; тро́хи розумі́ю = egy kicsit értem ; з Уго́рщини = Magyarországról jöttem
+
+## drills
+Па́ні Марі́є, {повторі́ть}, будь ла́ска. = Marija néni, ismételje meg, kérem. | повтори́ ; повтори́ти | magázva -іть a vége
+Богда́не, {покажи́}, будь ла́ска. = Bohdan, mutasd meg, légy szíves. | покажі́ть ; показа́ти | tegezve nincs -іть a végén
+{Ви́бачте}, па́не Іва́не! = Elnézést, Ivan bácsi! | Ви́бач ; Вибача́й | magázva -те a vége
+Оле́но, ти {розумі́єш}? = Olena, érted? | розумі́єте ; розумі́ю | ти után: -єш
+Па́ні Ната́лко, ви {розумі́єте}? = Natalka néni, érti? | розумі́є ; розумі́єш | ви után: -єте
+До́брий день, {вам} допомогти́? = Jó napot, segíthetek önnek? | тобі́ ; ви | idegennek: вам
+{Говорі́ть} пові́льно, будь ла́ска. = Beszéljen lassan, kérem. | Говори́ ; Говори́ти | magázva -іть a vége
+{Як} це украї́нською? = Hogy van ez ukránul? | Що ; Хто | a „hogyan” ukránul: як
+
+## dialog | Kettesben Marijával | Olena kiment telefonálni, te a konyhában ülsz az anyukájával. Marija már tegez, és gyorsan beszél. | Szólj, ha nem érted, és tudd meg, mivel kínál! | f
+P: Ма́рку, бу́деш пирі́г? Він ду́же до́брий! = Márk, kérsz pitét? Nagyon finom!
+M: Semmit sem értettél. Kérj elnézést, és mondd meg neki! => Ви́бачте, я не розумі́ю. = Elnézést, nem értem. | не ; розумі́ю
+O: Kérd meg, hogy mondja még egyszer! => Ще раз, будь ла́ска. = Még egyszer, kérem. | раз
+P: Ой, я говорю́ ду́же шви́дко, так? = Jaj, nagyon gyorsan beszélek, ugye?
+M: Kérd meg, hogy beszéljen lassabban! => Так. Говорі́ть пові́льніше, будь ла́ска. = Igen. Beszéljen lassabban, kérem. | пові́льніше >> Гара́зд, пові́льно. = Rendben, lassan.
+P: Ти – бу́деш – пирі́г? = Kérsz – egy kis – pitét?
+M: Az utolsó szót nem ismered. Kérdezd meg, mit jelent! => Ви́бачте, що це зна́чить? = Elnézést, ez mit jelent? | зна́чить
+O: Kérd meg, hogy mutassa meg! => Покажі́ть, будь ла́ска. = Mutassa meg, kérem. | покажі́ть
+P: Ось! Це пирі́г. = Nézd! Ez a pite.
+M: Mondd, hogy most már érted, és köszönd meg! => Тепе́р розумі́ю. Дя́кую! = Most már értem. Köszönöm! | розумі́ю
+P: Ти до́бре розумі́єш украї́нську! = Te jól értesz ukránul!
+M: Légy szerény: csak egy kicsit érted, még tanulsz! => Ті́льки тро́хи. Я ще вчу́ся. = Csak egy kicsit. Még tanulok. | тро́хи
+P: Нічо́го страшно́го! Ось, будь ла́ска. = Semmi baj! Itt van, tessék.
+M: Köszönd meg szépen! => Ду́же дя́кую! = Nagyon köszönöm! | дя́кую >> Нема́ за що, Ма́рку! = Nincs mit, Márk!
+
+## story | Igen, igen, igen | f
+Марі́я гово́рить ду́же шви́дко. = Marija nagyon gyorsan beszél.
+Марк не розумі́є, але́ ка́же «так». = Márk nem érti, de azt mondja: „igen”.
+«Ка́ва?» – «Так.» = „Kávé?” – „Igen.”
+«Чай?» – «Так.» = „Tea?” – „Igen.”
+«Вода́?» – «Так, дя́кую!» = „Víz?” – „Igen, köszönöm!”
+Одну́ хвили́нку… = Egy pillanat…
+І ось ка́ва, чай і вода́! = És itt a kávé, a tea meg a víz!
+«Ма́рку, ти розумі́єш?» – «Тепе́р розумі́ю!» = „Márk, érted?” – „Most már értem!”
+«Па́ні Марі́є, пові́льніше, будь ла́ска!» = „Marija néni, lassabban, kérem!”
+«Гара́зд. Ще – ка́ви?» = „Rendben. Kérsz – még – kávét?”
+«Ні-ні, дя́кую!» = „Nem, nem, köszönöm!”
+q: Hogyan beszél Marija? | nagyon gyorsan | nagyon lassan | magyarul
+q: Mit felel Márk mindenre? | azt, hogy igen | azt, hogy nem | azt, hogy nem tudja
+q: Mit kap végül Márk? | kávét, teát és vizet | csak kávét | semmit

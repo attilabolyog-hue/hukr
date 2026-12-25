@@ -1,0 +1,108 @@
+# u15 | Merre van? | A1 | 8
+goal: Megkérdezed, merre van valami, megérted az útbaigazítást, és elmondod, hol vagy.
+
+## grammar
+title: Hol? – у/в és на + -і
+rule: A „hol?” kérdésre у/в (-ban, -ben) vagy на (-on, -en) jön, és a főnév vége általában -і lesz: шко́ла → у шко́лі. A робо́та, ву́лиця, пло́ща előtt на áll. Az у és a в ugyanaz, a jobb hangzás dönt.
+table: mi? | hol?
+row: шко́ла | у шко́лі
+row: апте́ка | в апте́ці
+row: центр | у це́нтрі
+row: магази́н | в магази́ні
+row: ву́лиця | на ву́лиці
+row: пло́ща | на пло́щі
+ex: Я на робо́ті. = A munkahelyemen vagyok.
+ex: Ді́ти в шко́лі. = A gyerekek iskolában vannak.
+ex: Апте́ка на пло́щі. = A patika a téren van.
+trap: A к az -і előtt ц-re vált: апте́ка → в апте́ці, рі́чка → на рі́чці.
+
+## items
+Ви́бачте, де тут апте́ка? | Elnézést, hol van itt patika? | phr | | Ви́бачте, де тут апте́ка? Це дале́ко? | Elnézést, hol van itt patika? Messze van? | 💊 |
+Де тут туале́т? | Hol van itt a mosdó? | phr | | Перепро́шую, де тут туале́т? | Bocsánat, hol van itt a mosdó? | 🚻 |
+апте́ка | patika ; gyógyszertár | n.f | мн. апте́ки | Яри́на за́раз в апте́ці. | Jarina most a patikában van. | | mint a magyar „apotéka”
+туале́т | mosdó ; vécé | n.m | мн. туале́ти | Туале́т там, право́руч. | A mosdó ott van, jobbra. | 🚽 |
+Як пройти́ до це́нтру? | Hogy jutok a központba? | phr | | Ви́бачте, як пройти́ до це́нтру? | Elnézést, hogy jutok a központba? | | gyalog; udvarias, tegezés nélkül
+Як пройти́ до вокза́лу? | Hogy jutok az állomásra? | phr | | До́брий день! Як пройти́ до вокза́лу? | Jó napot! Hogy jutok az állomásra? | 🚉 |
+Іді́ть пря́мо. | Menjen egyenesen. | phr | | Іді́ть пря́мо, там пло́ща. | Menjen egyenesen, ott a tér. | ⬆️ |
+Поверні́ть ліво́руч. | Forduljon balra. | phr | | Бі́ля апте́ки поверні́ть ліво́руч. | A patikánál forduljon balra. | ⬅️ |
+По́тім право́руч. | Aztán jobbra. | phr | | Споча́тку пря́мо, по́тім право́руч. | Először egyenesen, aztán jobbra. | ➡️ |
+пря́мо | egyenesen ; előre | adv | | Це пря́мо по ву́лиці. | Egyenesen az utcán végig. | |
+ліво́руч | balra ; bal oldalon | adv | | Апте́ка ліво́руч від шко́ли. | A patika az iskolától balra van. | | így is: налі́во
+право́руч | jobbra ; jobb oldalon | adv | | Наш буди́нок право́руч. | A házunk jobb oldalon van. | | így is: напра́во
+Там за ро́гом. | Ott van a sarkon túl. | phr | | Магази́н? Там за ро́гом. | A bolt? Ott a sarkon túl. | | sokszor hallod
+за | mögött ; túl | prep | | Сад за буди́нком. | A kert a ház mögött van. | |
+у кінці́ ву́лиці | az utca végén | phr | | На́ша ха́та в кінці́ ву́лиці. | A házunk az utca végén van. | |
+Он там, ба́чите? | Amott, látja? | phr | | Це́рква он там, ба́чите? | A templom amott van, látja? | 👉 |
+Це дале́ко зві́дси? | Messze van innen? | phr | | Вокза́л – це дале́ко зві́дси? | Az állomás messze van innen? | |
+Зо́всім бли́зько. | Egészen közel. | phr | | Не хвилю́йтеся, це зо́всім бли́зько. | Ne aggódjon, egészen közel van. | |
+п’ять хвили́н пі́шки | öt perc gyalog | phr | | До пло́щі п’ять хвили́н пі́шки. | A térig öt perc gyalog. | 🚶 |
+дале́ко | messze | adv | | Мука́чево не ду́же дале́ко. | Munkács nincs nagyon messze. | |
+бли́зько | közel | adv | | Апте́ка бли́зько, бі́ля шко́ли. | A patika közel van, az iskolánál. | |
+по́руч | mellett ; a közelben | adv | | Магази́н по́руч з апте́кою. | A bolt a patika mellett van. | |
+навпро́ти | szemben | adv | | Кафе́ навпро́ти це́ркви. | A kávézó a templommal szemben van. | |
+на | -on, -en, -ön ; -ra, -re | prep | | Ключі́ на столі́. | A kulcsok az asztalon vannak. | |
+у це́нтрі мі́ста | a belvárosban | phr | | Ми живемо́ в це́нтрі мі́ста. | A belvárosban lakunk. | 🏙️ |
+Я на робо́ті. | A munkahelyemen vagyok. ; Dolgozom. | phr | | Не мо́жу говори́ти, я на робо́ті. | Nem tudok beszélni, dolgozom. | 💼 |
+Ді́ти в шко́лі. | A gyerekek iskolában vannak. | phr | | За́раз ти́хо: ді́ти в шко́лі. | Most csend van: a gyerekek iskolában vannak. | |
+Ма́ма в магази́ні. | Anya a boltban van. | phr | | Ма́ма в магази́ні, а та́то в саду́. | Anya a boltban van, apa a kertben. | 🛒 |
+ву́лиця | utca | n.f | мн. ву́лиці | Ді́ти гра́ються на ву́лиці. | A gyerekek az utcán játszanak. | | на ву́лиці: odakint is
+доро́га | út | n.f | мн. доро́ги | Ця доро́га веде́ до Ху́ста. | Ez az út Huszt felé visz. | 🛣️ |
+буди́нок | ház ; épület | n.m | мн. буди́нки, род. буди́нку | У цьо́му буди́нку живе́ пан Іва́н. | Ebben a házban lakik Ivan úr. | 🏢 |
+центр | központ ; belváros | n.m | мн. це́нтри, род. це́нтру | У це́нтрі бага́то люде́й. | A központban sok az ember. | |
+пло́ща | tér | n.f | мн. пло́щі | Зустрі́немося на пло́щі о п’я́тій. | Találkozzunk ötkor a téren. | |
+шко́ла | iskola | n.f | мн. шко́ли | Оле́на працю́є в шко́лі. | Olena iskolában dolgozik. | 🏫 |
+це́рква | templom | n.f | мн. це́ркви | Ба́ба Га́нна вже в це́ркві. | Hanna nagymama már a templomban van. | ⛪ |
+рі́чка | folyó | n.f | мн. річки́ | Улі́тку ми відпочива́ємо на рі́чці. | Nyáron a folyónál pihenünk. | 🏞️ |
+міст | híd | n.m | мн. мости́, род. мо́сту | Іді́ть че́рез міст і пря́мо. | Menjen át a hídon, aztán egyenesen. | 🌉 | на мосту́: a hídon
+Покажі́ть на ка́рті, будь ла́ска. | Mutassa meg a térképen, kérem. | phr | | Я не розумі́ю. Покажі́ть на ка́рті, будь ла́ска. | Nem értem. Mutassa meg a térképen, kérem. | 🗺️ |
+Я заблука́в. | Eltévedtem. | phr | | Оле́но, я заблука́в! | Olena, eltévedtem! | 🧭 | férfi mondja; nő: заблука́ла
+Я не зві́дси. | Nem vagyok idevalósi. | phr | | Ви́бачте, я не зві́дси. | Elnézést, nem vagyok idevalósi. | |
+Ви йдете́ не туди́. | Rossz irányba megy. | phr | | Ні, ні, ви йдете́ не туди́! | Nem, nem, rossz felé megy! | ↩️ |
+
+## patterns
+Ви́бачте, де тут {апте́ка}? = Elnézést, hol van itt {patika}? | магази́н = bolt ; туале́т = mosdó ; це́рква = templom ; кафе́ = kávézó
+Я за́раз {в апте́ці}. = Most {a patikában} vagyok. | у шко́лі = az iskolában ; у це́нтрі = a központban ; на пло́щі = a téren ; на робо́ті = a munkahelyemen
+Ма́ма {в магази́ні}. = Anya {a boltban} van. | в це́ркві = a templomban ; на ву́лиці = kint az utcán ; на ку́хні = a konyhában ; в саду́ = a kertben
+Як пройти́ до {це́нтру}? = Hogy jutok {a központba}? | вокза́лу = az állomásra ; апте́ки = a patikához ; пло́щі = a térre ; шко́ли = az iskolához
+{Апте́ка} там, право́руч. = {A patika} ott van, jobbra. | Шко́ла = Az iskola ; Туале́т = A mosdó ; Міст = A híd ; Це́рква = A templom
+
+## drills
+Ді́ти в {шко́лі}. = A gyerekek iskolában vannak. | шко́ла ; шко́лу | hol? vége -і
+Я на {робо́ті}. = A munkahelyemen vagyok. | робо́та ; робо́ту | на + -і
+Яри́на в {апте́ці}. = Jarina a patikában van. | апте́кі ; апте́ку | к → ц az -і előtt
+Ми живемо́ в {це́нтрі}. = A központban lakunk. | центр ; це́нтру | hol? в це́нтрі
+Та́то {в} саду́. = Apa a kertben van. | на ; до | kertben: в саду́
+Апте́ка {на} пло́щі. = A patika a téren van. | в ; за | téren: на пло́щі
+Ма́ма в {магази́ні}. = Anya a boltban van. | магази́н ; магази́ну | hol? -і
+Іді́ть {пря́мо}. = Menjen egyenesen. | право́руч ; дале́ко | egyenesen: пря́мо
+
+## dialog | Eltévedtem Ungváron | Egyedül sétálsz Ungváron, Olena pedig a téren vár. Megszólít egy járókelő. | Derítsd ki, merre van a tér. | f
+P: До́брий день! Ви щось шука́єте? = Jó napot! Keres valamit?
+M: Mondd, hogy eltévedtél, és nem vagy idevalósi! => Так, я заблука́в. Я не зві́дси. = Igen, eltévedtem. Nem vagyok idevalósi. | заблука́в
+P: А куди́ вам тре́ба? = És hova szeretne menni?
+M: Kérdezd meg, hogy jutsz a központba! => Як пройти́ до це́нтру? = Hogy jutok a központba? | це́нтру
+O: Mondd, hogy Olena a téren vár. => Оле́на чека́є на пло́щі. = Olena a téren vár. | пло́щі
+P: Це ле́гко. Іді́ть пря́мо, че́рез міст, а по́тім ліво́руч. = Könnyű. Menjen egyenesen, át a hídon, aztán balra.
+M: Sok volt egyszerre. Kérd meg, hogy mondja lassabban! => Пові́льніше, будь ла́ска. = Lassabban, kérem. | пові́льніше >> До́бре. Пря́мо. Міст. Ліво́руч. = Rendben. Egyenesen. Híd. Balra.
+O: Kérd meg, hogy mutassa a térképen! => Покажі́ть на ка́рті, будь ла́ска. = Mutassa meg a térképen, kérem. | ка́рті >> Диві́ться: пря́мо, міст, ліво́руч. = Nézze: egyenesen, híd, balra.
+P: Зрозумі́ли? = Érti?
+M: Ismételd el: egyenesen, aztán balra! => Пря́мо, а по́тім ліво́руч. = Egyenesen, aztán balra. | пря́мо ; ліво́руч >> Так, пра́вильно! = Igen, pontosan!
+P: Пло́ща бу́де навпро́ти апте́ки. = A tér a patikával szemben lesz.
+M: Kérdezd meg, messze van-e! => Це дале́ко зві́дси? = Messze van innen? | дале́ко
+P: Ні, зо́всім бли́зько, п’ять хвили́н пі́шки. = Nem, egészen közel, öt perc gyalog.
+M: Köszönd meg, és köszönj el! => Ду́же дя́кую, до поба́чення! = Nagyon köszönöm, viszontlátásra! | дя́кую
+
+## story | Hol vagy, Márk? | f
+Оле́на чека́є на пло́щі. = Olena a téren vár.
+Вона́ дзво́нить: «Ма́рку, де ти?» = Telefonál: „Márk, hol vagy?”
+«Я на пло́щі, бі́ля це́ркви», – ка́же Марк. = „A téren vagyok, a templomnál” – mondja Márk.
+«Я теж бі́ля це́ркви. Я тебе́ не ба́чу!» = „Én is a templomnál vagyok. Nem látlak!”
+«Навпро́ти апте́ка й кафе́», – ка́же він. = „Szemben van egy patika és egy kávézó” – mondja.
+«Тут нема́є кафе́», – ка́же Оле́на. = „Itt nincs kávézó” – mondja Olena.
+Марк пита́є чолові́ка на ву́лиці. = Márk megkérdez egy férfit az utcán.
+Чолові́к сміє́ться: «Це не У́жгород, це Мука́чево!» = A férfi nevet: „Ez nem Ungvár, ez Munkács!”
+Ой! Марк пої́хав не туди́! = Jaj! Márk rossz helyre utazott!
+Оле́на ка́же: «До́бре, пий там ка́ву. Та́то вже ї́де». = Olena azt mondja: „Jó, igyál ott egy kávét. Apa már megy érted.”
+q: Hol vár Olena? | Ungváron a téren | Munkácson a patikában | otthon
+q: Mit lát Márk magával szemben? | patikát és kávézót | iskolát és hidat | boltot és folyót
+q: Mi volt a baj? | Márk rossz városba utazott | Olena rossz napon jött | a templom zárva volt

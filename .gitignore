@@ -1,0 +1,10 @@
+node_modules/
+dist/
+# A hangcsomagokat a tools/build_data.py készíti; a kész csomagok a gh-pages ágon vannak.
+app/public/audio/
+tools/.venv/
+tools/audio_cache/
+tools/data/*
+!tools/data/ok_words.txt
+*.log
+__pycache__/

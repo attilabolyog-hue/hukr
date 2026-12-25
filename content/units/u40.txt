@@ -1,0 +1,105 @@
+# u40 | Jobb, nagyobb, régebbi | A2 | 20
+goal: Összehasonlítasz ételeket, helyeket és embereket, és megmondod, mi tetszik jobban.
+
+## grammar
+title: Középfok és felsőfok
+rule: A középfok -ший vagy -іший: деше́вий → деше́вший, смачни́й → смачні́ший. Néhány rendhagyó: до́брий → кра́щий. A „mint”: ніж, vagy за + tárgyeset. Felsőfok: най- a középfok elé.
+table: alapfok | középfok
+row: до́брий | кра́щий
+row: пога́ний | гі́рший
+row: вели́кий | бі́льший
+row: мале́нький | ме́нший
+ex: Цей пирі́г смачні́ший, ніж той. = Ez a pite finomabb, mint az.
+ex: Він ста́рший за ме́не. = Ő idősebb nálam.
+ex: Це найкра́ще мі́сце. = Ez a legjobb hely.
+trap: A за után tárgyeset jön: за ме́не, за бра́та, nem за я.
+
+## items
+Яки́й кра́щий? | Melyik a jobb? | phr | | Ось два пироги́. Яки́й кра́щий? | Itt van két pite. Melyik a jobb? | 🤔 |
+кра́щий | jobb | adj | кра́ща, кра́ще, кра́щі | Мій нови́й телефо́н кра́щий. | Az új telefonom jobb. | 👍 |
+Цей кра́щий, ніж той. | Ez jobb, mint az. | phr | | Бери́ цей, цей кра́щий, ніж той. | Ezt vedd, ez jobb, mint az. | |
+кра́ще | jobban ; jobb | adv | | Сього́дні мені́ вже кра́ще. | Ma már jobban vagyok. | |
+набага́то | sokkal | adv | | Тут набага́то тихі́ше. | Itt sokkal nagyobb a csend. | |
+Так набага́то кра́ще. | Így sokkal jobb. | phr | | Відчини́ вікно́. Так набага́то кра́ще. | Nyisd ki az ablakot. Így sokkal jobb. | 👌 |
+гі́рший | rosszabb | adj | гі́рша, гі́рше, гі́рші | Цей готе́ль гі́рший, але́ деше́вший. | Ez a szálloda rosszabb, de olcsóbb. | 👎 |
+гі́рше | rosszabbul ; rosszabb | adv | | Уве́чері йому́ ста́ло гі́рше. | Estére rosszabbul lett. | |
+бі́льший | nagyobb | adj | бі́льша, бі́льше, бі́льші | Ваш сад бі́льший за наш. | A ti kertetek nagyobb a miénknél. | |
+ме́нший | kisebb | adj | ме́нша, ме́нше, ме́нші | Да́йте мені́ ме́нший шмато́к. | Adjon nekem egy kisebb szeletet. | 🤏 |
+ме́нше | kevesebb ; kevésbé | adv | | Дід тепе́р ме́нше працю́є. | A papa most kevesebbet dolgozik. | |
+деше́вий | olcsó | adj | деше́ва, деше́ве, деше́ві | На база́рі є деше́ві я́блука. | A piacon van olcsó alma. | 🏷️ |
+Тут деше́вше, ніж у нас. | Itt olcsóbb, mint nálunk. | phr | | Ка́ва тут ко́штує деше́вше, ніж у нас. | A kávé itt olcsóbb, mint nálunk. | 💶 |
+Сього́дні теплі́ше, ніж учо́ра. | Ma melegebb van, mint tegnap. | phr | | Візьми́ легку́ ку́ртку: сього́дні теплі́ше, ніж учо́ра. | Vidd a könnyű dzsekit: ma melegebb van, mint tegnap. | 🌡️ |
+ста́рший | idősebb | adj | ста́рша, ста́рше, ста́рші | Мій ста́рший брат живе́ в Уго́рщині. | A bátyám Magyarországon él. | |
+моло́дший | fiatalabb | adj | моло́дша, моло́дше, моло́дші | Це моя́ моло́дша сестра́. | Ő a húgom. | |
+Він ста́рший за ме́не. | Ő idősebb nálam. | phr | | Мій брат? Він ста́рший за ме́не. | A testvérem? Idősebb nálam. | |
+Вона́ моло́дша за бра́та. | Ő fiatalabb a bátyjánál. | phr | | Оле́на? Ні, вона́ моло́дша за бра́та. | Olena? Nem, ő fiatalabb a bátyjánál. | |
+на два ро́ки моло́дший | két évvel fiatalabb | phr | | Я на два ро́ки моло́дший за бра́та. | Két évvel fiatalabb vagyok a bátyámnál. | |
+Хто найста́рший у роди́ні? | Ki a legidősebb a családban? | phr | | Скажі́ть, хто найста́рший у роди́ні? | Mondjátok, ki a legidősebb a családban? | 👴 |
+найкра́щий | legjobb | adj | найкра́ща, найкра́ще, найкра́щі | Ти мій найкра́щий друг. | Te vagy a legjobb barátom. | 🥇 |
+найкра́ще мі́сце | a legjobb hely | phr | | Бі́ля пе́чі найкра́ще мі́сце. | A kemence mellett van a legjobb hely. | |
+Це найсмачні́ший борщ! | Ez a legfinomabb borscs! | phr | | Ма́мо Марі́є, це найсмачні́ший борщ! | Marija mama, ez a legfinomabb borscs! | 🍲 |
+Це найви́ща гора́. | Ez a legmagasabb hegy. | phr | | Диви́ся, це найви́ща гора́ тут. | Nézd, ez itt a legmagasabb hegy. | ⛰️ |
+Удо́ма найкра́ще. | Mindenhol jó, de legjobb otthon. | phr | | Га́рно у Льво́ві, але́ вдо́ма найкра́ще. | Szép Lviv, de otthon a legjobb. | 🏠 |
+Що тобі́ бі́льше подо́бається? | Melyik tetszik jobban? | phr | | Мо́ре чи го́ри? Що тобі́ бі́льше подо́бається? | Tenger vagy hegyek? Melyik tetszik jobban? | |
+Мені́ подо́баються оби́два. | Mindkettő tetszik. | phr | | Не зна́ю, мені́ подо́баються оби́два. | Nem tudom, mindkettő tetszik. | ✌️ |
+різни́ця | különbség | n.f | мн. різни́ці | Різни́ця в ціні́ мале́нька. | Kicsi az árkülönbség. | |
+Яка́ різни́ця? | Mi a különbség? | phr | | Цей сир і той: яка́ різни́ця? | Ez a sajt meg az: mi a különbség? | ❓ | hangsúlytól függően: „nem mindegy?”
+одна́ковий | egyforma | adj | одна́кова, одна́кове, одна́кові | Ці чашки́ зо́всім одна́кові. | Ezek a csészék teljesen egyformák. | 🟰 |
+Те са́ме, будь ла́ска. | Ugyanazt kérem. | phr | | Мені́ те са́ме, будь ла́ска. | Én is ugyanazt kérem. | |
+порі́внювати | összehasonlítani | v | я порі́внюю, ти порі́внюєш, вони́ порі́внюють; док. порівня́ти | Не тре́ба порі́внювати діте́й. | Nem kell a gyerekeket egymáshoz hasonlítgatni. | ⚖️ |
+легки́й | könnyű | adj | легка́, легке́, легкі́ | Ця су́мка зо́всім легка́. | Ez a táska egészen könnyű. | 🪶 |
+си́льний | erős | adj | си́льна, си́льне, си́льні | Васи́ль ще ду́же си́льний. | Vaszil még nagyon erős. | 💪 |
+слабки́й | gyenge | adj | слабка́, слабке́, слабкі́ | Пі́сля хворо́би я ще слабки́й. | A betegség után még gyenge vagyok. | |
+коро́ткий | rövid | adj | коро́тка, коро́тке, коро́ткі | Узи́мку день коро́ткий. | Télen rövid a nap. | |
+глибо́кий | mély | adj | глибо́ка, глибо́ке, глибо́кі | Тут рі́чка глибо́ка. | Itt mély a folyó. | 🌊 |
+Чим бі́льше, тим кра́ще. | Minél több, annál jobb. | phr | | Бери́ пампу́хи: чим бі́льше, тим кра́ще. | Vegyél fánkot, minél többet, annál jobb. | |
+якомо́га шви́дше | minél gyorsabban ; minél előbb | phr | | Приїжджа́й якомо́га шви́дше! | Gyere minél előbb! | 🏃 |
+Кра́ще пі́зно, ніж ніко́ли. | Jobb később, mint soha. | phr | | Ти прийшо́в! Кра́ще пі́зно, ніж ніко́ли. | Megjöttél! Jobb később, mint soha. | ⏰ |
+Ти гово́риш кра́ще за ме́не. | Jobban beszélsz nálam. | phr | | Оле́но, ти гово́риш кра́ще за ме́не. | Olena, jobban beszélsz nálam. | |
+
+## patterns
+Цей пирі́г {смачні́ший}, ніж той. = Ez a pite {finomabb}, mint az. | бі́льший = nagyobb ; ме́нший = kisebb ; деше́вший = olcsóbb ; соло́дший = édesebb
+Він ста́рший за {ме́не}. = Ő idősebb {nálam}. | те́бе = nálad ; бра́та = a testvérénél ; сестру́ = a húgánál ; Богда́на = Bohdannál
+Сього́дні {теплі́ше}, ніж учо́ра. = Ma {melegebb van}, mint tegnap. | холодні́ше = hidegebb van ; кра́ще = jobb ; гі́рше = rosszabb ; тихі́ше = csendesebb minden
+Це найкра́щий {борщ}! = Ez a legjobb {borscs}! | пирі́г = pite ; сир = sajt ; ри́нок = piac ; подару́нок = ajándék
+Мені́ бі́льше подо́бається {мо́ре}. = Nekem jobban tetszik {a tenger}. | село́ = a falu ; Львів = Lviv ; лі́то = a nyár ; цей буди́нок = ez a ház
+
+## drills
+Цей борщ {кра́щий}, ніж той. = Ez a borscs jobb, mint az. | кра́ща ; кра́ще | борщ hímnemű
+Ця ка́ва {гі́рша}, ніж та. = Ez a kávé rosszabb, mint az. | гі́рший ; гі́рше | ка́ва nőnemű: -а
+Оле́на моло́дша за {бра́та}. = Olena fiatalabb a testvérénél. | брат ; бра́том | за + tárgyeset
+Він ви́щий за {ме́не}. = Magasabb nálam. | я ; мені́ | за után: ме́не
+Сього́дні теплі́ше, {ніж} учо́ра. = Ma melegebb van, mint tegnap. | чим ; за | határozó előtt: ніж (a чим oroszos)
+Це {найсмачні́ший} борщ! = Ez a legfinomabb borscs! | смачні́ший ; найсмачні́ша | felsőfok: най-, hímnemben
+Так набага́то {кра́ще}. = Így sokkal jobb. | кра́щий ; кра́ща | főnév nélkül határozó: -е
+Мій брат на два ро́ки {ста́рший}. = A testvérem két évvel idősebb. | ста́рша ; ста́рше | брат hímnemű
+
+## dialog | A piacon mézet veszel | A huszti piacon Olenának mézet akarsz venni. Az eladónő két üveget mutat. | Hasonlítsd össze őket, és válassz! | f
+P: До́брий день! Ось стари́й мед, а ось нови́й. = Jó napot! Ez itt tavalyi méz, ez meg idei.
+M: Kérdezd meg, melyik a jobb! => А яки́й кра́щий? = És melyik a jobb? | кра́щий
+P: Оби́два до́брі, але́ нови́й соло́дший. = Mindkettő jó, de az idei édesebb.
+M: Kérdezd meg, melyik az olcsóbb! => Яки́й деше́вший? = Melyik az olcsóbb? | деше́вший
+P: Стари́й деше́вший, на п’ятдеся́т гри́вень. = A tavalyi olcsóbb, ötven hrivnyával.
+M: Kérdezd meg, mi a különbség a kettő között! => А яка́ різни́ця? = És mi a különbség? | різни́ця
+P: Нови́й ду́же га́рно па́хне, а стари́й до́брий до ча́ю. = Az idei nagyon illatos, a tavalyi meg teához jó.
+M: Mondd, hogy az ideit veszed, mert jobb! => Тоді́ я візьму́ нови́й, він кра́щий. = Akkor az ideit veszem, az jobb. | нови́й >> До́бре! = Rendben!
+O: Mondd, hogy az olcsóbbat veszed! => Тоді́ мені́ деше́вший, будь ла́ска. = Akkor az olcsóbbat kérem. | деше́вший >> Теж ду́же смачни́й! = Az is nagyon finom!
+P: Вели́ку ба́нку чи ме́ншу? = Nagy üveget vagy kisebbet?
+M: Kisebbet kérsz. => Ме́ншу, будь ла́ска. = Kisebbet kérek. | ме́ншу
+P: А ви до́бре гово́рите украї́нською! = De jól beszél maga ukránul!
+M: Szerénykedj: mondd, hogy Olena jobban beszél magyarul, mint te ukránul! => Дя́кую, але́ моя́ Оле́на гово́рить уго́рською кра́ще, ніж я украї́нською. = Köszönöm, de az én Olenám jobban beszél magyarul, mint én ukránul. | кра́ще
+
+## story | Kinek a borscsa jobb? | m
+У неді́лю ма́ма Марі́я і ба́ба Га́нна вари́ли борщ. = Vasárnap Marija mama és Hanna nagyi borscsot főzött.
+Марк сів за стіл і з’їв пе́ршу ми́ску. = Márk asztalhoz ült, és megette az első tányérral.
+По́тім він з’їв і дру́гу. = Aztán a másodikat is.
+«Яки́й кра́щий?» – спита́ла ба́ба. = „Melyik a jobb?” – kérdezte a nagyi.
+Всі замо́вкли. = Mindenki elhallgatott.
+Дід ти́хо сказа́в: «Обере́жно, Ма́рку». = A papa halkan azt mondta: „Csak óvatosan, Márk!”
+Марк до́вго ду́мав. = Márk sokáig gondolkodott.
+«Оби́два найкра́щі!» – сказа́в він. = „Mindkettő a legjobb!” – mondta.
+«Тоді́ з’їси́ ще по ми́сці», – відповіла́ ба́ба. = „Akkor megeszel még egy-egy tányérral” – felelte a nagyi.
+Тепе́р Марк лежи́ть і не мо́же вста́ти. = Márk most fekszik, és nem tud felkelni.
+q: Ki főzte a borscsot? | Marija és Hanna nagyi | Olena | Márk
+q: Mit felelt Márk? | mindkettő a legjobb | a nagyié jobb | nem szereti a borscsot
+q: Mi lett a vége? | annyit evett, hogy nem tud felkelni | a nagyi megsértődött | elment a piacra

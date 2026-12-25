@@ -1,0 +1,105 @@
+# u24 | Fáj a fejem | A1 | 12
+goal: Elmondod, mid fáj és mióta, és megkérdezed, mi baja a másiknak.
+
+## grammar
+title: Fájdalom: у ме́не боли́ть
+rule: A fájdalomnál a testrész az alany: У ме́не боли́ть голова́, szó szerint „nálam fáj a fej”. Egy testrésznél боли́ть, többnél боля́ть. A „nálam” helyén: у ме́не, у те́бе, у ньо́го, у не́ї, у вас. Betegséget ugyanígy mondasz: У ме́не ка́шель.
+table: kinek | ukránul
+row: nekem | у ме́не боли́ть
+row: neked | у те́бе боли́ть
+row: neki (férfi) | у ньо́го боли́ть
+row: neki (nő) | у не́ї боли́ть
+row: magának | у вас боли́ть
+ex: У ме́не боли́ть го́рло. = Fáj a torkom.
+ex: У ньо́го боля́ть но́ги. = Fáj a lába.
+trap: Magyarul egyes számban mondod, hogy „fáj a lábam”, de ha mindkettő fáj, ukránul többes kell: боля́ть но́ги.
+
+## items
+Що у вас боли́ть? | Mije fáj? | phr | | Сіда́йте. Що у вас боли́ть? | Üljön le. Mije fáj? | ❓ | tegezve: Що в те́бе боли́ть?
+У ме́не боли́ть голова́. | Fáj a fejem. | phr | | Ви́бач, у ме́не боли́ть голова́. | Bocsi, fáj a fejem. | 🤕 |
+болі́ти | fájni | v | боли́ть, боля́ть; док. заболі́ти | Пі́сля футбо́лу боля́ть но́ги. | Foci után fáj a lábam. | |
+голова́ | fej | n.f | мн. го́лови | Ой, моя́ голова́! | Jaj, a fejem! | |
+го́рло | torok | n.n | | У Марі́йки черво́не го́рло. | Marijkának piros a torka. | |
+живі́т | has | n.m | род. живота́ | Миха́йлик ка́же, що живі́т боли́ть. | Mihajlik azt mondja, fáj a hasa. | | a gyomor külön szó: шлу́нок
+У ме́не боли́ть живі́т. | Fáj a hasam. | phr | | Мені́ пога́но, у ме́не боли́ть живі́т. | Rosszul vagyok, fáj a hasam. | |
+спи́на | hát | n.f | мн. спи́ни | У та́та ча́сто боли́ть спи́на. | Apának gyakran fáj a háta. | |
+нога́ | láb | n.f | мн. но́ги | У ба́би боли́ть лі́ва нога́. | A nagymamának a bal lába fáj. | 🦵 |
+зуб | fog | n.m | мн. зу́би | Оди́н зуб ду́же боли́ть. | Az egyik fogam nagyon fáj. | 🦷 |
+У ме́не боля́ть зу́би. | Fáj a fogam. | phr | | Не мо́жу ї́сти, у ме́не боля́ть зу́би. | Nem tudok enni, fáj a fogam. | | több fognál így
+о́ко | szem | n.n | мн. о́чі | У те́бе черво́ні о́чі. | Piros a szemed. | 👁️ |
+ву́хо | fül | n.n | мн. ву́ха | У дити́ни боли́ть ву́хо. | A gyereknek fáj a füle. | 👂 |
+ніс | orr | n.m | мн. носи́; род. но́са | Яки́й черво́ний ніс! | Micsoda piros orr! | 👃 |
+па́лець | ujj | n.m | мн. па́льці; род. па́льця | Мій па́лець ще боли́ть. | Még fáj az ujjam. | ☝️ |
+Я порі́зав па́лець. | Megvágtam az ujjam. | phr | | Ой, я порі́зав па́лець. | Jaj, megvágtam az ujjam. | 🩹 | férfi mondja; nő: порі́зала
+се́рце | szív | n.n | мн. серця́ | У ді́да слабке́ се́рце. | A nagypapának gyenge a szíve. | 🫀 |
+тиск | vérnyomás ; nyomás | n.m | род. ти́ску | У ме́не норма́льний тиск. | Normális a vérnyomásom. | |
+У ба́би висо́кий тиск. | A nagymamának magas a vérnyomása. | phr | | Ти́хо, у ба́би висо́кий тиск. | Csendesebben, a nagyinak magas a vérnyomása. | |
+температу́ра | láz ; hőmérséklet | n.f | мн. температу́ри | У не́ї висо́ка температу́ра. | Magas láza van. | 🌡️ |
+У ме́не температу́ра. | Lázam van. | phr | | Я не прийду́, у ме́не температу́ра. | Nem megyek, lázam van. | 🤒 |
+ка́шель | köhögés | n.m | род. ка́шлю | Яки́й пога́ний ка́шель! | De csúnya köhögés! | |
+засту́да | megfázás | n.f | мн. засту́ди | Це лише́ засту́да. | Ez csak megfázás. | 🤧 | az orrfolyás, nátha: не́жить
+Я застуди́вся. | Megfáztam. | phr | | Мабу́ть, я застуди́вся. | Azt hiszem, megfáztam. | | nő: застуди́лася
+хво́рий | beteg | adj | хво́ра, хво́ре, хво́рі | Сього́дні Васи́ль хво́рий. | Ma Vaszil beteg. | 🤒 |
+здоро́вий | egészséges | adj | здоро́ва, здоро́ве, здоро́ві | Ма́ма ка́же, що я здоро́вий. | Anya azt mondja, egészséges vagyok. | 💪 |
+Мене́ ну́дить. | Hányingerem van. | phr | | Зупині́ть, будь ла́ска, мене́ ну́дить. | Álljon meg, kérem, hányingerem van. | 🤢 |
+У ме́не па́морочиться голова́. | Szédülök. | phr | | Мо́жна сі́сти? У ме́не па́морочиться голова́. | Leülhetek? Szédülök. | 😵 |
+Де са́ме боли́ть? | Pontosan hol fáj? | phr | | Живі́т? А де са́ме боли́ть? | A hasa? És pontosan hol fáj? | |
+Ось тут боли́ть. | Itt fáj. | phr | | Ось тут боли́ть, бі́ля ву́ха. | Itt fáj, a fülem mellett. | 👉 | mutass rá, és ennyi elég
+давно́ | régóta ; régen | adv | | Ти давно́ хво́рий? | Régóta vagy beteg? | |
+Боли́ть уже́ два дні. | Már két napja fáj. | phr | | Го́рло боли́ть уже́ два дні. | A torkom már két napja fáj. | 📅 |
+зно́ву | megint ; újra | adv | | Зно́ву боли́ть спи́на. | Megint fáj a hátam. | 🔁 |
+Що з тобо́ю? | Mi van veled? | phr | | Ти така́ бліда́. Що з тобо́ю? | Olyan sápadt vagy. Mi van veled? | |
+З ва́ми все до́бре? | Jól van? | phr | | Па́не Іва́не, з ва́ми все до́бре? | Ivan bácsi, jól van? | |
+Сла́ва Бо́гу, нічо́го серйо́зного. | Hála istennek, semmi komoly. | phr | | Сла́ва Бо́гу, нічо́го серйо́зного, лише́ засту́да. | Hála istennek semmi komoly, csak megfázás. | 😌 |
+Тобі́ тре́ба відпочи́ти. | Pihenned kell. | phr | | Ляга́й, тобі́ тре́ба відпочи́ти. | Feküdj le, pihenned kell. | 🛌 |
+Бережи́ себе́! | Vigyázz magadra! | phr | | Бува́й, бережи́ себе́! | Szia, vigyázz magadra! | ❤️ |
+Швидко́го оду́жання! | Mielőbbi gyógyulást! | phr | | Ви хво́рі? Швидко́го оду́жання! | Beteg? Mielőbbi gyógyulást! | 💐 |
+Будь здоро́вий! | Egészségedre! ; Légy jól! | phr | | Апчхи́! – Будь здоро́вий! | Hapci! – Egészségedre! | | tüsszentéskor és búcsúzáskor is
+Мені́ вже ле́гше. | Már jobban vagyok. | phr | | Дя́кую, мені́ вже ле́гше. | Köszönöm, már jobban vagyok. | 🙂 |
+
+## patterns
+У ме́не боли́ть {голова́}. = Fáj {a fejem}. | го́рло = a torkom ; живі́т = a hasam ; спи́на = a hátam ; ву́хо = a fülem
+У ме́не боля́ть {зу́би}. = Fáj {a fogam}. | но́ги = a lábam ; о́чі = a szemem ; ву́ха = mindkét fülem ; ру́ки = a karom
+У {ме́не} температу́ра. = {Lázam} van. | те́бе = Lázad ; ньо́го = A férfinak láza ; не́ї = A nőnek láza ; дити́ни = A gyereknek láza
+Боли́ть уже́ {два дні}. = Már {két napja} fáj. | три дні = három napja ; ти́ждень = egy hete ; годи́ну = egy órája ; від ра́нку = reggel óta
+Тобі́ тре́ба {відпочи́ти}. = {Pihenned kell}. | спа́ти = Aludnod kell ; пи́ти чай = Teát kell innod ; лежа́ти = Feküdnöd kell ; ї́сти суп = Levest kell enned
+
+## drills
+У ме́не {боли́ть} голова́. = Fáj a fejem. | боля́ть ; болі́ти | egy testrész: боли́ть
+У ме́не {боля́ть} но́ги. = Fáj a lábam. | боли́ть ; болі́ти | több testrész: боля́ть
+У {ме́не} температу́ра. = Lázam van. | я ; мені́ | у után: ме́не
+Що у {вас} боли́ть? = Mije fáj? | ви ; вам | у után birtokos: вас
+У {ньо́го} боли́ть зуб. = A férfinak fáj a foga. | він ; йому́ | férfiról: у ньо́го
+У {не́ї} ка́шель. = A nő köhög. | вона́ ; їй | nőről: у не́ї
+Мені́ вже {ле́гше}. = Már jobban vagyok. | ле́гко ; легки́й | „könnyebb” a jobban
+Я {порі́зав} па́лець. = Megvágtam az ujjam. | порі́зала ; порі́зали | férfi vagy: -в
+
+## dialog | Rosszul vagy | Reggel Marija meglátja, hogy sápadt vagy. | Mondd el, mid fáj, mióta, és fogadd el a segítséget. | f
+P: Ма́рку, що з тобо́ю? Ти таки́й бліди́й! = Márk, mi van veled? Olyan sápadt vagy!
+M: Mondd, hogy fáj a fejed! => У ме́не боли́ть голова́. = Fáj a fejem. | голова́
+O: Mondd, hogy fáj a hasad! => У ме́не боли́ть живі́т. = Fáj a hasam. | живі́т
+P: Ой. А го́рло боли́ть? = Jaj. És a torkod fáj?
+M: Mondd, hogy igen, a torkod is fáj! => Так, і го́рло боли́ть. = Igen, a torkom is fáj. | го́рло
+P: Давно́? = Régóta?
+M: Mondd, hogy már két napja! => Уже́ два дні. = Már két napja. | два дні
+P: А температу́ра є? Ось, візьми́ гра́дусник. = És lázad van? Tessék, itt a lázmérő.
+M: Nem érted az utolsó szót. Kérdezd meg, mi az! => Ви́бачте, що таке́ гра́дусник? = Elnézést, mi az a „hradusznik”? | гра́дусник
+P: Ось це. Щоб зна́ти температу́ру. = Ez itt. Hogy tudjuk, mennyi a lázad.
+M: Mondd, hogy most már érted, és hogy lázad van! => А, зрозумі́ло. У ме́не температу́ра. = Á, értem. Lázam van. | температу́ра >> Три́дцять ві́сім! = Harmincnyolc!
+P: Тобі́ тре́ба відпочи́ти. Ляга́й, я зроблю́ чай з ме́дом. = Pihenned kell. Feküdj le, csinálok mézes teát.
+M: Köszönd meg! => Дя́кую, ви ду́же до́брі. = Köszönöm, nagyon kedves. | дя́кую >> Спи, серде́нько. = Aludj, aranyom.
+
+## story | Vaszil beteg | f
+Уве́чері Васи́ль ляга́є на дива́н. = Este Vaszil lefekszik a kanapéra.
+«Ой, я хво́рий, ду́же хво́рий!» = „Jaj, beteg vagyok, nagyon beteg!”
+У ньо́го боля́ть голова́, спи́на й нога́. = Fáj a feje, a háta és a lába.
+Марі́я прино́сить йому́ чай і лі́ки. = Marija teát és gyógyszert hoz neki.
+Яри́на ди́виться: температу́ри нема́є. = Jarina megnézi: nincs láza.
+«Та́ту, ти здоро́вий», — ка́же вона́. = „Apa, te egészséges vagy” – mondja.
+Ра́птом дзво́нить сусі́д Іва́н. = Hirtelen telefonál Ivan, a szomszéd.
+«Васи́лю, за́раз футбо́л і пи́во!» = „Vaszil, most kezdődik a foci, és van sör!”
+Васи́ль одра́зу встає́. = Vaszil rögtön felkel.
+«Сла́ва Бо́гу, мені́ вже ле́гше!» = „Hála istennek, már jobban vagyok!”
+q: Van láza Vaszilnak? | nincs | igen, magas | nem mérik meg
+q: Ki telefonál? | Ivan, a szomszéd | Bohdan | az orvos
+q: Mitől gyógyul meg? | a focitól és a sörtől | a teától | a gyógyszertől

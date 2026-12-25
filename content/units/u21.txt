@@ -1,0 +1,105 @@
+# u21 | Megbeszéljük! | A1 | 11
+goal: Meghívsz valakit, megbeszéled az időt és a helyet, és udvariasan lemondod, ha kell.
+
+## grammar
+title: Egyszeri, befejezett jövő: прийду́, зроблю́
+rule: Ha valami egyszer megtörténik és lezárul, a befejezett igét ragozod jelen idejű végződésekkel, бу́ду nélkül: я подзвоню́ (felhívlak), я зроблю́ (megcsinálom). A befejezett pár gyakran előtaggal készül: дзвони́ти → подзвони́ти.
+table: folyamat (бу́ду…) | egyszeri, kész
+row: я бу́ду дзвони́ти | я подзвоню́
+row: я бу́ду роби́ти | я зроблю́
+row: я бу́ду прихо́дити | я прийду́
+row: я бу́ду забува́ти | я забу́ду
+ex: Я тобі́ подзвоню́. = Majd felhívlak.
+ex: Ти при́йдеш? = Eljössz?
+ex: Я зроблю́ це за́втра. = Holnap megcsinálom.
+trap: Befejezett ige elé nem jön бу́ду: я прийду́, nem я бу́ду прийти́.
+
+## items
+Прихо́дь до нас! | Gyere át hozzánk! | phr | | У субо́ту прихо́дь до нас! | Szombaton gyere át hozzánk! | 🏡 | tegeződve
+Прихо́дьте в го́сті! | Jöjjenek el hozzánk vendégségbe! | phr | | Па́не Іва́не, прихо́дьте в го́сті! | Ivan bácsi, jöjjön át hozzánk! | 🚪 |
+гість | vendég | n.m | мн. го́сті, род. го́стя | Сього́дні в нас бу́де гість. | Ma vendégünk lesz. | 🧑‍🤝‍🧑 |
+запро́шувати | meghívni ; hívni | v | я запро́шую, ти запро́шуєш, вони́ запро́шують; док. запроси́ти | Я хо́чу вас запроси́ти на вече́рю. | Meg szeretném hívni önöket vacsorára. | 💌 |
+Ти при́йдеш? | Eljössz? | phr | | У нас бу́де шашли́к. Ти при́йдеш? | Saslikozunk. Eljössz? | ❓ |
+Я обов’язко́во прийду́. | Mindenképp eljövök. | phr | | Дя́кую, я обов’язко́во прийду́. | Köszönöm, feltétlenül eljövök. | ✅ |
+обов’язко́во | feltétlenül ; mindenképp | adv | | Обов’язко́во спро́буй борщ! | Mindenképp kóstold meg a borscsot! | ❗ |
+зві́сно | persze ; természetesen | adv | | Зві́сно, я допоможу́. | Persze, segítek. | 👍 |
+могти́ | tudni (képes lenni) ; -hat, -het | v | я мо́жу, ти мо́жеш, вони́ мо́жуть; док. змогти́ | Ти мо́жеш мені́ допомогти́? | Tudsz nekem segíteni? | 💪 | múlt: міг, могла́
+На жаль, я не мо́жу. | Sajnos nem tudok. ; Sajnos nem érek rá. | phr | | За́втра? На жаль, я не мо́жу. | Holnap? Sajnos nem érek rá. | 😕 |
+Я не змо́жу прийти́. | Nem fogok tudni elmenni. | phr | | Ви́бач, у субо́ту я не змо́жу прийти́. | Bocs, szombaton nem tudok elmenni. | 🚫 |
+Яка́ шкода́! | De kár! | phr | | Ти не при́йдеш? Яка́ шкода́! | Nem jössz el? De kár! | 😢 | a végén hangsúlyos; elöl (шко́да) anyagi kár, meg az autó
+І́ншим ра́зом. | Majd máskor. | phr | | Сього́дні ні, і́ншим ра́зом. | Ma nem, majd máskor. | 🔁 |
+якщо́ | ha | conj | | Якщо́ бу́де час, я прийду́. | Ha lesz időm, eljövök. | | feltételre; időre inkább коли́
+то | akkor (ha… akkor) | conj | | Якщо́ хо́чеш, то ході́мо. | Ha akarod, akkor menjünk. | | a якщо́ párja
+Де зустрі́немося? | Hol találkozzunk? | phr | | До́бре, а де зустрі́немося? | Jó, és hol találkozzunk? | 📍 |
+Зустрі́немося о шо́стій. | Találkozzunk hatkor! | phr | | Зустрі́немося о шо́стій бі́ля це́ркви. | Találkozzunk hatkor a templomnál! | 🕕 |
+зу́стріч | találkozó ; megbeszélés | n.f | мн. зу́стрічі | У ме́не о тре́тій зу́стріч. | Háromkor megbeszélésem van. | 🤝 |
+домовля́тися | megbeszélni ; megegyezni | v | я домовля́юся, ти домовля́єшся, вони́ домовля́ються; док. домо́витися | Дава́й домо́вимося на субо́ту. | Beszéljük meg szombatra! | 🗓️ |
+домо́влено | megbeszéltük ; rendben, így lesz | adv | | О сьо́мій? Домо́влено! | Hétkor? Megbeszéltük! | 🤝 |
+дзвони́ти | telefonálni ; hívni | v | я дзвоню́, ти дзво́ниш, вони́ дзво́нять; док. подзвони́ти | Ма́ма лю́бить дзвони́ти вве́чері. | Anya este szeret telefonálni. | 📞 |
+Я тобі́ подзвоню́. | Majd felhívlak. | phr | | Я тобі́ подзвоню́ вве́чері. | Este felhívlak. | 📱 |
+пізні́ше | később | adv | | Погово́римо пізні́ше. | Beszéljünk később! | ⏩ |
+Я ско́ро поверну́ся. | Mindjárt visszajövök. ; Hamar visszaérek. | phr | | Іду́ в магази́н, я ско́ро поверну́ся. | Elmegyek a boltba, mindjárt jövök. | 🔙 |
+Я зроблю́ це за́втра. | Holnap megcsinálom. | phr | | Не хвилю́йся, я зроблю́ це за́втра. | Ne aggódj, holnap megcsinálom. | 🔧 |
+обіця́ти | ígérni | v | я обіця́ю, ти обіця́єш, вони́ обіця́ють; док. пообіця́ти | Я прийду́ вча́сно, обіця́ю. | Időben ott leszek, ígérem. | 🤞 |
+вча́сно | időben ; pontosan (érkezni) | adv | | Авто́бус прийшо́в вча́сно. | A busz időben megjött. | ⏰ |
+то́чно | biztosan ; pontosan | adv | | Ти то́чно при́йдеш? | Biztosan eljössz? | 🎯 |
+Я тро́хи запізню́ся. | Kicsit késni fogok. | phr | | Ви́бач, я тро́хи запізню́ся. | Bocs, kicsit késni fogok. | 🐢 |
+Бу́ду че́рез де́сять хвили́н. | Tíz perc múlva ott vagyok. | phr | | Я вже ї́ду, бу́ду че́рез де́сять хвили́н. | Már úton vagyok, tíz perc múlva ott vagyok. | ⏱️ |
+встига́ти | időben odaérni ; időben elkészülni | v | я встига́ю, ти встига́єш, вони́ встига́ють; док. всти́гнути | Ми ще всти́гнемо на по́тяг. | Még elérjük a vonatot. | 🏃 |
+забува́ти | elfelejteni | v | я забува́ю, ти забува́єш, вони́ забува́ють; док. забу́ти | Я ча́сто забува́ю слова́. | Gyakran elfelejtem a szavakat. | 🤦 |
+Не забу́дь! | El ne felejtsd! | phr | | За́втра о шо́стій. Не забу́дь! | Holnap hatkor. El ne felejtsd! | 📌 |
+вирі́шувати | dönteni ; eldönteni | v | я вирі́шую, ти вирі́шуєш, вони́ вирі́шують; док. ви́рішити | Неха́й ма́ма вирі́шує. | Döntsön anya! | ⚖️ |
+Дава́й перенесемо́ на п’я́тницю. | Tegyük át péntekre! | phr | | У четве́р не мо́жу, дава́й перенесемо́ на п’я́тницю. | Csütörtökön nem érek rá, tegyük át péntekre! | 🔄 |
+Що принести́? | Mit vigyek? | phr | | Я прийду́ о сьо́мій. Що принести́? | Hétre megyek. Mit vigyek? | 🛍️ | szó szerint: „mit hozni?”
+Нічо́го не тре́ба. | Nem kell semmi. | phr | | Нічо́го не тре́ба, про́сто прихо́дь. | Semmit se hozz, csak gyere! | 🙅 | ennek ellenére vigyél valamit
+на́віть | még … is ; sőt | part | | Прийшли́ всі, на́віть дід. | Mindenki eljött, még a nagypapa is. | |
+адре́са | cím (lakcím) | n.f | мн. адре́си | Яка́ у вас адре́са? | Mi a címük? | 🏠 |
+Я ски́ну тобі́ адре́су. | Átküldöm a címet. | phr | | Зачека́й, я ски́ну тобі́ адре́су. | Várj, átküldöm a címet. | 📲 | szó szerint: „ledobom”, így mondják telefonon
+Я тебе́ заберу́. | Érted megyek. ; Felveszlek. | phr | | Не йди пі́шки, я тебе́ заберу́. | Ne gyalogolj, érted megyek. | 🚗 |
+
+## patterns
+Я {подзвоню́} за́втра. = Holnap {telefonálok}. | прийду́ = eljövök ; все зроблю́ = mindent megcsinálok ; поверну́ся = visszajövök ; куплю́ хліб = veszek kenyeret
+Ти {при́йдеш} у субо́ту? = {Eljössz} szombaton? | подзво́ниш = Telefonálsz ; пове́рнешся = Visszajössz ; змо́жеш = Ráérsz ; пої́деш у мі́сто = Bemész a városba
+Зустрі́немося {о шо́стій}. = Találkozzunk {hatkor}! | о пів на сьо́му = fél hétkor ; за́втра вра́нці = holnap reggel ; в це́нтрі = a központban ; бі́ля апте́ки = a patikánál
+Якщо́ бу́де час, я {прийду́}. = Ha lesz időm, {eljövök}. | подзвоню́ = felhívlak ; прочита́ю кни́гу = elolvasom a könyvet ; приготу́ю вече́рю = megfőzöm a vacsorát ; напишу́ ма́мі = írok anyának
+Бу́ду че́рез {де́сять хвили́н}. = {Tíz perc} múlva ott vagyok. | п’ять хвили́н = Öt perc ; пів годи́ни = Fél óra ; годи́ну = Egy óra ; дві годи́ни = Két óra
+
+## drills
+Я тобі́ {подзвоню́}. = Majd felhívlak. | дзвоню́ ; подзвони́ти | egyszeri, jövő: подзвоню́
+За́втра я {прийду́}. = Holnap eljövök. | прихо́джу ; прийшо́в | egyszeri jövő: прийду́
+Ти {при́йдеш} уве́чері? = Eljössz este? | прийду́ ; при́йде | ти mellett: -еш
+Він {зро́бить} це за́втра. = Holnap megcsinálja. | зроблю́ ; зро́биш | він mellett: зро́бить
+Ми {зустрі́немося} о шо́стій. = Hatkor találkozunk. | зустрі́лися ; зустрі́неться | ми, jövő: -мося
+Я не {забу́ду}. = Nem felejtem el. | забу́в ; забу́дь | jövő idő, я: забу́ду
+Вони́ {при́йдуть} у неді́лю. = Vasárnap eljönnek. | при́йде ; прийду́ | вони́ mellett: -уть
+Щодня́ я {бу́ду дзвони́ти}. = Mindennap telefonálni fogok. | подзвоню́ ; бу́ду подзвони́ти | ismétlődik: бу́ду + folyamatos ige
+
+## dialog | Jarina telefonál | Jarina felhív, hogy meghívjon vacsorára szombatra. | Egyeztesd vele az időt, és kérdezd meg, mit vigyél! | f
+P: Приві́т, Ма́рку! У субо́ту в нас вече́ря. Ви при́йдете? = Szia, Márk! Szombaton vacsora lesz nálunk. Eljöttök?
+M: Mondd, hogy persze, mindenképp eljöttök. => Зві́сно, ми обов’язко́во при́йдемо. = Persze, mindenképp elmegyünk. | при́йдемо >> Чудо́во! = Remek!
+O: Mondd, hogy megkérdezed Olenát, és utána felhívod Jarinát. => Я запита́ю Оле́ну і тобі́ подзвоню́. = Megkérdezem Olenát, és felhívlak. | оле́ну ; подзвоню́ >> До́бре, чека́ю. = Jó, várom.
+P: О шо́стій вам зру́чно? = Hatkor jó nektek?
+M: Hatkor még dolgozol. Javasolj hetet! => О шо́стій я ще працю́ю. Мо́же, о сьо́мій? = Hatkor még dolgozom. Lehet hétkor? | сьо́мій
+P: Гара́зд, о сьо́мій. = Rendben, hétkor.
+M: Kérdezd meg, mit vigyél! => Що принести́? = Mit vigyek? | принести́
+P: Нічо́го не тре́ба. Хіба́ що щось до ча́ю. = Semmit. Legfeljebb valamit a tea mellé.
+M: Mondd, hogy veszel süteményt. => До́бре, я куплю́ пе́чиво. = Jó, veszek süteményt. | куплю́ ; пе́чиво
+O: Mondd, hogy megbeszéltétek, és nem felejted el. => Домо́влено, я не забу́ду. = Megbeszéltük, nem felejtem el. | домо́влено
+P: А доро́гу зна́єш? Ми тепе́р живемо́ за мо́стом, тре́тя хві́ртка ліво́руч. = És az utat tudod? Már a hídon túl lakunk, a harmadik kiskapu balra.
+M: Elvesztetted a fonalat: kérd meg, hogy küldje át a címet! => Ви́бач, скинь мені́ адре́су, будь ла́ска. = Bocs, küldd át a címet, légy szíves! | адре́су
+P: За́раз ски́ну. До субо́ти! = Mindjárt küldöm. Szombaton találkozunk!
+M: Köszönj el! => До зу́стрічі! = Viszlát! | зу́стрічі
+
+## story | Melyik templomnál? | m
+Богда́н і Марк домо́вилися зустрі́тися о шо́стій. = Bohdan és Márk hatra beszéltek meg találkozót.
+«Бі́ля це́ркви. Не забу́дь!» – сказа́в Богда́н. = „A templomnál. El ne felejtsd!” – mondta Bohdan.
+Марк прийшо́в вча́сно і чека́в пів годи́ни. = Márk időben odaért, és fél órát várt.
+Тоді́ він подзвони́в: «Ти де?» = Aztán felhívta: „Hol vagy?”
+«Я бі́ля це́ркви!» – сказа́в Богда́н. = „A templomnál!” – mondta Bohdan.
+«І я бі́ля це́ркви», – сказа́в Марк. = „Én is a templomnál” – mondta Márk.
+Виявля́ється, у селі́ дві це́ркви. = Kiderült, hogy a faluban két templom van.
+«Стій там, я тебе́ заберу́», – засмія́вся Богда́н. = „Maradj ott, érted megyek” – nevetett Bohdan.
+Він прийшо́в че́рез годи́ну, бо встиг ще повече́ряти. = Egy óra múlva ért oda, mert még meg is vacsorázott.
+q: Mikorra beszélték meg a találkozót? | hatra | hétre | ötre
+q: Miért nem találták egymást? | két templom van a faluban | Márk elkésett | Bohdan elfelejtette
+q: Miért ért oda Bohdan ilyen későn? | még megvacsorázott | lerobbant az autója | dolgoznia kellett

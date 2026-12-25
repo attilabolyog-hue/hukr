@@ -1,0 +1,109 @@
+# u11 | A boltban | A1 | 6
+goal: Megtalálod, amit keresel, válaszolsz a pénztáros gyors kérdéseire, és fizetsz.
+
+## grammar
+title: Van és nincs: є, нема́є
+rule: „Van valamim”: у ме́не є, szó szerint „nálam van”. Az є egy dologra és többre is ugyanaz, utána alapalak áll. A „nincs” нема́є, utána birtokos eset jön. Hímnem: -а vagy -у (хлі́ба, со́ку), semleges: -а (молока́), nőnem: -и vagy -і (ка́ртки, карто́плі).
+table: van | nincs
+row: є хліб | нема́є хлі́ба
+row: є сік | нема́є со́ку
+row: є молоко́ | нема́є молока́
+row: є ка́ртка | нема́є ка́ртки
+row: є гро́ші | нема́є гро́шей
+ex: У ме́не є ка́ртка. = Van kártyám.
+ex: У ме́не нема́є ка́ртки. = Nincs kártyám.
+ex: У нас нема́є со́лі. = Nincs sónk.
+trap: A „nekem van” nem мені́ є, hanem у ме́не є.
+
+## items
+магази́н | bolt ; üzlet | n.m | мн. магази́ни | Ви́бачте, тут є магази́н? | Elnézést, van itt valahol bolt? | 🏪 | nem magazin, hanem bolt
+є | van ; vannak | v | | У нас є сир і ковбаса́. | Van sajtunk és kolbászunk. | | egy dologra és többre is ugyanaz
+У вас є молоко́? | Van tejük? | phr | | До́брий день! У вас є молоко́? | Jó napot! Van tejük? | 🥛 | szó szerint: „önöknél van tej?”
+нема́є | nincs ; nincsenek | v | | У них нема́є соба́ки, є кіт. | Nincs kutyájuk, macskájuk van. | 🚫 | röviden: нема́
+Хлі́ба вже нема́є. | Kenyér már nincs. ; Elfogyott a kenyér. | phr | | Ви́бачте, але́ хлі́ба вже нема́є. | Sajnálom, de kenyér már nincs. | |
+купува́ти | vásárolni ; venni | v | я купу́ю, ти купу́єш, вони́ купу́ють; док. купи́ти | Ми тут купу́ємо сві́жий хліб. | Itt vesszük a friss kenyeret. | 🛒 |
+шука́ти | keresni | v | я шука́ю, ти шука́єш, вони́ шука́ють | Ви́бачте, я шука́ю сіль. | Elnézést, a sót keresem. | 🔍 | utána tárgyeset, mint magyarul
+Підкажі́ть, будь ла́ска. | Meg tudná mondani, kérem? ; Segítene, kérem? | phr | | Підкажі́ть, будь ла́ска, де тут ка́са? | Meg tudná mondani, hol van itt a pénztár? | | udvarias kezdés, ha kérdezni akarsz valamit
+Де у вас хліб? | Hol van a kenyér? ; Hol találom a kenyeret? | phr | | Перепро́шую, а де у вас хліб? | Elnézést, hol találom a kenyeret? | 🍞 |
+цей | ez a ; ez | pron | ця, це, ці | Скі́льки ко́штує цей сир? | Mennyibe kerül ez a sajt? | 👇 |
+сир | sajt ; túró | n.m | мн. сири́; род. си́ру | Дід їсть сир на сніда́нок. | A nagypapa sajtot reggelizik. | 🧀 | a túró is сир, a boltban кисломоло́чний сир
+сік | gyümölcslé | n.m | мн. соки́; род. со́ку | Ді́ти п’ють сік, а ми – ка́ву. | A gyerekek gyümölcslevet isznak, mi meg kávét. | 🧃 |
+пи́во | sör | n.n | | Васи́ль лю́бить холо́дне пи́во. | Vaszil hidegen szereti a sört. | 🍺 |
+пе́чиво | keksz ; aprósütemény | n.n | | Ба́ба Га́нна лю́бить це пе́чиво. | Hanna nagymama szereti ezt a kekszet. | 🍪 | sok kekszre is egyes számban mondják
+моро́зиво | fagylalt ; fagyi ; jégkrém | n.n | | Ма́рку, я хо́чу моро́зиво! | Márk, fagyit szeretnék! | 🍦 | a моро́з fagy, a моро́зиво fagyi: ugyanaz a logika
+Тут нема́є ціни́. | Nincs rajta ár. ; Itt nincs ár. | phr | | Скі́льки це ко́штує? Тут нема́є ціни́. | Mennyibe kerül ez? Nincs rajta ár. | |
+Це за а́кцією? | Ez akciós? | phr | | Два́дцять гри́вень? Це за а́кцією? | Húsz hrivnya? Ez akciós? | 🏷️ |
+Я про́сто дивлю́ся. | Csak nézelődöm. | phr | | Вам допомогти́? – Дя́кую, я про́сто дивлю́ся. | Segíthetek? – Köszönöm, csak nézelődöm. | 👀 |
+Хто оста́нній? | Ki az utolsó? | phr | | До́брий день! Хто оста́нній? | Jó napot! Ki az utolsó a sorban? | | így állsz be a sorba boltban, postán, rendelőben
+Я за ва́ми. | Ön után jövök. | phr | | Ви оста́ння? До́бре, я за ва́ми. | Ön az utolsó? Jó, akkor ön után jövök. | | szó szerint: „ön mögött vagyok”
+ка́са | pénztár ; kassza | n.f | мн. ка́си | Ця ка́са не працю́є. | Ez a pénztár nem működik. | | mint a magyar kassza
+Щось іще́? | Még valamit? | phr | | Ось ваш хліб. Щось іще́? | Tessék, a kenyere. Még valamit? | | pultnál szinte mindig megkérdezik
+Це все, дя́кую. | Ennyi lesz, köszönöm. ; Ez minden, köszönöm. | phr | | Щось іще́? – Ні, це все, дя́кую. | Még valamit? – Nem, ennyi lesz, köszönöm. | |
+потрі́бно | kell ; szükséges | adv | потрі́бен, потрі́бна, потрі́бні | Мені́ потрі́бно купи́ти хліб. | Kenyeret kell vennem. | | ugyanaz, mint a тре́ба
+паке́т | szatyor ; zacskó | n.m | мн. паке́ти | Вели́кий паке́т чи мале́нький? | Nagy szatyrot vagy kicsit? | 🛍️ |
+Паке́т потрі́бен? | Kell szatyor? | phr | | Сік і пе́чиво. Паке́т потрі́бен? | Egy gyümölcslé és egy keksz. Kell szatyor? | | az első gyors kérdés a pénztárnál
+Паке́т не потрі́бен. | Nem kell szatyor. | phr | | Ні, дя́кую, паке́т не потрі́бен. | Köszönöm, nem kell szatyor. | |
+плати́ти | fizetni | v | я плачу́, ти пла́тиш, вони́ пла́тять; док. заплати́ти | Сього́дні плачу́ я! | Ma én fizetek! | | vigyázz: плачу́ fizetek, пла́чу sírok
+гро́ші | pénz | n.pl | род. гро́шей | Де мої́ гро́ші? | Hol a pénzem? | 💰 | ukránul mindig többes szám
+ка́ртка | bankkártya ; kártya | n.f | мн. картки́ | У ме́не уго́рська ка́ртка. | Magyar kártyám van. | 💳 |
+готі́вка | készpénz | n.f | | Ви́бачте, у нас ті́льки готі́вка. | Elnézést, nálunk csak készpénzzel lehet fizetni. | 💵 |
+Ка́рткою чи готі́вкою? | Kártyával vagy készpénzzel? | phr | | З вас со́рок гри́вень. Ка́рткою чи готі́вкою? | Negyven hrivnya lesz. Kártyával vagy készpénzzel? | | elég egy szóval felelni: ка́рткою
+Мо́жна ка́рткою? | Lehet kártyával? | phr | | Ви́бачте, мо́жна ка́рткою? | Elnézést, lehet kártyával fizetni? | |
+Прикладі́ть ка́ртку. | Érintse oda a kártyát. | phr | | Прикладі́ть ка́ртку ось сюди́, будь ла́ска. | Érintse ide a kártyát, kérem. | |
+У ме́не нема́є готі́вки. | Nincs nálam készpénz. | phr | | Мо́жна ка́рткою? У ме́не нема́є готі́вки. | Lehet kártyával? Nincs nálam készpénz. | |
+У вас є дрібні́? | Van aprója? | phr | | П’ятсо́т гри́вень? У вас є дрібні́? | Ötszáz hrivnya? Aprója nincs? | 🪙 | ha nagy címlettel fizetsz, ezt kérdezik
+ре́шта | visszajáró ; a többi | n.f | | Дя́кую, ре́шти не тре́ба. | Köszönöm, a többi a magáé. | | szó szerint: „visszajáró nem kell”
+Ва́ша ре́шта. | A visszajárója. ; Itt a visszajáró. | phr | | Ось ва́ша ре́шта, три́дцять гри́вень. | Tessék, a visszajáró, harminc hrivnya. | |
+чек | blokk ; nyugta | n.m | мн. че́ки | Ви́бачте, мо́жна чек? | Elnézést, kérhetek blokkot? | 🧾 |
+Магази́н уже́ зачи́нений. | A bolt már zárva van. | phr | | Ой, магази́н уже́ зачи́нений! | Jaj, már zárva van a bolt! | 🔒 | az ajtón: зачи́нено zárva, відчи́нено nyitva
+Га́рного дня! | Szép napot! | phr | | Дя́кую, і вам га́рного дня! | Köszönöm, önnek is szép napot! | | rövid válasz rá: І вам!
+
+## patterns
+У вас є {молоко́}? = Van {tejük}? | сир = sajtjuk ; сік = gyümölcslevük ; моро́зиво = fagyijuk ; дома́шня ковбаса́ = házi kolbászuk
+У ме́не нема́є {готі́вки}. = Nincs nálam {készpénz}. | ка́ртки = kártya ; гро́шей = pénz ; паке́та = szatyor ; дрібни́х = apró
+{Хлі́ба} вже нема́є. = {Kenyér} már nincs. | Молока́ = Tej ; Си́ру = Sajt ; Со́ку = Gyümölcslé ; Пи́ва = Sör ; Ка́ви = Kávé
+У нас є хліб, але́ нема́є {молока́}. = Van kenyerünk, de nincs {tejünk}. | со́лі = sónk ; ма́сла = vajunk ; смета́ни = tejfölünk ; цу́кру = cukrunk
+Я шука́ю {ка́су}. = {A pénztárat} keresem. | хліб = A kenyeret ; пе́чиво = A kekszet ; смета́ну = A tejfölt ; ковбасу́ = A kolbászt
+Скі́льки ко́штує {цей сир}? = Mennyibe kerül {ez a sajt}? | цей сік = ez a gyümölcslé ; ця ковбаса́ = ez a kolbász ; ця вода́ = ez a víz ; це пе́чиво = ez a keksz
+
+## drills
+У нас нема́є {хлі́ба}. = Nincs kenyerünk. | хліб ; хлі́бу | нема́є után birtokos eset
+У вас є {молоко́}? = Van tejük? | молока́ ; молоку́ | є után alapalak marad
+У ме́не нема́є {ка́ртки}. = Nincs nálam kártya. | ка́ртка ; ка́ртку | nőnem: -а helyett -и
+{У ме́не} є п’ятсо́т гри́вень. = Van ötszáz hrivnyám. | Я ; Мені́ | „nálam van”: у ме́не є
+Со́ку {нема́є}, є ті́льки вода́. = Gyümölcslé nincs, csak víz van. | не є ; ні | a „nincs” egy szó: нема́є
+Ви́бач, у ме́не нема́є {гро́шей}. = Bocs, nincs pénzem. | гро́ші ; гро́шам | гро́ші birtokos esete: гро́шей
+Скі́льки ко́штує {ця} ковбаса́? = Mennyibe kerül ez a kolbász? | цей ; це | nőnemű szóhoz: ця
+Дя́кую, паке́т не {потрі́бен}. = Köszönöm, nem kell szatyor. | потрі́бна ; потрі́бно | a паке́т hímnemű: потрі́бен
+
+## dialog | Gyors kérdések a pultnál | Olena elküldött sajtért. Egy kis ungvári boltban vagy, az eladó már téged néz. | Vedd meg a sajtot, válaszolj a gyors kérdésekre, és fizess! | f
+P: До́брий день! Вам допомогти́? = Jó napot! Segíthetek?
+M: Köszönj, és kérdezd meg, van-e sajt! => До́брий день! У вас є сир? = Jó napot! Van sajtjuk? | сир
+P: Так, є. Цей ду́же смачни́й, і він за а́кцією. Щось іще́? = Igen, van. Ez nagyon finom, és most akciós. Még valamit?
+M: Mondd, hogy ennyi lesz! => Ні, дя́кую, це все. = Köszönöm, nem, ennyi lesz. | все
+O: Kérj hozzá egy sört! => Так, ще одне́ пи́во, будь ла́ска. = Igen, még egy sört kérek. | пи́во
+P: До́бре. На́шу ка́ртку ма́єте? Бо́нуси спи́суємо? = Rendben. Van törzskártyája? Beváltjuk a pontokat?
+M: Ez túl gyors volt. Kérd, hogy mondja még egyszer! => Ви́бачте, ще раз, будь ла́ска. = Elnézést, még egyszer, legyen szíves. | раз
+P: У вас є ка́ртка на́шого магази́ну? = Van kártyája ehhez a bolthoz?
+M: Mondd, hogy nincs! => Ні, у ме́не нема́є ка́ртки. = Nem, nincs kártyám. | нема́є >> Нічо́го страшно́го. = Semmi baj.
+P: Паке́т потрі́бен? = Kell szatyor?
+M: Nem kell, van nálad. => Ні, дя́кую, у ме́не є. = Köszönöm, nem kell, van nálam. | ні ; є
+O: Kérsz egyet. => Так, оди́н паке́т, будь ла́ска. = Igen, egy szatyrot kérek. | паке́т
+P: Ка́рткою чи готі́вкою? = Kártyával vagy készpénzzel?
+M: Kártyával fizetsz. => Ка́рткою, будь ла́ска. = Kártyával, legyen szíves. | ка́рткою >> Прикладі́ть ка́ртку. Дя́кую, га́рного дня! = Érintse oda a kártyát. Köszönöm, szép napot!
+O: Készpénzzel fizetsz. => Готі́вкою. Ось п’ятсо́т гри́вень. = Készpénzzel. Tessék, ötszáz hrivnya. | готі́вкою >> Ось ва́ша ре́шта. Га́рного дня! = Tessék, a visszajáró. Szép napot!
+
+## story | A sajt az sajt | f
+Марі́я готу́є пирі́г. = Marija pitét süt.
+«Ма́рку, у нас нема́є си́ру! Купи́, будь ла́ска». = „Márk, nincs itthon sajt! Vegyél, légy szíves!”
+Марк у магази́ні. Він шука́є сир. = Márk a boltban van. Sajtot keres.
+«До́брий день! У вас є сир?» – «Так, є!» = „Jó napot! Van sajtjuk?” – „Igen, van!”
+Марк купу́є вели́кий жо́втий сир. = Márk vesz egy nagy sárga sajtot.
+Вдо́ма Марі́я ди́виться на сир: «Ой, Ма́рку!» = Otthon Marija ránéz a sajtra: „Jaj, Márk!”
+«Це ж пирі́г! Мені́ потрі́бен дома́шній сир». = „Hiszen ez pite! Nekem túró kell bele.”
+Марк не розумі́є: сир – це сир! = Márk nem érti: a sajt az sajt!
+«Украї́нською і це сир, і те сир», – ка́же Оле́на. = „Ukránul a sajtot is, a túrót is így hívják” – mondja Olena.
+А дід Степа́н ду́же ра́дий: «До́брий сир! А пи́во у нас є?» = Sztepan nagypapa viszont nagyon örül: „Jó sajt! És sörünk van?”
+q: Mi kell Marijának a pitéhez? | túró | sajt | tejföl
+q: Mit vesz Márk a boltban? | egy nagy sárga sajtot | egy kiló túrót | egy üveg sört
+q: Ki örül a sajtnak? | Sztepan nagypapa | Marija | Natalka

@@ -1,0 +1,109 @@
+# u12 | A piacon | A1 | 6
+goal: Kilóra vásárolsz a piacon, megkóstolod az árut, és kedvesen alkudsz.
+
+## grammar
+title: Egy kiló krumpli: кіло́ карто́плі
+rule: Kiló, liter, üveg, darab, sok, kevés után a szó ugyanabba az alakba kerül, mint a нема́є után. Nőnem: -и vagy -і (води́, карто́плі). Semleges: -а (молока́). Hímnem: ételnél, italnál többnyire -у (цу́кру, ме́ду), de a kenyér хлі́ба. Ami darabra megy, annak külön alakja van, azt egyben tanuld meg: кіло́ я́блук.
+table: alapalak | mérték után
+row: вода́ | пля́шка води́
+row: карто́пля | кіло́ карто́плі
+row: молоко́ | літр молока́
+row: цу́кор | кіло́ цу́кру
+row: хліб | шмато́к хлі́ба
+ex: Кіло́ мо́ркви, будь ла́ска. = Egy kiló répát kérek.
+ex: Пля́шка води́ – два́дцять гри́вень. = Egy üveg víz húsz hrivnya.
+ex: У нас ма́ло хлі́ба. = Kevés kenyerünk van.
+trap: Magyarul „egy üveg víz”, ezért könnyű rávágni, hogy пля́шка вода́, pedig пля́шка води́ a jó.
+
+## items
+база́р | piac | n.m | мн. база́ри | Ми за́раз на база́рі. | Most a piacon vagyunk. | 🧺 | mint a bazár; a piacon: на база́рі
+По чо́му я́блука? | Hogy az alma? ; Mennyi az alma? | phr | | До́брий день! По чо́му я́блука? | Jó napot! Hogy az alma? | | piacon így kérdezed a kilós árat
+я́блуко | alma | n.n | мн. я́блука; кіло́ я́блук | Це я́блуко спра́вді соло́дке. | Ez az alma tényleg édes. | 🍎 |
+Вони́ соло́дкі? | Édesek? | phr | | По чо́му я́блука? Вони́ соло́дкі? | Hogy az alma? Édes? | | eperre egyes számban kérdezed: Вона́ соло́дка?
+кіло́ | kiló | n.n | | Два кіло́ цу́кру, будь ла́ска. | Két kiló cukrot kérek. | ⚖️ | soha nem változik: два кіло́, п’ять кіло́
+Скі́льки за кіло́? | Mennyi kilója? ; Mennyi egy kiló? | phr | | Га́рна полуни́ця! Скі́льки за кіло́? | Szép ez az eper! Mennyi kilója? | |
+кіло́ карто́плі | egy kiló krumpli | phr | | Мені́ кіло́ карто́плі й одну́ капу́сту. | Egy kiló krumplit kérek meg egy káposztát. | 🥔 |
+пів | fél | num | | Мені́ пів хлі́ба, будь ла́ска. | Fél kenyeret kérek. | | külön írjuk, és utána is birtokos eset jön
+пів кіло́ си́ру | fél kiló sajt ; fél kiló túró | phr | | Оле́на хо́че пів кіло́ си́ру. | Olena fél kiló sajtot szeretne. | 🧀 |
+о́вочі | zöldség ; zöldségek | n.pl | | На база́рі о́вочі ду́же сві́жі. | A piacon nagyon friss a zöldség. | 🥦 |
+помідо́р | paradicsom | n.m | мн. помідо́ри; кіло́ помідо́рів | Ці помідо́ри дома́шні? | Ez a paradicsom házi? | 🍅 | mint az olasz pomodoro
+огіро́к | uborka | n.m | мн. огірки́; кіло́ огіркі́в | Цей огіро́к мале́нький, але́ смачни́й. | Ez az uborka kicsi, de finom. | 🥒 |
+цибу́ля | hagyma | n.f | род. цибу́лі | Борщ без цибу́лі – не борщ! | Hagyma nélkül a borscs nem borscs! | 🧅 |
+мо́рква | répa ; sárgarépa | n.f | род. мо́ркви | Миха́йлик не лю́бить мо́ркву. | Mihajlik nem szereti a répát. | 🥕 |
+капу́ста | káposzta | n.f | род. капу́сти | Яка́ вели́ка капу́ста! | Micsoda nagy káposzta! | 🥬 |
+фру́кти | gyümölcs ; gyümölcsök | n.pl | | Ді́ти лю́блять фру́кти. | A gyerekek szeretik a gyümölcsöt. | 🍇 |
+полуни́ця | eper | n.f | род. полуни́ці | Полуни́ця сього́дні ду́же соло́дка. | Az eper ma nagyon édes. | 🍓 | egy tál eperre is egyes számban mondják
+П’ять штук, будь ла́ска. | Öt darabot kérek. | phr | | Га́рні я́блука! П’ять штук, будь ла́ска. | Szép ez az alma! Öt darabot kérek. | | ha nem kilóra kéred
+Мо́жна спро́бувати? | Megkóstolhatom? | phr | | Яки́й га́рний сир! Мо́жна спро́бувати? | De szép ez a sajt! Megkóstolhatom? | 😋 | piacon nyugodtan megkérdezheted
+Усе́ своє́, дома́шнє. | Minden saját, házi. | phr | | Бері́ть, усе́ своє́, дома́шнє! | Vigye csak, minden saját, házi! | | a piaci árusok kedvenc mondata
+Вибира́йте самі́. | Válogasson nyugodtan! ; Válasszon maga! | phr | | Ось я́блука, вибира́йте самі́. | Itt az alma, válogasson nyugodtan! | |
+той | az ; az a | pron | та, те, ті | Мені́ не цей, а той сир. | Nem ezt a sajtot kérem, hanem azt. | 👉 | közel: цей, távolabb: той
+мед | méz | n.m | род. ме́ду | Я п’ю чай з ме́дом. | Mézzel iszom a teát. | 🍯 |
+ба́нка ме́ду | egy üveg méz | phr | | Ба́нка ме́ду – три́ста гри́вень. | Egy üveg méz háromszáz hrivnya. | | ба́нка a befőttesüveg, пля́шка a palack
+са́ло | szalonna | n.n | род. са́ла | Са́ло, цибу́ля і чо́рний хліб! | Szalonna, hagyma és fekete kenyér! | 🥓 | sózva, vékonyra szelve, kenyérrel eszik
+шмато́к са́ла | egy darab szalonna | phr | | Дід їсть хліб і шмато́к са́ла. | A nagypapa kenyeret eszik egy darab szalonnával. | |
+ри́ба | hal | n.f | мн. ри́би | Ця ри́ба сві́жа? | Friss ez a hal? | 🐟 |
+пля́шка | üveg ; palack | n.f | мн. пляшки́ | Пля́шка пи́ва ко́штує со́рок гри́вень. | Egy üveg sör negyven hrivnyába kerül. | 🍾 |
+пля́шка води́ | egy üveg víz | phr | | Скі́льки ко́штує пля́шка води́? | Mennyibe kerül egy üveg víz? | 💧 |
+літр молока́ | egy liter tej | phr | | Літр молока́ і хліб, будь ла́ска. | Egy liter tejet és egy kenyeret kérek. | 🥛 |
+бага́то | sok ; sokat | adv | | У ба́би Га́нни бага́то ме́ду. | Hanna nagymamának sok méze van. | |
+Це забага́то. | Ez túl sok. | phr | | Два кіло́? Ні, це забага́то. | Két kiló? Nem, ez túl sok. | |
+ма́ло | kevés ; keveset | adv | | Ой, у ме́не ма́ло гро́шей! | Jaj, kevés pénz van nálam! | | a бага́то ellentéte
+кі́лька | néhány ; pár | num | | У ме́не є кі́лька пита́нь. | Van pár kérdésem. | |
+Тро́хи ме́нше, будь ла́ска. | Egy kicsit kevesebbet kérek. | phr | | Ні, це бага́то. Тро́хи ме́нше, будь ла́ска. | Nem, ez sok. Egy kicsit kevesebbet kérek. | ➖ |
+Тро́хи бі́льше, будь ла́ска. | Egy kicsit többet kérek. | phr | | Цього́ ма́ло. Тро́хи бі́льше, будь ла́ска. | Ez kevés. Egy kicsit többet kérek. | ➕ |
+А деше́вше мо́жна? | Olcsóbban nem lehet? ; És olcsóbban? | phr | | Дві́сті гри́вень? А деше́вше мо́жна? | Kétszáz hrivnya? Olcsóbban nem lehet? | | piacon belefér, boltban nem szokás
+Бері́ть, не пошкоду́єте! | Vegye meg, nem fogja megbánni! | phr | | Ду́же соло́дкі! Бері́ть, не пошкоду́єте! | Nagyon édesek! Vegye meg, nem fogja megbánni! | |
+До́бре, беру́! | Jó, viszem! ; Jó, megveszem! | phr | | Сто гри́вень за кіло́? До́бре, беру́! | Száz hrivnya kilója? Jó, viszem! | 🤝 |
+Що ще бажа́єте? | Mit parancsol még? ; Adhatok még valamit? | phr | | Ось ва́ша карто́пля. Що ще бажа́єте? | Tessék, a krumplija. Mit parancsol még? | |
+Дя́кую, цього́ до́сить. | Köszönöm, ennyi elég. | phr | | Ще кіло́? – Ні, дя́кую, цього́ до́сить. | Még egy kilót? – Nem, köszönöm, ennyi elég. | |
+
+## patterns
+Кіло́ {карто́плі}, будь ла́ска. = Egy kiló {krumplit} kérek. | мо́ркви = répát ; цибу́лі = hagymát ; полуни́ці = epret ; цу́кру = cukrot ; м’я́са = húst
+Да́йте, будь ла́ска, пля́шку {води́}. = Adjon, kérem, egy üveg {vizet}. | со́ку = gyümölcslevet ; молока́ = tejet ; пи́ва = sört ; вина́ = bort
+Мені́ пів кіло́ {си́ру}, будь ла́ска. = Fél kiló {sajtot} kérek. | ковбаси́ = kolbászt ; са́ла = szalonnát ; ри́би = halat ; пе́чива = kekszet
+Мо́жна шмато́к {пирога́}? = Kérhetek egy darab {pitét}? | хлі́ба = kenyeret ; си́ру = sajtot ; ковбаси́ = kolbászt ; м’я́са = húst
+У нас ма́ло {хлі́ба}. = Kevés {kenyerünk} van. | молока́ = tejünk ; со́лі = sónk ; ка́ви = kávénk ; смета́ни = tejfölünk
+По чо́му {я́блука}? = Hogy {az alma}? | помідо́ри = a paradicsom ; огірки́ = az uborka ; полуни́ця = az eper ; мед = a méz ; ри́ба = a hal
+
+## drills
+Кіло́ {карто́плі}, будь ла́ска. = Egy kiló krumplit kérek. | карто́пля ; карто́плю | mérték után birtokos eset
+Да́йте, будь ла́ска, пля́шку {води́}. = Adjon, kérem, egy üveg vizet. | вода́ ; во́ду | nőnem: -а helyett -и
+Мені́ літр {молока́}, будь ла́ска. = Egy liter tejet kérek. | молоко́ ; молоку́ | semleges: -о helyett -а
+Мо́жна шмато́к {хлі́ба}? = Kérhetek egy darab kenyeret? | хліб ; хлі́бу | хліб, de шмато́к хлі́ба
+Кіло́ {цу́кру} – п’ятдеся́т гри́вень. = Egy kiló cukor ötven hrivnya. | цу́кор ; цу́кром | az о kiesik: цу́кру
+У сусі́да бага́то {ме́ду}. = A szomszédnak sok méze van. | мед ; ме́дом | бага́то után is birtokos eset
+У борщі́ ма́ло {со́лі}. = Kevés a só a borscsban. | сіль ; сі́ллю | сіль birtokos esete: со́лі
+Скі́льки ко́штує {та} ри́ба? = Mennyibe kerül az a hal? | той ; те | nőnemű szóhoz: та
+
+## dialog | Alma, méz, alku | A huszti piacon vagy. Egy néni almát és mézet árul, és már integet neked. | Kóstold meg az almát, vegyél belőle, és alkudj egy kicsit a mézre! | f
+P: Про́шу, про́шу! Усе́ своє́, дома́шнє! = Tessék, tessék! Minden saját, házi!
+M: Köszönj, és kérdezd meg, hogy az alma! => До́брий день! По чо́му я́блука? = Jó napot! Hogy az alma? | я́блука
+P: По со́рок гри́вень за кіло́. Ду́же соло́дкі! = Negyven hrivnya kilója. Nagyon édesek!
+M: Kérdezd meg, megkóstolhatod-e! => Мо́жна спро́бувати? = Megkóstolhatom? | спро́бувати
+P: Так, про́шу! Ну як, смачні́? = Persze, tessék! Na, finom?
+M: Nagyon ízlik. Kérj egy kilót! => Ду́же смачні́! Кіло́, будь ла́ска. = Nagyon finom! Egy kilót kérek. | кіло́
+O: Ízlik, de kérj csak fél kilót! => Так, смачні́. Пів кіло́, будь ла́ска. = Igen, finom. Fél kilót kérek. | пів
+P: Ось, про́шу. Є ще дома́шній мед, три́ста п’ятдеся́т гри́вень ба́нка. = Tessék. Házi mézem is van, háromszázötven hrivnya üvege.
+M: Sokallod. Kérdezd meg kedvesen, nem lehet-e olcsóbban! => Ой, тро́хи до́рого. А деше́вше мо́жна? = Ó, egy kicsit drága. Olcsóbban nem lehet? | деше́вше
+P: Для тако́го га́рного хло́пця відда́м за три́ста! = Egy ilyen jóképű fiatalembernek odaadom háromszázért!
+M: Ez gyors volt. Kérdezz vissza, hogy mennyi! => Ви́бачте, скі́льки? = Elnézést, mennyi? | скі́льки
+O: Ez gyors volt. Kérd, hogy mondja még egyszer! => Ще раз, будь ла́ска. = Még egyszer, legyen szíves! | раз
+P: Три́ста гри́вень! Бері́ть, не пошкоду́єте! = Háromszáz hrivnya! Vegye meg, nem fogja megbánni!
+M: Mondd, hogy jó, viszed! => До́бре, беру́! = Jó, viszem! | беру́ >> Дя́кую! Смачно́го! = Köszönöm! Jó étvágyat!
+O: Nem kell méz. Köszönd meg, és mondd, hogy ennyi elég! => Ні, дя́кую, цього́ до́сить. = Nem, köszönöm, ennyi elég. | до́сить >> До́бре, до́бре. Га́рного дня! = Jól van, jól van. Szép napot!
+
+## story | Olcsóbban nem lehet? | m
+Марк на база́рі. Тут бага́то люде́й. = Márk a piacon van. Sokan vannak.
+Йому́ потрі́бна ба́нка ме́ду. = Egy üveg mézre van szüksége.
+«Скі́льки ко́штує мед?» – «Три́ста гри́вень». = „Mennyibe kerül a méz?” – „Háromszáz hrivnya.”
+«Це до́рого! А деше́вше мо́жна?» = „Ez drága! Olcsóbban nem lehet?”
+«Дві́сті п’ятдеся́т, і ні гри́вні ме́нше!» = „Kétszázötven, és egy hrivnyával se kevesebb!”
+«До́бре, беру́!» Марк ду́же ра́дий. = „Jó, viszem!” Márk nagyon örül.
+Уве́чері він удо́ма. Стук-стук! = Este otthon van. Kopp-kopp!
+Це сусі́д, пан Іва́н, і вели́ка ба́нка ме́ду. = A szomszéd az, Ivan bácsi, meg egy nagy üveg méz.
+Марк ду́має: «Ой, я його́ зна́ю!» = Márk azt gondolja: „Jaj, hiszen én ismerem őt!”
+«Ма́рку, деше́вше вже не мо́жна, – ка́же Іва́н. – Це подару́нок!» = „Márk, ennél olcsóbban már nem megy – mondja Ivan. – Ez ajándék!”
+q: Mit vesz Márk a piacon? | egy üveg mézet | egy kiló almát | egy darab szalonnát
+q: Mennyit fizet végül? | kétszázötven hrivnyát | háromszáz hrivnyát | kétszáz hrivnyát
+q: Ki volt az árus? | Ivan bácsi, a szomszéd | Sztepan nagypapa | Bohdan

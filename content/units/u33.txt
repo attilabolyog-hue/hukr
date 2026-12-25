@@ -1,0 +1,105 @@
+# u33 | Jártam már ott | A2 | 17
+goal: Elmeséled, merre jártál, hová jársz rendszeresen, és ajánlasz egy helyet.
+
+## grammar
+title: Egyszer oda vagy rendszeresen: іти́ és ходи́ти, ї́хати és ї́здити
+rule: Ha most, egy irányba tartasz: іти́ (gyalog), ї́хати (járművel). Ha rendszeresen jársz valahová, vagy megjártad oda-vissza: ходи́ти (gyalog), ї́здити (járművel). Я йду на робо́ту: épp megyek. Я ходжу́ на робо́ту: oda járok.
+table: most, egy irányba | rendszeresen, oda-vissza
+row: я йду | я ходжу́
+row: я ї́ду | я ї́жджу
+row: вони́ йдуть | вони́ хо́дять
+ex: Сього́дні я ї́ду до Льво́ва. = Ma Lvivbe utazom.
+ex: Я ча́сто ї́жджу до Льво́ва. = Gyakran járok Lvivbe.
+trap: A „voltunk a tengernél” nem ми ї́хали, hanem ми ї́здили на мо́ре, mert megjártátok oda-vissza.
+
+## items
+Ти вже був у Льво́ві? | Voltál már Lvivben? | phr | | Ма́рку, ти вже був у Льво́ві? | Márk, voltál már Lvivben? | | nőnek: Ти вже була́…?
+Зві́дси все ви́дно. | Innen mindent látni. | phr | | Ходи́ сюди́! Зві́дси все ви́дно. | Gyere ide! Innen mindent látni. | 👀 |
+Я там ще не був. | Ott még nem voltam. | phr | | Ні, я там ще не був. | Nem, ott még nem voltam. | |
+Куди́ ви ї́здили? | Merre jártatok? ; Hová utaztatok? | phr | | Куди́ ви ї́здили на вихідні́? | Merre jártatok a hétvégén? | |
+Ми ї́здили на мо́ре. | A tengernél voltunk. | phr | | Улі́тку ми ї́здили на мо́ре. | Nyáron a tengernél voltunk. | 🌊 |
+Ми ходи́ли в го́ри. | A hegyekben túráztunk. | phr | | У неді́лю ми ходи́ли в го́ри. | Vasárnap a hegyekben túráztunk. | ⛰️ | gyalog
+ї́здити | járni (járművel) ; utazgatni | v | я ї́жджу, ти ї́здиш, вони́ ї́здять | Та́то ї́здить на робо́ту авто́бусом. | Apa busszal jár dolgozni. | 🚌 |
+ходи́ти | járni (gyalog) | v | я ходжу́, ти хо́диш, вони́ хо́дять | Ба́ба Га́нна бага́то хо́дить. | Hanna nagyi sokat gyalogol. | 🚶 |
+Я ча́сто ї́жджу до Украї́ни. | Gyakran járok Ukrajnába. | phr | | Тепе́р я ча́сто ї́жджу до Украї́ни. | Mostanában gyakran járok Ukrajnába. | |
+пі́шки | gyalog | adv | | До це́ркви ми йдемо́ пі́шки. | A templomba gyalog megyünk. | 🚶 |
+Я ходжу́ на робо́ту пі́шки. | Gyalog járok dolgozni. | phr | | Це бли́зько, я ходжу́ на робо́ту пі́шки. | Közel van, gyalog járok dolgozni. | 🚶 |
+Ді́ти хо́дять до шко́ли. | A gyerekek iskolába járnak. | phr | | Мої́ ді́ти хо́дять до шко́ли в селі́. | A gyerekeim a falusi iskolába járnak. | 🏫 |
+Вони́ щонеді́лі хо́дять до це́ркви. | Minden vasárnap templomba járnak. | phr | | Дід і ба́ба? Вони́ щонеді́лі хо́дять до це́ркви. | A nagyapa és a nagymama? Minden vasárnap templomba járnak. | ⛪ |
+Як ча́сто ти ї́здиш додо́му? | Milyen gyakran jársz haza? | phr | | Ма́рку, як ча́сто ти ї́здиш додо́му? | Márk, milyen gyakran jársz haza? | 🏠 |
+два ра́зи на рік | évente kétszer | phr | | Я ї́жджу додо́му два ра́зи на рік. | Évente kétszer járok haza. | |
+Скі́льки туди́ ї́хати? | Mennyi az út odáig? | phr | | Мука́чево? Скі́льки туди́ ї́хати? | Munkács? Mennyi az út odáig? | ⏱️ |
+дві годи́ни авто́бусом | két óra busszal | phr | | Туди́ дві годи́ни авто́бусом. | Két óra busszal az út odáig. | 🚌 |
+літа́ти | repülni ; repülővel járni | v | я літа́ю, ти літа́єш, вони́ літа́ють | Богда́н ча́сто літа́є в Ло́ндон. | Bohdan gyakran repül Londonba. | ✈️ |
+відві́дувати | meglátogatni | v | я відві́дую, ти відві́дуєш, вони́ відві́дують; док. відві́дати | Ми щомі́сяця відві́дуємо ба́бу. | Havonta meglátogatjuk a nagyit. | |
+Карпа́ти | Kárpátok | n.pl | род. Карпа́т | Улі́тку Карпа́ти ду́же га́рні. | Nyáron nagyon szépek a Kárpátok. | ⛰️ |
+краєви́д | táj ; kilátás | n.m | мн. краєви́ди, род. краєви́ду | Яки́й га́рний краєви́д! | Milyen szép kilátás! | 🏞️ |
+Там неймові́рно га́рно. | Hihetetlenül szép ott. | phr | | Ти ще не був? Там неймові́рно га́рно. | Még nem voltál? Hihetetlenül szép ott. | 🤩 |
+Це ва́рто поба́чити. | Ezt érdemes megnézni. | phr | | За́мок у Мука́чеві? Це ва́рто поба́чити. | A munkácsi vár? Érdemes megnézni. | 👀 |
+Мені́ хо́четься туди́ пої́хати. | Szeretnék elmenni oda. | phr | | Яке́ га́рне фо́то! Мені́ хо́четься туди́ пої́хати. | Milyen szép kép! Szeretnék elmenni oda. | |
+Тобі́ сподо́балося? | Tetszett? | phr | | Ти був на мо́рі. Тобі́ сподо́балося? | Voltál a tengernél. Tetszett? | |
+особли́во | különösen ; főleg | adv | | Мені́ подо́баються го́ри, особли́во взи́мку. | Szeretem a hegyeket, főleg télen. | |
+рі́зний | különféle ; különböző | adj | рі́зна, рі́зне, рі́зні | Тут є рі́зні тури́сти. | Mindenféle turista van itt. | |
+відо́мий | híres ; ismert | adj | відо́ма, відо́ме, відо́мі | Це відо́мий за́мок. | Ez egy híres vár. | ⭐ |
+старови́нний | régi ; ősi | adj | старови́нна, старови́нне, старови́нні | У це́нтрі є старови́нна це́рква. | A központban van egy ősi templom. | 🏛️ |
+музе́й | múzeum | n.m | мн. музе́ї, род. музе́ю | Музе́й у понеді́лок не працю́є. | A múzeum hétfőn zárva van. | 🏛️ |
+навко́ло | körös-körül ; körülöttünk | adv | | Навко́ло го́ри й ліс. | Körös-körül hegyek és erdő. | 🔄 |
+пості́йно | állandóan ; folyton | adv | | Він пості́йно ї́здить до Льво́ва. | Állandóan Lvivbe jár. | 🔁 |
+столи́ця | főváros | n.f | мн. столи́ці | Ки́їв – столи́ця Украї́ни. | Kijev Ukrajna fővárosa. | 🏙️ |
+шлях | út ; útvonal | n.m | мн. шляхи́, род. шля́ху | Шлях до о́зера до́вгий. | Hosszú az út a tóig. | 🛤️ |
+готе́ль | szálloda | n.m | мн. готе́лі, род. готе́лю | Наш готе́ль у це́нтрі мі́ста. | A szállodánk a városközpontban van. | 🏨 |
+Ми зупини́лися в готе́лі. | Szállodában szálltunk meg. | phr | | У Льво́ві ми зупини́лися в готе́лі. | Lvivben szállodában szálltunk meg. | 🏨 |
+десь | valahol | adv | | Мій телефо́н десь тут. | A telefonom itt van valahol. | |
+ніде́ | sehol | adv | | Мої́х ключі́в ніде́ нема́є. | A kulcsaim sehol sincsenek. | |
+усю́ди | mindenhol | adv | | Улі́тку тут усю́ди тури́сти. | Nyáron itt mindenhol turisták vannak. | |
+Ви вже були́ за кордо́ном? | Volt már külföldön? ; Voltak már külföldön? | phr | | Па́ні Марі́є, ви вже були́ за кордо́ном? | Marija néni, volt már külföldön? | 🌍 |
+Сфотографу́йте нас, будь ла́ска. | Lefényképezne minket, kérem? | phr | | Перепро́шую, сфотографу́йте нас, будь ла́ска. | Elnézést, lefényképezne minket? | 📸 |
+
+## patterns
+Я ча́сто ї́жджу {до Украї́ни}. = Gyakran járok {Ukrajnába}. | до Льво́ва = Lvivbe ; на мо́ре = a tengerhez ; в Карпа́ти = a Kárpátokba ; до ба́би = a nagyihoz
+Я ходжу́ {на робо́ту} пі́шки. = Gyalog járok {dolgozni}. | на база́р = a piacra ; до це́ркви = templomba ; в магази́н = boltba ; до шко́ли = iskolába
+Ми ї́здили {на мо́ре}. = {A tengernél} voltunk. | в го́ри = A hegyekben ; до Льво́ва = Lvivben ; на о́зеро = A tónál ; в Уго́рщину = Magyarországon
+Сього́дні я йду {в музе́й}. = Ma {múzeumba} megyek. | на база́р = a piacra ; на конце́рт = koncertre ; в апте́ку = gyógyszertárba ; на по́шту = postára
+Туди́ {дві годи́ни} авто́бусом. = Busszal {két óra} az út odáig. | годи́на = egy óra ; пів годи́ни = fél óra ; три годи́ни = három óra ; два́дцять хвили́н = húsz perc
+
+## drills
+Щодня́ я {ходжу́} на робо́ту. = Minden nap gyalog járok dolgozni. | іду́ ; хо́дить | rendszeres: ходжу́
+Диви́сь, ба́ба {йде} до це́ркви. = Nézd, a nagyi épp a templomba megy. | хо́дить ; ї́здить | most, egy irányba: йде
+Вони́ щонеді́лі {хо́дять} до це́ркви. = Minden vasárnap templomba járnak. | йдуть ; хо́дить | rendszeresen, többes szám
+Ми за́раз {ї́демо} до Льво́ва, не дзвони́. = Most megyünk Lvivbe, ne hívj. | ї́здимо ; хо́димо | éppen úton: ї́демо
+Я ча́сто {ї́жджу} до Украї́ни. = Gyakran járok Ukrajnába. | ї́ду ; ї́здить | gyakran, járművel: ї́жджу
+Улі́тку ми {ї́здили} на мо́ре. = Nyáron a tengernél voltunk. | ї́хали ; ходи́ли | megjártátok járművel: ї́здили
+Як ча́сто ти {ї́здиш} додо́му? = Milyen gyakran jársz haza? | ї́деш ; ї́жджу | як ча́сто: rendszeresség
+У неді́лю ми {ходи́ли} в го́ри пі́шки. = Vasárnap gyalogtúrán voltunk a hegyekben. | ї́здили ; хо́дять | gyalog, megjárva: ходи́ли
+
+## dialog | Hol jártál már? | Vaszil a teraszon faggat, ismered-e már a környéket. | Mondd el, hol voltál, hol nem, és milyen gyakran jársz haza. | m
+P: Ма́рку, ти вже був у Мука́чеві? = Márk, voltál már Munkácson?
+M: Mondd, hogy már voltál ott! => Так, я там уже́ був. = Igen, már voltam ott. | був >> Молоде́ць! = Ügyes!
+O: Mondd, hogy ott még nem voltál! => Ні, я там ще не був. = Nem, ott még nem voltam. | не ; був >> Тре́ба пої́хати! = Oda el kell menned!
+P: У неді́лю ми ходи́ли в го́ри. А ти хо́диш у го́ри? = Vasárnap a hegyekben túráztunk. És te jársz túrázni?
+M: Mondd, hogy néha, de nagyon szereted a hegyeket! => І́ноді. Але́ я ду́же люблю́ го́ри. = Néha. De nagyon szeretem a hegyeket. | люблю́ ; го́ри
+P: До́бре. А як ча́сто ти ї́здиш додо́му? = Jó. És milyen gyakran jársz haza?
+M: Mondd, hogy évente kétszer! => Два ра́зи на рік. = Évente kétszer. | два ; рік
+O: Mondd, hogy gyakran, havonta! => Ча́сто, ко́жен мі́сяць. = Gyakran, minden hónapban. | ко́жен ; мі́сяць
+P: Ма́ма, мабу́ть, суму́є. Скі́льки туди́ ї́хати? = Anyukád biztos hiányol. Mennyi az út odáig?
+M: Mondd, hogy busszal öt óra! => П’ять годи́н авто́бусом. = Öt óra busszal. | п’ять ; авто́бусом
+P: Ра́джу тобі́ пої́хати на Синеви́р. Це ва́рто поба́чити! = Ajánlom, menj el a Szinevirre. Érdemes megnézni!
+M: Nem tudod, mi az a Szinevir. Kérdezd meg! => Ви́бачте, а що це – Синеви́р? = Elnézést, mi az a Szinevir? | що
+P: Це о́зеро в Карпа́тах. Там неймові́рно га́рно. = Egy tó a Kárpátokban. Hihetetlenül szép.
+M: Kérdezd meg, mennyi az út odáig! => А скі́льки туди́ ї́хати? = És mennyi az út odáig? | скі́льки ; ї́хати
+
+## story | Fénykép a tónál | f
+Марк і Оле́на ї́здили в Карпа́ти. = Márk és Olena a Kárpátokban jártak.
+Вони́ до́вго йшли пі́шки до о́зера. = Sokáig gyalogoltak a tóhoz.
+Там усю́ди лю́ди. = Ott mindenhol emberek vannak.
+Марк про́сить чолові́ка: «Сфотографу́йте нас, будь ла́ска». = Márk megkér egy férfit: „Lefényképezne minket?”
+Чолові́к бере́ телефо́н і йде дале́ко. = A férfi fogja a telefont, és messzire megy.
+«Куди́ ви?» – запи́тує Марк. = „Hová megy?” – kérdezi Márk.
+«Тут краєви́д пога́ний», – ка́же він. = „Itt rossz a kilátás” – feleli a férfi.
+Че́рез п’ять хвили́н його́ вже ніде́ нема́є. = Öt perc múlva már sehol sincs.
+Марк ду́же нерву́є. = Márk nagyon ideges.
+Ра́птом чолові́к поверта́ється з до́брим фо́то. = Egyszer csak visszajön a férfi egy jó képpel.
+Це був відо́мий фото́граф зі Льво́ва! = Kiderült, hogy egy híres lvivi fotós!
+q: Hová mentek gyalog? | egy tóhoz | egy várhoz | egy szállodához
+q: Miért ideges Márk? | Eltűnt a férfi a telefonjával. | Eltévedtek. | Elromlott a telefonja.
+q: Ki volt a férfi? | híres fotós | idegenvezető | Olena rokona

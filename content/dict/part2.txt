@@ -1,0 +1,2000 @@
+2001	dönteni, ledönteni
+2002	üzlet, bolt
+2003	hamarosan, nemsokára
+2004	esküdözni, megesküdni
+2005	leélni, eltölteni (időt)
+2006	forradalom
+2007	-
+2008	öregember, öreg
+2009	évszázad; százéves évforduló
+2010	harminc
+2011	előre
+2012	repülőtér
+2013	játszani
+2014	pont (játékban); szemecske	очко́
+2015	vkivel lefeküdni; átaludni (vmeddig)
+2016	segítő, asszisztens
+2017	áru, termék
+2018	vmiben, vhova
+2019	felkelni, felállni
+2020	verekedés
+2021	-
+2022	látás
+2023	áruló
+2024	gomb
+2025	szépen
+2026	előny, fölény
+2027	végezni vmivel, véget vetni
+2028	felkészülni
+2029	nyomozás, kivizsgálás
+2030	emlék, visszaemlékezés
+2031	cég
+2032	nyilvánvalóan
+2033	égetni; dohányozni
+2034	beteg
+2035	ökör
+2036	mégis, azért mégis
+2037	tükör
+2038	lerombolni, tönkretenni
+2039	vezető, vezér
+2040	lefeküdni
+2041	kölcsönadni, kölcsönkérni
+2042	ing
+2043	sötétség
+2044	meghalni, haldokolni
+2045	minőség
+2046	magasabb; felső
+2047	banda
+2048	őrület
+2049	has
+2050	akármennyit; tetszés szerint
+2051	bár- (bármi, bárki)
+2052	királyság
+2053	szükséges, muszáj
+2054	barlang
+2055	magán-, privát
+2056	folyamat; per (bírósági)
+2057	flotta
+2058	katolikus pap
+2059	veszély, fenyegetés
+2060	éppen, pont
+2061	épp most, pont akkor
+2062	szabadság (munkából)
+2063	gyékényszőnyeg, tornaszőnyeg
+2064	fő, alapvető
+2065	viselkedés
+2066	farok
+2067	valamiért
+2068	katona; katonai
+2069	osztag, csapat
+2070	keresni (pénzt)
+2071	-
+2072	megverni; összetörni
+2073	megköszönni
+2074	szülő
+2075	őszintén
+2076	cél; célpont
+2077	harcos, katona
+2078	meztelen, csupasz
+2079	szegény
+2080	mém
+2081	nem fontos, mindegy
+2082	átvezetni, átutalni; lefordítani
+2083	asztalka
+2084	szenvedni
+2085	templom
+2086	orosz
+2087	fájdalmasan, fáj
+2088	bevallani
+2089	képzelet
+2090	-
+2091	teherautó
+2092	-
+2093	kitűnően, remekül
+2094	megnősülni, házasodni
+2095	használni
+2096	átvinni; elviselni; elhalasztani
+2097	elkapni, megfogni
+2098	egyetemista, diák
+2099	tér, térség
+2100	fürdőszobai, fürdő-
+2101	örökké, folyton
+2102	sofőr, vezető
+2103	úriember
+2104	dolgozószoba; rendelő (orvosi)
+2105	fül-orr-gégész
+2106	sehol; nincs hol (ні́де)
+2107	útlevél; személyi igazolvány
+2108	emelet	по́верх
+2109	kockáztatni
+2110	világos
+2111	ellopni
+2112	dokk
+2113	véget érni; elfogyni
+2114	bohóc
+2115	kerék
+2116	megmutatkozni; tűnni
+2117	producer
+2118	világ-, világméretű
+2119	házi, otthoni
+2120	illatozni, szaga van
+2121	bánat, baj
+2122	tél
+2123	báró
+2124	viszony, kapcsolat
+2125	letartóztatni
+2126	kilométer
+2127	nővér, ápolónő
+2128	lassan
+2129	megragadni, elkapni
+2130	edző
+2131	-
+2132	tanulmányozni, tanulni
+2133	láthatóan, nyilván
+2134	felszerelni, beállítani; megállapítani
+2135	vodka, pálinka
+2136	beszorulni, elakadni
+2137	kártya
+2138	őr, biztonsági őr
+2139	rakéta
+2140	jelkép, szimbólum
+2141	szót fogadni, engedelmeskedni
+2142	hálószoba
+2143	vers
+2144	-
+2145	ledönteni, ledobni
+2146	-
+2147	bosszantó, sajnálatos
+2148	weboldal, honlap
+2149	nyugodt
+2150	rész, hányad; részecske
+2151	kísértet, szellem
+2152	tó (halastó)
+2153	férfi-
+2154	állj, stop
+2155	stop, megállás
+2156	vírus
+2157	adatok
+2158	tárolni, megőrizni
+2159	hangulat, kedv
+2160	szervezet; szervezés
+2161	átadni; közvetíteni
+2162	kaland; eset
+2163	leülni (kicsit); leguggolni
+2164	azonban, viszont
+2165	mégis, ellenben
+2166	-
+2167	valóság
+2168	összetörni, széttörni
+2169	közelebb
+2170	kivezetni, kivinni; eltávolítani
+2171	csont
+2172	tanulás, oktatás
+2173	német
+2174	imádni
+2175	pince, alagsor
+2176	úszni
+2177	a közelben, mellette
+2178	vmi mellett
+2179	felébredni
+2180	tanúvallomás; igazolás
+2181	igazságosan
+2182	vállat vonni
+2183	talicska; (szleng) verda
+2184	telefonálni
+2185	bajnok
+2186	völgy
+2187	benzin
+2188	juh
+2189	tulajdon
+2190	tudás, ismeret
+2191	egyszerre, egyidejűleg
+2192	műsor, adás; átadás
+2193	-
+2194	másmilyen, más
+2195	elhallgatni
+2196	elrontani, tönkretenni
+2197	szél, perem; vidék
+2198	jég
+2199	irány
+2200	alap
+2201	tűzvész, tűz
+2202	vadászni
+2203	rokon
+2204	öngyilkosság
+2205	vicces, nevetséges
+2206	érinteni, hozzáérni
+2207	szárny	крило́
+2208	állandó (matematikában)
+2209	-
+2210	építeni
+2211	általános, közös
+2212	cédula, üzenet
+2213	keta lazac
+2214	legrosszabb
+2215	palota
+2216	gondoskodni
+2217	büntetés
+2218	pillanatocska
+2219	szomorú
+2220	valójában, tulajdonképpen
+2221	négy (személy), négyen
+2222	helyi
+2223	szó szerint
+2224	meghallgatni, végighallgatni
+2225	kísérlet
+2226	elégedett
+2227	találkozni; fogadni (vkit)
+2228	átalakítani, átváltoztatni
+2229	felépíteni
+2230	érezni (magát)
+2231	eljárás; kezelés (orvosi)
+2232	szolga
+2233	szövetség, unió
+2234	dohányozni
+2235	kedves, szerelmem
+2236	(egy ideig) lenni, ott lenni
+2237	kék
+2238	jaj, au
+2239	-
+2240	mélyen
+2241	amíg
+2242	meddig
+2243	kávézó
+2244	biztosan, bizonyára
+2245	posta
+2246	jobbra
+2247	elrejteni, eltenni
+2248	futball, foci
+2249	-
+2250	pajzs; tábla (kapcsoló-)
+2251	-
+2252	hiányozni, nem elég
+2253	ítélet
+2254	ördög
+2255	kérdezni, kérdezgetni
+2256	vádolni, hibáztatni
+2257	látszani, tűnni
+2258	másolat
+2259	darab, falat
+2260	könnyebben, könnyebb
+2261	anyuci
+2262	tudat; eszmélet
+2263	elefánt
+2264	szemét, hulladék
+2265	szégyen, kínos
+2266	húzni, vonszolni
+2267	cirkusz
+2268	csésze
+2269	kicserélni, helyettesíteni
+2270	elvezetni; levezetni
+2271	boszorkány
+2272	időben
+2273	gnóm, törpe
+2274	zárt, bezárt
+2275	csákány	кайло́
+2276	fotel
+2277	vadász
+2278	(sok mindent) csinálni, művelni
+2279	párocska; egy pár
+2280	elv
+2281	engedni; elindítani
+2282	kereszt
+2283	hatodik
+2284	ez itt, emez
+2285	díj, jutalom
+2286	mindegy, közömbösen
+2287	látszani; találkozni
+2288	változat, verzió
+2289	fellépni, felszólalni
+2290	démon
+2291	egyesíteni, összekötni
+2292	császár
+2293	aktatáska; eset (esettanulmány)
+2294	mérték
+2295	-
+2296	emlékeztetni
+2297	kicsike, nem nagy
+2298	így, emígy
+2299	meggyőződni
+2300	déli
+2301	szovjet
+2302	ledobni; levenni (ruhát)
+2303	merni, merészelni
+2304	torta
+2305	káosz
+2306	kitűnő; eltérő
+2307	benyomás, élmény
+2308	vas-
+2309	aligha
+2310	élvezni
+2311	aggódni, törődni vmivel
+2312	felemelkedni, felmenni
+2313	stúdió
+2314	kérvény; nyilatkozat
+2315	beleegyezés; egyetértés
+2316	csodálatos, elképesztő
+2317	kész, elkészített
+2318	negyedév; háztömb
+2319	ásni; rugdosni
+2320	mágia, varázslat
+2321	zsák
+2322	szándék
+2323	tömeg
+2324	feldobni; elvinni (autóval)
+2325	elismerni
+2326	csendes, halk
+2327	irányítás, vezetés; hivatal
+2328	aggasztani, izgatni
+2329	cukor
+2330	-
+2331	-
+2332	golyó
+2333	üveg (anyag)
+2334	darab
+2335	baj, szerencsétlenség
+2336	gyáva ember
+2337	felépíteni
+2338	-
+2339	üldözni
+2340	felrobbantani; aláásni
+2341	megerősíteni, igazolni
+2342	csók
+2343	zászló
+2344	érkezés, eljövetel
+2345	bűzleni, büdös
+2346	oldal (könyvben, weben)
+2347	kitalálni, eltalálni
+2348	tanuló, diák
+2349	cipő
+2350	korábbi
+2351	intézmény
+2352	madár
+2353	mint, mintsem
+2354	elkölteni; elpazarolni
+2355	gyémánt
+2356	kivárni, megvárni
+2357	megijeszteni
+2358	szerencsétlen flótás, lúzer
+2359	elindulni; megmozdítani
+2360	megragadni; elég lenni
+2361	súly; mérleg
+2362	rabszolga
+2363	festő, művész
+2364	apai, az apáé	ба́тьків
+2365	állampolgár
+2366	elég, meglehetősen
+2367	gyümölcslé, lé
+2368	bárki, akárki
+2369	gyártás, termelés
+2370	viszony, arány
+2371	megengedni; elkövetni (hibát)
+2372	győztes
+2373	primadonna
+2374	vmerre tartani
+2375	kockázat
+2376	napos, nap-
+2377	szombat
+2378	érc
+2379	-
+2380	szabadnapi; kiinduló
+2381	inkább; gyorsabban
+2382	kedves; rokon; anya- (nyelv)
+2383	feltétlenül, kétségkívül
+2384	hibáztatni
+2385	harcolni, háborúzni
+2386	aligha
+2387	-
+2388	-
+2389	változtatni, cserélni
+2390	kínai
+2391	bizottság
+2392	legenda
+2393	nem messze
+2394	kellemetlenség
+2395	képtelenség, hülyeség
+2396	unalmas, unalmasan
+2397	üres
+2398	fájl
+2399	kedve lenni, akaródzni
+2400	nagyika; szitakötő
+2401	bocsánatot kérni
+2402	kitalálni (kieszelni)
+2403	fő, vezető
+2404	feladni (kérdést, leckét)
+2405	katasztrófa
+2406	balra
+2407	fél
+2408	jelenlét
+2409	reklám, hirdetés
+2410	ugrani, ugrálni
+2411	hűtőszekrény
+2412	rejtegetni, titkolni
+2413	prostituált
+2414	vásárlás; megvett holmi
+2415	letartóztatás
+2416	biztonságos
+2417	hazudós
+2418	sárga
+2419	csont
+2420	törvénykönyv, kódex
+2421	rémálom
+2422	felfogadni; kibérelni
+2423	tartózkodni, lenni
+2424	közép
+2425	ítélkezni, bíróság elé állítani
+2426	szomorúan, szomorú
+2427	sérülés; trauma
+2428	jellem, természet
+2429	rejteni; eltemetni
+2430	üres
+2431	vmin kívül
+2432	kövek
+2433	sírás
+2434	keletkezni, felmerülni
+2435	ajak
+2436	állami
+2437	haver, öregem
+2438	múzeum
+2439	négyszemközt; egyedül
+2440	idegeskedni
+2441	megbeszélni, megvitatni
+2442	parancs (elfogató); érdemrend
+2443	plusz; előny
+2444	technológia
+2445	csókolni
+2446	a legjobban
+2447	búcsújárás, zarándoklat
+2448	felfedezés; megnyitás
+2449	herceg
+2450	elhallgatni
+2451	ijesztgetni
+2452	sirály
+2453	elküldeni
+2454	következmény
+2455	tudományos
+2456	gyűlölet
+2457	elszedni, elvinni (sokat)
+2458	figyelmeztetni
+2459	először is
+2460	átjáró; folyosó (sorok közt)
+2461	elrejtőzni
+2462	figyelmesen
+2463	csokoládé
+2464	rózsaszín
+2465	-
+2466	kisebb
+2467	leesni, elesni
+2468	kör
+2469	nyugta, blokk; csekk
+2470	végül
+2471	játékos
+2472	nappali, napi
+2473	felnőtt
+2474	felülről, fent
+2475	felvenni, szedni; tárcsázni
+2476	fent, az emeleten
+2477	(bajt) csinálni, elkövetni
+2478	becenév (neten)
+2479	vonat; vonzalom
+2480	menedék, menhely
+2481	bőgés, ordítás
+2482	szerda
+2483	lemenni, leereszkedni
+2484	javítani; tenni, cselekedni
+2485	angol
+2486	politika
+2487	tolvaj; bűnöző
+2488	-
+2489	szabadnap
+2490	szusitekercs
+2491	közeli
+2492	testvériség
+2493	-
+2494	bevezetni, bevinni; beírni
+2495	felrobbanni
+2496	következtetés
+2497	pihenés
+2498	távolság
+2499	mély
+2500	ööö; nem-nem
+2501	lemenni; leszállni; felkelni (nap)
+2502	maradni
+2503	ijedt, megrémült
+2504	dolgozni (egy ideig)
+2505	beszéd (szónoklat)
+2506	megbocsátani; búcsúzni
+2507	aggodalom; riadó
+2508	hmm
+2509	cikk; paragrafus
+2510	ünnep
+2511	gazdag
+2512	elvinni, odavinni
+2513	zseni
+2514	-
+2515	készpénz
+2516	lyuk
+2517	beverni; megölni, levágni
+2518	nem eléggé
+2519	operátor; kezelő
+2520	repülés
+2521	figyelmeztetés
+2522	felidézni, visszaemlékezni
+2523	válás
+2524	szektor, részleg
+2525	egy kicsit
+2526	központi
+2527	göngyöleg, csomagolóedény
+2528	megszervezni, elrendezni; megfelelni
+2529	adag, dózis
+2530	erőfeszítés
+2531	korona
+2532	rajzolni, festeni
+2533	ígéret
+2534	ellenőrzés, vizsgálat
+2535	pite, lepény
+2536	adni, nyújtani; beadni (kérvényt)
+2537	gyakorlatilag
+2538	jegyzőkönyv
+2539	erőd
+2540	távoli, messzi
+2541	kelet; napkelte
+2542	színésznő
+2543	útnak indulni
+2544	barátság
+2545	zsidó
+2546	divat
+2547	időszak
+2548	előkészíteni, felkészíteni
+2549	vadászat
+2550	pornó
+2551	-
+2552	magyarázat
+2553	kincs
+2554	tegnap
+2555	fotó, kép	фо́тка
+2556	ifjú, fiatal
+2557	elintézni, kelteni (hatást)
+2558	beszélgetni, fecsegni
+2559	bocsánatot kérni
+2560	ágyú
+2561	lakos, lakó
+2562	rejtély, talány
+2563	-
+2564	a továbbiakban
+2565	pálcika, bot
+2566	plusz, ráadásul
+2567	hétfő
+2568	lőpor, puskapor
+2569	pont; állomás (hely)
+2570	rassz, faj
+2571	szórakozás
+2572	nyomni; szorítani (cipő)
+2573	halott, elhunyt
+2574	kigondolni, eltervezni
+2575	együttes (zenei); csoport
+2576	díj, bér; tét
+2577	okirat; felvonás
+2578	pihenni, nyaralni
+2579	megzavarni, akadályozni
+2580	megrendelni
+2581	megőrülni
+2582	rajz, kép
+2583	kisváros
+2584	becsapni, átverni
+2585	visszahívni (telefonon)
+2586	összeházasodni
+2587	megkeresni, keresgélni
+2588	magyarázni
+2589	képviselő
+2590	rejtegetni, titkolni
+2591	sétálni egyet
+2592	recept
+2593	mai
+2594	halastó, tó	ставо́к
+2595	lehetséges
+2596	dolog, ügy
+2597	pillanat
+2598	megunni, elege lenni
+2599	ruha (női)
+2600	könyvtár
+2601	választani
+2602	meggyógyítani
+2603	élénken; gyorsan
+2604	vád, vádemelés
+2605	mese
+2606	hagyni, otthagyni
+2607	bilincs
+2608	felület, felszín
+2609	lengyel (férfi)
+2610	lelőni, agyonlőni
+2611	készülék, eszköz
+2612	egyenlően; pontosan
+2613	elkerülni
+2614	-
+2615	gyermek-, gyerekes
+2616	kiadni; elárulni
+2617	viszonyulni vmihez
+2618	tigris
+2619	terem, csarnok
+2620	akadémia
+2621	búcsú (egyházi)
+2622	etetni
+2623	bizalom
+2624	hatás, effektus
+2625	elragadtatás; fogás (за́хват)
+2626	meglepett, csodálkozó
+2627	megdögleni
+2628	gúnyolódni, kínozni
+2629	árulás; megcsalás
+2630	erős, szilárd
+2631	berendezés, felszerelés
+2632	csere; váltás
+2633	megsérteni, megbántani
+2634	behatolni, beszivárogni
+2635	sport
+2636	televízió
+2637	gyár
+2638	egyenes; közvetlen
+2639	gyilkos
+2640	fehérnemű; ágynemű
+2641	kerékpár
+2642	költeni, pazarolni
+2643	örök
+2644	ász, nagy szakértő
+2645	fagylalt, jégkrém
+2646	motorkerékpár
+2647	megnyomni
+2648	-
+2649	Oscar-díj
+2650	párna
+2651	utazás, út
+2652	példa
+2653	széf
+2654	biztosítás
+2655	trükk; mutatvány
+2656	húzni, cipelni
+2657	-
+2658	póló
+2659	szükséges
+2660	kijelenteni, bejelenteni
+2661	erősebb
+2662	megölt
+2663	-
+2664	levágni
+2665	csinos, helyes
+2666	püspök
+2667	leverni, lelőni; összeverni
+2668	érdek; érdeklődés
+2669	zagyvaság; lázálom
+2670	égi, mennyei
+2671	átváltozni vmivé
+2672	keksz, aprósütemény
+2673	nemzedék
+2674	tanácsolni
+2675	számolni
+2676	felébreszteni
+2677	megértés
+2678	hajnal
+2679	láz, hidegrázás; a fenébe!
+2680	percecske
+2681	felhő
+2682	szekrény
+2683	szomszéd
+2684	nagyi
+2685	megáldani
+2686	vámpír
+2687	tett, cselekedet
+2688	-
+2689	nyugati
+2690	összpontosítani
+2691	élvezet (szleng)
+2692	történni, zajlani
+2693	méreg
+2694	megsajnálni; megbánni
+2695	-
+2696	rendeltetés; kinevezés
+2697	kinevezni; kitűzni (időpontot)
+2698	felébredni
+2699	összeállítani; letenni (vizsgát)
+2700	este
+2701	varázsló
+2702	vihar (tengeri)
+2703	-
+2704	baleset; üzemzavar
+2705	békén hagyni, leszállni vkiről
+2706	újra, elölről
+2707	fizetés, bér
+2708	létezés
+2709	kultúra
+2710	hivatalosan
+2711	megmentés, menekülés
+2712	megágyazni
+2713	eltemetni
+2714	szétoszlani; elválni
+2715	kormány (járműben)
+2716	leinni; (sokat) meginni
+2717	szöveg
+2718	marhaság, vacak	фігня́
+2719	-
+2720	alma
+2721	kormány, kormánykerék
+2722	legközelebbi
+2723	hátsó
+2724	hiányolni; megunni
+2725	elemzés; laborvizsgálat
+2726	támadni
+2727	harci
+2728	tesó, haver
+2729	kivétel
+2730	belépni
+2731	elbocsátás; felszabadítás
+2732	szó van vmiről
+2733	bizottság
+2734	minisztérium
+2735	rövid időre
+2736	éjfél
+2737	szerintem
+2738	reakció
+2739	számítani vmire; kiszámítani
+2740	napocska; katicabogár
+2741	elejteni; elszalasztani
+2742	fűrész
+2743	harang; csengés
+2744	nyár
+2745	vadonatúj
+2746	megtanulni
+2747	felkelő, lázadó
+2748	szerkesztő
+2749	hó
+2750	költeni, elvesztegetni
+2751	akna; arckifejezés
+2752	medence (uszoda)
+2753	törődni, gondoskodni
+2754	változni
+2755	lehetőség
+2756	jelvény; ikon
+2757	hosszú időre
+2758	fütyülni vmire
+2759	gazember
+2760	odú, lyuk (állaté)
+2761	felemelni
+2762	tárgy; tantárgy
+2763	rend, rendszer; kúra
+2764	szarv; sarok (utcán)
+2765	érintkezni, társalogni
+2766	tűrni, elviselni
+2767	félcipő; körömcipő
+2768	-
+2769	egymás mellett, közel
+2770	vmi mellett
+2771	cső; kémény; trombita
+2772	alfa
+2773	szegény ember
+2774	hívás; kihívás
+2775	légzés
+2776	befejezni
+2777	találkozni
+2778	ideg
+2779	megtartani, tartani (kicsit)
+2780	-
+2781	szett, játszma
+2782	állítani
+2783	határidő; szakkifejezés
+2784	csodásan
+2785	sokk
+2786	dolog, izé
+2787	angyal
+2788	munka-, dolgozó
+2789	picinyke, kicsikém
+2790	sütni
+2791	ág (csonk), görcs (fában)
+2792	biztonságosan
+2793	felnőtt (ember)
+2794	menyasszony
+2795	fél óra
+2796	cselekedni; jelentkezni (iskolába)
+2797	hetedik
+2798	szósz, mártás
+2799	jogász
+2800	mentő (mentőautó)
+2801	ördögi, átkozott	чо́ртів
+2802	elindítani; beindítani
+2803	magasság
+2804	lenyomat, nyom
+2805	telek, parcella; szakasz
+2806	fenyegetni
+2807	gond, baj
+2808	dzseki, kabát
+2809	orvosi, egészségügyi
+2810	érme
+2811	felmenni, emelkedni
+2812	családi
+2813	sötét (van)
+2814	fúj, pfuj
+2815	he
+2816	ismeretlen
+2817	szerencsétlen, boldogtalan
+2818	hű, hűséges
+2819	időben odaérni; sikerülni
+2820	meghatározni
+2821	jegyes, vőlegény
+2822	-
+2823	tartály
+2824	akció; részvény
+2825	légkör
+2826	véna, visszér
+2827	kimászni, előbújni
+2828	menekülés, szökés
+2829	pénztárca
+2830	apró, kicsi
+2831	forrón; melegem van
+2832	bedugni, betolni
+2833	verseny
+2834	vezetőség, vezetés
+2835	egér
+2836	indíték; motívum
+2837	őrizni, védeni
+2838	szünet
+2839	kalóz
+2840	hátul
+2841	vmi mögött
+2842	ezred
+2843	pulzus
+2844	könnycsepp
+2845	szék
+2846	összeilleszteni, becsukni
+2847	tanítani; tanulni
+2848	bánya
+2849	összeg
+2850	folyamán, során
+2851	vmi folyamán
+2852	angol (nyelv)
+2853	sánc; hullám; tengely
+2854	elérni, kiharcolni
+2855	megállapodni, megegyezni
+2856	női
+2857	eltűnni
+2858	szerszám; hangszer
+2859	képkocka; felvétel
+2860	verseny, pályázat
+2861	unokatestvér (fiú)
+2862	megye, terület
+2863	kihirdetni, bejelenteni
+2864	személyzet
+2865	dupla, kettős
+2866	kereset (bírósági)
+2867	politikai
+2868	megszeretni
+2869	prédikátor
+2870	puska
+2871	befejezni
+2872	kanapé
+2873	igazságosság
+2874	alagút
+2875	-
+2876	tehén
+2877	szappanozni
+2878	közömbös
+2879	édes
+2880	album
+2881	na, gyerünk
+2882	na, gyerünk
+2883	helyreállítani, megújítani
+2884	kinyitni (ajtót)
+2885	gondolat, vélemény
+2886	büszkeség
+2887	főosztály; osztály
+2888	csodálatosan
+2889	szomorú, elkeseredett
+2890	kényszeríteni
+2891	viszont, cserébe
+2892	megijedni
+2893	fénykép, felvétel
+2894	nőni, növekedni
+2895	kényelmesen
+2896	katolikus templom
+2897	ököl
+2898	-
+2899	megtanulni
+2900	elmesélni; átadni (üzenetet)
+2901	pofa
+2902	megsérteni (szabályt), megbontani
+2903	erős, nagy teljesítményű
+2904	tanácsolni
+2905	történni; válni vmivé
+2906	növény
+2907	álmos
+2908	különleges, speciális
+2909	mai, korszerű
+2910	tányér
+2911	otthon
+2912	cent
+2913	kéreg
+2914	automata; géppisztoly
+2915	birsalma
+2916	mutatni; rámutatni
+2917	mélység
+2918	hiába
+2919	-
+2920	felügyelő
+2921	kaszinó
+2922	nemzetközi
+2923	milord, uram
+2924	megszülni
+2925	megtanítani
+2926	jel, ismertetőjegy
+2927	köszönet, hála
+2928	elfogni (érzés)
+2929	szabálysértés, megsértés
+2930	mosoly
+2931	séta
+2932	madárka
+2933	munkás
+2934	érzékelni, felfogni
+2935	megakarni, kedve támadni
+2936	terrorista
+2937	fúj
+2938	-
+2939	kém
+2940	sarok; szög
+2941	díj, fizetség; áramköri lap
+2942	nyerni, győzni
+2943	étel
+2944	kifizetni
+2945	lábbeli, cipő
+2946	előadás (színházi)
+2947	meglátogatni
+2948	mostantól
+2949	haj, hajszál
+2950	golf; garbó
+2951	bolond, hülye
+2952	-
+2953	lopás
+2954	kocka (köb)
+2955	csak
+2956	amint, mihelyt
+2957	agy, agyvelő
+2958	megtámadni, rátámadni
+2959	egyforma
+2960	kabát
+2961	tér; terület
+2962	visszaadni; fordulni
+2963	kikötő
+2964	helyzet, állapot
+2965	teremtett, létrehozott
+2966	szörnyen
+2967	pohárköszöntő; pirítós
+2968	közlekedés; jármű
+2969	-
+2970	lefeküdni
+2971	megosztani; megfelezni
+2972	társulat (színházi)
+2973	tettetni, színlelni
+2974	nappal
+2975	meghálálni
+2976	-
+2977	elem, alkotórész
+2978	becsukni, bezárni
+2979	rendelés
+2980	hír
+2981	később, idővel
+2982	sóhajtozni
+2983	tökéletesen
+2984	kifelé, kívül
+2985	parancsolni
+2986	nemzeti
+2987	semmiért sem, semmi pénzért
+2988	-
+2989	kerítés
+2990	bekapni valamit (enni)
+2991	állandó
+2992	olvasni (egy kicsit)
+2993	érkezni, megjönni
+2994	kérés
+2995	javítás, felújítás
+2996	szövetséges
+2997	felirat (filmen)
+2998	titok
+2999	nehezen, súlyosan
+3000	tudatosítani, felfogni
+3001	alap, alapítvány
+3002	baj, kellemetlenség	хале́па
+3003	dühösen, gonoszul
+3004	medve
+3005	örülni
+3006	atom
+3007	kiadás, költség
+3008	elfutni, menekülni
+3009	címer
+3010	drága, drágám
+3011	szánalmas, nyomorúságos
+3012	kegyetlen
+3013	-
+3014	felfelé, fel
+3015	vmi ellenére
+3016	szerv; orgona (орга́н)
+3017	adó
+3018	születni
+3019	álomszuszék
+3020	vmit illetően
+3021	rajongó
+3022	fülledt
+3023	francia
+3024	kör; kerék
+3025	kecskebak
+3026	mészárlás
+3027	mell
+3028	bácsi
+3029	lelőhely, telep (ásványi)
+3030	a bűnös
+3031	szabadon
+3032	bevinni; befizetni
+3033	december
+3034	kislányka
+3035	adás, éter
+3036	mérnök
+3037	baba (játék)
+3038	városi
+3039	elküldeni; irányítani
+3040	nemrég
+3041	ellenállás
+3042	játszani (egy kicsit)
+3043	hasonlóan
+3044	elhagyni, otthagyni
+3045	radzsa
+3046	lőni (egyet)
+3047	-
+3048	birodalom; mennyország
+3049	érdeklődni
+3050	garantálni
+3051	szeretett, kedves
+3052	szerencsétlen (ember)
+3053	eltűnni, hová lenni
+3054	-
+3055	felállítani; megállapítani
+3056	akcentus; hangsúly
+3057	szakértő
+3058	megszólalni
+3059	ketrec; sejt; kocka (mintán)
+3060	tömeg; massza
+3061	kisautó; írógép
+3062	nem sok
+3063	megszervezni
+3064	értékelés; osztályzat
+3065	elfutni
+3066	másképp
+3067	álmodni (vmiről)
+3068	szerelmes
+3069	bezárni (kulcsra)
+3070	szerető
+3071	vmi előtt
+3072	elöl, előre
+3073	vonzó
+3074	ügynökség
+3075	értelmetlenül, ostobán
+3076	iroda
+3077	torony
+3078	elküldeni
+3079	fenség (megszólítás)
+3080	tünde
+3081	elénekelni, énekelni kezdeni
+3082	kitalálni, rájönni
+3083	erősen, szorosan; mélyen (alszik)
+3084	ork
+3085	részleg, alegység
+3086	elbeszélgetni
+3087	fenyegetőzni
+3088	megsebesíteni
+3089	elhaladni; megtenni (utat)
+3090	-
+3091	mesélni
+3092	saláta
+3093	halálos
+3094	megfigyelés
+3095	stratégia
+3096	front
+3097	június
+3098	darabka
+3099	amennyire csak lehet
+3100	szóbeszéd
+3101	bosszú
+3102	növekedés; testmagasság
+3103	vak
+3104	blokk; tömb
+3105	visszautasítani, lemondani vmiről
+3106	villa (ház)
+3107	harag
+3108	humor
+3109	szerződés, megállapodás
+3110	befordulni; figyelmet fordítani
+3111	fordulni (vkihez)
+3112	rászegezni; állítani
+3113	támogatni
+3114	mosolyogni
+3115	nyereség, haszon
+3116	követni, figyelni
+3117	iskolai
+3118	bevallani
+3119	világoskék
+3120	kapu
+3121	fellépés; kiugrás, párkány
+3122	osztály (kórházi), részleg
+3123	pályaudvar
+3124	-
+3125	állam
+3126	füst
+3127	meghívás; meghívó
+3128	vadállat
+3129	ismeretség
+3130	macska (nőstény)
+3131	söpörni
+3132	motel
+3133	nyugdíj
+3134	élni, lenni (hogy van?)
+3135	-
+3136	meleg, melegség
+3137	gumiabroncs; sín (törésre)
+3138	fölösleges
+3139	felöltöztetni; felvenni (ruhát)
+3140	bab
+3141	tárgyalások
+3142	whisky
+3143	régi, ősrégi
+3144	donor, véradó
+3145	ale (sör)
+3146	férjnél
+3147	reggel
+3148	megálló
+3149	koktél
+3150	konkrétan
+3151	oroszlán
+3152	kezelés, gyógyítás
+3153	nem, nem
+3154	megtisztítani
+3155	mell, kebel
+3156	beszállás; leszállás; ültetés
+3157	megérkezni (repülővel)
+3158	helyiség
+3159	keret
+3160	szent
+3161	óvakodni, vigyázni
+3162	főváros
+3163	stressz
+3164	torna (verseny)
+3165	keresztény
+3166	bírság
+3167	fizika
+3168	hozzá hasonló, egyenrangú
+3169	szomszéd
+3170	megbetegedni
+3171	becsukni, bezárni
+3172	undorító
+3173	egész
+3174	undor
+3175	ár (területmérték)
+3176	-
+3177	megdöbbent, lenyűgözött
+3178	fok
+3179	feladat
+3180	átok, varázsige
+3181	képecske, kép
+3182	csepp
+3183	július
+3184	imádság
+3185	hirdetés, közlemény
+3186	egyformán; úgyis mindegy
+3187	felemelni; elvinni (autóval)
+3188	utazni
+3189	vmik között
+3190	üldögélni (egy kicsit)
+3191	üzenet
+3192	igazán, komolyan
+3193	szerinted
+3194	túra, kirándulás; hadjárat
+3195	üdvözölni, felköszönteni
+3196	kockázat
+3197	szexisen
+3198	üvegpohár
+3199	puskacső; fatörzs
+3200	teremtmény, lény
+3201	gondoskodás; gond
+3202	mondat, frázis
+3203	leégni, elégni
+3204	legfontosabb
+3205	író
+3206	küldeni, feladni
+3207	hasznos
+3208	alkotó, teremtő
+3209	-
+3210	kedves (nő), szerelmem
+3211	vak ember
+3212	-
+3213	tavasz
+3214	magasan
+3215	gondozni, ápolni
+3216	beugrani, betérni (járművel)
+3217	befordulni, lekanyarodni
+3218	kép, ábrázolás
+3219	klinika
+3220	lottó, sorsjáték
+3221	kicsik, gyerekek
+3222	cserélni, váltani
+3223	örökre
+3224	nyújtani, biztosítani
+3225	rátenni, felrakni (kötést)
+3226	eleget inni; berúgni
+3227	kőolaj
+3228	kanyar, forduló
+3229	ágy (megvetett), ágynemű
+3230	elviselni (egy ideig); kárt szenvedni
+3231	unalmas, unatkozva
+3232	hallás; szóbeszéd
+3233	leengedni
+3234	szalag
+3235	meleg
+3236	türelem
+3237	tragédia
+3238	testi, fizikai
+3239	kapkodni, megragadni
+3240	csütörtök
+3241	-
+3242	felső rész, tető
+3243	sebesült
+3244	kegyelem, szívesség
+3245	poszt, állás; böjt
+3246	haszon, értelem
+3247	vonás (jellem-, arc-)
+3248	visszautasítani, megtagadni
+3249	hiány, távollét
+3250	meghalni
+3251	végül is
+3252	itt, emitt
+3253	sietni, igyekezni
+3254	megfürdetni
+3255	küszöb
+3256	paradicsom, mennyország
+3257	környezet
+3258	gyengeség
+3259	börtön
+3260	sci-fi, fantasztikum
+3261	-
+3262	-
+3263	tyúk; csirke (hús)
+3264	kedvese (nő), szerelmem
+3265	magánügy
+3266	csomagtartó
+3267	számítani vminek
+3268	dzsungel
+3269	gyerekek, gyerkőcök
+3270	megbízni, rábízni magát
+3271	túl kevés
+3272	érdeklődő, érdekelt
+3273	cowboy
+3274	ragaszkodni vmihez, erősködni
+3275	választani
+3276	azonban
+3277	azonban, de
+3278	pók
+3279	járőr
+3280	penny
+3281	öv; derék
+3282	keleti
+3283	hó
+3284	-
+3285	-
+3286	ámen
+3287	-
+3288	értesíteni, közölni
+3289	-
+3290	halkabban
+3291	kórterem; kamara
+3292	gravitáció
+3293	guta; a fene
+3294	tevékenység
+3295	haver, cimbora
+3296	elkésni
+3297	ülés, értekezlet
+3298	fordulni (vkihez)
+3299	megsemmisítés, pusztítás
+3300	igazság
+3301	burgonya, krumpli
+3302	kalapács
+3303	keveset
+3304	pilóta
+3305	bemutatás, vetítés
+3306	fogság
+3307	küldeni
+3308	jövevény; földönkívüli
+3309	lelkiismeret
+3310	szégyenkezni
+3311	sürgősen
+3312	pontos
+3313	hurrikán
+3314	átkozott, fene
+3315	további, kiegészítő
+3316	só
+3317	május
+3318	-
+3319	boksz
+3320	bőrönd
+3321	italozás; pia
+3322	nyolcadik
+3323	beilleszteni, betenni
+3324	desszert
+3325	euró
+3326	szívesen
+3327	oxigén
+3328	gyűrű, karika
+3329	konfliktus
+3330	lift
+3331	bátorság
+3332	félig
+3333	egyelőre
+3334	nem egyszerű
+3335	fegyveres
+3336	passzolni, illeni
+3337	szereplő
+3338	egyeztetni, jóváhagyatni
+3339	megengedni
+3340	próba; minta
+3341	rekord
+3342	titkár
+3343	titkos
+3344	finoman, jóízűen
+3345	édeske
+3346	taxi
+3347	megérinteni
+3348	hagyomány
+3349	köd
+3350	bravó
+3351	bravó
+3352	aha, igen
+3353	ugye
+3354	szégyen
+3355	próbatétel; tesztelés
+3356	azóta
+3357	méltó, rendes
+3358	galamb
+3359	apróság
+3360	bogár
+3361	elakadni, beszorulni
+3362	hívják vminek
+3363	utazás, vezetés (járművel)
+3364	takaró, paplan
+3365	kommentátor
+3366	metró
+3367	rendőrség (milícia)
+3368	remélni
+3369	helyette, viszont
+3370	untatni; hányingere van
+3371	magányos
+3372	-
+3373	-
+3374	elkölteni, elpazarolni
+3375	bekapcsolni
+3376	szertartás, ünnepség
+3377	patkány
+3378	valamilyen, bármilyen
+3379	-
+3380	mérkőzés, meccs
+3381	becsapni, megcsalni
+3382	-
+3383	lépcső	схо́ди
+3384	haza, szülőföld	батьківщи́на
+3385	ingyen
+3386	tökfej
+3387	elismerni, beismerni
+3388	elkapni, megfogni
+3389	vmi kedvéért
+3390	játszótér; pálya, tér
+3391	felhozni (példát)
+3392	tölteni (italt)
+3393	gyanakodni, gyanúsítani
+3394	sebesült
+3395	díj, nyeremény
+3396	behatolás
+3397	menet, forduló
+3398	raj
+3399	ládika; postaláda
+3400	létrehozás; teremtés
+3401	szenvedés
+3402	szerkezet, struktúra
+3403	apuci
+3404	edzés
+3405	pszt
+3406	civilizáció
+3407	vihar
+3408	-
+3409	fém
+3410	menyasszony
+3411	pá
+3412	tánclépés
+3413	tíz darab; tucatnyi
+3414	összesen
+3415	politikus
+3416	átkozott
+3417	villám; cipzár
+3418	betű
+3419	csúcs
+3420	kirepülni
+3421	kivinni
+3422	bizonyulni, kiderülni
+3423	hűség
+3424	invázió, betörés
+3425	otthon (fészek)
+3426	elsírni magát
+3427	aranyom, kincsem
+3428	képregény
+3429	tanácsadó
+3430	nem sokáig
+3431	meglepetés
+3432	pánik
+3433	törzs (nép)
+3434	kirabolni
+3435	szakmai, profi
+3436	elindulni
+3437	panaszkodni
+3438	állni vmiből
+3439	raktár, tárolóhely; óvóhely
+3440	alkotni, teremteni
+3441	terápia; belgyógyászat
+3442	munka, fáradság
+3443	ital
+3444	gyomlálni
+3445	-
+3446	béka
+3447	bandita, bűnöző
+3448	kitermelés
+3449	dinoszaurusz
+3450	idegesíteni
+3451	újságíró
+3452	elveszett
+3453	bezárni (kulcsra)
+3454	sejt
+3455	kretén
+3456	lámpa
+3457	óvatosabban
+3458	meglenni vmi nélkül; bánni vkivel
+3459	felszedni; kiválasztani
+3460	alap, ok (jogi)
+3461	megerősíteni, igazolni
+3462	test, hús
+3463	felkelés, lázadás
+3464	ismételni
+3465	egyetérteni, beleegyezni
+3466	lehelet, lélegzet
+3467	odahívni
+3468	bemutatni (vkit vkinek)
+3469	vereség
+3470	lehajolni
+3471	egyszer, egy kicsit
+3472	összetört
+3473	szórakozni
+3474	söpredék
+3475	pap	свяще́ник
+3476	szociális, társadalmi
+3477	tornaterem, edzőterem
+3478	cselekmény, történet
+3479	kövér; vastag
+3480	elképzelés
+3481	bűvésztrükk; fókusz
+3482	cigány
+3483	tudós
+3484	tanult; idomított
+3485	eltávolodni; elindulni (vonat)
+3486	kígyó
+3487	sértés, sértődés
+3488	poggyász
+3489	tál; fogás (étel)
+3490	fivéré, báty-	бра́тів
+3491	terhes nő, várandós
+3492	kedd
+3493	hiányzó, távol lévő
+3494	lenyűgözni, megdöbbenteni
+3495	bajusz
+3496	hozzátenni, hozzáadni
+3497	bizonyítani
+3498	levezetni; felemelni
+3499	szokás
+3500	vmi alól
+3501	kakaó
+3502	matematika
+3503	érkezni, közeledni
+3504	hivatalos
+3505	jelszó
+3506	átmenni, átkelni
+3507	por
+3508	felkészítés, felkészülés
+3509	belekerülni; lebukni
+3510	igazolvány
+3511	megsajnálni; megbánni
+3512	szenvedély
+3513	vallás
+3514	anyag (kémiai)
+3515	felderítés, hírszerzés
+3516	szenátor
+3517	felfogni, rádöbbenni
+3518	tartani; eltartani
+3519	kémia
+3520	fickó; paraszt
+3521	hobbi
+3522	hideg
+3523	-
+3524	tanúsítani, mutatni
+3525	válság
+3526	hatalmas, erős
+3527	mintha
+3528	mintha
+3529	kiesni
+3530	későbbi
+3531	kárt szenvedni, megsérülni
+3532	gazdag ember
+3533	értelmetlen, ostoba
+3534	szakáll; áll
+3535	unoka (fiú)
+3536	éles; csípős
+3537	néha
+3538	deszka; tábla
+3539	képernyő
+3540	irigykedni
+3541	bevinni; beírni
+3542	törött, elromlott
+3543	előkerülni, akadni
+3544	-
+3545	mancs
+3546	alighogy
+3547	alig
+3548	november; lombhullás
+3549	gyógyítani, kezelni
+3550	visszhang
+3551	útvonal
+3552	módszer
+3553	milady, úrnőm
+3554	-
+3555	készlet, szett
+3556	drogos
+3557	szokatlan, rendkívüli
+3558	szerencsétlenség
+3559	undorítóan
+3560	viccelni
+3561	megfosztani; megszabadítani
+3562	jóslat, prófécia
+3563	elválni
+3564	magány
+3565	kopogni
+3566	szuperember
+3567	tengerpart
+3568	gazda, tulajdonos
+3569	torma
+3570	miért
+3571	boldogan; szerencsésen
+3572	-
+3573	szégyen, gyalázat
+3574	jöttment
+3575	kínai (férfi)
+3576	kakas (fegyveren)
+3577	gyógyszertár, patika
+3578	erkély
+3579	nyomni (súly); megmérni
+3580	használni; bevenni (gyógyszert)
+3581	követelmény, igény
+3582	fellépni, felszólalni
+3583	meglepni, csodálkoztatni
+3584	verekedni; felmászni
+3585	okozni (kárt, fájdalmat)
+3586	falka, raj
+3587	hitel
+3588	kopasz
+3589	baj, szerencsétlenség
+3590	békés
+3591	fiatalság, fiatalok
+3592	-
+3593	lakosság, népesség
+3594	féleszű
+3595	helytelen, rossz
+3596	vizsgálat; áttekintés
+3597	bot
+3598	gyanú
+3599	kívánni
+3600	másodszor
+3601	hamvak, por
+3602	kényszeríteni
+3603	feltételezni
+3604	szenyor, úr
+3605	vitatkozni
+3606	-
+3607	fedezék, óvóhely
+3608	irányítani, vezetni
+3609	belül, bent
+3610	pénzügyi
+3611	heh
+3612	járó (beteg); két lábon járó
+3613	világosan, pontosan
+3614	homlok
+3615	lökni, tolni
+3616	süllyedni, fuldokolni
+3617	-
+3618	kikötő
+3619	-
+3620	álmodozni, vágyni
+3621	fal (kő-)
+3622	átrakni; lefordítani
+3623	piac
+3624	fizikus
+3625	teljesség	по́вність
+3626	-
+3627	kosz, sár
+3628	-
+3629	igazolás, mentség
+3630	mennydörgés
+3631	jó régen
+3632	elérni
+3633	vőlegény
+3634	megkívánni, óhajtani
+3635	maradék
+3636	éles szemű
+3637	befektető
+3638	-
+3639	jelölt
+3640	szépség
+3641	erőszak
+3642	szükségesség
+3643	igazságtalanul
+3644	unalmas
+3645	személyiség
+3646	kedv, hajlandóság
+3647	nagykövetség
+3648	igazságszolgáltatás
+3649	-
+3650	feltételezni
+3651	rokonszenves, helyes
+3652	megbántani
+3653	Szpasz (augusztusi ünnep)
+3654	ostobán, bambán
+3655	gazda, farmer
+3656	jól, alaposan
+3657	szörnyeteg
+3658	sebhely, forradás
+3659	kimászni; felmászni
+3660	lakos, lakó
+3661	háló-
+3662	ragyogó, fényes
+3663	könnyebb
+3664	kettesben
+3665	tizenkettő
+3666	betartani
+3667	hüvelyk
+3668	érzelem
+3669	zabálni
+3670	elfoglalni
+3671	kedve szottyanni
+3672	későn
+3673	ütközés
+3674	penge
+3675	bútor
+3676	ölelés	обі́йми
+3677	külön
+3678	szemüveg
+3679	meggyőződött, meggyőződéses
+3680	fél év
+3681	esőkabát; köpeny
+3682	köpni
+3683	megsebezni, megsérteni
+3684	fejlődés
+3685	okosan, ésszerűen
+3686	ülés (ülőhely); üldögélés
+3687	farpofa, fenék
+3688	követni
+3689	elkésni
+3690	ukrán
+3691	francia (férfi)
+3692	érték
+3693	gyorsan, sietve
+3694	sárkány; kígyó
+3695	negyven
+3696	huzat
+3697	toll
+3698	betárazni; beesni (запа́сти)
+3699	durva; vastag
+3700	aranypénz; zloty
+3701	köszönteni
+3702	futva, gyorsan
+3703	-
+3704	boldogulni, megbirkózni
+3705	írott
+3706	szegény pára
+3707	jutalom
+3708	mindenható
+3709	hölgyike
+3710	tölgy
+3711	meglepni
+3712	eltörni, elromlani
+3713	zeneszerző
+3714	-
+3715	hitelkártya
+3716	kijelölni, kitűzni
+3717	igazán, tényleg
+3718	kényelmetlenül, kínos
+3719	helyzet, körülmények
+3720	megvizsgálni, megnézni
+3721	érdemrend; szerzetesrend
+3722	megszakítani, félbeszakítani
+3723	alátenni; bajba keverni
+3724	megközelítés; bejárat
+3725	gyalog
+3726	eltemetni
+3727	fedezet, álca
+3728	átütni, átlyukasztani
+3729	közönség
+3730	elosztani; megosztani
+3731	egyedüllét, magány
+3732	haragudni
+3733	szindróma
+3734	száraz
+3735	titokban
+3736	teher
+3737	felismerni; megtudni
+3738	bokszoló
+3739	hatni
+3740	finom, ízletes
+3741	á; nem-nem
+3742	Biblia
+3743	kiírni; felírni (receptet)
+3744	látogató
+3745	visszavonulni, hátrálni
+3746	vendégeskedni
+3747	kretén
+3748	benézni
+3749	benzinkút; tankolás
+3750	ártani
+3751	-
+3752	irányítás, vezetés
+3753	jobban, inkább
+3754	hiába
+3755	felirat
+3756	kudarc, balsiker
+3757	erősítés
+3758	meglőni
+3759	mulatni, szórakozni egyet
+3760	részlet
+3761	dél (napszak)
+3762	takarítani, rendet rakni
+3763	átszállítani (utast, árut)
+3764	pap	свяще́ник
+3765	munkatárs
+3766	ugrás
+3767	pontosság
+3768	-ban, -ben
+3769	-
+3770	számjegy, szám
+3771	valakié
+3772	gyűjtés; összejövetel
+3773	férjhez
+3774	gonosz; rossz
+3775	átkozott
+3776	rettenthetetlen
+3777	szőke nő
+3778	hajógyár
+3779	látomás
+3780	felhasználás, használat
+3781	megünnepelni
+3782	-
+3783	hiába; ingyen
+3784	dékán
+3785	elővenni; megszerezni
+3786	eredmény, vívmány
+3787	szakasz, fázis
+3788	beugrani; rajtakapni
+3789	elítélni
+3790	képesség
+3791	megvalósítani, végrehajtani
+3792	külső
+3793	állatkert
+3794	vizsga
+3795	kristály
+3796	étlap, menü
+3797	félreértés
+3798	alsó
+3799	nem, nem, nem
+3800	kerítés, korlát
+3801	házasodni
+3802	várakozás
+3803	böjti; sovány
+3804	sétálni egyet; mulatni
+3805	rejleni, állni vmiben
+3806	veszíteni
+3807	haladás, fejlődés
+3808	hirtelen
+3809	romantikusan
+3810	eltörölni, lemondani
+3811	villanás; fellángolás
+3812	nehézségek
+3813	forduló; körút
+3814	haha
+3815	percecske
+3816	sisak
+3817	élénk, ragyogó
+3818	varrni
+3819	szerető (nő)
+3820	befűteni
+3821	szeletelni, vágni
+3822	titkos
+3823	szendvics
+3824	nagyon
+3825	őszintén, nyíltan
+3826	odaadó, hűséges
+3827	megharapni, megcsípni
+3828	generátor
+3829	torok
+3830	tű
+3831	kétszáz
+3832	-
+3833	elragadtatás; hobbi
+3834	-
+3835	mulatságos, vicces
+3836	fordítva, ellenkezőleg
+3837	vmivel szemben
+3838	vmi fölött
+3839	balra
+3840	nem tudni
+3841	mintha
+3842	mintha
+3843	csecsemő
+3844	szünet
+3845	elvinni (járművel)
+3846	emelés; előléptetés
+3847	légi, levegő-
+3848	betakarni; fedezni
+3849	csalódott
+3850	bátor, merész
+3851	kopogás
+3852	kézitáska
+3853	kereskedelem
+3854	füstölögni, porzani
+3855	küldeni
+3856	barett, svájcisapka
+3857	javak; jó (közjó)
+3858	ébreszteni
+3859	találkozni, fogadni
+3860	úgyhogy, tehát
+3861	bizony, az ám
+3862	üzemanyag, tüzelő
+3863	munkás
+3864	útján, révén	шляхо́м
+3865	autogram
+3866	Allah
+3867	puff, bumm
+3868	futás
+3869	mocsár; sár
+3870	macskakő
+3871	-
+3872	ár, érték; költség
+3873	folyamodni vmihez
+3874	legfelsőbb
+3875	lőni (egyet), elsütni
+3876	kocsi, kiskocsi
+3877	eltalálni
+3878	hüllő; gazember
+3879	méltóság
+3880	tizedik
+3881	vizsga
+3882	felmászni; elhordani magát
+3883	elásni
+3884	bemászni, felmászni
+3885	megszerezni, elnyerni
+3886	nulla
+3887	intézet; főiskola
+3888	törpe
+3889	pénztár
+3890	iroda
+3891	ábrándozni; félrebeszélni
+3892	lakni
+3893	nedves, vizes
+3894	kínozni, gyötörni
+3895	musical
+3896	tanítani, oktatni
+3897	népi, nép-
+3898	tudós, kutató
+3899	felfűzni
+3900	megszállott
+3901	felöltözött
+3902	csomag, doboz (cigaretta)
+3903	előre látni
+3904	élni (egy ideig)
+3905	sétálni egyet
+3906	farm
+3907	halacska
+3908	ritmus
+3909	szalon; utastér
+3910	sorozat (tévé)
+3911	augusztus
+3912	telefonkagyló; fülhallgató
+3913	szolidaritás
+3914	comb
+3915	húr
+3916	társaság, egyesület
+3917	megkötni; lefektetni
+3918	fiú, legény
+3919	-
+3920	fájdalmas
+3921	bekapcsolni; belefoglalni
+3922	egybeesés
+3923	fizetés, díj
+3924	szülni; teremni
+3925	állandó, tartós
+3926	tartásdíj
+3927	blog
+3928	bármikor
+3929	főzni
+3930	kiütni, kiverni
+3931	lelépni (szleng); ledönteni
+3932	elhalasztani; félretenni
+3933	elengedni
+3934	hihető (tagadva: hihetetlen)
+3935	beleszeretni
+3936	tetszés, kedv
+3937	megfelelni, illeni
+3938	delta
+3939	tucat
+3940	zsíros
+3941	bizonygatni, biztosítani
+3942	töltés; töltet
+3943	megakarni, kedve támadni
+3944	képesség, tehetség
+3945	csillagos
+3946	papucs; (szleng) vége
+3947	serleg, boroskehely
+3948	bél
+3949	kilogramm
+3950	kút
+3951	parancsnokság
+3952	kanál
+3953	jávorszarvas
+3954	orvostudomány
+3955	motor
+3956	ma, manapság
+3957	köröm
+3958	homár
+3959	domb
+3960	kerülni (vhová)
+3961	lakás, tartózkodás
+3962	gyertya
+3963	ünnepelni
+3964	egyesült; összekötött
+3965	útitárs; műhold
+3966	cím (rang)
+3967	szövetségi ügynök
+3968	gyümölcs
+3969	vegyi, kémiai
+3970	ciklus
+3971	hat (személy), hatan
+3972	hogy volt!, újra!
+3973	szépség (nő), szépségem
+3974	csalás, átverés
+3975	felvenni (ruhát); felöltöztetni
+3976	fesztivál
+3977	fontosabb
+3978	elhunyt
+3979	-
+3980	ingyenes
+3981	gyártani, termelni
+3982	útnak indulni
+3983	dzsessz
+3984	korszak
+3985	egyúttal
+3986	sejteni
+3987	zombi
+3988	értelem, intelligencia
+3989	klán
+3990	vmi mellett, körül
+3991	kommunista
+3992	röviden
+3993	krém
+3994	viccesen
+3995	lánc
+3996	hiábavaló
+3997	elmúlni; elhaladni
+3998	lerajzolni
+3999	láthatatlan
+4000	becstelenül

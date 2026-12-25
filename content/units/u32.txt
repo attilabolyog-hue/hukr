@@ -1,0 +1,104 @@
+# u32 | Posta, bank, ügyintézés | A2 | 16
+goal: Udvariasan intézed a dolgaidat a postán, a bankban és a mobilos pultnál.
+
+## grammar
+title: Udvarias kérés: хоті́в би, могли́ б
+rule: A múlt idejű alak + би vagy б azt jelenti: „-na, -ne”. Magánhangzó után б, mássalhangzó után би. Férfi: я хоті́в би, nő: я хоті́ла б. Idegent így kérsz: Чи могли́ б ви + főnévi igenév?
+table: egyenesen | udvariasan
+row: Я хо́чу. | Я хоті́в би.
+row: Ви мо́жете допомогти́? | Чи могли́ б ви допомогти́?
+row: Вона́ хо́че. | Вона́ хоті́ла б.
+ex: Я хоті́в би ка́ву. = Szeretnék egy kávét.
+ex: Чи могли́ б ви зачека́ти? = Tudna várni egy kicsit?
+trap: Férfiként ne mondd, hogy я хоті́ла б, akkor sem, ha a barátnődtől így hallod: neked я хоті́в би jár.
+
+## items
+Я хоті́в би відпра́вити поси́лку. | Szeretnék feladni egy csomagot. | phr | | До́брий день! Я хоті́в би відпра́вити поси́лку. | Jó napot! Szeretnék feladni egy csomagot. | 📦 |
+поси́лка | csomag | n.f | мн. поси́лки | Ця поси́лка для ба́би Га́нни. | Ez a csomag Hanna nagyinak szól. | 📦 |
+по́шта | posta | n.f | | По́шта навпро́ти апте́ки. | A posta a gyógyszertárral szemben van. | 🏤 | Нова́ по́шта: népszerű csomagküldő cég
+відді́лення | fiók (postáé, banké) ; kirendeltség | n.n | мн. відді́лення | Відді́лення по́шти бли́зько від вокза́лу. | A postahivatal közel van az állomáshoz. | | csomagnál a számát szokták kérdezni
+На яке́ відді́лення? | Melyik fiókba? | phr | | Поси́лка до Льво́ва? На яке́ відді́лення? | Lvivbe megy a csomag? Melyik fiókba? | | a válasz egy szám
+відправля́ти | feladni ; elküldeni | v | я відправля́ю, ти відправля́єш, вони́ відправля́ють; док. відпра́вити | За́втра я відправля́ю лист ба́бі. | Holnap levelet küldök a nagyinak. | 📤 |
+лист | levél | n.m | мн. листи́, род. листа́ | Ба́ба Га́нна чека́є на лист. | Hanna nagyi levelet vár. | ✉️ |
+запо́внювати | kitölteni | v | я запо́внюю, ти запо́внюєш, вони́ запо́внюють; док. запо́внити | Я до́вго запо́внюю цю анке́ту. | Sokáig töltöm ezt az űrlapot. | |
+анке́та | űrlap ; kérdőív | n.f | мн. анке́ти | Ця анке́та ду́же до́вга. | Ez az űrlap nagyon hosszú. | 📋 |
+Запо́вніть анке́ту, будь ла́ска. | Töltse ki az űrlapot, kérem. | phr | | Ось ру́чка. Запо́вніть анке́ту, будь ла́ска. | Itt a toll. Töltse ki az űrlapot, kérem. | 📋 |
+ру́чка | toll | n.f | мн. ручки́ | У вас є ру́чка? | Van egy tolla? | 🖊️ |
+пі́дпис | aláírás | n.m | мн. пі́дписи, род. пі́дпису | Тут потрі́бен ваш пі́дпис. | Ide kell az aláírása. | ✍️ |
+Оди́н моме́нт, будь ла́ска. | Egy pillanat, kérem. | phr | | Оди́н моме́нт, будь ла́ска, я подивлю́ся. | Egy pillanat, kérem, megnézem. | ⏳ |
+Підпиші́ться ось тут. | Itt írja alá. | phr | | Дя́кую. Підпиші́ться ось тут. | Köszönöm. Itt írja alá. | 👇 |
+потрі́бний | szükséges ; kell | adj | потрі́бна, потрі́бне, потрі́бні | Мені́ потрі́бний нови́й телефо́н. | Új telefon kell nekem. | | rövid hímnemű alak is van: потрі́бен
+докуме́нт | okmány ; irat | n.m | мн. докуме́нти | Це ду́же важли́вий докуме́нт. | Ez nagyon fontos irat. | 📄 |
+Ваш па́спорт, будь ла́ска. | Az útlevelét, kérem. | phr | | До́брий день! Ваш па́спорт, будь ла́ска. | Jó napot! Az útlevelét, kérem. | 🛂 |
+Назві́ть прі́звище, будь ла́ска. | Mondja meg a vezetéknevét, kérem. | phr | | Поси́лка для вас? Назві́ть прі́звище, будь ла́ска. | Önnek jött a csomag? Mondja meg a vezetéknevét, kérem. | |
+код | kód | n.m | мн. ко́ди, род. ко́ду | Код у телефо́ні, одну́ хвили́нку. | A kód a telefonomban van, egy pillanat. | 🔢 |
+Назві́ть код, будь ла́ска. | Mondja meg a kódot, kérem. | phr | | Ва́ша поси́лка тут. Назві́ть код, будь ла́ска. | Itt a csomagja. Mondja meg a kódot, kérem. | |
+Я чека́ю на поси́лку. | Egy csomagot várok. | phr | | Я чека́ю на поси́лку з Уго́рщини. | Egy csomagot várok Magyarországról. | ⏳ |
+Коли́ вона́ при́йде? | Mikor érkezik meg? | phr | | Поси́лки ще нема́є. Коли́ вона́ при́йде? | A csomag még nincs itt. Mikor érkezik meg? | | вона́: a csomag nőnemű
+Візьмі́ть тало́н, будь ла́ска. | Vegyen sorszámot, kérem. | phr | | Тут че́рга. Візьмі́ть тало́н, будь ла́ска. | Itt sor van. Vegyen sorszámot, kérem. | 🎫 |
+банк | bank | n.m | мн. ба́нки, род. ба́нку | Банк уже́ закри́тий. | A bank már zárva van. | 🏦 |
+Я хоті́в би обміня́ти гро́ші. | Szeretnék pénzt váltani. | phr | | До́брий день, я хоті́в би обміня́ти гро́ші. | Jó napot, szeretnék pénzt váltani. | 💱 |
+обмі́нювати | váltani ; cserélni | v | я обмі́нюю, ти обмі́нюєш, вони́ обмі́нюють; док. обміня́ти | Тут обмі́нюють є́вро на гри́вні. | Itt eurót váltanak hrivnyára. | 💱 |
+курс | árfolyam ; tanfolyam | n.m | мн. ку́рси, род. ку́рсу | Сього́дні до́брий курс. | Ma jó az árfolyam. | 📈 |
+Яки́й сього́дні курс? | Mennyi ma az árfolyam? | phr | | Ви́бачте, яки́й сього́дні курс? | Elnézést, mennyi ma az árfolyam? | |
+є́вро | euró | n.n | | У ме́не ті́льки є́вро. | Csak euróm van. | 💶 | nem ragozzuk
+до́лар | dollár | n.m | мн. до́лари | Оди́н до́лар – це скі́льки гри́вень? | Egy dollár hány hrivnya? | 💵 |
+банкома́т | bankautomata | n.m | мн. банкома́ти | Банкома́т бі́ля вхо́ду в банк. | Az automata a bank bejáratánál van. | 🏧 |
+Де найбли́жчий банкома́т? | Hol a legközelebbi bankautomata? | phr | | Перепро́шую, де найбли́жчий банкома́т? | Elnézést, hol a legközelebbi bankautomata? | 🏧 |
+Банкома́т не працю́є. | Nem működik az automata. | phr | | Ви́бачте, банкома́т не працю́є. | Elnézést, nem működik az automata. | 🚫 |
+сім-ка́ртка | SIM-kártya | n.f | мн. сім-картки́ | Ця сім-ка́ртка вже працю́є. | Ez a SIM-kártya már működik. | 📱 |
+Мені́ потрі́бна сім-ка́ртка. | SIM-kártyára van szükségem. | phr | | До́брий день! Мені́ потрі́бна сім-ка́ртка. | Jó napot! SIM-kártyára van szükségem. | 📱 |
+тари́ф | díjcsomag ; tarifa | n.m | мн. тари́фи, род. тари́фу | Яки́й тари́ф з інтерне́том? | Melyik díjcsomagban van internet? | |
+Чи могли́ б ви повтори́ти? | Megismételné, kérem? | phr | | Ви́бачте, чи могли́ б ви повтори́ти? | Elnézést, megismételné? | 🔁 |
+Я хоті́в би запита́ти. | Szeretnék kérdezni valamit. | phr | | Перепро́шую, я хоті́в би запита́ти. | Bocsánat, szeretnék kérdezni valamit. | ❓ |
+Чи могли́ б ви допомогти́? | Tudna segíteni? | phr | | Я не розумі́ю анке́ту. Чи могли́ б ви допомогти́? | Nem értem az űrlapot. Tudna segíteni? | 🆘 |
+До котро́ї ви працю́єте? | Meddig vannak nyitva? | phr | | Скажі́ть, будь ла́ска, до котро́ї ви працю́єте? | Mondja, kérem, meddig vannak nyitva? | 🕔 | szó szerint: „hány óráig dolgoznak?”
+обі́дня пере́рва | ebédszünet | phr | | З пе́ршої до дру́гої у нас обі́дня пере́рва. | Egytől kettőig ebédszünetünk van. | 🍽️ |
+
+## patterns
+Я хоті́в би {обміня́ти гро́ші}. = Szeretnék {pénzt váltani}. | відпра́вити лист = levelet feladni ; купи́ти сім-ка́ртку = SIM-kártyát venni ; запо́внити анке́ту = kitölteni egy űrlapot ; запита́ти про тари́ф = érdeklődni a díjcsomagról
+Чи могли́ б ви {допомогти́}? = {Tudna segíteni}? | повтори́ти = Meg tudná ismételni ; зачека́ти = Tudna várni egy kicsit ; написа́ти це = Le tudná ezt írni ; говори́ти пові́льніше = Tudna lassabban beszélni
+Мені́ потрі́бна {сім-ка́ртка}. = Szükségem van egy {SIM-kártyára}. | ру́чка = tollra ; анке́та = űrlapra ; ка́ртка = bankkártyára ; заря́дка = töltőre
+Я чека́ю на {поси́лку}. = {Csomagot} várok. | лист = Levelet ; па́спорт = Útlevelet ; дзвіно́к = Telefonhívást ; авто́бус = Buszt
+Де найбли́жчий {банкома́т}? = Hol a legközelebbi {bankautomata}? | банк = bank ; магази́н = bolt ; туале́т = mosdó ; рестора́н = étterem
+
+## drills
+Я {хоті́в} би відпра́вити лист. = Szeretnék feladni egy levelet. | хоті́ла ; хо́чу | férfi vagy: хоті́в
+Оле́на {хоті́ла} б купи́ти сім-ка́ртку. = Olena szeretne SIM-kártyát venni. | хоті́в ; хоті́ли | Olena nő: хоті́ла
+Чи {могли́} б ви повтори́ти? = Meg tudná ismételni? | міг ; могла́ | ви mellett mindig többes szám
+Я хоті́в {би} запита́ти. = Szeretnék kérdezni valamit. | б ; бу́ду | mássalhangzó után би
+Чи могли́ {б} ви зачека́ти? = Tudna várni? | би ; бу́дете | magánhangzó után б
+Мені́ {потрі́бна} ру́чка. = Kell egy toll. | потрі́бен ; потрі́бні | ру́чка nőnemű
+Мені́ {потрі́бен} ваш па́спорт. = Szükségem van az útlevelére. | потрі́бна ; потрі́бно | па́спорт hímnemű: потрі́бен
+Чи могли́ б ви {допомогти́}? = Tudna segíteni? | допомага́єте ; допоможі́ть | utána főnévi igenév áll
+
+## dialog | A postán | Csomagot adsz fel Ungváron, egy postahivatalban. | Add fel a csomagot Lvivbe, és kérdezd meg, mikor ér oda. | f
+P: До́брий день! Слу́хаю вас. = Jó napot! Hallgatom.
+M: Köszönj, és mondd udvariasan, hogy csomagot szeretnél feladni! => До́брий день! Я хоті́в би відпра́вити поси́лку. = Jó napot! Szeretnék feladni egy csomagot. | відпра́вити ; поси́лку
+P: Куди́ ї́де поси́лка і на яке́ відді́лення? = Hová megy a csomag, és melyik fiókba?
+M: Nem értetted elsőre. Kérd meg udvariasan, hogy ismételje meg! => Ви́бачте, чи могли́ б ви повтори́ти? = Elnézést, megismételné? | повтори́ти
+P: Куди́? У яке́ мі́сто? = Hová? Melyik városba?
+M: Mondd, hogy Lvivbe! => До Льво́ва. = Lvivbe. | льво́ва
+O: Mondd, hogy Lvivbe, a tizenkettes fiókba! => До Льво́ва, відді́лення двана́дцять. = Lvivbe, a tizenkettes fiókba. | льво́ва ; двана́дцять
+P: До́бре. Запо́вніть анке́ту, будь ла́ска. = Rendben. Töltse ki az űrlapot, kérem.
+M: Nincs mivel írnod. Kérdezd meg, van-e tolla! => Ви́бачте, у вас є ру́чка? = Elnézést, van egy tolla? | ру́чка >> Так, ось, будь ла́ска. = Igen, tessék.
+P: Чудо́во. З вас сто гри́вень. = Remek. Száz hrivnya lesz.
+M: Fizess, és kérdezd meg, mikor érkezik meg! => Ось гро́ші. А коли́ вона́ при́йде? = Itt a pénz. És mikor érkezik meg? | коли́ ; при́йде
+P: За́втра вве́чері або́ в се́реду вра́нці. = Holnap este vagy szerdán reggel.
+M: Köszönd meg, és köszönj el! => Дя́кую, до поба́чення! = Köszönöm, viszontlátásra! | поба́чення
+
+## story | A titokzatos csomag | m
+Марк чека́є на поси́лку з Уго́рщини. = Márk csomagot vár Magyarországról.
+Наре́шті прихо́дить повідо́млення. = Végre megjön az üzenet.
+Він іде́ на по́шту і бере́ тало́н. = Elmegy a postára, és sorszámot húz.
+«Назві́ть код, будь ла́ска», – ка́же жі́нка. = „Mondja meg a kódot, kérem” – mondja a nő.
+Але́ телефо́н вдо́ма! = Csakhogy a telefon otthon van!
+Марк біжи́ть додо́му і зно́ву стої́ть у че́рзі. = Márk hazaszalad, aztán megint beáll a sorba.
+Тепе́р код є, але́ обі́дня пере́рва. = Most megvan a kód, de ebédszünet van.
+Че́рез годи́ну він отри́мує вели́ку поси́лку. = Egy óra múlva átveszi a nagy csomagot.
+Там не його́ ре́чі, а те́плі ка́пці від ма́ми. = Nem a saját holmija van benne, hanem meleg papucs az anyukájától.
+Ка́пці для ба́тька Оле́ни. = A papucs Olena apjának szól.
+Тепе́р Васи́ль ду́же лю́бить по́шту. = Vaszil azóta imádja a postát.
+q: Miért kell Márknak hazamennie? | Otthon maradt a telefonja. | Otthon maradt az útlevele. | Nem volt nála pénz.
+q: Mi történik, amikor visszaér? | Ebédszünet van. | Elveszett a csomag. | Nem jó a kód.
+q: Mi van a csomagban? | papucs Vaszilnak | SIM-kártya Márknak | könyv Olenának

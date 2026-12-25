@@ -1,0 +1,107 @@
+# u22 | Segíthetek? | A1 | 11
+goal: Felajánlod a segítséged a konyhában és a kertben, és érted, mit kérnek tőled.
+
+## grammar
+title: A felszólító mód: add, vedd, gyere
+rule: Ha tegeződsz, a felszólítás vége többnyire -и, -й vagy mássalhangzó: візьми́, дай, поста́в. Magázva vagy több embernek -іть, -йте vagy -те: візьмі́ть, да́йте, поста́вте. Tiltáshoz tedd elé a не szót: Не чіпа́й!
+table: tegezve | magázva, többeknek
+row: дай | да́йте
+row: візьми́ | візьмі́ть
+row: принеси́ | принесі́ть
+row: поста́в | поста́вте
+row: не поспіша́й | не поспіша́йте
+ex: Дай мені́ ло́жку. = Adj egy kanalat.
+ex: Сіда́йте і не хвилю́йтеся. = Üljön le, és ne aggódjon.
+ex: Не відчиня́й вікно́. = Ne nyisd ki az ablakot.
+trap: Az idősebb rokonnak ne mondd, hogy дай: neki да́йте jár.
+
+## items
+Чим вам допомогти́? | Miben segíthetek? | phr | | Марі́є, чим вам допомогти́? | Marija, miben segíthetek? | 🙋 | magázva; tegezve: Чим тобі́ допомогти́?
+Дава́йте я допоможу́. | Hadd segítsek! | phr | | Ва́жко? Дава́йте я допоможу́. | Nehéz? Hadd segítsek! | 🤝 |
+Що мені́ роби́ти? | Mit csináljak? | phr | | Я вже тут. Що мені́ роби́ти? | Már itt vagyok. Mit csináljak? | |
+допомага́ти | segíteni | v | я допомага́ю, ти допомага́єш, вони́ допомага́ють; док. допомогти́ | Я ча́сто допомага́ю ма́мі. | Gyakran segítek anyának. | | akinek segítesz, részes esetben: ма́мі
+Не тре́ба, я сам. | Nem kell, majd én magam. | phr | | Дя́кую, не тре́ба, я сам. | Köszönöm, nem kell, megoldom magam. | |
+сам | egyedül ; maga, magam | pron | сама́, само́, самі́ | Васи́ль сам готу́є сніда́нок. | Vaszil maga készíti a reggelit. | | nő mondja magáról: сама́
+Дя́кую за допомо́гу! | Köszönöm a segítséget! | phr | | Ти молоде́ць, дя́кую за допомо́гу! | Ügyes vagy, köszönöm a segítséget! | 🙏 |
+Сиді́ть, ви гість! | Üljön csak, maga vendég! | phr | | Ні-ні, сиді́ть, ви гість! | Nem, nem, maradjon ülve, maga vendég! | 🪑 | ezt fogod hallani; erősködj egy kicsit
+ку́хня | konyha | n.f | мн. ку́хні | Ма́ма вже на ку́хні. | Anya már a konyhában van. | | на ку́хні: a konyhában
+Дай, будь ла́ска, ніж. | Add ide, kérlek, a kést! | phr | | Оле́но, дай, будь ла́ска, ніж. | Olena, add ide, kérlek, a kést! | 🔪 |
+дава́ти | adni | v | я даю́, ти дає́ш, вони́ даю́ть; док. да́ти | Ба́ба за́вжди дає́ мені́ пирі́г. | A nagymama mindig ad nekem pitét. | |
+Да́йте мені́ рушни́к. | Adjon egy törülközőt! | phr | | Ру́ки мо́крі, да́йте мені́ рушни́к. | Vizes a kezem, adjon egy törülközőt! | |
+рушни́к | törülköző ; konyharuha | n.m | мн. рушники́; род. рушника́ | Це чи́стий рушни́к? | Ez tiszta törülköző? | | a hímzett díszkendő is рушни́к
+рука́ | kéz ; kar | n.f | мн. ру́ки | У ме́не брудні́ ру́ки. | Koszos a kezem. | ✋ |
+ми́ти | mosni ; mosogatni | v | я ми́ю, ти ми́єш, вони́ ми́ють; док. поми́ти | Я ми́ю ру́ки пе́ред обі́дом. | Ebéd előtt kezet mosok. | 🧼 |
+по́суд | edény ; mosatlan | n.m | | Хто сього́дні ми́є по́суд? | Ki mosogat ma? | 🍽️ | csak egyes számban
+Я поми́ю по́суд. | Majd én elmosogatok. | phr | | Сиді́ть, я поми́ю по́суд. | Üljenek csak, majd én elmosogatok. | | ezzel nagy sikered lesz
+Візьми́ відро́. | Vedd a vödröt! | phr | | Візьми́ відро́ і ході́мо. | Vedd a vödröt, és menjünk! | |
+відро́ | vödör | n.n | мн. ві́дра | Відро́ вже по́вне. | A vödör már tele van. | 🪣 |
+Принеси́ води́, будь ла́ска. | Hozz vizet, légy szíves! | phr | | Марі́йко, принеси́ води́, будь ла́ска. | Marijka, hozz vizet, légy szíves! | 💧 | води́: egy kis vizet
+прино́сити | hozni | v | я прино́шу, ти прино́сиш, вони́ прино́сять; док. принести́ | Сусі́д ча́сто прино́сить нам молоко́. | A szomszéd gyakran hoz nekünk tejet. | | gyalog, kézben hozni
+Поста́в на стіл. | Tedd az asztalra! | phr | | Ось борщ, поста́в на стіл. | Itt a borscs, tedd az asztalra! | |
+ста́вити | tenni (állítva) ; állítani | v | я ста́влю, ти ста́виш, вони́ ста́влять; док. поста́вити | Ма́ма ста́вить тарілки́ на стіл. | Anya felteszi a tányérokat az asztalra. | | ami megáll: tányér, pohár, fazék
+Куди́ це покла́сти? | Hova tegyem ezt? | phr | | Ось хліб. Куди́ це покла́сти? | Itt a kenyér. Hova tegyem? | ❓ |
+Поклади́ сюди́. | Tedd ide! | phr | | Ніж чи́стий? Поклади́ сюди́. | Tiszta a kés? Tedd ide! | |
+кла́сти | tenni (fektetve) ; fektetni | v | я кладу́, ти кладе́ш, вони́ кладу́ть; док. покла́сти | Я за́вжди кладу́ ключ сюди́. | Mindig ide teszem a kulcsot. | | ami fekszik: kés, ruha, pénz
+Потрима́й, будь ла́ска. | Fogd meg egy kicsit, kérlek! | phr | | Це важке́, потрима́й, будь ла́ска. | Ez nehéz, fogd meg, kérlek! | |
+трима́ти | tartani ; fogni | v | я трима́ю, ти трима́єш, вони́ трима́ють; док. потрима́ти | Миха́йлик трима́є кота́. | Mihajlik a kezében tartja a macskát. | |
+важки́й | nehéz | adj | важка́, важке́, важкі́ | Яке́ важке́ відро́! | Milyen nehéz vödör! | 🏋️ |
+обере́жно | óvatosan ; vigyázz | adv | | Обере́жно, тут гаря́чий борщ. | Vigyázz, itt forró borscs van! | ⚠️ |
+Не чіпа́й, гаря́че! | Ne nyúlj hozzá, forró! | phr | | Миха́йлику, не чіпа́й, гаря́че! | Mihajlik, ne nyúlj hozzá, forró! | 🔥 |
+Відчини́ две́рі, будь ла́ска. | Nyisd ki az ajtót, kérlek! | phr | | Хтось прийшо́в, відчини́ две́рі, будь ла́ска. | Jött valaki, nyisd ki az ajtót, kérlek! | 🚪 |
+відчиня́ти | kinyitni (ajtót, ablakot) | v | я відчиня́ю, ти відчиня́єш, вони́ відчиня́ють; док. відчини́ти | Васи́ль відчиня́є вікно́ на ку́хні. | Vaszil kinyitja az ablakot a konyhában. | | üveget, dobozt így nyitsz: відкрива́ти
+зачиня́ти | becsukni ; bezárni | v | я зачиня́ю, ти зачиня́єш, вони́ зачиня́ють; док. зачини́ти | Зачини́ вікно́, мені́ хо́лодно. | Csukd be az ablakot, fázom! | | sokszor így is hallod majd: закрива́ти
+Іди́ сюди́! | Gyere ide! | phr | | Ма́рку, іди́ сюди́! | Márk, gyere ide! | 👉 |
+Почека́й хвили́нку! | Várj egy percet! | phr | | Почека́й хвили́нку, я вже йду! | Várj egy percet, már megyek! | ⏳ |
+Не поспіша́й! | Ne siess! | phr | | Не поспіша́й, ще є час. | Ne siess, még van idő. | 🐢 |
+Не хвилю́йтеся! | Ne aggódjon! | phr | | Не хвилю́йтеся, все бу́де до́бре. | Ne aggódjon, minden rendben lesz. | |
+сміття́ | szemét | n.n | | Ви́неси, будь ла́ска, сміття́. | Vidd ki, kérlek, a szemetet! | 🗑️ |
+по́ки | amíg ; egyelőre | conj | | Відпочива́й, по́ки я готу́ю. | Pihenj, amíg főzök. | |
+горо́д | veteményeskert | n.m | мн. горо́ди; род. горо́ду | Ба́ба Га́нна працю́є на горо́ді. | Hanna nagymama a veteményesben dolgozik. | 🥕 | zöldséges kert, nem díszkert
+
+## patterns
+Дай, будь ла́ска, {ніж}. = Add ide, kérlek, {a kést}! | ло́жку = a kanalat ; виде́лку = a villát ; сіль = a sót ; рушни́к = a törülközőt
+Принеси́ {відро́}, будь ла́ска. = Hozz egy {vödröt}, légy szíves! | стіле́ць = széket ; тарі́лку = tányért ; ча́шку = csészét ; цибу́лю = hagymát
+Поклади́ {ніж} на стіл. = Tedd {a kést} az asztalra! | хліб = a kenyeret ; ло́жку = a kanalat ; гро́ші = a pénzt ; рушни́к = a törülközőt
+Не {чіпа́й}! = Ne {nyúlj hozzá}! | поспіша́й = siess ; відчиня́й = nyisd ki ; хвилю́йся = aggódj ; смі́йся = nevess
+Допомо́жете мені́ {поми́ти по́суд}? = Segít nekem {elmosogatni}? | принести́ води́ = vizet hozni ; відчини́ти две́рі = kinyitni az ajtót ; приготува́ти обі́д = ebédet főzni ; поста́вити тарілки́ = kitenni a tányérokat
+
+## drills
+{Дай} мені́ ніж, Оле́но. = Adj egy kést, Olena! | Да́йте ; Дава́ти | tegezve egy embernek: дай
+Марі́є, {да́йте} мені́ відро́, будь ла́ска. = Marija, adjon egy vödröt, kérem! | дай ; да́ти | idősebbnek -йте
+{Візьмі́ть} ще пирога́, будь ла́ска. = Tessék, vegyen még pitét! | Візьми́ ; Бра́ти | magázva: візьмі́ть
+Оле́но, {принеси́} води́. = Olena, hozz vizet! | принесі́ть ; принести́ | barátnak tegező alak
+Миха́йлику, не {чіпа́й}! = Mihajlik, ne nyúlj hozzá! | чіпа́ти ; чіпа́йте | egy gyereknek: чіпа́й
+Ви гість, {сиді́ть}! = Maga vendég, üljön csak! | сиди́ ; сиді́ти | magázva -іть
+Я {поми́ю} по́суд. = Majd én elmosogatok. | поми́й ; поми́ти | magadról: я поми́ю
+{Поста́в} ча́шку на стіл. = Tedd a csészét az asztalra! | Поста́вити ; Поста́влю | felszólítás tegezve: поста́в
+
+## dialog | A konyhában | Ebéd előtt Olena anyja, Marija a konyhában sürög-forog. | Ajánld fel a segítséged, és csináld meg, amit kér. | f
+P: Ма́рку, ти вже тут? Сіда́й, відпочива́й! = Márk, már itt vagy? Ülj le, pihenj!
+M: Kérdezd meg, miben segíthetsz neki! => Марі́є, чим вам допомогти́? = Marija, miben segíthetek? | допомогти́
+O: Ajánld fel, hogy segítesz! => Дава́йте я допоможу́. = Hadd segítsek! | допоможу́
+P: Ну до́бре. Візьми́ відро́ і принеси́ води́. = Na jó. Vedd a vödröt, és hozz vizet!
+M: Mondd, hogy rendben, hozol vizet! => До́бре, принесу́ води́. = Rendben, hozok vizet. | води́
+P: Дя́кую. Обере́жно, відро́ важке́! = Köszönöm. Óvatosan, nehéz a vödör!
+M: Nyugtasd meg, hogy ne aggódjon! => Не хвилю́йтеся! = Ne aggódjon! | хвилю́йтеся
+P: А тепе́р поклади́ ложки́ і виде́лки на стіл. = Most pedig tedd ki a kanalakat és a villákat az asztalra!
+M: Kérdezd meg, hova tedd a kenyeret! => А куди́ покла́сти хліб? = És hova tegyem a kenyeret? | куди́ ; хліб
+P: Поклади́ туди́, бі́ля борщу́. Ой, гаря́че, не чіпа́й! = Tedd oda, a borscs mellé. Jaj, forró, ne nyúlj hozzá!
+M: Kérj tőle egy törülközőt! => Да́йте мені́ рушни́к, будь ла́ска. = Adjon egy törülközőt, kérem! | рушни́к >> Ось, трима́й. = Tessék, fogd.
+P: Ти ду́же допомі́г. Тепе́р сіда́й, ти гість! = Sokat segítettél. Most ülj le, vendég vagy!
+M: Mondd, hogy majd te elmosogatsz! => А по́суд поми́ю я. = A mosogatás az enyém. | поми́ю >> Оле́но, ти ба́чиш, яки́й хло́пець! = Olena, látod, micsoda fiú!
+O: Köszönd meg, és ülj le! => Дя́кую, вже сіда́ю. = Köszönöm, már ülök is. | сіда́ю >> Їж на здоро́в’я! = Egészségedre!
+
+## story | Egy vödör víz | f
+Сього́дні Марк допомага́є ба́бі Га́нні. = Ma Márk Hanna nagymamának segít.
+«Візьми́ відро́ і принеси́ води́», – ка́же ба́ба. = „Vedd a vödröt, és hozz vizet” – mondja a nagymama.
+Марк не все розумі́є. = Márk nem ért mindent.
+Він бере́ відро́ і йде на горо́д. = Fogja a vödröt, és kimegy a veteményesbe.
+Там він збира́є у відро́ помідо́ри. = Ott paradicsomot szed a vödörbe.
+Він прино́сить по́вне відро́ на ку́хню. = Tele vödörrel jön be a konyhába.
+«А де вода́?» – пита́є ба́ба. = „És hol a víz?” – kérdezi a nagymama.
+«Яка́ вода́?» – пита́є Марк. = „Milyen víz?” – kérdezi Márk.
+Всі смію́ться. = Mindenki nevet.
+Ба́ба ка́же: «Ну, бу́де сала́т!» = A nagymama azt mondja: „Na, akkor saláta lesz!”
+q: Mit kért a nagymama? | vizet | paradicsomot | kenyeret
+q: Mit hozott Márk? | paradicsomot | vizet | hagymát
+q: Mi lesz a végén? | saláta | borscs | pite

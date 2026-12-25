@@ -1,0 +1,108 @@
+# u20 | Holnap és a hétvége | A1 | 10
+goal: Elmondod a terveidet, megkérdezed másokét, és javasolsz valamit a hétvégére.
+
+## grammar
+title: Jövő idő: бу́ду + főnévi igenév
+rule: Ami a jövőben tart vagy ismétlődik, azt a бу́ду igével és főnévi igenévvel mondod: я бу́ду працюва́ти (dolgozni fogok). Csak a бу́ду ragozódik, a nem nem számít. Egyedül is áll: За́втра я бу́ду вдо́ма (holnap otthon leszek).
+table: ki | fog / lesz
+row: я | бу́ду
+row: ти | бу́деш
+row: він, вона́, воно́ | бу́де
+row: ми | бу́демо
+row: ви | бу́дете
+row: вони́ | бу́дуть
+ex: За́втра я бу́ду відпочива́ти. = Holnap pihenni fogok.
+ex: Ти бу́деш удо́ма? = Otthon leszel?
+ex: Ми бу́демо гуля́ти. = Sétálni fogunk.
+trap: A бу́ду után az ige főnévi igenévben áll: я бу́ду чита́ти, nem я бу́ду чита́ю.
+
+## items
+Які́ у вас пла́ни? | Mik a terveik? ; Mit terveztek? | phr | | Які́ у вас пла́ни на вихідні́? | Mit terveztek a hétvégére? | 🗓️ |
+план | terv | n.m | мн. пла́ни | У ме́не є план. | Van egy tervem. | 📝 |
+Що ти бу́деш роби́ти за́втра? | Mit fogsz csinálni holnap? | phr | | Богда́не, що ти бу́деш роби́ти за́втра? | Bohdan, mit csinálsz holnap? | ❓ |
+За́втра я бу́ду працюва́ти. | Holnap dolgozni fogok. | phr | | Ні, за́втра я бу́ду працюва́ти. | Nem, holnap dolgozom. | 💻 |
+Я бу́ду відпочива́ти. | Pihenni fogok. | phr | | У неді́лю я бу́ду відпочива́ти. | Vasárnap pihenni fogok. | 🛋️ |
+Ти бу́деш удо́ма? | Otthon leszel? | phr | | Уве́чері ти бу́деш удо́ма? | Este otthon leszel? | 🏠 |
+Хто ще бу́де? | Ki lesz még ott? | phr | | А хто ще бу́де на обі́ді? | És ki lesz még az ebéden? | 👥 |
+на насту́пних вихідни́х | a jövő hétvégén | phr | | Що ви ро́бите на насту́пних вихідни́х? | Mit csinálnak a jövő hétvégén? | 📅 |
+насту́пного мі́сяця | a jövő hónapban | phr | | Насту́пного мі́сяця я бу́ду тут. | A jövő hónapban itt leszek. | 📆 |
+післяза́втра | holnapután | adv | | Післяза́втра ми бу́демо в У́жгороді. | Holnapután Ungváron leszünk. | ⏭️ |
+мо́же | talán ; esetleg | adv | | Мо́же, ви́п’ємо ка́ви? | Esetleg megiszunk egy kávét? | 🤔 | szó szerint: „lehet”
+Мо́же, пі́демо в кіно́? | Elmegyünk esetleg moziba? | phr | | Уве́чері ні́чого роби́ти. Мо́же, пі́демо в кіно́? | Este nincs mit csinálni. Elmegyünk esetleg moziba? | 🎬 |
+кіно́ | mozi | n.n | | Сього́дні в кіно́ га́рний фільм. | Ma jó film megy a moziban. | 🎦 | nem ragozódik
+можли́во | lehet, hogy ; lehetséges | adv | | Можли́во, за́втра бу́де дощ. | Lehet, hogy holnap esik. | 🤷 |
+планува́ти | tervezni | v | я плану́ю, ти плану́єш, вони́ плану́ють; док. запланува́ти | Що ви плану́єте на лі́то? | Mit terveznek nyárra? | 🗒️ |
+збира́тися | készülni (vmire) ; összegyűlni | v | я збира́юся, ти збира́єшся, вони́ збира́ються; док. зібра́тися | Ми збира́ємося в го́ри. | A hegyekbe készülünk. | 🎒 |
+го́ри | hegyek | n.pl | род. гір | Мій брат лю́бить го́ри. | A bátyám szereti a hegyeket. | ⛰️ | a hegyekben: в го́рах
+Дава́й пої́демо в го́ри! | Menjünk a hegyekbe! | phr | | Бу́де те́пло. Дава́й пої́демо в го́ри! | Meleg lesz. Menjünk a hegyekbe! | 🚗 | egyvalakinek; többnek: Дава́йте
+Ми бу́демо гуля́ти в го́рах. | A hegyekben fogunk kirándulni. | phr | | У субо́ту ми бу́демо гуля́ти в го́рах. | Szombaton a hegyekben túrázunk. | 🥾 |
+ліс | erdő | n.m | мн. ліси́, род. лі́су | У лі́сі ду́же га́рно. | Az erdőben nagyon szép. | 🌲 | az erdőben: у лі́сі
+о́зеро | tó | n.n | мн. озе́ра | Бі́ля села́ є о́зеро. | A falu mellett van egy tó. | 🏞️ |
+мо́ре | tenger | n.n | мн. моря́ | Я ду́же хо́чу на мо́ре. | Nagyon szeretnék elmenni a tengerhez. | 🌊 | на мо́ре: a tengerpartra
+за́мок | vár ; kastély | n.m | мн. за́мки | У Мука́чеві є стари́й за́мок. | Munkácson van egy régi vár. | 🏰 | замо́к más: lakat, zár
+шашли́к | saslik ; nyárson sült hús | n.m | мн. шашлики́, род. шашлику́ | Та́то ро́бить смачни́й шашли́к. | Apa finom saslikot csinál. | 🍢 |
+Ми бу́демо сма́жити шашлики́. | Saslikot fogunk sütni. | phr | | У неді́лю ми бу́демо сма́жити шашлики́. | Vasárnap saslikot sütünk. | 🔥 | a kárpátaljai hétvége alapprogramja
+Чому́ б і ні? | Miért is ne? | phr | | Пої́хати на о́зеро? Чому́ б і ні? | Elmenni a tóhoz? Miért is ne? | 👌 |
+З задово́ленням! | Örömmel! ; Szívesen! | phr | | Пі́демо гуля́ти? – З задово́ленням! | Sétálunk egyet? – Szívesen! | 😄 | meghívásra válasz, nem köszönömre
+Га́рна іде́я! | Jó ötlet! | phr | | На о́зеро? Га́рна іде́я! | A tóhoz? Jó ötlet! | 💡 |
+Там поба́чимо. | Majd meglátjuk. | phr | | Не зна́ю ще, там поба́чимо. | Még nem tudom, majd meglátjuk. | 👀 | szó szerint: „ott meglátjuk”
+сподіва́тися | remélni | v | я сподіва́юся, ти сподіва́єшся, вони́ сподіва́ються | Тре́ба сподіва́тися на кра́ще. | A legjobbakat kell remélni. | 🤞 |
+Сподіва́юся, бу́де ве́село. | Remélem, jó buli lesz. | phr | | Всі при́йдуть? Сподіва́юся, бу́де ве́село. | Mindenki jön? Remélem, jó buli lesz. | 🎉 |
+Все бу́де до́бре! | Minden rendben lesz! | phr | | Не хвилю́йся, все бу́де до́бре! | Ne izgulj, minden rendben lesz! | 🌈 | ezt nagyon sokszor hallani
+відпу́стка | szabadság (munkából) | n.f | мн. відпу́стки | У ме́не ско́ро відпу́стка. | Hamarosan szabadságon leszek. | 🏖️ |
+по́дорож | utazás | n.f | мн. по́дорожі | По́дорож була́ до́вга. | Hosszú volt az utazás. | 🧳 |
+весь | egész (általában) ; az összes | pron | вся, все, всі | Я чека́в весь день. | Egész nap vártam. | |
+ці́лий | egész (nyomatékosan) ; teljes | adj | ці́ла, ці́ле, ці́лі | Він спав ці́лий день. | Egész álló nap aludt. | | nyomatékosabb, mint a весь
+за́йнятий | elfoglalt | adj | за́йнята, за́йняте, за́йняті | У субо́ту я за́йнятий. | Szombaton nem érek rá. | ⛔ | nő: за́йнята
+конце́рт | koncert | n.m | мн. конце́рти | Уве́чері бу́де конце́рт. | Este koncert lesz. | 🎸 |
+Я бу́ду вас чека́ти. | Várni fogom magukat. ; Várlak titeket. | phr | | Приїжджа́йте, я бу́ду вас чека́ти. | Gyertek el, várlak titeket. | 🤗 |
+Я не бу́ду вам заважа́ти. | Nem fogom zavarni magukat. | phr | | Я поси́джу тут, не бу́ду вам заважа́ти. | Elüldögélek itt, nem zavarom magukat. | 🤫 |
+До зу́стрічі! | A viszontlátásra! ; Majd találkozunk! | phr | | Дя́кую за все, до зу́стрічі! | Köszönök mindent, viszlát! | 👋 |
+
+## patterns
+За́втра я бу́ду {працюва́ти}. = Holnap {dolgozni} fogok. | відпочива́ти = pihenni ; гуля́ти = sétálni ; готува́ти = főzni ; чита́ти = olvasni
+У субо́ту ми бу́демо {сма́жити шашлики́}. = Szombaton {saslikot fogunk sütni}. | гуля́ти в го́рах = a hegyekben fogunk túrázni ; відпочива́ти на о́зері = a tónál fogunk pihenni ; танцюва́ти = táncolni fogunk ; гра́ти у футбо́л = focizni fogunk
+Ти бу́деш {удо́ма} вве́чері? = {Otthon} leszel este? | у мі́сті = A városban ; на робо́ті = Munkában ; за́йнятий = Elfoglalt ; у Богда́на = Bohdannál
+Мо́же, пі́демо {в кіно́}? = Elmegyünk esetleg {moziba}? | на конце́рт = koncertre ; в ліс = az erdőbe ; на о́зеро = a tóhoz ; в кафе́ = kávézóba
+Насту́пного мі́сяця у ме́не бу́де {відпу́стка}. = A jövő hónapban {szabadságom} lesz. | по́дорож = utazásom ; конце́рт = koncertem ; бага́то робо́ти = sok munkám ; ма́ло ча́су = kevés időm
+
+## drills
+За́втра я {бу́ду} працюва́ти. = Holnap dolgozni fogok. | бу́деш ; бу́де | я mellett: бу́ду
+Що ти {бу́деш} роби́ти? = Mit fogsz csinálni? | бу́ду ; бу́дете | ти mellett: бу́деш
+Та́то {бу́де} сма́жити м’я́со. = Apa húst fog sütni. | бу́дуть ; бу́деш | egy harmadik személy: бу́де
+Ми {бу́демо} гуля́ти в лі́сі. = Az erdőben fogunk sétálni. | бу́дете ; бу́дуть | ми mellett: бу́демо
+Ви {бу́дете} вдо́ма? = Otthon lesznek? | бу́демо ; бу́деш | ви mellett: бу́дете
+Ді́ти {бу́дуть} гра́ти. = A gyerekek játszani fognak. | бу́де ; бу́демо | többes harmadik személy: бу́дуть
+Я бу́ду {чита́ти}. = Olvasni fogok. | чита́ю ; чита́в | бу́ду után főnévi igenév
+Все {бу́де} до́бре. = Minden rendben lesz. | є ; бу́дуть | a все egyes számú: бу́де
+
+## dialog | Péntek este | Vaszil a teraszon ül, és a hétvégét tervezi. | Mondd el a terveidet, és egyezzetek meg! | m
+P: Ну, Ма́рку, що ти бу́деш роби́ти за́втра? = Na, Márk, mit fogsz csinálni holnap?
+M: Mondd, hogy reggel dolgozni fogsz. => Вра́нці я бу́ду працюва́ти. = Reggel dolgozni fogok. | бу́ду ; працюва́ти
+P: У субо́ту працюва́ти? Ой-ой! А по́тім? = Szombaton dolgozni? Jaj! És utána?
+M: Mondd, hogy utána pihenni fogsz. => По́тім я бу́ду відпочива́ти. = Utána pihenni fogok. | відпочива́ти
+O: Mondd, hogy még nem tudod, majd meglátjátok. => Ще не зна́ю, там поба́чимо. = Még nem tudom, majd meglátjuk. | поба́чимо
+P: У неді́лю ми бу́демо сма́жити шашлики́. Ти з на́ми? = Vasárnap saslikot sütünk. Velünk tartasz?
+M: Mondd, hogy örömmel! => З задово́ленням! = Örömmel! | задово́ленням >> Оце́ по-на́шому! = Ez a beszéd!
+O: Mondd, hogy jó ötlet, és kérdezd meg, ki lesz még ott! => Га́рна іде́я! А хто ще бу́де? = Jó ötlet! És ki lesz még ott? | іде́я ; хто >> Вся роди́на! = Az egész család!
+P: А на насту́пних вихідни́х мо́жна пої́хати на риба́лку. = A jövő hétvégén meg elmehetnénk horgászni.
+M: Nem érted, hová hív: kérdezd meg, mit jelent! => Що зна́чить «на риба́лку»? = Mit jelent az, hogy „на риба́лку”? | зна́чить
+P: Це о́зеро, ву́дка і ри́ба. Бу́деш? = Az tó, horgászbot meg hal. Benne vagy?
+M: Mondd, hogy miért is ne! => Чому́ б і ні? = Miért is ne? | ні
+P: Тоді́ бу́ду чека́ти тебе́ о п’я́тій ра́нку. = Akkor reggel ötkor várlak.
+M: Csodálkozz rá, hogy ötkor! => О п’я́тій? Не мо́же бу́ти! = Ötkor? Ez nem lehet igaz! | п’я́тій >> Мо́же, мо́же! Ри́ба не спить. = De, de! A hal nem alszik.
+
+## story | Vaszil tökéletes terve | m
+У Василя́ є план на субо́ту. = Vaszilnak megvan a terve szombatra.
+«Я бу́ду лежа́ти і диви́тися футбо́л», – ка́же він. = „Feküdni fogok és focit nézni” – mondja.
+«Ні, – ка́же Марі́я. – Ти бу́деш працюва́ти в саду́». = „Nem – mondja Marija. – A kertben fogsz dolgozni.”
+Тоді́ Васи́ль ка́же: «Ми з Ма́рком пої́демо на о́зеро». = Erre Vaszil: „Márkkal a tóhoz megyünk.”
+«Бу́демо лови́ти ри́бу на обі́д». = „Halat fogunk ebédre.”
+Вони́ ці́лий день сплять бі́ля води́. = Egész nap a víz mellett alszanak.
+Ри́би нема́є. = Hal egy szál sincs.
+Доро́гою додо́му Васи́ль купу́є ри́бу в магази́ні. = Hazafelé Vaszil halat vesz a boltban.
+Марі́я ди́виться на паке́т і на чек. = Marija megnézi a szatyrot és a blokkot.
+«Га́рна риба́лка! За́втра бу́деш працюва́ти в саду́ весь день». = „Szép kis horgászat! Holnap egész nap a kertben dolgozol.”
+q: Mit akart Vaszil szombaton csinálni? | feküdni és focit nézni | a kertben dolgozni | saslikot sütni
+q: Honnan lett a hal? | a boltból | a tóból | a szomszédtól
+q: Mi lett a vége? | Vaszilnak a kertben kell dolgoznia | Marija halat süt | Márk hazautazik

@@ -1,0 +1,104 @@
+# u38 | Húsvét, születésnap, esküvő | A2 | 19
+goal: Gratulálsz, jókívánságot mondasz, és ajándékot választasz.
+
+## grammar
+title: бажа́ти + birtokos eset
+rule: Amit kívánsz, birtokos esetbe kerül, akinek kívánod, részes esetbe: Бажа́ю тобі́ ща́стя. Nőnemű: -и/-і, hímnemű: -у vagy -а, semleges: -я vagy -а, hímnemű többes: -ів. A бажа́ю sokszor el is marad: Усього́ найкра́щого!
+table: alapalak | бажа́ю + …
+row: здоро́в’я | здоро́в’я
+row: любо́в | любо́ві
+row: ра́дість | ра́дості
+row: у́спіхи | у́спіхів
+ex: Бажа́ю вам здоро́в’я! = Jó egészséget kívánok!
+ex: Бажа́ємо молоди́м любо́ві. = Szerelmet kívánunk az ifjú párnak.
+trap: Magyarul „sok sikert” tárgyeset, ukránul birtokos: у́спіхів, nem у́спіхи.
+
+## items
+З днем наро́дження! | Boldog születésnapot! | phr | | З днем наро́дження, Оле́но! | Boldog születésnapot, Olena! | 🎂 | szó szerint: „a születés napjával”
+Бажа́ю вам здоро́в’я! | Jó egészséget kívánok! | phr | | Ба́бо Га́нно, бажа́ю вам здоро́в’я! | Hanna nagyi, jó egészséget kívánok! | 💪 | idősebbeknek ez a legfontosabb
+бажа́ти | kívánni | v | я бажа́ю, ти бажа́єш, вони́ бажа́ють; док. побажа́ти | Хо́чу побажа́ти вам ра́дості. | Sok örömet szeretnék kívánni önöknek. | |
+Бажа́ю ща́стя й любо́ві! | Sok boldogságot és szeretetet kívánok! | phr | | Дорогі́ молоді́, бажа́ю ща́стя й любо́ві! | Kedves ifjú pár, sok boldogságot és szerelmet! | 💕 |
+ща́стя | boldogság ; szerencse | n.n | | Це вели́ке ща́стя для на́шої сім’ї́. | Ez nagy boldogság a családunknak. | 🍀 |
+любо́в | szeretet ; szerelem | n.f | род. любо́ві | Ї́хня любо́в ду́же си́льна. | Nagyon erős a szerelmük. | ❤️ |
+ра́дість | öröm | n.f | род. ра́дості | Яка́ ра́дість, що ти приї́хав! | De jó, hogy megjöttél! | 😊 |
+у́спіх | siker | n.m | мн. у́спіхи | Це був вели́кий у́спіх. | Ez nagy siker volt. | 🏆 |
+Бажа́ю тобі́ у́спіхів! | Sok sikert kívánok neked! | phr | | За́втра нова́ робо́та? Бажа́ю тобі́ у́спіхів! | Holnap új munka? Sok sikert! | 🤞 |
+міцни́й | erős ; szilárd | adj | міцна́, міцне́, міцні́ | Бажа́ю вам міцно́го здоро́в’я! | Jó erőt, egészséget kívánok! | 💪 | szó szerint: „erős egészséget”
+до́вгий | hosszú | adj | до́вга, до́вге, до́вгі | У нарече́ної до́вга бі́ла су́кня. | A menyasszonynak hosszú fehér ruhája van. | 📏 |
+до́вгих ро́ків життя́ | hosszú életet | phr | | Ді́ду, до́вгих ро́ків життя́! | Nagypapa, hosszú életet! | |
+Усього́ найкра́щого! | Minden jót! | phr | | Дя́кую за все, усього́ найкра́щого! | Köszönök mindent, minden jót! | 👋 | búcsúzáskor és gratuláláskor is
+Хай щасти́ть! | Sok szerencsét! | phr | | Ти ї́деш до Ки́єва? Хай щасти́ть! | Kijevbe mész? Sok szerencsét! | 🍀 |
+Неха́й зді́йсняться всі мрі́ї! | Váljon valóra minden álmod! | phr | | З ювіле́єм! Неха́й зді́йсняться всі мрі́ї! | Boldog évfordulót! Váljon valóra minden álmod! | 🌠 |
+Мно́гая лі́та! | Sokáig éljen! | phr | | Всі співа́ють ба́бі: мно́гая лі́та! | Mindenki azt énekli a nagyinak: sokáig éljen! | 🎶 | régies egyházi forma, éneklik is
+Коли́ в те́бе день наро́дження? | Mikor van a születésnapod? | phr | | Марі́йко, коли́ в те́бе день наро́дження? | Marijka, mikor van a születésnapod? | 📅 |
+ювіле́й | kerek évforduló ; jubileum | n.m | мн. ювіле́ї, род. ювіле́ю | У та́та за́втра ювіле́й. | Apunak holnap kerek születésnapja van. | 🎉 |
+Що подарува́ти ма́мі? | Mit ajándékozzak anyának? | phr | | Оле́но, пора́дь: що подарува́ти ма́мі? | Olena, adj tanácsot: mit ajándékozzak anyának? | 🎁 |
+буке́т | csokor | n.m | мн. буке́ти | Куплю́ їй вели́кий буке́т. | Veszek neki egy nagy csokrot. | 💐 |
+листі́вка | képeslap ; üdvözlőlap | n.f | мн. листі́вки | Марі́йка намалюва́ла листі́вку для ба́би. | Marijka képeslapot rajzolt a nagyinak. | 💌 |
+Дя́кую за привіта́ння! | Köszönöm a jókívánságot! | phr | | Дя́кую за привіта́ння, мені́ ду́же приє́мно! | Köszönöm a jókívánságot, nagyon jólesik! | 🙏 |
+Вели́кдень | húsvét | n.m | род. Вели́кодня | Вели́кдень ми святку́ємо в селі́. | A húsvétot falun ünnepeljük. | 🐣 |
+З Вели́коднем! | Boldog húsvétot! | phr | | З Вели́коднем, па́ні Ната́лко! | Boldog húsvétot, Natalka asszony! | 🐰 |
+Христо́с воскре́с! | Krisztus feltámadt! | phr | | Христо́с воскре́с, ді́ду Степа́не! | Krisztus feltámadt, Sztepan papa! | | húsvéti köszönés; válasz: Воі́стину воскре́с!
+Воі́стину воскре́с! | Valóban feltámadt! | phr | | Христо́с воскре́с! – Воі́стину воскре́с! | Krisztus feltámadt! – Valóban feltámadt! | 🙏 |
+па́ска | húsvéti kalács | n.f | мн. па́ски | Ба́ба пече́ смачну́ па́ску. | A nagyi finom húsvéti kalácsot süt. | 🍞 |
+святи́ти па́ску | húsvéti kalácsot szenteltetni | phr | | Вра́нці йдемо́ святи́ти па́ску. | Reggel megyünk kalácsot szenteltetni. | ⛪ |
+ко́шик | kosár | n.m | мн. ко́шики, род. ко́шика | У ко́шику па́ска, я́йця й ковбаса́. | A kosárban kalács, tojás és kolbász van. | 🧺 |
+пи́санка | hímes tojás | n.f | мн. пи́санки | Яка́ га́рна пи́санка! | De szép hímes tojás! | 🥚 |
+фарбува́ти я́йця | tojást festeni | phr | | Уве́чері ми бу́демо фарбува́ти я́йця. | Este tojást fogunk festeni. | 🎨 |
+весі́лля | esküvő ; lakodalom | n.n | | У Богда́на ско́ро весі́лля. | Bohdannak hamarosan lesz az esküvője. | 💒 |
+Запро́шуємо вас на весі́лля. | Meghívjuk önöket az esküvőre. | phr | | Па́не Іва́не, запро́шуємо вас на весі́лля. | Ivan bácsi, meghívjuk az esküvőre. | 💌 |
+нарече́ний | vőlegény | n.m | мн. нарече́ні | Нарече́ний тро́хи хвилю́ється. | A vőlegény kicsit izgul. | 🤵 |
+нарече́на | menyasszony | n.f | мн. нарече́ні | Нарече́на сього́дні ду́же га́рна. | A menyasszony ma nagyon szép. | 👰 |
+каблу́чка | gyűrű | n.f | мн. каблу́чки | Де моя́ каблу́чка? | Hol a gyűrűm? | 💍 | a jegygyűrű inkább: обру́чка
+Віта́ємо молоди́х! | Gratulálunk az ifjú párnak! | phr | | Дру́зі, віта́ємо молоди́х! | Barátaim, gratuláljunk az ifjú párnak! | 🥂 |
+Гі́рко! Гі́рко! | Csókot! Csókot! | phr | | Всі крича́ть: гі́рко! гі́рко! | Mindenki azt kiabálja: csókot, csókot! | 💋 | szó szerint: „keserű”; erre csókolózik a pár
+та́нець | tánc | n.m | мн. та́нці, род. та́нцю | Пе́рший та́нець танцю́ють молоді́. | Az első táncot az ifjú pár járja. | 💃 |
+Ході́мо танцюва́ти! | Menjünk táncolni! | phr | | Чу́єш, як гра́ють? Ході́мо танцюва́ти! | Hallod, hogy zenélnek? Gyerünk táncolni! | 🕺 |
+хрести́ни | keresztelő | n.pl | | У неді́лю в нас хрести́ни. | Vasárnap keresztelőnk lesz. | 👶 |
+
+## patterns
+Бажа́ю вам {здоро́в’я}! = {Jó egészséget} kívánok! | ща́стя = Sok boldogságot ; ра́дості = Sok örömet ; у́спіхів = Sok sikert ; га́рного дня = Szép napot
+Я хо́чу побажа́ти тобі́ {ща́стя}. = {Boldogságot} szeretnék kívánni neked. | любо́ві = Szerelmet ; міцно́го здоро́в’я = Erőt, egészséget ; до́брих дру́зів = Jó barátokat ; ціка́вої робо́ти = Érdekes munkát
+З {днем наро́дження}! = {Boldog születésnapot}! | Вели́коднем = Boldog húsvétot ; весі́ллям = Gratulálok az esküvőhöz ; ювіле́єм = Boldog évfordulót ; Різдво́м = Boldog karácsonyt
+Що подарува́ти {ма́мі}? = Mit ajándékozzak {anyának}? | та́тові = apának ; Оле́ні = Olenának ; нарече́ній = a menyasszonynak ; Миха́йликові = Mihajliknak
+Я купи́в {буке́т} для Оле́ни. = Vettem {egy csokrot} Olenának. | листі́вку = egy képeslapot ; каблу́чку = egy gyűrűt ; торт = egy tortát ; кни́жку = egy könyvet
+
+## drills
+Бажа́ю вам {здоро́в’я}! = Jó egészséget kívánok! | здоро́в’ям ; здоро́в’ю | birtokos eset: здоро́в’я
+Бажа́ю ща́стя й {любо́ві}! = Boldogságot és szerelmet kívánok! | любо́в ; любо́в’ю | бажа́ти + birtokos eset
+Бажа́ю тобі́ {у́спіхів}! = Sok sikert kívánok! | у́спіхи ; у́спіхам | többes birtokos: -ів
+Бажа́ю {тобі́} ра́дості. = Örömet kívánok neked. | тебе́ ; ти | akinek kívánod: részes eset
+З {днем} наро́дження! = Boldog születésnapot! | день ; дня | з + eszközhatározó eset
+Усього́ {найкра́щого}! = Minden jót! | найкра́щий ; найкра́ще | rejtett бажа́ю: birtokos eset
+Бажа́ю вам {міцно́го} здоро́в’я. = Jó erőt, egészséget kívánok. | міцни́й ; міцне́ | a melléknév is birtokosban: -ого
+Віта́ємо {молоди́х}! = Gratulálunk az ifjú párnak! | молоді́ ; молоди́м | élőlény többese: tárgyeset = birtokos
+
+## dialog | Hanna nagymama születésnapja | Hanna nagymama nyolcvanhárom éves lett. Csokorral érkezel hozzá. | Köszöntsd fel, kívánj jókat, és felelj a kérdéseire! | f
+P: О, Марк прийшо́в! І з кві́тами! = Ó, megjött Márk! Méghozzá virággal!
+M: Kívánj boldog születésnapot! => З днем наро́дження, ба́бо Га́нно! = Boldog születésnapot, Hanna nagyi! | наро́дження
+P: Дя́кую, дити́но. А що ти мені́ побажа́єш? = Köszönöm, gyermekem. És mit kívánsz nekem?
+M: Kívánj neki jó egészséget! => Бажа́ю вам здоро́в’я! = Jó egészséget kívánok! | здоро́в’я >> Здоро́в’я – це найголовні́ше! = Az egészség a legfontosabb!
+O: Kívánj neki boldogságot és hosszú életet! => Бажа́ю вам ща́стя і до́вгих ро́ків життя́! = Boldogságot és hosszú életet kívánok! | ща́стя ; життя́ >> Яки́й ти до́брий! = De kedves vagy!
+P: Сіда́й. Ось торт. А ти зна́єш, скі́льки мені́ ро́ків? = Ülj le! Itt a torta. Na és tudod, hány éves vagyok?
+M: Viccelődj: mondd, hogy szerinted harminc! => Мабу́ть, три́дцять. = Talán harminc. | три́дцять
+P: Ой, жартівни́к! Вісімдеся́т три! = Jaj, te viccmester! Nyolcvanhárom!
+M: Csodálkozz, és mondd, hogy nagyon jól néz ki! => Не мо́же бу́ти! Ви ду́же га́рно вигляда́єте. = Az nem lehet! Nagyon jól néz ki. | вигляда́єте
+P: А в те́бе коли́ день наро́дження? = És neked mikor van a születésnapod?
+M: Mondd, hogy május harmadikán! => Тре́тього тра́вня. = Május harmadikán. | тре́тього тра́вня
+P: До́бре, я спечу́ тобі́ пирі́г. Бу́деш? = Jó, sütök neked egy pitét. Kérsz majd?
+M: Örülsz neki. Köszönd meg! => Бу́ду! Ду́же дя́кую! = Kérek! Nagyon szépen köszönöm! | дя́кую
+
+## story | Az elveszett gyűrű | m
+Сього́дні весі́лля в Богда́на. = Ma van Bohdan esküvője.
+Марк трима́є ко́шик і каблу́чки. = Márk tartja a kosarat és a gyűrűket.
+Нарече́на вже в це́ркві. = A menyasszony már a templomban van.
+Ра́птом Марк ба́чить, що одніє́ї каблу́чки нема́є. = Márk hirtelen észreveszi, hogy az egyik gyűrű hiányzik.
+Нарече́ний стає́ бі́лий, як сніг. = A vőlegény fehér lesz, mint a hó.
+Всі шука́ють: під столо́м, у ко́шику, в буке́ті. = Mindenki keresi: az asztal alatt, a kosárban, a csokorban.
+А мале́нька Марі́йка сміє́ться. = A kis Marijka meg nevet.
+Каблу́чка в не́ї на па́льці! = A gyűrű az ő ujján van!
+«Я теж хо́чу за́між», – ка́же вона́. = „Én is férjhez akarok menni” – mondja.
+Всі крича́ть: «Гі́рко!», а Марі́йка тіка́є. = Mindenki azt kiabálja: „Csókot!”, Marijka meg elszalad.
+q: Kinek az esküvője van? | Bohdané | Márké | Olenáé
+q: Mi veszett el? | az egyik gyűrű | a csokor | a kosár
+q: Hol találták meg? | Marijka ujján | az asztal alatt | a kosárban

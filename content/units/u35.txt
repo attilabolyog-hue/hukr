@@ -1,0 +1,107 @@
+# u35 | A határon és úton | A2 | 18
+goal: Válaszolsz a határőr kérdéseire, megmutatod az irataidat, és szólsz, ha baj van.
+
+## grammar
+title: A tárgyeset élő hímneműeknél: бра́та, дру́га
+rule: Ha a tárgy hímnemű élőlény, -а vagy -я végződést kap: брат → бра́та, дя́дько → дя́дька. A névmás és a melléknév is változik: мій → мого́, твій → твого́, цей → цього́. Élettelen tárgy nem változik: Я ба́чу по́тяг.
+table: alanyeset | tárgyeset
+row: брат | ба́чу бра́та
+row: мій друг | чека́ю мого́ дру́га
+row: цей чолові́к | зна́ю цього́ чолові́ка
+row: по́тяг (tárgy) | ба́чу по́тяг
+ex: Я чека́ю дру́га. = A barátomat várom.
+ex: Я зна́ю твого́ та́та. = Ismerem az apukádat.
+trap: Ne mondd, hogy я ба́чу брат: élő hímneműnél mindig бра́та.
+
+## items
+кордо́н | határ | n.m | мн. кордо́ни, род. кордо́ну | До кордо́ну ще двана́дцять кіломе́трів. | A határig még tizenkét kilométer. | 🚧 |
+прикордо́нник | határőr | n.m | мн. прикордо́нники | Прикордо́нник пита́є, куди́ я ї́ду. | A határőr azt kérdezi, hová megyek. | 👮 |
+Ва́ші докуме́нти, будь ла́ска. | Az okmányait, kérem. | phr | | До́брий день! Ва́ші докуме́нти, будь ла́ска. | Jó napot! Az okmányait, kérem. | 📄 |
+па́спорт | útlevél | n.m | мн. паспорти́, род. па́спорта | Мій па́спорт у рюкзаку́. | Az útlevelem a hátizsákban van. | 🛂 |
+пока́зувати | mutatni | v | я пока́зую, ти пока́зуєш, вони́ пока́зують; док. показа́ти | Я пока́зую па́спорт прикордо́ннику. | Mutatom az útlevelet a határőrnek. | |
+перевіря́ти | ellenőrizni | v | я перевіря́ю, ти перевіря́єш, вони́ перевіря́ють; док. переві́рити | Вони́ до́вго перевіря́ють бага́ж. | Sokáig ellenőrzik a csomagokat. | 🔍 |
+Яка́ мета́ пої́здки? | Mi az utazás célja? | phr | | До́бре. Яка́ мета́ пої́здки? | Rendben. Mi az utazás célja? | |
+мета́ | cél | n.f | род. мети́ | Моя́ мета́ – говори́ти украї́нською. | A célom, hogy ukránul beszéljek. | 🎯 |
+Я ї́ду в го́сті. | Vendégségbe megyek. | phr | | Я ї́ду в го́сті до роди́ни дружи́ни. | Vendégségbe megyek a feleségem családjához. | 🏠 |
+На скі́льки днів? | Hány napra? | phr | | Ви ї́дете в го́сті? На скі́льки днів? | Vendégségbe megy? Hány napra? | 📅 |
+На де́сять днів. | Tíz napra. | phr | | Я тут на де́сять днів. | Tíz napra jöttem. | 🔟 |
+ми́тниця | vám ; vámhivatal | n.f | мн. ми́тниці | На ми́тниці вели́ка че́рга. | A vámnál nagy a sor. | 🛃 |
+валі́за | bőrönd | n.f | мн. валі́зи | Ця валі́за ду́же важка́. | Ez a bőrönd nagyon nehéz. | 🧳 |
+Що у валі́зі? | Mi van a bőröndben? | phr | | Відкри́йте, будь ла́ска. Що у валі́зі? | Nyissa ki, kérem. Mi van a bőröndben? | 🧳 |
+Тут ті́льки особи́сті ре́чі. | Csak személyes holmi van benne. | phr | | У валі́зі? Тут ті́льки особи́сті ре́чі. | A bőröndben? Csak személyes holmi. | |
+бага́ж | poggyász ; csomag | n.m | род. багажу́ | Мій бага́ж у маши́ні. | A csomagom az autóban van. | 🛄 |
+Відкри́йте бага́жник, будь ла́ска. | Nyissa ki a csomagtartót, kérem. | phr | | Ви́йдіть з маши́ни. Відкри́йте бага́жник, будь ла́ска. | Szálljon ki. Nyissa ki a csomagtartót, kérem. | 🚗 |
+рюкза́к | hátizsák | n.m | мн. рюкзаки́, род. рюкзака́ | У ме́не ті́льки рюкза́к. | Csak egy hátizsákom van. | 🎒 |
+су́мка | táska | n.f | мн. су́мки | Моя́ су́мка під стільце́м. | A táskám a szék alatt van. | 👜 |
+Чия́ це су́мка? | Kié ez a táska? | phr | | Перепро́шую, чия́ це су́мка? | Elnézést, kié ez a táska? | ❓ |
+подару́нок | ajándék | n.m | мн. подару́нки, род. подару́нка | Це подару́нок для бабу́сі. | Ez ajándék a nagymamának. | 🎁 |
+везти́ | vinni (járművel) ; szállítani | v | я везу́, ти везе́ш, вони́ везу́ть | Я везу́ ма́мі уго́рську ковбасу́. | Magyar kolbászt viszek anyunak. | |
+заборо́нено | tilos | adv | | Тут заборо́нено паркува́тися. | Itt tilos parkolni. | ⛔ |
+ви́хід | kijárat ; kiút | n.m | мн. ви́ходи, род. ви́ходу | Ви́хід там, право́руч. | A kijárat ott van, jobbra. | 🚪 |
+інозе́мець | külföldi | n.m | мн. інозе́мці, род. інозе́мця | Я інозе́мець, говорі́ть пові́льно. | Külföldi vagyok, beszéljen lassan. | 🌍 |
+і́нший | másik | adj | і́нша, і́нше, і́нші | Ї́дьте в і́нший бік. | Menjen a másik irányba. | |
+чужи́й | idegen ; másé | adj | чужа́, чуже́, чужі́ | Це не моя́ валі́за, це чужа́. | Ez nem az én bőröndöm, másé. | |
+пропуска́ти | átengedni ; előreengedni | v | я пропуска́ю, ти пропуска́єш, вони́ пропуска́ють; док. пропусти́ти | Нас пропуска́ють без че́рги. | Soron kívül átengednek minket. | |
+Яка́ до́вга че́рга! | Milyen hosszú a sor! | phr | | Ой, яка́ до́вга че́рга! | Jaj, milyen hosszú a sor! | 😩 |
+Скі́льки ще чека́ти? | Mennyit kell még várni? | phr | | Перепро́шую, скі́льки ще чека́ти? | Elnézést, mennyit kell még várni? | ⏳ |
+пробле́ма | probléma ; gond | n.f | мн. пробле́ми | У ме́не пробле́ма з па́спортом. | Gond van az útlevelemmel. | ⚠️ |
+Я загуби́в па́спорт. | Elvesztettem az útlevelemet. | phr | | Допоможі́ть, будь ла́ска, я загуби́в па́спорт. | Segítsen, kérem, elvesztettem az útlevelemet. | 😰 | nő: загуби́ла
+зеле́на ка́рта | zöldkártya (autóbiztosítás) | phr | | У вас є зеле́на ка́рта на маши́ну? | Van zöldkártyája az autóra? | 🟩 |
+Мо́жете ї́хати. | Mehet. | phr | | Все до́бре. Мо́жете ї́хати. | Minden rendben. Mehet. | ✅ |
+Я чека́ю дру́га. | A barátomat várom. | phr | | Я не ї́ду, я чека́ю дру́га. | Nem indulok, a barátomat várom. | |
+Я зустріча́ю бра́та. | A bátyám elé megyek. ; A bátyám elé jöttem. | phr | | Я на вокза́лі, я зустріча́ю бра́та. | Az állomáson vagyok, a bátyám elé jöttem. | 🤗 |
+Жо́дних пробле́м! | Semmi gond! | phr | | Відкри́ти бага́жник? Жо́дних пробле́м! | Kinyissam a csomagtartót? Semmi gond! | 👌 |
+Це маши́на мого́ дру́га. | Ez a barátom autója. | phr | | Ні, це маши́на мого́ дру́га. | Nem, ez a barátom autója. | 🚗 |
+Ви зна́єте мого́ дя́дька? | Ismeri a nagybátyámat? | phr | | Па́не Іва́не, ви зна́єте мого́ дя́дька? | Ivan bácsi, ismeri a nagybátyámat? | |
+Я не зна́ю цього́ чолові́ка. | Nem ismerem ezt a férfit. | phr | | Ні, я не зна́ю цього́ чолові́ка. | Nem, nem ismerem ezt a férfit. | |
+Ми вже збира́ємося в доро́гу. | Már készülünk az útra. | phr | | Ма́мо, ми вже збира́ємося в доро́гу. | Anya, már készülünk az útra. | 🧳 |
+
+## patterns
+Я чека́ю {дру́га}. = {A barátomat} várom. | бра́та = A bátyámat ; та́та = Apámat ; дя́дька = A nagybátyámat ; Богда́на = Bohdant
+Я ба́чу твого́ {та́та}. = Látom {az apukádat}. | бра́та = a bátyádat ; дя́дька = a nagybátyádat ; дру́га = a barátodat ; дідуся́ = a nagyapádat
+Це маши́на мого́ {дру́га}. = Ez {a barátom} autója. | бра́та = a bátyám ; та́та = az apám ; сусі́да = a szomszédom ; дя́дька = a nagybátyám
+Я везу́ {подару́нок}. = {Ajándékot} viszek. | валі́зу = Bőröndöt ; ковбасу́ = Kolbászt ; вино́ = Bort ; кві́ти = Virágot
+Я загуби́в {па́спорт}. = Elvesztettem {az útlevelemet}. | квито́к = a jegyemet ; телефо́н = a telefonomat ; ключ = a kulcsomat ; су́мку = a táskámat
+
+## drills
+Я чека́ю {бра́та}. = A bátyámat várom. | брат ; бра́ту | élő hímnemű tárgy: -а
+Ти ба́чиш {по́тяг}? = Látod a vonatot? | по́тяга ; по́тягу | élettelen: nem változik
+Ви зна́єте {мого́} дя́дька? = Ismeri a nagybátyámat? | мій ; моє́ | élő tárgynál мій → мого́
+Я не зна́ю {цього́} чолові́ка. = Nem ismerem ezt a férfit. | цей ; цю | цей → цього́
+Оле́на зустріча́є {та́та}. = Olena elé megy apukájának. | та́то ; та́тові | та́то → та́та
+Я ба́чу {твою́} сестру́. = Látom a nővéredet. | твого́ ; твоя́ | nőnem: твою́
+Прикордо́нник перевіря́є {мій} па́спорт. = A határőr az útlevelemet ellenőrzi. | мого́ ; мою́ | па́спорт élettelen: мій marad
+Ми шука́ємо {Миха́йлика}. = Mihajlikot keressük. | Миха́йлик ; Миха́йлику | kisfiú is élő hímnemű: -а
+
+## dialog | A határon | Autóval lépsz be Ukrajnába Záhonynál. A határőr az ablakhoz hajol. | Add át az irataidat, és válaszolj a kérdéseire. | m
+P: До́брий день! Ва́ші докуме́нти, будь ла́ска. = Jó napot! Az okmányait, kérem.
+M: Köszönj, és add át: itt az útleveled! => До́брий день! Ось мій па́спорт. = Jó napot! Itt az útlevelem. | па́спорт
+P: Яка́ мета́ пої́здки? = Mi az utazás célja?
+M: Mondd, hogy vendégségbe mész! => Я ї́ду в го́сті. = Vendégségbe megyek. | го́сті
+P: До ко́го ї́дете і на яки́й те́рмін? = Kihez megy, és milyen időtartamra?
+M: A kérdés vége nehéz volt. Kérd meg, hogy ismételje meg! => Ви́бачте, чи могли́ б ви повтори́ти? = Elnézést, megismételné? | повтори́ти
+P: На скі́льки днів? = Hány napra?
+M: Mondd, hogy tíz napra! => На де́сять днів. = Tíz napra. | де́сять
+O: Mondd, hogy csak hétvégére! => Ті́льки на вихідні́. = Csak a hétvégére. | вихідні́
+P: Що у валі́зі? = Mi van a bőröndben?
+M: Mondd, hogy csak személyes holmi és ajándékok! => Тут ті́льки особи́сті ре́чі та подару́нки. = Csak személyes holmi és ajándékok. | ре́чі ; подару́нки
+P: А це чия́ маши́на? = És ez kinek az autója?
+M: Mondd, hogy a barátodé! => Це маши́на мого́ дру́га. = Ez a barátom autója. | дру́га
+P: До́бре, все в поря́дку. Мо́жете ї́хати. = Jó, minden rendben. Mehet.
+M: Köszönd meg, és köszönj el! => Дя́кую, до поба́чення! = Köszönöm, viszontlátásra! | поба́чення
+
+## story | A kolbász a határon | m
+Васи́ль і Марк ї́дуть з Уго́рщини додо́му. = Vaszil és Márk hazafelé tartanak Magyarországról.
+На кордо́ні така́ до́вга че́рга! = A határon olyan hosszú a sor!
+Вони́ чека́ють три годи́ни. = Három órát várnak.
+Наре́шті прикордо́нник ка́же: «Відкри́йте бага́жник». = Végre megszólal a határőr: „Nyissa ki a csomagtartót.”
+У бага́жнику чужа́ су́мка. = A csomagtartóban egy idegen táska van.
+Вона́ ду́же важка́ і па́хне ковбасо́ю. = Nagyon nehéz, és kolbászszagú.
+«Чия́ це су́мка?» – пита́є прикордо́нник. = „Kié ez a táska?” – kérdezi a határőr.
+Марк не зна́є, а Васи́ль мовчи́ть. = Márk nem tudja, Vaszil meg hallgat.
+По́тім дзво́нить Марі́я: «Ви взяли́ су́мку сусі́да Іва́на!» = Aztán hív Marija: „Elhoztátok Ivan szomszéd táskáját!”
+Прикордо́нник сміє́ться: «Я зна́ю ва́шого сусі́да!» = A határőr nevet: „Ismerem a szomszédjukat!”
+Ковбаса́ ї́де додо́му, а Іва́н чека́є на вече́рю. = A kolbász hazajut, Ivan bácsi meg várja a vacsorát.
+q: Mi van a csomagtartóban? | egy idegen táska | egy idegen útlevél | Márk hátizsákja
+q: Kié a táska? | Ivan bácsié | Vaszilé | a határőré
+q: Mennyit vártak a határon? | három órát | tíz percet | egy egész napot

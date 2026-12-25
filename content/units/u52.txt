@@ -1,0 +1,104 @@
+# u52 | Egy egész este a családdal | B1 | 26
+goal: Végigviszel egy hosszú estét: érkezés, vacsora, történetek, pohárköszöntő, tervek.
+
+## grammar
+title: Ismétlés: felszólítás, múlt, jövő
+rule: Egy este alatt mindhárom kell. Kínálás és kérés: Сіда́йте, розкажі́ть. Ami történt, férfiként: я навчи́вся, я не розчу́в. Ami jön: befejezett ige jelen idejű alakja: приї́ду, напишу́. Az idősekkel végig magázódj.
+table: mikor | példa
+row: kérés, kínálás | Залиша́йтеся ночува́ти!
+row: múlt (férfi) | Я бага́то чого́ навчи́вся.
+row: jövő | Я вам напишу́.
+row: meghívás | Приї́дьте до нас!
+ex: Дозво́льте сказа́ти кі́лька слів. = Engedjék meg, hogy mondjak pár szót.
+ex: Ми ско́ро зно́ву приї́демо. = Hamarosan megint eljövünk.
+trap: A „majd megírom” nem бу́ду написа́ти, hanem напишу́: a befejezett ige magában jövő idő.
+
+## items
+Як дої́хали? | Hogy utaztak? ; Jól ideértek? | phr | | Наре́шті ви тут! Як дої́хали? | Végre itt vannak! Jól utaztak? | 🚗 |
+Ось, це до сто́лу. | Tessék, ezt az asztalra hoztam. | phr | | До́брий ве́чір! Ось, це до сто́лу. | Jó estét! Tessék, ezt az asztalra hoztam. | 🎁 | így adod át a süteményt, bort
+Чим вас пригости́ти? | Mivel kínálhatom meg? | phr | | Сіда́йте! Чим вас пригости́ти? | Üljön le! Mivel kínálhatom meg? | 🍽️ |
+пригоща́ти | kínálni ; megvendégelni | v | я пригоща́ю, ти пригоща́єш, вони́ пригоща́ють; док. пригости́ти | Ма́ма пригоща́є всіх пирога́ми. | Anya mindenkit pitével kínál. | 🥧 |
+гости́нний | vendégszerető | adj | гости́нна, гости́нне, гости́нні | У вас ду́же гости́нна роди́на. | Nagyon vendégszerető a családjuk. | |
+сиді́ти | ülni ; üldögélni | v | я сиджу́, ти сиди́ш, вони́ сидя́ть | Ми до́вго сиді́ли за столо́м. | Sokáig ültünk az asztalnál. | 🪑 |
+Дозво́льте сказа́ти кі́лька слів. | Engedjék meg, hogy mondjak pár szót. | phr | | Васи́лю, дозво́льте сказа́ти кі́лька слів. | Vaszil, engedje meg, hogy mondjak pár szót. | 🥂 | pohárköszöntő kezdete
+Дава́йте ви́п’ємо за господи́ню! | Igyunk a háziasszonyra! | phr | | А тепе́р дава́йте ви́п’ємо за господи́ню! | Most pedig igyunk a háziasszonyra! | 🍷 |
+Я ду́же вам вдя́чний. | Nagyon hálás vagyok önöknek. | phr | | За все я ду́же вам вдя́чний. | Mindenért nagyon hálás vagyok önöknek. | 🙏 |
+вдя́чний | hálás | adj | вдя́чна, вдя́чне, вдя́чні | Він вдя́чний ба́тькові за допомо́гу. | Hálás az apjának a segítségért. | |
+дя́кувати | megköszönni ; köszönetet mondani | v | я дя́кую, ти дя́куєш, вони́ дя́кують; док. подя́кувати | Хо́чу подя́кувати вам за вече́рю. | Szeretném megköszönni a vacsorát. | |
+Мені́ з ва́ми так до́бре. | Olyan jól érzem magam önökkel. | phr | | Не хо́чу йти, мені́ з ва́ми так до́бре. | Nem akarok menni, olyan jó itt önökkel. | 😊 |
+Ви для ме́не як роди́на. | Olyanok nekem, mintha a családom lennének. | phr | | Зна́єте, ви для ме́не як роди́на. | Tudják, olyanok nekem, mint a családom. | ❤️ |
+Ти вже наш! | Már közénk tartozol! | phr | | Їси́ са́ло? Ну все, ти вже наш! | Szalonnát eszel? Na, már közénk tartozol! | 🤗 | a legnagyobb dicséret, amit kaphatsz
+Про що ви гово́рите? | Miről beszélnek? ; Miről beszéltek? | phr | | Так ве́село! Про що ви гово́рите? | Milyen jókedvűek! Miről beszélnek? | 💬 |
+Перепро́шую, я не розчу́в. | Bocsánat, nem hallottam jól. | phr | | Перепро́шую, я не розчу́в. Ще раз, будь ла́ска. | Bocsánat, nem hallottam jól. Még egyszer, legyen szíves. | 👂 |
+перебива́ти | félbeszakítani ; közbevágni | v | я перебива́ю, ти перебива́єш, вони́ перебива́ють; док. переби́ти | Ви́бачте, що перебива́ю. | Bocsánat, hogy közbevágok. | ✋ |
+Розкажі́ть ту істо́рію ще раз! | Mesélje el még egyszer azt a történetet! | phr | | Ді́ду, розкажі́ть ту істо́рію ще раз! | Nagypapa, mesélje el még egyszer azt a történetet! | 🔁 |
+Ти так до́бре гово́риш! | Olyan jól beszélsz! | phr | | Ма́рку, ти так до́бре гово́риш! | Márk, olyan jól beszélsz! | 👏 |
+Я бага́то чого́ навчи́вся. | Sok mindent megtanultam. | phr | | У вас я бага́то чого́ навчи́вся. | Maguknál sok mindent megtanultam. | 🎓 |
+хвали́ти | dicsérni | v | я хвалю́, ти хва́лиш, вони́ хва́лять; док. похвали́ти | Усі́ хва́лять ма́мин борщ. | Mindenki dicséri anya borscsát. | 👍 |
+зре́штою | végül is ; különben is | adv | | Зре́штою, за́втра неді́ля. | Végül is holnap vasárnap van. | |
+обгово́рювати | megbeszélni ; megvitatni | v | я обгово́рюю, ти обгово́рюєш, вони́ обгово́рюють; док. обговори́ти | Вони́ обгово́рюють весі́лля. | Az esküvőt beszélik meg. | |
+жарт | vicc ; tréfa | n.m | мн. жа́рти | Та́тові жа́рти всі вже зна́ють. | Apa vicceit már mindenki ismeri. | 😄 |
+сміх | nevetés | n.m | род. смі́ху | З ку́хні чу́ти сміх. | A konyhából nevetés hallatszik. | 😂 |
+на́стрій | hangulat ; kedv | n.m | мн. на́строї | Сього́дні в усі́х чудо́вий на́стрій. | Ma mindenkinek remek kedve van. | |
+рі́дний | édes, vér szerinti (gyerek, testvér) ; saját ; szeretett | adj | рі́дна, рі́дне, рі́дні | Він мені́ як рі́дний син. | Olyan nekem, mintha a fiam lenne. | |
+роди́нний | családi | adj | роди́нна, роди́нне, роди́нні | Це на́ше роди́нне свя́то. | Ez a mi családi ünnepünk. | 👨‍👩‍👧 |
+адже́ | hiszen | conj | | Сиді́ть ще, адже́ за́втра неді́ля. | Maradjanak még, hiszen holnap vasárnap. | |
+до́сі | még mindig ; eddig | adv | | Ти до́сі не куштува́в то́рта? | Még mindig nem kóstoltad meg a tortát? | |
+все-таки́ | mégis ; azért | part | | Уже́ пі́зно, я все-таки́ пої́ду. | Késő van, azért mégis megyek. | |
+зго́дом | később ; idővel | adv | | Зго́дом ти все зрозумі́єш. | Idővel mindent meg fogsz érteni. | |
+Уже́ за пі́вніч! | Már elmúlt éjfél! | phr | | Ой, уже́ за пі́вніч! Нам час. | Jaj, már elmúlt éjfél! Ideje mennünk. | 🕛 |
+Залиша́йтеся ночува́ти! | Maradjanak itt éjszakára! | phr | | Куди́ ви вночі́? Залиша́йтеся ночува́ти! | Hová mennének éjjel? Maradjanak itt éjszakára! | 🛏️ |
+Коли́ ви зно́ву приї́дете? | Mikor jönnek megint? | phr | | Ну, а коли́ ви зно́ву приї́дете? | Na és mikor jönnek megint? | 📅 |
+Тепе́р ви до нас! | Most maguk jöjjenek hozzánk! | phr | | Дя́куємо за все. Тепе́р ви до нас! | Mindent köszönünk. Most maguk jöjjenek hozzánk! | 🏡 |
+Чека́ємо вас у Будапе́шті. | Várjuk önöket Budapesten. | phr | | Улі́тку чека́ємо вас у Будапе́шті. | Nyáron várjuk önöket Budapesten. | 🇭🇺 |
+Напиші́ть, як дої́дете. | Írjanak, ha hazaértek. | phr | | Щасли́вої доро́ги! Напиші́ть, як дої́дете. | Jó utat! Írjanak, ha hazaértek. | 📱 |
+До ско́рої зу́стрічі! | A mielőbbi viszontlátásra! | phr | | Бережі́ть себе́, до ско́рої зу́стрічі! | Vigyázzanak magukra, a mielőbbi viszontlátásra! | 👋 |
+незабу́тній | felejthetetlen | adj | незабу́тня, незабу́тнє, незабу́тні | Це був незабу́тній ве́чір. | Felejthetetlen este volt. | ✨ |
+взає́мно | viszont ; kölcsönösen | adv | | Було́ ду́же приє́мно. – Взає́мно! | Nagyon örültem. – Viszont! | 🤝 |
+
+## patterns
+Дава́йте ви́п’ємо за {господи́ню}! = Igyunk {a háziasszonyra}! | госпо́даря = a házigazdára ; здоро́в’я = az egészségre ; мир = a békére ; ва́шу роди́ну = a családjukra
+Я ду́же вам вдя́чний за {вече́рю}. = Nagyon hálás vagyok {a vacsoráért}. | допомо́гу = a segítségért ; ва́шу гости́нність = a vendégszeretetükért ; цей ве́чір = ezért az estéért ; все = mindenért
+Розкажі́ть {ту істо́рію} ще раз! = {Mesélje el azt a történetet} még egyszer! | про весі́лля = Meséljen az esküvőről ; цей жарт = Mondja el ezt a viccet ; про ді́да = Meséljen a nagypapáról ; про ва́ше село́ = Meséljen a falujukról
+Я бага́то чого́ {навчи́вся}. = Sok mindent {megtanultam}. | поба́чив = láttam ; почу́в = hallottam ; зрозумі́в = megértettem ; скуштува́в = megkóstoltam
+Чека́ємо вас {у Будапе́шті}. = Várjuk önöket {Budapesten}. | на Різдво́ = karácsonykor ; влі́тку = nyáron ; в го́сті = vendégségbe ; на весі́ллі = az esküvőn
+
+## drills
+Дава́йте ви́п’ємо за {господи́ню}! = Igyunk a háziasszonyra! | господи́ня ; господи́ні | за (kire) + tárgyeset
+Чим вас {пригости́ти}? = Mivel kínálhatom meg? | пригощу́ ; пригости́в | kérdő szó után főnévi igenév
+Я ду́же вам {вдя́чний}. = Nagyon hálás vagyok önöknek. | вдя́чна ; вдя́чні | férfi mondja: -ий
+Перепро́шую, я не {розчу́в}. = Bocsánat, nem hallottam jól. | розчу́ла ; розчу́ти | férfi, múlt idő: -в
+Я бага́то чого́ {навчи́вся}. = Sok mindent megtanultam. | навчи́лася ; навчу́ся | férfi, múlt idő: -вся
+{Розкажі́ть} ту істо́рію ще раз! = Mesélje el még egyszer azt a történetet! | Розкажи́ ; Розка́же | idősebbnek: -іть
+{Залиша́йтеся} ночува́ти! = Maradjanak itt éjszakára! | Залиша́йся ; Залиша́ються | többeknek: -йтеся
+Я вам за́втра {напишу́}. = Holnap írok önöknek. | написа́в ; писа́в | jövő: befejezett ige jelen alakja
+
+## dialog | Vacsora Olena szüleinél | Hosszú este Marija és Vaszil asztalánál. | Érkezz meg, mondj pohárköszöntőt, és búcsúzz el! | f
+P: Наре́шті! Захо́дьте! Як дої́хали? = Végre! Gyertek be! Jól utaztatok?
+M: Mondd, hogy jól, és add át, amit az asztalra hoztál! => До́бре, дя́кую. Ось, це до сто́лу. = Jól, köszönöm. Tessék, ezt az asztalra hoztam. | до́бре ; сто́лу
+P: Ой, дя́кую! Сіда́йте. Їж, не соро́мся, ти ж худи́й як трі́ска! = Jaj, köszönöm! Üljetek le. Egyél, ne szégyenlősködj, hiszen olyan vékony vagy, mint a piszkafa!
+M: Az utolsó részt nem hallottad jól. Kérdezz vissza! => Перепро́шую, я не розчу́в. = Bocsánat, nem hallottam jól. | розчу́в >> Кажу́: їж бі́льше! = Azt mondom: egyél többet!
+P: А тепе́р хай Марк щось ска́же! = Most pedig mondjon valamit Márk!
+M: Állj fel: kérj szót pár mondatra! => Дозво́льте сказа́ти кі́лька слів. = Engedjék meg, hogy mondjak pár szót. | сказа́ти ; слів
+P: Про́симо, про́симо! = Halljuk, halljuk!
+M: Javasold, hogy igyatok a háziasszonyra! => Дава́йте ви́п’ємо за господи́ню! = Igyunk a háziasszonyra! | господи́ню >> Ой, яки́й ти га́рний хло́пець! = Jaj, milyen rendes fiú vagy!
+O: Mondd, hogy nagyon hálás vagy nekik! => Я ду́же вам вдя́чний. = Nagyon hálás vagyok önöknek. | вдя́чний >> Та за що? Ти вже наш! = Ugyan, miért? Már közénk tartozol!
+P: Уже́ за пі́вніч. Залиша́йтеся ночува́ти! = Már elmúlt éjfél. Maradjatok itt éjszakára!
+M: Fogadd el, és mondd, hogy olyan jó velük! => Дя́кую, мені́ з ва́ми так до́бре. = Köszönöm, olyan jó önökkel. | ва́ми ; до́бре
+P: А коли́ ви зно́ву приї́дете? = És mikor jöttök megint?
+M: Hívd meg őket: most ők jöjjenek hozzátok! => Тепе́р ви до нас! Чека́ємо вас у Будапе́шті. = Most önök jöjjenek hozzánk! Várjuk önöket Budapesten. | нас ; будапе́шті
+
+## story | A pohárköszöntő | m
+Уве́сь ти́ждень Марк учи́в тост. = Márk egész héten a pohárköszöntőt tanulta.
+Уве́чері він встав і взяв ча́рку. = Este felállt, és kezébe vette a poharat.
+«Дозво́льте сказа́ти кі́лька слів», — поча́в він. = „Engedjék meg, hogy mondjak pár szót” – kezdte.
+Усі́ замо́вкли, а Марк усе́ забу́в. = Mindenki elhallgatott, Márk pedig mindent elfelejtett.
+Він подиви́вся на стіл і сказа́в: «Борщ». = Ránézett az asztalra, és azt mondta: „Borscs.”
+По́тім поду́мав і дода́в: «Ду́же до́брий. Ма́ма теж». = Aztán gondolkodott, és hozzátette: „Nagyon jó. Mama is.”
+Марі́я запла́кала й обняла́ його́. = Marija sírva fakadt, és megölelte.
+Васи́ль сказа́в, що це найкра́щий тост за два́дцять ро́ків. = Vaszil azt mondta, húsz éve ez a legjobb pohárköszöntő.
+«Чому́?» — запита́ла Оле́на. = „Miért?” – kérdezte Olena.
+«Бо коро́ткий!» = „Mert rövid!”
+q: Mi történt, amikor Márk beszélni kezdett? | mindent elfelejtett | elejtette a poharat | elment az áram
+q: Mit csinált Marija? | sírva megölelte | kiment a konyhába | kinevette
+q: Miért tetszett Vaszilnak a köszöntő? | mert rövid volt | mert vicces volt | mert magyarul volt

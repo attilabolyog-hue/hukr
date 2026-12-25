@@ -1,0 +1,478 @@
+# p01 | Mentőmondatok | 🛟
+say: Ви́бачте, я не розумі́ю. = Elnézést, nem értem. | bármikor, ha elveszted a fonalat
+say: Повторі́ть, будь ла́ска. = Megismételné, kérem? |
+say: Говорі́ть, будь ла́ска, пові́льніше. = Beszéljen lassabban, kérem. |
+say: Я ще вчу́ся, говорю́ тро́шки. = Még tanulok, csak egy kicsit beszélek. | jó kezdés idegennel
+hear: А ви зві́дки? = És ön honnan jött? |
+say: Я з Уго́рщини. = Magyarországról jöttem. |
+say: Ви гово́рите уго́рською? = Beszél magyarul? | Ungváron, Munkácson, Beregszászon sokan igen
+hear: Тро́шки розумі́ю. = Egy kicsit értek. |
+say: Як це бу́де украї́нською? = Hogy mondják ezt ukránul? | közben mutass rá
+say: Що означа́є це сло́во? = Mit jelent ez a szó? |
+say: Напиші́ть, будь ла́ска. = Írja le, kérem. | nyújtsd oda a telefonodat
+say: Покажі́ть, будь ла́ска. = Mutassa meg, kérem. |
+say: Хвили́нку, я ду́маю. = Egy pillanat, gondolkodom. | időt nyersz vele
+say: Я пра́вильно сказа́в? = Jól mondtam? |
+hear: Зрозумі́ло? = Érthető? |
+say: Так, тепе́р зрозумі́ло. = Igen, most már értem. |
+hear: Нічо́го страшно́го! = Semmi baj! | bocsánatkérésre felelik
+hear: Ви до́бре гово́рите! = Jól beszél ukránul! | felelj így: Дя́кую, я стара́юся
+
+# p02 | Ismerkedés a családdal | 🏡
+hear: Захо́дьте, захо́дьте! = Jöjjön csak be! |
+say: До́брий день! Ду́же ра́дий познайо́митися. = Jó napot! Nagyon örülök, hogy megismerhetem. |
+say: Мене́ зва́ти Марк. = Márk vagyok. | a saját nevedet mondd
+hear: Ду́же приє́мно, я Марі́я. = Nagyon örülök, Marija vagyok. |
+say: Це вам, мале́нький подару́нок. = Ezt önnek hoztam, egy kis ajándék. | virághoz, borhoz, bonbonhoz
+hear: Ой, не тре́ба було́! = Jaj, nem kellett volna! | csak udvariasság, örülnek neki
+hear: Роздяга́йтеся, ось ка́пці. = Vegye le a kabátját, itt a papucs. | a cipődet is vedd le
+say: У вас ду́же зати́шно. = Nagyon otthonos itt önöknél. |
+hear: Як дої́хали? = Hogy utaztak? |
+say: Дя́кую, до́бре, але́ до́вго. = Köszönöm, jól, csak sokáig tartott. |
+hear: Сіда́йте, бу́дьте як удо́ма. = Üljön le, érezze magát otthon. |
+hear: Ким ви працю́єте? = Mivel foglalkozik? |
+say: Я працю́ю в ма́ркетингу. = Marketinggel foglalkozom. |
+hear: Як ви познайо́милися? = Hogyan ismerkedtek meg? |
+say: Ми познайо́милися в Будапе́шті. = Budapesten ismerkedtünk meg. | a saját városotokat mondd
+hear: Дава́й на «ти»! = Tegeződjünk! | idősebbnél várd meg, amíg ő ajánlja
+say: Із задово́ленням! = Szívesen! |
+
+# p03 | Az asztalnál | 🍲
+hear: Про́шу до сто́лу! = Tessék az asztalhoz! |
+say: Дя́кую! Смачно́го! = Köszönöm! Jó étvágyat! |
+hear: Вам борщу́ нали́ти? = Szedhetek borscsot? |
+say: Так, будь ла́ска. = Igen, kérek. |
+hear: Бері́ть, не соро́мтеся! = Vegyen csak, ne szégyellje! |
+say: Ду́же сма́чно! = Nagyon finom! | ezt nem lehet elégszer mondani
+hear: Ще доба́вки? = Kér még egy kis repetát? |
+say: Дя́кую, я вже наї́вся. = Köszönöm, már jóllaktam. |
+hear: Та ви ж нічо́го не їсте́! = Hiszen nem is eszik! | így kínálnak, nem haragszanak
+say: Ну до́бре, ще тро́шки. = Na jó, még egy kicsit. | a második kínálásra illik elfogadni
+say: Переда́йте, будь ла́ска, хліб. = Ideadná a kenyeret, kérem? |
+say: Що це за стра́ва? = Ez milyen étel? |
+hear: Го́стре їсте́? = Megeszi a csípőset? |
+hear: Що бу́дете пи́ти? = Mit kér inni? |
+say: Я не п’ю, я за кермо́м. = Nem iszom, én vezetek. |
+hear: Чай чи ка́ву? = Teát vagy kávét? |
+say: Ка́ву, будь ла́ска, без цу́кру. = Kávét kérek, cukor nélkül. |
+say: Дя́кую, усе́ було́ ду́же сма́чно! = Köszönöm, minden nagyon finom volt! | amikor felállsz az asztaltól
+
+# p04 | Tósztok | 🥂
+hear: Вам нали́ти? = Tölthetek? |
+say: Так, але́ тро́шки. = Igen, de csak egy keveset. |
+say: Мені́ со́ку, будь ла́ска. = Nekem gyümölcslevet kérek. | ezzel is koccinthatsz
+hear: Скажі́ть тост! = Mondjon tósztot! |
+say: За зу́стріч! = A találkozásra! | a legegyszerűbb tószt
+say: За ва́шу роди́ну! = A családjukra! |
+say: За господи́ню! = A háziasszonyra! | amikor már ettetek a főztjéből
+say: За здоро́в’я! = Az egészségünkre! |
+say: За мир! = A békére! |
+say: Дя́кую вам за гости́нність. = Köszönöm a vendégszeretetüket. |
+say: Я щасли́вий бу́ти сього́дні з ва́ми. = Boldog vagyok, hogy ma önökkel lehetek. |
+hear: Бу́дьмо! = Egészségünkre! |
+say: Гей! = Hej! | közös válasz a Бу́дьмо! szóra
+hear: До дна! = Fenékig! |
+say: Я п’ю пові́льно. = Én lassan iszom. | mosolyogva, ha sürgetnek
+hear: Ну що, ще по одні́й? = Na, még egyet? |
+say: Мені́ вже до́сить, дя́кую. = Nekem már elég, köszönöm. | tedd a kezed a poharadra
+hear: На коня́! = Az útra! | szó szerint „lóra”, ez a búcsúpohár
+
+# p05 | Dicséret és köszönet | 💐
+say: Дя́кую за все! = Köszönök mindent! |
+say: Вели́ке вам спаси́бі! = Nagyon szépen köszönöm! |
+hear: Нема́ за що! = Nincs mit! |
+hear: На здоро́в’я! = Egészségére! | ételért, italért mondott köszönetre felelik
+say: Ви чудо́во готу́єте! = Remekül főz! |
+hear: Вам спра́вді сма́чно? = Tényleg ízlik? |
+say: Це найсмачні́ший борщ у сві́ті! = Ez a világ legfinomabb borscsa! |
+hear: Я вам реце́пт напишу́. = Leírom önnek a receptet. |
+say: У вас ду́же га́рний дім. = Nagyon szép házuk van. |
+say: У вас чудо́вий сад! = Csodás a kertjük! |
+say: Ви ма́єте чудо́вий ви́гляд! = Remekül néz ki! | nőnek és férfinak is mondhatod
+say: Вам ду́же пасу́є. = Nagyon jól áll önnek. | ruhára, frizurára
+hear: Ой, та що ви! = Ugyan már! | szerény válasz a dicséretre
+say: Дя́кую за запро́шення. = Köszönöm a meghívást. |
+say: Дя́кую, ви мені́ ду́же допомогли́. = Köszönöm, nagyon sokat segített. |
+say: Ви ду́же до́брі. = Ön nagyon kedves. |
+hear: Яки́й ви ува́жний! = Milyen figyelmes! |
+hear: Приє́мно чу́ти! = Jó ezt hallani! |
+
+# p06 | Segítség a ház körül | 🧹
+say: Вам допомогти́? = Segíthetek? |
+hear: Та не тре́ба, я сама́. = Nem kell, majd én. | ajánld fel még egyszer
+say: Дава́йте я допоможу́. = Hadd segítsek. |
+hear: Сиді́ть, ви ж гість! = Üljön csak, hiszen vendég! |
+say: Я поми́ю по́суд. = Majd én elmosogatok. |
+say: Куди́ це поста́вити? = Ezt hova tegyem? | pohár, tál, szatyor
+hear: Поста́вте на стіл. = Tegye az asztalra. |
+hear: Пода́йте, будь ла́ска, ніж. = Adja ide a kést, kérem. |
+hear: Принесі́ть, будь ла́ска, дро́ва. = Hozzon be tűzifát, kérem. |
+hear: Ході́мо на горо́д! = Menjünk ki a veteményesbe! | a горо́д konyhakert, nem város
+say: Іду́! Що роби́ти? = Megyek! Mit csináljak? |
+say: Покажі́ть, як це роби́ти. = Mutassa meg, hogyan kell. |
+hear: Ось так, ба́чите? = Így ni, látja? |
+hear: Обере́жно, гаря́че! = Vigyázzon, forró! |
+say: Я ви́несу сміття́. = Kiviszem a szemetet. |
+say: Гото́во! Що ще? = Kész! Mi legyen még? |
+hear: Відпочи́ньте тро́хи. = Pihenjen egy kicsit. |
+hear: Ну ви й молоде́ць! = Hát ön nagyon ügyes! |
+
+# p07 | Beszélgetés | 💬
+hear: Як спра́ви? = Hogy van? |
+say: Дя́кую, все до́бре. А у вас? = Köszönöm, minden rendben. És önnél? |
+hear: Що ново́го? = Mi újság? |
+say: Бага́то робо́ти, але́ все гара́зд. = Sok a munka, de minden rendben. |
+hear: Як там ва́ші батьки́? = Hogy vannak a szülei? |
+say: Дя́кую, до́бре, передаю́ть віта́ння. = Köszönöm, jól, üdvözletüket küldik. |
+hear: Як вам у нас? = Hogy tetszik nálunk? |
+say: Мені́ тут ду́же подо́бається. = Nagyon tetszik itt. |
+hear: Ви надо́вго? = Sokáig marad? |
+say: На кі́лька днів. = Néhány napig. |
+hear: Вам не хо́лодно? = Nem fázik? |
+say: Ні, все до́бре, дя́кую. = Nem, minden rendben, köszönöm. |
+say: Сього́дні га́рна пого́да, пра́вда? = Szép idő van ma, ugye? | ezzel bárkivel elkezdhetsz beszélgetni
+hear: А за́втра обіця́ють дощ. = De holnapra esőt mondanak. |
+say: Спра́вді? Як ціка́во! = Tényleg? De érdekes! |
+say: У нас в Уго́рщині тро́хи іна́кше. = Nálunk, Magyarországon ez kicsit másképp van. |
+hear: Коли́ весі́лля? = Mikor lesz az esküvő? | tréfásan is kérdezik, csak mosolyogj
+say: Поба́чимо! = Majd meglátjuk! |
+
+# p08 | Búcsúzás | 👋
+say: Вже пі́зно, нам тре́ба йти. = Már késő van, mennünk kell. |
+hear: Та поси́дьте ще! = Maradjanak még! | egyszer-kétszer mindig marasztalnak
+say: Ну до́бре, ще п’ять хвили́н. = Na jó, még öt perc. |
+hear: Візьмі́ть на доро́гу! = Vigyenek az útra! | sütemény, savanyúság, lekvár
+say: Дя́кую, але́ м’я́со че́рез кордо́н не мо́жна. = Köszönöm, de húst nem szabad átvinni a határon. |
+say: Дя́кую за все, було́ чудо́во! = Köszönök mindent, csodás volt! |
+hear: Приїжджа́йте ще! = Jöjjenek máskor is! |
+say: Обов’язко́во приї́демо! = Feltétlenül jövünk! |
+say: Тепе́р ви до нас! = Most önök jöjjenek hozzánk! |
+hear: Коли́ вас чека́ти? = Mikorra várjuk önöket? |
+say: Мо́же, на Вели́кдень. = Talán húsvétkor. |
+hear: Віта́ння батька́м! = Üdvözlöm a szüleit! |
+say: Дя́кую, переда́м. = Köszönöm, átadom. |
+hear: Щасли́вої доро́ги! = Jó utat! |
+hear: Напиші́ть, як дої́дете. = Írjanak, ha megérkeztek. |
+say: Ми вже вдо́ма, все до́бре. = Már itthon vagyunk, minden rendben. | ezt írd meg otthonról
+say: До поба́чення! = Viszontlátásra! |
+say: На добра́ніч! = Jó éjszakát! |
+
+# p09 | A boltban | 🛒
+say: До́брий день! У вас є хліб? = Jó napot! Van kenyér? |
+hear: Нема́є, закі́нчився. = Nincs, elfogyott. |
+say: Де тут молоко́? = Hol van itt a tej? |
+hear: Он там, право́руч. = Ott, jobbra. |
+hear: Вам допомогти́? = Segíthetek? |
+say: Ні, дя́кую, я про́сто дивлю́ся. = Nem, köszönöm, csak nézelődöm. |
+hear: Паке́т потрі́бен? = Kell szatyor? | a pénztárnál, nagyon gyorsan mondják
+say: Так, оди́н, будь ла́ска. = Igen, egyet kérek. |
+hear: Ка́ртка магази́ну є? = Van pontgyűjtő kártyája? |
+say: Ні, нема́є. = Nincs. |
+hear: Щось іще́? = Még valamit? |
+say: Ні, це все. = Nem, ennyi lesz. |
+say: Мо́жна помі́ряти? = Felpróbálhatom? | ruhaboltban
+hear: Яки́й у вас ро́змір? = Milyen méretet hord? |
+say: А є бі́льший ро́змір? = És nagyobb méret van? |
+say: Я це візьму́. = Ezt megveszem. |
+say: Я хоті́в би це поверну́ти. = Ezt szeretném visszaadni. |
+hear: Чек є? = Megvan a blokk? |
+
+# p10 | A piacon | 🍎
+hear: Що вам да́ти? = Mit adhatok? |
+say: Скі́льки ко́штують я́блука? = Mennyibe kerül az alma? |
+hear: По со́рок за кіло́. = Negyven hrivnya kilója. | a „hrivnya” szót ritkán mondják ki
+say: Кіло́ карто́плі, будь ла́ска. = Egy kiló krumplit kérek. |
+say: Півкіло́ помідо́рів, будь ла́ска. = Fél kiló paradicsomot kérek. |
+say: Деся́ток яє́ць, будь ла́ска. = Tíz tojást kérek. | a tojást tízesével adják
+hear: Бері́ть, усе́ своє́, дома́шнє! = Vegyen, minden saját, házi! |
+hear: Спро́буйте, соло́дкі! = Kóstolja meg, édes! |
+say: Мо́жна скуштува́ти? = Megkóstolhatom? |
+say: Да́йте, будь ла́ска, сти́глі. = Érettet adjon, kérem. |
+hear: Тро́хи бі́льше бу́де, нічо́го? = Kicsit több lesz, nem baj? | amikor a mérleg többet mutat
+say: Нічо́го, хай бу́де. = Nem baj, maradhat. |
+say: Це забага́то, тро́хи ме́нше. = Ez túl sok, egy kicsit kevesebbet. |
+say: А деше́вше мо́жна? = Olcsóbban nem lehet? | mosolyogva, nagyobb vásárlásnál
+hear: Для вас по три́дцять п’ять. = Önnek harmincötért adom. |
+say: До́бре, беру́. = Jó, viszem. |
+hear: Вам у паке́т? = Zacskóba tegyem? |
+hear: Прихо́дьте ще! = Jöjjön máskor is! |
+
+# p11 | Számok és fizetés | 💳
+say: Скі́льки це ко́штує? = Ez mennyibe kerül? |
+say: Скі́льки з ме́не? = Mennyit fizetek? |
+hear: З вас дві́сті п’ятдеся́т. = Kétszázötven lesz. |
+hear: Сто сімдеся́т ві́сім гри́вень. = Százhetvennyolc hrivnya. |
+say: Напиші́ть су́му, будь ла́ска. = Írja le az összeget, kérem. | ha túl gyors volt a szám
+hear: Готі́вкою чи ка́рткою? = Készpénz vagy kártya? |
+say: Ка́рткою, будь ла́ска. = Kártyával, kérem. |
+hear: Приклада́йте. = Érintse oda. | a terminálra mutat
+hear: Не пройшло́, ще раз. = Nem ment át, még egyszer. |
+hear: У нас ті́льки готі́вка. = Nálunk csak készpénzzel lehet fizetni. |
+say: Де тут банкома́т? = Hol van itt bankautomata? |
+hear: Дрібни́х нема́є? = Nincs aprója? |
+say: Ні, ті́льки п’ятсо́т. = Nincs, csak egy ötszázasom van. |
+hear: Ось ва́ша ре́шта. = Itt a visszajáró. |
+say: Ре́шти не тре́ба. = A többi az öné. | így adsz borravalót
+say: Мо́жна чек? = Kérhetek blokkot? |
+say: Я хо́чу обміня́ти сто є́вро. = Száz eurót szeretnék váltani. |
+say: Яки́й сього́дні курс? = Mi a mai árfolyam? |
+
+# p12 | Posta és csomag | 📦
+say: До́брий день! Я по поси́лку. = Jó napot! Csomagért jöttem. |
+hear: Но́мер накладно́ї? = Csomagszám? | az üzenetben találod, amit kaptál
+say: Ось, у телефо́ні. = Tessék, itt van a telefonomban. |
+hear: Оста́нні ци́фри телефо́ну? = A telefonszám utolsó számjegyei? |
+hear: Прі́звище? = Vezetéknév? |
+hear: Докуме́нт ма́єте? = Van önnél igazolvány? |
+say: Так, ось па́спорт. = Igen, itt az útlevelem. |
+hear: Огляда́ти бу́дете? = Megnézi, mi van benne? | átvétel előtt kibonthatod
+say: Так, я хо́чу подиви́тися. = Igen, meg szeretném nézni. |
+hear: З вас вісімдеся́т за доста́вку. = Nyolcvan lesz a szállítás. |
+hear: Розпиші́ться тут. = Itt írja alá. |
+say: Я хо́чу відпра́вити поси́лку. = Csomagot szeretnék feladni. |
+hear: Куди́ відправля́єте? = Hová küldi? |
+say: У Мука́чево, на відді́лення. = Munkácsra, egy átvevőhelyre. |
+hear: Що всере́дині? = Mi van benne? |
+say: О́дяг і подару́нки. = Ruha és ajándék. |
+say: Коли́ вона́ при́йде? = Mikor érkezik meg? | a поси́лка nőnemű, ezért вона́
+hear: Післяза́втра. = Holnapután. |
+
+# p13 | Az utcán | 🗺️
+say: Ви́бачте, де тут апте́ка? = Elnézést, hol van itt gyógyszertár? |
+say: Як пройти́ до вокза́лу? = Hogy jutok el az állomásra? | gyalog
+hear: Іді́ть пря́мо, по́тім право́руч. = Menjen egyenesen, aztán jobbra. |
+hear: На світлофо́рі ліво́руч. = A lámpánál balra. |
+hear: Он там, за ро́гом. = Ott van, a sarkon túl. |
+hear: Перейді́ть доро́гу. = Menjen át az úton. |
+say: Це дале́ко? = Messze van? |
+hear: Ні, п’ять хвили́н пі́шки. = Nem, öt perc gyalog. |
+hear: Дале́ко, кра́ще маршру́ткою. = Messze van, jobb marsrutkával. |
+say: Покажі́ть на ка́рті, будь ла́ска. = Mutassa meg a térképen, kérem. |
+say: Мені́ тре́ба на цю адре́су. = Erre a címre kell mennem. | mutasd a telefonodon
+say: Я, здає́ться, заблука́в. = Azt hiszem, eltévedtem. |
+hear: Ви не туди́ йдете́. = Rossz irányba megy. |
+hear: Ході́мо, я покажу́. = Jöjjön, megmutatom. |
+hear: Я теж не місце́ва. = Én sem vagyok idevalósi. | férfi így mondja: не місце́вий
+say: Тут є туале́т? = Van itt mosdó? |
+say: Як назива́ється ця ву́лиця? = Hogy hívják ezt az utcát? |
+say: Дя́кую, га́рного дня! = Köszönöm, szép napot! |
+
+# p14 | Busz és marsrutka | 🚌
+say: Ви ї́дете до це́нтру? = A központba megy? | a sofőrtől, beszállás előtt
+hear: Так, сіда́йте. = Igen, szálljon be. |
+hear: Ні, вам на двана́дцяту. = Nem, önnek a tizenkettes kell. |
+say: Скі́льки за прої́зд? = Mennyi a viteldíj? |
+hear: Переда́йте за прої́зд. = Adja előre a viteldíjat. | hátulról kézről kézre adják a pénzt
+say: Переда́йте, будь ла́ска, за двох. = Adja tovább, kérem, két személyre. |
+hear: Хто ще не заплати́в? = Ki nem fizetett még? |
+hear: Прохо́дьте да́лі! = Menjenek beljebb! |
+say: Тут ві́льно? = Szabad ez a hely? |
+hear: На зупи́нці ви́йдете? = Leszáll a megállónál? | ha az ajtóban állsz
+hear: Ви вихо́дите? = Leszáll? |
+say: Так, вихо́джу. = Igen, leszállok. |
+say: Ні, прохо́дьте, будь ла́ска. = Nem, tessék, menjen csak. |
+say: Скажі́ть, будь ла́ска, де мені́ ви́йти? = Megmondaná, hol szálljak le? |
+hear: Я вам скажу́. = Majd szólok önnek. |
+say: На зупи́нці, будь ла́ска! = A megállónál, kérem! | hangosan, a sofőrnek
+hear: Кінце́ва, вихо́димо! = Végállomás, leszállás! |
+say: Коли́ оста́нній авто́бус? = Mikor megy az utolsó busz? |
+
+# p15 | Taxi és vonat | 🚕
+say: На вокза́л, будь ла́ска. = A pályaudvarra, kérem. |
+say: Скі́льки бу́де до це́нтру? = Mennyi lesz a központig? | indulás előtt kérdezd meg
+hear: Дві́сті гри́вень, сіда́йте. = Kétszáz hrivnya, üljön be. |
+hear: Вам куди́ са́ме? = Pontosan hová megy? |
+say: Ось адре́са. = Itt a cím. | mutasd a telefonodon
+say: Зупині́ть тут, будь ла́ска. = Itt álljon meg, kérem. |
+hear: Приї́хали! = Megérkeztünk! |
+say: Два квитки́ до Льво́ва, будь ла́ска. = Két jegyet kérek Lvivbe. |
+hear: На яке́ число́? = Melyik napra? |
+say: На за́втра, на ве́чір. = Holnapra, estére. |
+hear: Купе́ чи плацка́рт? = Zárt fülke vagy nyitott hálókocsi? |
+say: Ни́жнє мі́сце, будь ла́ска. = Alsó fekhelyet kérek. |
+say: З яко́ї ко́лії по́їзд до Льво́ва? = Melyik vágányról megy a lvivi vonat? |
+hear: По́їзд запі́знюється на годи́ну. = A vonat egy órát késik. |
+hear: Ваш квито́к і докуме́нт. = A jegyét és az igazolványát kérem. |
+say: Про́шу. Це мій ваго́н? = Tessék. Ez az én kocsim? |
+hear: Ча́ю бу́дете? = Kér teát? | a kalauz kínálja
+say: Так, без цу́кру. = Igen, cukor nélkül. |
+
+# p16 | A határon | 🛂
+hear: До́брий день. Па́спорт, будь ла́ска. = Jó napot! Az útlevelét kérem. |
+say: Про́шу, ось па́спорт. = Tessék, itt az útlevelem. |
+hear: Мета́ пої́здки? = Az utazás célja? |
+say: Ї́ду в го́сті до роди́ни. = Családlátogatóba megyek. |
+hear: До ко́го са́ме? = Pontosan kihez? |
+say: До батькі́в моє́ї ді́вчини. = A barátnőm szüleihez. |
+hear: На скі́льки днів? = Hány napra? |
+say: На п’ять днів. = Öt napra. |
+hear: Де бу́дете жи́ти? = Hol fog lakni? |
+say: У них удо́ма, ось адре́са. = Náluk, itt a cím. | legyen nálad leírva
+hear: Що везете́? = Mit visz? |
+say: Особи́сті ре́чі й подару́нки. = Személyes holmit és ajándékot. |
+hear: Готі́вки бага́то ма́єте? = Sok készpénz van önnél? |
+say: Ні, дві́сті є́вро. = Nem, kétszáz euró. |
+hear: Відкри́йте бага́жник. = Nyissa ki a csomagtartót. |
+hear: Докуме́нти на маши́ну. = Az autó papírjait kérem. |
+say: Ось, і зеле́на ка́рта теж. = Tessék, és itt a zöldkártya is. |
+hear: Зачека́йте тут. = Itt várjon. |
+
+# p17 | Kávézó és étterem | ☕
+hear: Скі́льки вас? = Hányan vannak? |
+say: Нас дво́є. = Ketten vagyunk. |
+say: Цей сто́лик ві́льний? = Szabad ez az asztal? |
+say: Мо́жна меню́, будь ла́ска? = Kérhetek egy étlapot? |
+hear: Вже ви́брали? = Sikerült választani? |
+say: Ще хвили́нку, будь ла́ска. = Még egy percet kérek. |
+say: Що ви пора́дите? = Mit ajánl? |
+say: Мені́, будь ла́ска, борщ і ка́ву. = Borscsot és kávét kérek. |
+hear: Пи́ти що бу́дете? = Inni mit kér? |
+say: Во́ду без га́зу, будь ла́ска. = Szénsavmentes vizet kérek. |
+hear: Вам тут чи з собо́ю? = Itt fogyasztja vagy elviszi? |
+say: З собо́ю, будь ла́ска. = Elvitelre kérem. |
+hear: З молоко́м, з цу́кром? = Tejjel, cukorral? |
+say: З молоко́м, без цу́кру. = Tejjel, cukor nélkül. |
+hear: Щось на десе́рт? = Valami desszertet? |
+say: Раху́нок, будь ла́ска. = A számlát kérem. |
+hear: Ра́зом чи окре́мо? = Együtt vagy külön? |
+say: Ра́зом, я плачу́. = Együtt, én fizetek. |
+
+# p18 | Az orvosnál | 🩺
+say: Мені́ пога́но, потрі́бен лі́кар. = Rosszul vagyok, orvos kell. |
+hear: На що ска́ржитеся? = Mi a panasza? | szó szerint: „mire panaszkodik?”
+say: У ме́не боли́ть живі́т. = Fáj a hasam. |
+say: У ме́не боли́ть ось тут. = Itt fáj. | közben mutasd meg
+say: У ме́не температу́ра. = Lázam van. |
+hear: Яка́? Мі́ряли? = Mennyi? Megmérte? |
+say: Три́дцять ві́сім і п’ять. = Harmincnyolc és fél. |
+hear: Коли́ почало́ся? = Mikor kezdődött? |
+say: Учо́ра вве́чері. = Tegnap este. |
+hear: Алергі́я на лі́ки є? = Van gyógyszerallergiája? |
+say: Ні, нема́є. = Nincs. | ha van: Так, на пеніцилі́н
+say: Я прийма́ю ось ці лі́ки. = Ezeket a gyógyszereket szedem. | mutasd a dobozt vagy egy fotót
+hear: Роздягні́ться до по́яса. = Vetkőzzön le derékig. |
+hear: Ди́хайте глибо́ко. = Lélegezzen mélyeket. |
+hear: Тут боли́ть? = Itt fáj? |
+hear: Тре́ба зда́ти кров. = Vérvételre kell mennie. |
+hear: Ось реце́пт. Лежі́ть і бага́то пи́йте. = Itt a recept. Feküdjön, és igyon sokat. |
+say: Скі́льки я ви́нен? = Mennyivel tartozom? |
+
+# p19 | Gyógyszertár | 💊
+say: Щось від головно́го бо́лю, будь ла́ска. = Fejfájásra kérek valamit. |
+say: Є щось від ка́шлю? = Van valami köhögésre? |
+say: У ме́не не́жить і боли́ть го́рло. = Náthás vagyok, és fáj a torkom. |
+hear: Вам табле́тки чи сиро́п? = Tablettát vagy szirupot? |
+hear: Це для вас? = Önnek lesz? |
+say: Так, для ме́не. = Igen, nekem. |
+hear: Реце́пт є? = Van receptje? |
+hear: Без реце́пта не продаємо́. = Recept nélkül nem adjuk. |
+say: Як їх прийма́ти? = Hogyan kell szedni? |
+hear: По одні́й три́чі на день. = Naponta háromszor egyet. |
+hear: Пі́сля ї́жі, запива́йте водо́ю. = Étkezés után, vízzel vegye be. |
+say: Напиші́ть, будь ла́ска, на коро́бці. = Írja rá a dobozra, kérem. |
+say: Є щось деше́вше? = Van valami olcsóbb? |
+hear: Є украї́нський ана́лог. = Van ukrán megfelelője. |
+say: Пла́стир, будь ла́ска. = Ragtapaszt kérek. |
+hear: За́раз нема́є, бу́де за́втра. = Most nincs, holnap lesz. |
+say: Де є і́нша апте́ка? = Hol van másik gyógyszertár? |
+hear: Оду́жуйте! = Jobbulást! |
+
+# p20 | Betegnél a kórházban | 🏥
+hear: Ви до ко́го? = Kihez jött? |
+say: До ма́ми моє́ї ді́вчини. = A barátnőm anyukájához. | utána mondd a vezetéknevét
+hear: Одягні́ть бахі́ли. = Húzzon cipővédőt. |
+say: Де ця пала́та? = Hol van ez a kórterem? | mutasd a felírt számot
+hear: Дру́гий по́верх, ліво́руч. = Első emelet, balra. | a földszint náluk az első: пе́рший по́верх
+hear: Ті́льки де́сять хвили́н. = Csak tíz percre. |
+say: Як ви себе́ почува́єте? = Hogy érzi magát? |
+hear: Уже́ кра́ще, дя́кую. = Már jobban, köszönöm. |
+say: Я ду́же ра́дий це чу́ти. = Nagyon örülök, hogy ezt hallom. |
+say: Ми принесли́ вам фру́кти. = Hoztunk önnek gyümölcsöt. |
+hear: Ой, дя́кую, що прийшли́! = Jaj, köszönöm, hogy eljöttek! |
+say: Вам щось потрі́бно? = Szüksége van valamire? |
+hear: Ні, в ме́не все є. = Nem, mindenem megvan. |
+say: Що ка́жуть лікарі́? = Mit mondanak az orvosok? |
+hear: Че́рез ти́ждень випи́сують. = Egy hét múlva hazaengednek. |
+say: Усі́ передаю́ть вам віта́ння. = Mindenki üdvözli önt. |
+say: Відпочива́йте, ми ще при́йдемо. = Pihenjen, még jövünk. |
+say: Оду́жуйте швиде́нько! = Mielőbbi jobbulást! |
+
+# p21 | Vészhelyzet és légiriadó | 🚨
+say: Допоможі́ть! = Segítség! |
+say: Ви́кличте швидку́! = Hívjanak mentőt! | általános segélyhívó: 112, mentő: 103
+hear: Слу́жба сто двана́дцять, що ста́лося? = 112, mi történt? |
+say: Люди́ні пога́но, потрі́бна швидка́. = Valaki rosszul van, mentő kell. |
+hear: Назві́ть адре́су. = Mondja a címet. |
+say: Адре́си не зна́ю, ми бі́ля вокза́лу. = A címet nem tudom, az állomás mellett vagyunk. |
+hear: Він ди́хає? = Lélegzik? |
+say: Так, ди́хає. = Igen, lélegzik. |
+say: Поже́жа! = Tűz van! |
+say: Я загуби́в па́спорт. = Elvesztettem az útlevelemet. |
+say: Я громадя́нин Уго́рщини. = Magyar állampolgár vagyok. |
+hear: Ва́ші докуме́нти, будь ла́ска. = Az iratait kérem. | rendőr vagy katona, ellenőrzőponton
+hear: Ува́га! Пові́тряна триво́га! = Figyelem! Légiriadó! | hangszóróból és telefonos alkalmazásból
+hear: Усі́ в укриття́! = Mindenki az óvóhelyre! |
+say: Де найбли́жче укриття́? = Hol a legközelebbi óvóhely? |
+hear: У підва́лі, ході́мо! = A pincében, jöjjön! |
+hear: Відійді́ть від ві́кон! = Menjen el az ablaktól! |
+hear: Відбі́й триво́ги. = Vége a riadónak. |
+
+# p22 | Telefon | 📞
+hear: Алло́, слу́хаю. = Halló, tessék. |
+say: До́брий день, це Марк. = Jó napot, itt Márk. | a saját neveddel
+say: Мо́жна Оле́ну? = Olenával szeretnék beszélni. | szó szerint: „lehet Olenát?”
+hear: А хто пита́є? = Ki keresi? |
+hear: Хвили́нку, за́раз покли́чу. = Egy pillanat, mindjárt hívom. |
+hear: Її́ за́раз нема́є. = Most nincs itt. |
+say: Я передзвоню́ пізні́ше. = Később visszahívom. |
+say: Передзвоні́ть мені́, будь ла́ска. = Hívjon vissza, kérem. |
+hear: Вас пога́но чу́ти. = Rosszul hallom. |
+say: Алло́, ви мене́ чу́єте? = Halló, hall engem? |
+hear: Зв’язо́к пропада́є. = Meg-megszakad a vonal. |
+say: Говорі́ть, будь ла́ска, голосні́ше. = Beszéljen hangosabban, kérem. |
+say: Кра́ще напиші́ть мені́. = Inkább írjon nekem. | az üzenetet könnyebb megérteni
+say: Я за кермо́м, передзвоню́. = Vezetek, majd visszahívom. |
+say: Ви́бачте, я помили́вся но́мером. = Elnézést, rossz számot hívtam. |
+hear: Ви не туди́ потра́пили. = Rossz számot hívott. |
+hear: Абоне́нт не мо́же прийня́ти ваш дзвіно́к. = A hívott szám most nem elérhető. | gépi hang
+say: До зв’язку́! = Majd beszélünk! |
+
+# p23 | Érzések és szerelem | ❤️
+say: Я тебе́ коха́ю. = Szeretlek. | csak a párodnak mondd
+hear: І я тебе́. = Én is téged. |
+say: Я ду́же суму́ю за тобо́ю. = Nagyon hiányzol. |
+hear: Я теж за тобо́ю суму́ю. = Te is hiányzol nekem. |
+say: Я ду́маю про те́бе. = Rád gondolok. |
+say: Мені́ з тобо́ю ду́же до́бре. = Nagyon jó veled. |
+say: Ти сього́дні ду́же га́рна. = Ma nagyon szép vagy. |
+hear: Ти таки́й ми́лий! = Olyan kedves vagy! |
+say: Я щасли́вий, що ти є. = Boldog vagyok, hogy vagy nekem. |
+hear: Обійми́ мене́. = Ölelj meg. |
+hear: Що ста́лося? Ти сумни́й. = Mi történt? Szomorú vagy. |
+say: Нічо́го, я про́сто втоми́вся. = Semmi, csak elfáradtam. |
+say: Я тро́хи хвилю́юся. = Kicsit izgulok. |
+hear: Не хвилю́йся, я з тобо́ю. = Ne izgulj, veled vagyok. |
+say: Проба́ч, я був непра́вий. = Bocsáss meg, nem volt igazam. |
+hear: Я не се́рджуся. = Nem haragszom. |
+say: Соло́дких снів, коха́на! = Szép álmokat, szerelmem! |
+say: Ви́йдеш за ме́не? = Hozzám jössz feleségül? | a nagy kérdés
+
+# p24 | Templom és ünnepek | ⛪
+hear: Сла́ва Ісу́су Христу́! = Dicsértessék a Jézus Krisztus! | templomban, paptól, falun köszönésként
+say: Сла́ва наві́ки! = Mindörökké! |
+hear: Христо́с народи́вся! = Krisztus megszületett! | karácsonyi köszönés, Kárpátalján рожда́ється is
+say: Сла́вімо Його́! = Dicsőítsük Őt! |
+hear: Христо́с воскре́с! = Krisztus feltámadt! | húsvéti köszönés
+say: Воі́стину воскре́с! = Valóban feltámadt! |
+say: З Різдво́м Христо́вим! = Áldott karácsonyt! |
+hear: З Нови́м ро́ком! = Boldog új évet! |
+say: Дя́кую, і вас! = Köszönöm, önöknek is! | minden ünnepi köszöntésre jó
+say: З днем наро́дження! = Boldog születésnapot! |
+say: Бажа́ю здоро́в’я і ща́стя! = Egészséget és boldogságot kívánok! |
+hear: Пі́дете з на́ми до це́ркви? = Eljön velünk a templomba? |
+say: Що мені́ там роби́ти? = Mit kell ott csinálnom? |
+hear: Про́сто сті́йте бі́ля нас. = Csak álljon mellettünk. |
+say: Де мо́жна поста́вити сві́чку? = Hol lehet gyertyát gyújtani? |
+say: Приймі́ть мої́ співчуття́. = Fogadja őszinte részvétemet. | temetésen, a gyászolónak
+hear: Сла́ва Украї́ні! = Dicsőség Ukrajnának! |
+say: Геро́ям сла́ва! = Dicsőség a hősöknek! | ez a válasz rá

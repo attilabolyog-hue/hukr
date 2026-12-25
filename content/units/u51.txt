@@ -1,0 +1,104 @@
+# u51 | Ahogy a kárpátaljaiak mondják | B1 | 26
+goal: Megérted az asztalnál a tájszavakat, a vicceket és a szólásokat.
+
+## grammar
+title: Tájszó és irodalmi szó
+rule: Kárpátalján sok szó más, mint az irodalmi nyelvben, és több is a magyarból jött. Elég, ha megérted őket. Te mondd az irodalmit: ott is mindenki érti. Ha nem érted, kérdezd meg: Як це літерату́рною мо́вою?
+table: helyben hallod | te így mondod
+row: шо | що
+row: туй | тут
+row: не́є | нема́є
+row: фа́йний | га́рний
+row: кру́мплі | карто́пля
+ex: Туй не́є кру́мплів. = Itt nincs krumpli.
+ex: Тут нема́є карто́плі. = Itt nincs burgonya.
+trap: Attól, hogy egy szó magyarosan hangzik, még nem értik mindenhol: Lvivben a бовт és a ва́рош helyett mondd azt, hogy магази́н és мі́сто.
+
+## items
+Як це літерату́рною мо́вою? | Hogy van ez irodalmi nyelven? | phr | | Перепро́шую, а як це літерату́рною мо́вою? | Bocsánat, ez hogy van irodalmi nyelven? | 📚 |
+Як це по-ва́шому? | Ezt hogy mondják maguknál? | phr | | Помідо́р. А як це по-ва́шому? | Paradicsom. És ezt maguknál hogy mondják? | 🗣️ |
+У нас так не ка́жуть. | Nálunk nem így mondják. | phr | | Ха-ха, у нас так не ка́жуть. | Haha, nálunk nem így mondják. | 🙅 |
+Це сло́во є в уго́рській! | Ez a szó megvan a magyarban! | phr | | Ле́квар? Це сло́во є в уго́рській! | Lekvár? Ez a szó megvan a magyarban! | 🇭🇺 |
+шо | mi? (élőbeszédben) ; hogy (kötőszó) | pron | | Шо ти ка́жеш? | Mit mondasz? | | országszerte hallod; irodalmi: що
+туй | itt (tájszó) | adv | | Сіда́й туй, ко́ло ме́не. | Ülj ide mellém. | 📍 | tájnyelvi; irodalmi: тут
+лем | csak (tájszó) | part | | Я лем на хвили́нку. | Csak egy percre jöttem. | | tájnyelvi; irodalmi: лише́
+ци | vagy (tájszó) ; -e (kérdésben) | conj | | Ка́ву ци чай? | Kávét vagy teát? | | tájnyelvi; irodalmi: чи
+не́є | nincs (tájszó) | adv | | Ня́ня не́є вдо́ма. | Apa nincs itthon. | | tájnyelvi; irodalmi: нема́є
+фа́йний | szép (tájszó) ; jó ; klassz | adj | фа́йна, фа́йне, фа́йні | Яки́й фа́йний день! | Milyen szép nap! | 👌 | tájnyelvi; irodalmi: га́рний
+не бай | nem baj (tájszó) | phr | | Розби́в скля́нку? Не бай! | Eltörtél egy poharat? Nem baj! | | magyarból; irodalmi: нічо́го страшно́го
+Се́рвус, як ся ма́єш? | Szervusz, hogy vagy? (tájszólásban) | phr | | Се́рвус, як ся ма́єш, ле́гіню? | Szervusz, hogy vagy, legény? | 👋 | irodalmi: Приві́т, як спра́ви?
+Фа́йно дя́кую! | Szépen köszönöm! (tájszólásban) | phr | | Фа́йно дя́кую за обі́д! | Szépen köszönöm az ebédet! | 🙏 |
+Сла́ва Ісу́су Христу́! | Dicsértessék a Jézus Krisztus! | phr | | Захо́диш і ка́жеш: «Сла́ва Ісу́су Христу́!» | Belépsz, és azt mondod: „Dicsértessék a Jézus Krisztus!” | ✝️ | falun, idősek köszönése; válasz: Сла́ва наві́ки!
+Сла́ва наві́ки! | Mindörökké, ámen! | phr | | – Сла́ва Ісу́су Христу́! – Сла́ва наві́ки! | – Dicsértessék a Jézus Krisztus! – Mindörökké, ámen! | | szó szerint: „dicsőség mindörökké”
+Усе́ бу́де фа́йно! | Minden rendben lesz! (tájszólásban) | phr | | Не бі́йся, усе́ бу́де фа́йно! | Ne félj, minden rendben lesz! | |
+ня́ньо | apa (tájszó) ; édesapa | n.m | род. ня́ня | Мій ня́ньо ро́бить у ва́роші. | Apám a városban dolgozik. | 👨 | irodalmi: та́то
+ле́гінь | legény (tájszó) ; fiatalember | n.m | мн. ле́гіні | Це фа́йний ле́гінь. | Ez derék legény. | 👦 | magyarból: legény; irodalmi: хло́пець
+ґа́зда | gazda (tájszó) ; házigazda | n.m | мн. ґа́зди | Наш ґа́зда ва́рить бо́ґрач. | A házigazdánk bográcsgulyást főz. | | magyarból; irodalmi: госпо́дар
+ґазди́ня | háziasszony (tájszó) ; gazdasszony | n.f | мн. ґазди́ні | Фа́йна з не́ї ґазди́ня. | Remek háziasszony. | | irodalmi: господи́ня
+кру́мплі | krumpli (tájszó) | n.pl | род. кру́мплів | Ба́ба пече́ кру́мплі. | A nagyi krumplit süt. | 🥔 | irodalmi: карто́пля
+паради́чки | paradicsom (tájszó) | n.pl | род. паради́чок | На горо́ді вже є паради́чки. | A kertben már van paradicsom. | 🍅 | irodalmi: помідо́ри
+ле́квар | lekvár (tájszó) | n.m | род. ле́квару | Дай мені́ хліб з ле́кваром. | Adj egy lekváros kenyeret. | | irodalmi: пови́дло
+бо́ґрач | bográcsgulyás | n.m | | Уве́чері бу́де бо́ґрач. | Este bográcsgulyás lesz. | 🍲 | a bogrács szóból; az irodalmi nyelvben is így hívják
+ба́нош | puliszka (tejfölös kukoricakása) | n.m | | Ти вже куштува́в ба́нош? | Kóstoltál már banost? | 🌽 | hucul étel; az irodalmi nyelvben is így hívják
+бовт | bolt (tájszó) ; üzlet | n.m |  | Бовт уже́ зачи́нений. | A bolt már zárva van. | 🏪 | irodalmi: магази́н
+ва́рош | város (tájszó) | n.m | мн. ва́роші | Ї́демо у ва́рош на база́р. | Megyünk a városba a piacra. | 🏙️ | irodalmi: мі́сто
+кошу́ля | ing (tájszó) | n.f | мн. кошу́лі | Яка́ фа́йна кошу́ля! | Milyen szép ing! | 👔 | irodalmi: соро́чка
+ногави́ці | nadrág (tájszó) | n.pl | род. ногави́ць | Одягни́ нові́ ногави́ці. | Vedd fel az új nadrágot. | 👖 | irodalmi: штани́
+банува́ти | hiányolni (tájszó) ; vágyódni valaki után | v | я бану́ю, ти бану́єш, вони́ бану́ють | Ма́ма ду́же бану́є за ва́ми. | Anya nagyon hiányol benneteket. | | magyarból: bánni; irodalmi: сумува́ти
+Ти чув цей анекдо́т? | Hallottad ezt a viccet? | phr | | Богда́не, ти чув цей анекдо́т? | Bohdan, hallottad ezt a viccet? | 😄 |
+Я не зрозумі́в жа́рту. | Nem értettem a viccet. | phr | | Ви́бачте, я не зрозумі́в жа́рту. | Bocsánat, nem értettem a viccet. | 🤔 |
+Жарту́ю, не обража́йся. | Csak viccelek, ne sértődj meg. | phr | | Та я жарту́ю, не обража́йся. | Ugyan, csak viccelek, ne sértődj meg. | 😉 |
+Я голо́дний як вовк. | Éhes vagyok, mint a farkas. | phr | | Коли́ обі́д? Я голо́дний як вовк. | Mikor lesz ebéd? Éhes vagyok, mint a farkas. | 🐺 |
+Я спав як уби́тий. | Aludtam, mint a bunda. | phr | | Триво́ги не чув, я спав як уби́тий. | Nem hallottam a riadót, aludtam, mint a bunda. | 😴 | szó szerint: „mint akit agyonütöttek”
+як кіт напла́кав | alig valami ; nagyon kevés | phr | | Гро́шей у ме́не як кіт напла́кав. | Pénzem alig van. | 🐈 | szó szerint: „amennyit a macska sírt”
+Хай йому́ грець! | A fene egye meg! | phr | | Зно́ву нема́ сві́тла, хай йому́ грець! | Megint nincs áram, a fene egye meg! | 😤 | enyhe, nagyi előtt is mehet
+Аби́ не гі́рше! | Csak rosszabb ne legyen! | phr | | Як спра́ви? – Аби́ не гі́рше! | Hogy vagy? – Csak rosszabb ne legyen! | |
+Гість у дім, Бог у дім. | Vendég a háznál, Isten a háznál. | phr | | Захо́дьте! Гість у дім, Бог у дім. | Jöjjenek be! Vendég a háznál, Isten a háznál. | 🏠 |
+Без труда́ нема́ плода́. | Munka nélkül nincs gyümölcs. ; Munka nélkül nincs eredmény. | phr | | Копа́й, копа́й: без труда́ нема́ плода́. | Áss csak, áss: munka nélkül nincs gyümölcs. | 🌱 |
+Язи́к до Ки́єва доведе́. | Aki kérdez, nem téved el. | phr | | Не зна́єш доро́ги? Язи́к до Ки́єва доведе́. | Nem tudod az utat? Aki kérdez, nem téved el. | 🗺️ | szó szerint: „a nyelv Kijevig elvezet”
+
+## patterns
+Як по-ва́шому {карто́пля}? = Maguknál hogy mondják, hogy {krumpli}? | помідо́ри = paradicsom ; соро́чка = ing ; штани́ = nadrág ; магази́н = bolt
+У вас ка́жуть «{кру́мплі}»? = Maguknál így mondják {a krumplit}? | паради́чки = a paradicsomot ; ногави́ці = a nadrágot ; кошу́ля = az inget ; бовт = a boltot
+Яки́й га́рний {хло́пець}! = Milyen {rendes fiú}! | день = szép nap ; магази́н = szép bolt ; госпо́дар = jó gazda ; анекдо́т = jó vicc
+Тут нема́є {карто́плі}. = Itt nincs {burgonya}. | пови́дла = lekvár ; помідо́рів = paradicsom ; соро́чки = ing ; магази́ну = bolt
+{Гро́шей} у ме́не як кіт напла́кав. = {Pénzem} alig van. | Ча́су = Időm ; Хлі́ба = Kenyerem ; Пови́дла = Lekvárom ; Помідо́рів = Paradicsomom
+
+## drills
+Як це {літерату́рною} мо́вою? = Hogy van ez irodalmi nyelven? | літерату́рна ; літерату́рну | „-val/-vel”: -ою
+Це сло́во є в {уго́рській}! = Ez a szó megvan a magyarban! | уго́рська ; уго́рську | в + hol: -ій
+Тут нема́є {карто́плі}. = Itt nincs burgonya. | карто́пля ; карто́плю | нема́є után birtokos eset
+Туй не́є {кру́мплів}. = Itt nincs krumpli. | кру́мплям ; кру́мплями | не́є után birtokos eset
+Я не зрозумі́в {жа́рту}. = Nem értettem a viccet. | жа́ртові ; жа́ртом | tagadás után birtokos eset
+Я голо́дний як {вовк}. = Éhes vagyok, mint a farkas. | во́вка ; во́вком | як után alapalak
+Жарту́ю, не {обража́йся}. = Csak viccelek, ne sértődj meg. | обража́єшся ; обража́тися | tiltás: felszólító alak
+Я {спав} як уби́тий. = Aludtam, mint a bunda. | спа́ла ; сплю | férfi, múlt idő: спав
+
+## dialog | Ebéd a nagypapánál | Sztepan nagypapa tájszavakkal beszél hozzád. | Kérdezz rá arra, amit nem értesz, és felelj irodalmi nyelven! | m
+P: Се́рвус, ле́гіню! Сіда́й туй, ко́ло ме́не. = Szervusz, legény! Ülj ide mellém.
+M: Köszönj, és köszönd meg! => До́брий день! Ду́же дя́кую. = Jó napot! Nagyon köszönöm. | дя́кую
+P: Хо́чеш кру́мплі з паради́чками ци бо́ґрач? = Krumplit kérsz paradicsommal, vagy bográcsgulyást?
+M: Nem érted az első ételt. Kérdezd meg, hogy van irodalmi nyelven! => Ви́бачте, як це літерату́рною мо́вою? = Bocsánat, hogy van ez irodalmi nyelven? | літерату́рною >> Карто́пля з помідо́рами, по-ва́шому. = Burgonya paradicsommal, ahogy ti mondjátok.
+O: Kérd a bográcsot, és mondd, hogy ez a szó megvan a magyarban! => Бо́ґрач! Це сло́во є в уго́рській! = Bográcsot! Ez a szó megvan a magyarban! | бо́ґрач ; уго́рській >> А як же! У нас бага́то таки́х слів. = Hát persze! Sok ilyen szavunk van.
+P: Ти, мабу́ть, голо́дний? = Biztosan éhes vagy?
+M: Mondd, hogy éhes vagy, mint a farkas! => Так, я голо́дний як вовк. = Igen, éhes vagyok, mint a farkas. | вовк
+P: То їж, бо в ме́не гро́шей як кіт напла́кав, а кру́мплів бага́то! = Akkor egyél, mert pénzem alig van, krumplim viszont sok!
+M: Nem értetted a viccet. Mondd meg! => Ви́бачте, я не зрозумі́в жа́рту. = Bocsánat, nem értettem a viccet. | жа́рту
+P: Кажу́: гро́шей ма́ло, а ї́сти є що. Жарту́ю! = Azt mondom: pénz kevés, de enni van mit. Csak viccelek!
+M: Az ebéd végén köszönd meg, és mondd, hogy nagyon finom volt! => Дя́кую за обі́д, було́ ду́же сма́чно! = Köszönöm az ebédet, nagyon finom volt! | обі́д ; сма́чно
+P: На здоро́в’я! Прихо́дь ще, бу́ду банува́ти. = Egészségedre! Gyere még, hiányozni fogsz.
+
+## story | Hol van a bolt? | f
+Ба́ба Га́нна попроси́ла Ма́рка піти́ в бовт. = Hanna nagyi megkérte Márkot, hogy menjen el a boltba.
+«Купи́ паради́чки і ле́квар», — сказа́ла вона́. = „Vegyél paradicsomot és lekvárt” – mondta.
+Марк не знав, що таке́ «бовт». = Márk nem tudta, mi az a „бовт”.
+Він ду́мав, що це, мабу́ть, яка́сь ри́ба. = Azt hitte, talán valami hal.
+До́вго він ходи́в по селу́ і пита́в люде́й. = Sokáig járta a falut, és kérdezgette az embereket.
+Пан Іва́н засмія́вся і показа́в на магази́н. = Iván bácsi elnevette magát, és a boltra mutatott.
+У магази́ні Марк сказа́в по-уго́рськи: «Ле́квар». = A boltban Márk magyarul mondta: „Lekvár.”
+Продавчи́ня одра́зу дала́ йому́ ба́нку. = Az eladó rögtön odaadta neki az üveget.
+Марк прийшо́в додо́му ду́же го́рдий. = Márk nagyon büszkén ért haza.
+Тепе́р він ка́же, що зна́є дві мо́ви: уго́рську і ба́бину. = Most azt mondja, két nyelvet tud: a magyart és a nagyiét.
+q: Hová küldte a nagyi Márkot? | a boltba | a piacra halért | Iván bácsihoz
+q: Mit értett meg az eladó magyarul? | a lekvár szót | a paradicsom szót | a bolt szót
+q: Hogy ért haza Márk? | büszkén | szomorúan | üres kézzel

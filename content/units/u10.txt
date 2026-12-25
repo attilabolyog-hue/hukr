@@ -1,0 +1,107 @@
+# u10 | Számok és árak | A1 | 5
+goal: Megkérdezed és megérted az árakat, és megmondod, ki hány éves.
+
+## grammar
+title: Egy, kettő–négy, öt és több
+rule: Szám után az ukrán szó vége változik. 1 után alapalak áll: гри́вня, рік. 2, 3, 4 után többes szám: гри́вні, ро́ки. 5-től és 11–14 után új alak jön: гри́вень, ро́ків. Nagyobb számnál az utolsó szó dönt: a 21 úgy viselkedik, mint az 1, a 32 pedig úgy, mint a 2.
+table: szám | mi jön utána
+row: 1, 21, 31 | гри́вня, рік
+row: 2, 3, 4, 32 | гри́вні, ро́ки
+row: 5–20, 25, 100 | гри́вень, ро́ків
+ex: З вас два́дцять одна́ гри́вня. = Huszonegy hrivnya lesz.
+ex: Мені́ три́дцять два ро́ки. = Harminckét éves vagyok.
+ex: Чай ко́штує три́дцять п’ять гри́вень. = A tea harmincöt hrivnyába kerül.
+trap: Magyarul a szám után semmi sem változik, ukránul igen: nem п’ять гри́вня, hanem п’ять гри́вень.
+
+## items
+скі́льки | mennyi ; hány | adv | | Скі́льки у вас діте́й? | Hány gyereke van? | | utána ugyanaz az alak, mint öt után
+Скі́льки це ко́штує? | Mennyibe kerül ez? | phr | | Ви́бачте, скі́льки це ко́штує? | Elnézést, mennyibe kerül ez? | 🏷️ | rámutatsz, és kész
+Скі́льки ко́штує ка́ва? | Mennyibe kerül a kávé? | phr | | До́брий день! Скі́льки ко́штує ка́ва? | Jó napot! Mennyibe kerül a kávé? | | a ка́ва helyére bármit betehetsz
+гри́вня | hrivnya | n.f | мн. гри́вні; 5 гри́вень | Ось ще три гри́вні. | Itt van még három hrivnya. | 💵 | az ukrán pénz, rövidítve: грн
+оди́н | egy | num | одна́, одне́ | Оди́н борщ і оди́н чай, будь ла́ска. | Egy borscsot és egy teát kérek. | | a szó nemétől függ: одна́ ка́ва, одне́ сло́во
+два | kettő ; két | num | дві | У нас два соба́ки. | Két kutyánk van. | | nőnemű szó előtt: дві
+Дві ка́ви, будь ла́ска. | Két kávét kérek. | phr | | До́брий день! Дві ка́ви, будь ла́ска. | Jó napot! Két kávét kérek. | ☕ | a ка́ва nőnemű, ezért дві
+три | három | num | | Мені́ три голубці́, будь ла́ска. | Három töltött káposztát kérek. | |
+чоти́ри | négy | num | | Тут чоти́ри поми́лки. | Itt négy hiba van. | |
+Нас че́тверо. | Négyen vagyunk. | phr | | До́брий ве́чір! Нас че́тверо. | Jó estét! Négyen vagyunk. | | ketten: нас дво́є, hárman: нас тро́є
+п’ять | öt | num | | Щодня́ я вчу п’ять слів. | Naponta öt szót tanulok. | |
+шість | hat | num | | У них шість діте́й? Спра́вді? | Hat gyerekük van? Tényleg? | |
+сім | hét (7) | num | | Це наш соба́ка, йому́ сім ро́ків. | Ő a kutyánk, hétéves. | |
+ві́сім | nyolc | num | | Ві́сім і два – це де́сять. | Nyolc meg kettő az tíz. | |
+де́в’ять | kilenc | num | | Миха́йлику вже де́в’ять ро́ків. | Mihajlik már kilencéves. | |
+де́сять | tíz | num | | Де́сять яє́ць і молоко́, будь ла́ска. | Tíz tojást és egy tejet kérek. | 🔟 | a tojást Ukrajnában tízesével árulják
+Раз, два, три! | Egy, két, há! ; Egy, kettő, három! | phr | | Усі́ ра́зом: раз, два, три! | Mindenki egyszerre: egy, két, há! | | számoláskor оди́н helyett раз
+двана́дцять | tizenkettő ; tizenkét | num | | Він живе́ тут двана́дцять ро́ків. | Tizenkét éve él itt. | | 11, 13, 14: одина́дцять, трина́дцять, чотирна́дцять
+два́дцять | húsz | num | | Вода́ ко́штує два́дцять гри́вень. | A víz húsz hrivnyába kerül. | | 15–19: п’ятна́дцять, шістна́дцять, сімна́дцять, вісімна́дцять, дев’ятна́дцять
+два́дцять п’ять гри́вень | huszonöt hrivnya | phr | | Чай – два́дцять п’ять гри́вень. | A tea huszonöt hrivnya. | | a tízes és az egyes külön szó
+три́дцять | harminc | num | | Оле́ні три́дцять ро́ків. | Olena harmincéves. | |
+со́рок | negyven | num | | Мій та́то працю́є вже со́рок ро́ків. | Apám már negyven éve dolgozik. | | kilóg a sorból, külön kell megjegyezni
+п’ятдеся́т | ötven | num | | П’ятдеся́т гри́вень за ка́ву? Норма́льно. | Ötven hrivnya egy kávéért? Rendben van. | | tovább: шістдеся́т, сімдеся́т, вісімдеся́т, дев’яно́сто
+сто | száz | num | | У вас є сто гри́вень? | Van száz hrivnyája? | 💯 | 300 és 400: три́ста, чоти́риста
+Скі́льки з ме́не? | Mennyi lesz? ; Mennyivel tartozom? | phr | | Ка́ва і пирі́г. Скі́льки з ме́не? | Egy kávé és egy pite. Mennyi lesz? | | szó szerint: „mennyi tőlem?”
+З вас сто гри́вень. | Száz hrivnya lesz. | phr | | Хліб і молоко́? З вас сто гри́вень. | Egy kenyér és egy tej? Száz hrivnya lesz. | | ezt hallod a pénztárnál
+дві́сті гри́вень | kétszáz hrivnya | phr | | Ось дві́сті гри́вень, будь ла́ска. | Tessék, kétszáz hrivnya. | |
+три́ста со́рок дві гри́вні | háromszáznegyvenkét hrivnya | phr | | З вас три́ста со́рок дві гри́вні. | Háromszáznegyvenkét hrivnya lesz. | | az utolsó szám дві, ezért гри́вні
+п’ятсо́т гри́вень | ötszáz hrivnya | phr | | У ме́не ті́льки п’ятсо́т гри́вень. | Csak ötszáz hrivnyám van. | | 600–900: шістсо́т, сімсо́т, вісімсо́т, дев’ятсо́т
+ти́сяча | ezer | num | мн. ти́сячі; 5 ти́сяч | Ти́сяча гри́вень? Ні, це до́рого! | Ezer hrivnya? Nem, ez drága! | |
+Це до́рого. | Ez drága. | phr | | Сто гри́вень за чай? Це до́рого. | Száz hrivnya egy teáért? Ez drága. | 💸 |
+Це недо́рого. | Ez nem drága. ; Ez olcsó. | phr | | Шістдеся́т гри́вень за борщ? Це недо́рого. | Hatvan hrivnya egy borscsért? Ez nem drága. | |
+Це ду́же де́шево! | Ez nagyon olcsó! | phr | | Пирі́г за два́дцять гри́вень? Це ду́же де́шево! | Pite húsz hrivnyáért? Ez nagyon olcsó! | |
+Напиші́ть ціну́, будь ла́ска. | Írja le az árat, kérem. | phr | | Я не розумі́ю. Напиші́ть ціну́, будь ла́ска. | Nem értem. Írja le az árat, kérem. | ✍️ | mentőmondat, ha túl gyors volt a szám
+рік | év | n.m | мн. роки́; 2 ро́ки, 5 ро́ків | Я вчу украї́нську вже рік. | Már egy éve tanulok ukránul. | 📆 |
+Скі́льки тобі́ ро́ків? | Hány éves vagy? | phr | | Марі́йко, скі́льки тобі́ ро́ків? | Marijka, hány éves vagy? | 🎂 | szó szerint: „mennyi neked év?”
+Мені́ три́дцять два ро́ки. | Harminckét éves vagyok. | phr | | Мені́ три́дцять два ро́ки. А вам? | Harminckét éves vagyok. És ön? | | a kor elé мені́ kell, nem я
+Скі́льки вам ро́ків? | Hány éves ön? ; Hány évesek vagytok? | phr | | Ді́ду Степа́не, скі́льки вам ро́ків? | Sztepan nagypapa, hány éves tetszik lenni? | | hölgytől csak óvatosan kérdezd
+Їй шість ро́ків. | Hatéves. (lányról, nőről) | phr | | Це Марі́йка, їй шість ро́ків. | Ő Marijka, hatéves. | |
+Йому́ два́дцять оди́н рік. | Huszonegy éves. (férfiról) | phr | | Мій брат працю́є, йому́ два́дцять оди́н рік. | Az öcsém huszonegy éves, már dolgozik. | | az utolsó szám оди́н, ezért рік
+Яки́й у вас но́мер телефо́ну? | Mi a telefonszáma? | phr | | Ви́бачте, яки́й у вас но́мер телефо́ну? | Elnézést, mi a telefonszáma? | 📱 | a nulla ukránul: нуль
+
+## patterns
+З вас {сто гри́вень}. = {Száz hrivnya} lesz. | два́дцять одна́ гри́вня = Huszonegy hrivnya ; со́рок дві гри́вні = Negyvenkét hrivnya ; вісімдеся́т п’ять гри́вень = Nyolcvanöt hrivnya ; три́ста гри́вень = Háromszáz hrivnya
+Мені́ {три́дцять два ро́ки}. = {Harminckét éves} vagyok. | два́дцять оди́н рік = Huszonegy éves ; со́рок три ро́ки = Negyvenhárom éves ; п’ятдеся́т ро́ків = Ötvenéves ; шістдеся́т чоти́ри ро́ки = Hatvannégy éves
+{Дві ка́ви}, будь ла́ска. = {Két kávét} kérek. | Одну́ ка́ву = Egy kávét ; Три борщі́ = Három borscsot ; Чоти́ри пироги́ = Négy pitét ; П’ять голубці́в = Öt töltött káposztát ; Де́сять яє́ць = Tíz tojást
+Скі́льки ко́штує {ка́ва}? = Mennyibe kerül {a kávé}? | хліб = a kenyér ; молоко́ = a tej ; ковбаса́ = a kolbász ; борщ = a borscs ; пирі́г = a pite
+Це наш кіт, йому́ {три ро́ки}. = Ő a macskánk, {hároméves}. | оди́н рік = egyéves ; чоти́ри ро́ки = négyéves ; сім ро́ків = hétéves ; двана́дцять ро́ків = tizenkét éves
+Я вчу украї́нську вже {рік}. = Már {egy éve} tanulok ukránul. | два ро́ки = két éve ; чоти́ри ро́ки = négy éve ; п’ять ро́ків = öt éve ; де́сять ро́ків = tíz éve
+
+## drills
+Ка́ва ко́штує со́рок {гри́вень}. = A kávé negyven hrivnyába kerül. | гри́вні ; гри́вня | öttől felfelé: гри́вень
+З вас два́дцять одна́ {гри́вня}. = Huszonegy hrivnya lesz. | гри́вні ; гри́вень | az utolsó szám egy: гри́вня
+Чай ко́штує три́дцять три {гри́вні}. = A tea harminchárom hrivnyába kerül. | гри́вень ; гри́вня | 2, 3, 4 után: гри́вні
+Мені́ три́дцять два {ро́ки}. = Harminckét éves vagyok. | ро́ків ; рік | 2, 3, 4 után: ро́ки
+Миха́йлику де́в’ять {ро́ків}. = Mihajlik kilencéves. | ро́ки ; рік | öttől felfelé: ро́ків
+Соба́ці вже двана́дцять {ро́ків}. = A kutya már tizenkét éves. | ро́ки ; рік | 11–14 után is ро́ків
+{Дві} ка́ви, будь ла́ска. = Két kávét kérek. | Два ; Дво́є | nőnemű szó előtt: дві
+{Мені́} три́дцять ро́ків. = Harmincéves vagyok. | Я ; Мене́ | „nekem harminc év”: мені́
+
+## dialog | Két kávé és egy szelet pite | Olenával beültetek egy kis ungvári kávézóba. Te mész a pulthoz, de az árak sehol sincsenek kiírva. | Kérdezd meg az árakat, rendelj kettőtöknek, és tudd meg, mennyi lesz! | f
+P: До́брий день! Що бу́дете? = Jó napot! Mit parancsol?
+M: Köszönj, és kérdezd meg, mennyibe kerül a kávé! => До́брий день! Скі́льки ко́штує ка́ва? = Jó napot! Mennyibe kerül a kávé? | скі́льки ; ка́ва
+P: П’ятдеся́т п’ять гри́вень. = Ötvenöt hrivnya.
+M: Ez rendben van. Kérj két kávét! => До́бре. Дві ка́ви, будь ла́ска. = Jó. Két kávét kérek. | дві ; ка́ви
+P: Є ще дома́шній пирі́г. Ду́же смачни́й! = Van még házi pite is. Nagyon finom!
+M: Kérdezd meg, mennyi a pite! => А скі́льки ко́штує пирі́г? = És mennyibe kerül a pite? | скі́льки
+P: Шмато́чок – сімдеся́т ві́сім гри́вень, але́ сього́дні – шістдеся́т три. = Egy szelet hetvennyolc hrivnya, de ma csak hatvanhárom.
+M: Túl gyors volt. Kérd meg, hogy írja le az árat! => Ви́бачте, напиші́ть ціну́, будь ла́ска. = Elnézést, írja le az árat, kérem. | напиші́ть
+O: Túl gyors volt. Kérd meg, hogy beszéljen lassabban! => Ви́бачте, говорі́ть пові́льніше, будь ла́ска. = Elnézést, beszéljen lassabban, kérem. | пові́льніше
+P: Ось: шістдеся́т три гри́вні. = Tessék: hatvanhárom hrivnya.
+M: Nem drága. Kérj egy szeletet, és kérdezd meg, mennyi lesz! => Оди́н шмато́чок, будь ла́ска. Скі́льки з ме́не? = Egy szeletet kérek. Mennyi lesz? | оди́н ; скі́льки >> З вас сто сімдеся́т три гри́вні. = Százhetvenhárom hrivnya lesz.
+O: Nem kérsz pitét. Kérdezd meg, mennyi lesz a két kávé! => Ні, дя́кую. Скі́льки з ме́не? = Köszönöm, nem kérek. Mennyi lesz? | ні ; скі́льки >> З вас сто де́сять гри́вень. = Száztíz hrivnya lesz.
+P: Яки́й у вас но́мер телефо́ну? У нас є бо́нуси. = Mi a telefonszáma? Nálunk pontokat lehet gyűjteni.
+M: Mondd, hogy magyar számod van! => У ме́не уго́рський но́мер. = Magyar számom van. | уго́рський >> Нічо́го страшно́го! Смачно́го! = Semmi baj! Jó étvágyat!
+
+## story | Hány éves a nagypapa? | f
+Вся сім’я́ тут, на столі́ чай і пирі́г. = Itt van az egész család, az asztalon tea és pite.
+Марі́йка все хо́че зна́ти: «Ма́рку, скі́льки тобі́ ро́ків?» = Marijka mindent tudni akar: „Márk, hány éves vagy?”
+«Мені́ три́дцять два ро́ки. А тобі́?» = „Harminckettő. És te?”
+«Мені́ вже шість! Ді́ду, а тобі́?» = „Én már hat vagyok! Nagypapa, és te?”
+«Мені́ со́рок ві́сім», – ка́же дід Степа́н. = „Én negyvennyolc” – mondja Sztepan nagypapa.
+Марк не розумі́є: Оле́ні вже три́дцять! = Márk nem érti: hiszen Olena már harminc!
+Ба́ба Га́нна пи́ше: ві́сім, чоти́ри. = Hanna nagymama leírja: nyolc, négy.
+«Степа́не, тобі́ вісімдеся́т чоти́ри ро́ки!» = „Sztepan, te nyolcvannégy éves vagy!”
+Дід сиди́ть навпро́ти: «А я ба́чу со́рок ві́сім!» = A nagypapa szemben ül: „Én negyvennyolcat látok!”
+Марі́йка теж пи́ше: шість. = Marijka is leírja: hat.
+«Ді́ду, скі́льки мені́ ро́ків?» – «Де́в’ять!» = „Nagypapa, hány éves vagyok?” – „Kilenc!”
+q: Hány éves Márk? | harminckettő | harminc | negyvennyolc
+q: Hány éves igazából Sztepan nagypapa? | nyolcvannégy | negyvennyolc | hatvannégy
+q: Miért lesz a hatból kilenc? | a nagypapa a túloldalról nézi | Marijka rosszul írta le | Mihajlik válaszolt Marijka helyett

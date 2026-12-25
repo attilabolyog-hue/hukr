@@ -1,0 +1,112 @@
+# u09 | Tetszik, fázom, éhes vagyok | A1 | 5
+goal: Elmondod, mi tetszik, hogy érzed magad, és mire van szükséged.
+
+## grammar
+title: „Nekem hideg van”: мені́ хо́лодно
+rule: Ha fázol, ha tetszik vagy kell valami, az ukrán nem az „én”, hanem a „nekem” szóval kezd: мені́ хо́лодно, мені́ подо́бається, мені́ тре́ба йти. Ha másról beszélsz, csak ezt az első szót cseréled le: тобі́ хо́лодно, йому́ хо́лодно. A не utána jön: мені́ не хо́лодно.
+table: ki fázik? | ukránul
+row: én | мені́ хо́лодно
+row: te | тобі́ хо́лодно
+row: ő (férfi) | йому́ хо́лодно
+row: ő (nő) | їй хо́лодно
+row: mi | нам хо́лодно
+row: ti, ön | вам хо́лодно
+row: ők | їм хо́лодно
+ex: Мені́ подо́бається Закарпа́ття. = Tetszik nekem Kárpátalja.
+ex: Йому́ тре́ба працюва́ти. = Dolgoznia kell.
+ex: Їй не стра́шно. = Ő nem fél.
+trap: A „fázom” nem Я холо́дний, mert az azt jelenti, hogy hideg a tested. Így jó: Мені́ хо́лодно.
+
+## items
+мені́ | nekem | pron | | Мені́ чай, будь ла́ска. | Nekem egy teát, kérem. | |
+Мені́ хо́лодно. | Fázom. | phr | | Мо́жна гаря́чий чай? Мені́ хо́лодно. | Kaphatok egy forró teát? Fázom. | 🥶 | szó szerint: „nekem hideg van”
+тобі́ | neked | pron | | Це тобі́, Оле́но! | Ez a tiéd, Olena! | | ajándék átadásakor is ezt mondod
+вам | önnek ; nektek | pron | | Вам уже́ кра́ще? | Jobban van már? | |
+Вам не жа́рко? | Nincs melege? ; Nincs melegetek? | phr | | Па́не Іва́не, вам не жа́рко? | Ivan bácsi, nincs melege? | 🥵 |
+йому́ | neki (férfinak) | pron | | Йому́ до́бре, він удо́ма. | Neki jó, ő otthon van. | |
+їй | neki (nőnek) | pron | | Їй бі́льше подо́бається чай. | Neki jobban ízlik a tea. | |
+нам | nekünk | pron | | Нам тре́ба хліб і молоко́. | Kell nekünk kenyér meg tej. | |
+їм | nekik | pron | | Їм там не хо́лодно? | Nem fáznak ott? | | ugyanígy hangzik a я їм, vagyis „eszem”
+подо́батися | tetszeni ; ízleni | v | я подо́баюся, ти подо́баєшся, вони́ подо́баються; док. сподо́батися | Тобі́ подо́баються мої́ фо́то? | Tetszenek a fotóim? | 👍 | egy dolog подо́бається, több dolog подо́баються
+Мені́ ду́же подо́бається! | Nagyon tetszik! ; Nagyon ízlik! | phr | | Яка́ га́рна кварти́ра! Мені́ ду́же подо́бається! | De szép lakás! Nagyon tetszik! | 😍 |
+Тобі́ подо́бається? | Tetszik? ; Ízlik? | phr | | Це мій борщ. Тобі́ подо́бається? | Ez az én borscsom. Ízlik? | |
+Вам тут подо́бається? | Tetszik itt önnek? ; Tetszik nektek itt? | phr | | Це на́ше село́. Вам тут подо́бається? | Ez a mi falunk. Tetszik itt önnek? | |
+Мені́ не подо́бається. | Nem tetszik. ; Nem ízlik. | phr | | Це фо́то мені́ не подо́бається. | Ez a fotó nem tetszik. | 👎 |
+люби́ти | szeretni | v | я люблю́, ти лю́биш, вони́ лю́блять | Ми лю́бимо на́ше мале́ньке село́. | Szeretjük a mi kis falunkat. | |
+му́зика | zene | n.f | | Вам подо́бається уго́рська му́зика? | Tetszik önnek a magyar zene? | 🎵 |
+Я люблю́ цю му́зику. | Szeretem ezt a zenét. | phr | | Богда́не, я люблю́ цю му́зику! | Bohdan, szeretem ezt a zenét! | 🎶 |
+Я тебе́ коха́ю. | Szeretlek. | phr | | На добра́ніч, Оле́но. Я тебе́ коха́ю. | Jó éjszakát, Olena. Szeretlek. | ❤️ | csak szerelmeseknek; családnak, barátnak: люблю́
+Як ти почува́єшся? | Hogy érzed magad? | phr | | Яри́но, як ти почува́єшся? | Jarina, hogy érzed magad? | | önözve: Як ви почува́єтеся?
+норма́льно | megvagyok ; rendben ; normálisan | adv | | Як спра́ви? – Норма́льно, дя́кую. | Hogy vagy? – Megvagyok, köszönöm. | 👌 |
+Мені́ до́бре тут. | Jól érzem itt magam. ; Jó nekem itt. | phr | | Дя́кую, мені́ до́бре тут. | Köszönöm, jól érzem itt magam. | 😊 |
+Мені́ пога́но. | Rosszul vagyok. | phr | | Допоможі́ть, будь ла́ска, мені́ пога́но! | Segítsen, kérem, rosszul vagyok! | 🤢 |
+Мені́ вже кра́ще. | Már jobban vagyok. | phr | | Нічо́го страшно́го, мені́ вже кра́ще. | Semmi baj, már jobban vagyok. | |
+голо́дний | éhes | adj | голо́дна, голо́дне, голо́дні | Ді́ти вже голо́дні. | A gyerekek már éhesek. | |
+Я ду́же голо́дний. | Nagyon éhes vagyok. | phr | | Я ду́же голо́дний, де борщ? | Nagyon éhes vagyok, hol a borscs? | | itt я kell, mert melléknév; nő: голо́дна
+вто́млений | fáradt | adj | вто́млена, вто́млене, вто́млені | Ма́ма вже ду́же вто́млена. | Anya már nagyon fáradt. | |
+Я тро́хи вто́млений. | Kicsit fáradt vagyok. | phr | | Ви́бачте, я тро́хи вто́млений. | Elnézést, kicsit fáradt vagyok. | 🥱 | férfi mondja így; nő: вто́млена
+ра́дий | örül ; boldog | adj | ра́да, ра́де, ра́ді | Ми ду́же ра́ді, Ма́рку! | Nagyon örülünk, Márk! | |
+тре́ба | kell ; szükséges | adv | | Тре́ба говори́ти пові́льно. | Lassan kell beszélni. | | sosem változik
+Мені́ тре́ба йти. | Mennem kell. | phr | | Дя́кую за ка́ву, мені́ тре́ба йти. | Köszönöm a kávét, mennem kell. | 🚶 |
+Мені́ тре́ба в туале́т. | Ki kell mennem a vécére. ; Vécére kell mennem. | phr | | Перепро́шую, мені́ тре́ба в туале́т. | Elnézést, ki kell mennem a vécére. | 🚽 |
+Що вам тре́ба? | Mire van szüksége? ; Mi kell önnek? | phr | | Вам пога́но? Що вам тре́ба? | Rosszul van? Mire van szüksége? | | mérges hangon: „Mit akar?”
+чому́ | miért | adv | | Чому́ ти не їси́? | Miért nem eszel? | ❓ |
+мабу́ть | valószínűleg ; biztos ; talán | adv | | Він, мабу́ть, ще спить. | Valószínűleg még alszik. | |
+Мені́ здає́ться, він спить. | Azt hiszem, alszik. (férfiról) ; Szerintem alszik. | phr | | Ти́хо! Мені́ здає́ться, він спить. | Csend! Azt hiszem, alszik. | 😴 |
+ціка́во | érdekes ; érdekesen | adv | | Мені́ ціка́во, що це за сло́во. | Kíváncsi vagyok, milyen szó ez. | | мені́ ціка́во: „érdekel, kíváncsi vagyok”
+ве́село | vidáman ; vidám ; jó móka | adv | | Нам ду́же ве́село ра́зом. | Nagyon jól szórakozunk együtt. | 🥳 |
+Йому́ ну́дно. | Unatkozik. (fiúról, férfiról) | phr | | Миха́йлик не спить, йому́ ну́дно. | Mihajlik nem alszik, unatkozik. | | lányra, nőre: Їй ну́дно.
+стра́шно | ijesztő ; félelmetes | adv | | Ой, як стра́шно! Це ваш соба́ка? | Jaj, de ijesztő! Ez az ön kutyája? | 😱 |
+Тобі́ не стра́шно? | Nem félsz? | phr | | Марі́йко, тобі́ не стра́шно? | Marijka, nem félsz? | |
+Мені́ все одно́. | Nekem mindegy. | phr | | Чай чи ка́ву? – Мені́ все одно́. | Teát vagy kávét? – Nekem mindegy. | 🤷 |
+
+## patterns
+Мені́ {хо́лодно}. = {Fázom}. | жа́рко = Melegem van ; ну́дно = Unatkozom ; пога́но = Rosszul vagyok ; стра́шно = Félek
+{Мені́} тре́ба йти. = {Mennem} kell. | Тобі́ = Menned ; Їй = Mennie ; Нам = Mennünk ; Їм = Menniük
+Мені́ подо́бається {твоє́ мі́сто}. = Tetszik {a városod}. | ва́ше село́ = a falujuk ; твоя́ кварти́ра = a lakásod ; ця му́зика = ez a zene ; це фо́то = ez a fotó
+Тобі́ не {хо́лодно}? = Nem {fázol}? | стра́шно = félsz ; ну́дно = unatkozol ; пога́но = vagy rosszul ; ва́жко = nehéz neked
+Мені́ тре́ба {працюва́ти}. = {Dolgoznom kell}. | ї́сти = Ennem kell ; поду́мати = Gondolkodnom kell ; говори́ти пові́льно = Lassan kell beszélnem ; вчи́ти слова́ = Szavakat kell tanulnom
+Я ще не {голо́дний}. = Még nem vagyok {éhes}. | вто́млений = fáradt ; одру́жений = nős ; гото́вий = kész ; стари́й = öreg
+
+## drills
+{Мені́} хо́лодно. = Fázom. | Я ; Мене́ | érzésnél мені́, nem я
+{Йому́} ду́же подо́бається борщ. = Nagyon ízlik neki a borscs. | Він ; Його́ | „neki” ízlik: йому́
+Оле́но, {тобі́} не жа́рко? = Olena, nincs meleged? | ти ; тебе́ | „neked” van meleged: тобі́
+Я ду́же {голо́дний}. = Nagyon éhes vagyok. | голо́дна ; го́лодно | я után melléknév, férfiként -ий
+{Їй} тре́ба йти, вона́ працю́є. = Mennie kell, dolgozik. | Вона́ ; Її́ | „neki” kell mennie: їй
+{Нам} тут ду́же ве́село! = Nagyon jól szórakozunk itt! | Ми ; Нас | érzésnél нам, nem ми
+Вам {подо́бається} на́ше мі́сто? = Tetszik önnek a városunk? | подо́баєтеся ; подо́баються | egy dolog tetszik: egyes szám
+Їм {подо́баються} твої́ фо́то. = Tetszenek nekik a fotóid. | подо́бається ; подо́баємося | több dolog tetszik: többes szám
+
+## dialog | Este az udvaron | Este kint ültök az udvaron, Bohdan gitározik. Hideg van, és még nem vacsoráztál. | Mondd el, mi tetszik, hogy érzed magad, és mire van szükséged! | m
+P: Ма́рку, тобі́ подо́бається ця му́зика? = Márk, tetszik ez a zene?
+M: Mondd, hogy nagyon tetszik! => Так, мені́ ду́же подо́бається! = Igen, nagyon tetszik! | подо́бається >> Дя́кую, дру́же! = Kösz, barátom!
+P: Тобі́ не хо́лодно? = Nem fázol?
+M: Valld be, hogy egy kicsit fázol! => Мені́ тро́хи хо́лодно. = Egy kicsit fázom. | хо́лодно
+O: Nyugtasd meg, hogy jól érzed itt magad! => Ні, дя́кую, мені́ до́бре тут. = Nem, köszönöm, jól érzem itt magam. | до́бре
+P: Ось гаря́чий чай. А як ти почува́єшся? = Itt egy forró tea. És hogy érzed magad?
+M: Köszönd meg, és mondd, hogy kicsit fáradt vagy! => Дя́кую! Я тро́хи вто́млений. = Köszönöm! Kicsit fáradt vagyok. | вто́млений
+O: Köszönd meg, és mondd, hogy nagyon éhes vagy! => Дя́кую! Я ду́же голо́дний. = Köszönöm! Nagyon éhes vagyok. | голо́дний
+P: Зрозумі́ло. Ма́ма вже ро́бить варе́ники. З м’я́сом чи з карто́плею? = Értem. Anya már csinálja a vareniket. Hússal vagy krumplival?
+M: Neked mindegy. => Мені́ все одно́. = Nekem mindegy. | одно́ >> Мені́ теж! = Nekem is!
+P: А де Оле́на? = És hol van Olena?
+M: Szerinted alszik. => Мені́ здає́ться, вона́ спить. = Azt hiszem, alszik. | спить
+P: Спить? Їй пога́но? = Alszik? Rosszul van?
+M: Nyugtasd meg: már jobban van, csak fáradt! => Ні, їй уже́ кра́ще. Вона́ про́сто вто́млена. = Nem, már jobban van. Csak fáradt. | кра́ще ; вто́млена
+P: Гара́зд. Тоді́ ході́мо ї́сти! = Rendben. Akkor gyerünk enni!
+M: Egy perc: előbb ki kell menned a vécére. => Одну́ хвили́нку, мені́ тре́ба в туале́т. = Egy perc, ki kell mennem a vécére. | туале́т >> До́бре, я тут. = Jó, itt leszek.
+
+## story | Az utolsó szelet | f
+До́брий ве́чір! Вся сім’я́ вдо́ма. = Jó estét! Az egész család otthon van.
+На столі́ ще є мале́нький шмато́чок пирога́. = Az asztalon van még egy kis szelet pite.
+«Ма́рку, тобі́ подо́бається пирі́г?» = „Márk, ízlik a pite?”
+«Так, ду́же! Але́ я бі́льше не мо́жу». = „Igen, nagyon! De nem bírok többet.”
+«А тобі́ ще шмато́чок, Богда́не?» – «Ні, я си́тий». = „És te kérsz még egy szeletet, Bohdan?” – „Nem, tele vagyok.”
+«А діду́сь?» – «Мені́ здає́ться, він спить». = „És nagypapa?” – „Azt hiszem, alszik.”
+«Так, він, мабу́ть, ду́же вто́млений». = „Igen, biztos nagyon fáradt.”
+«Тоді́ пирі́г мені́!» – гово́рить Миха́йлик. = „Akkor a pite az enyém!” – mondja Mihajlik.
+«Ні, мені́!» – гово́рить діду́сь. = „Nem, az enyém!” – mondja nagypapa.
+Він не спить. Він про́сто голо́дний! = Nem alszik. Csak éhes!
+q: Mi maradt az asztalon? | egy kis szelet pite | egy tányér borscs | egy csésze kávé
+q: Mit hisznek nagypapáról? | hogy alszik | hogy fázik | hogy nem szereti a pitét
+q: Miért nem Mihajliké a pite? | mert nagypapa is kéri | mert Márk megette | mert már kihűlt

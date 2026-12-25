@@ -1,0 +1,107 @@
+# u16 | Busz, marsrutka, vonat | A1 | 8
+goal: Jegyet veszel, megkérdezed, melyik járat visz oda, és szólsz a sofőrnek, hogy álljon meg.
+
+## grammar
+title: Hova? – у/на és до
+rule: Gyalog іти́, járművel ї́хати. „Hova?” esetén у/на után tárgyeset áll (в шко́лу, на робо́ту, в магази́н), városneveknél és célpontnál inkább до + birtokos eset: до Льво́ва, до Мука́чева.
+table: hol? | hova?
+row: у шко́лі | у шко́лу
+row: на робо́ті | на робо́ту
+row: в магази́ні | в магази́н
+row: у Льво́ві | до Льво́ва
+row: в Мука́чеві | до Мука́чева
+ex: Я йду в магази́н. = Megyek a boltba.
+ex: Ми ї́демо на вокза́л. = Az állomásra megyünk.
+ex: Я ї́ду до Льво́ва. = Lvivbe utazom.
+trap: A magyar „megyek” kétféle: busszal vagy autóval nem я йду, hanem я ї́ду.
+
+## items
+Куди́ ви ї́дете? | Hova utazik? ; Hova mennek? | phr | | До́брий день! Куди́ ви ї́дете? | Jó napot! Hova utazik? | |
+куди́ | hova | adv | | Куди́ ти йдеш так ра́но? | Hova mész ilyen korán? | |
+Я ї́ду до Льво́ва. | Lvivbe utazom. | phr | | У п’я́тницю я ї́ду до Льво́ва. | Pénteken Lvivbe utazom. | 🧳 |
+Я йду в магази́н. | Megyek a boltba. | phr | | Ма́мо, я йду в магази́н. | Anya, megyek a boltba. | 🛒 | Olena anyját is szólíthatod így
+іти́ | menni (gyalog) | v | я йду, ти йдеш, вони́ йдуть; док. піти́ | Ді́ти йдуть у шко́лу. | A gyerekek iskolába mennek. | 🚶 |
+ї́хати | menni (járművel) ; utazni | v | я ї́ду, ти ї́деш, вони́ ї́дуть; док. пої́хати | Та́то ї́де на робо́ту маши́ною. | Apa autóval megy dolgozni. | 🚗 |
+Ході́мо додо́му! | Menjünk haza! | phr | | Уже́ пі́зно. Ході́мо додо́му! | Már késő. Menjünk haza! | 🏠 |
+додо́му | haza | adv | | Яри́на ї́де додо́му вра́нці. | Jarina reggel megy haza. | | удо́ма: otthon
+до | -hoz ; -ba, -be ; -ig | prep | | Цей по́тяг ї́де до Ки́єва. | Ez a vonat Kijevbe megy. | | utána birtokos eset
+Оди́н квито́к до Мука́чева. | Egy jegyet kérek Munkácsra. | phr | | Оди́н квито́к до Мука́чева, будь ла́ска. | Egy jegyet kérek Munkácsra. | 🎫 |
+квито́к | jegy | n.m | мн. квитки́, род. квитка́ | У ме́не вже є квито́к. | Már van jegyem. | |
+Туди́ й наза́д. | Oda-vissza. | phr | | Два квитки́ туди́ й наза́д. | Két retúrjegyet kérek. | 🔁 |
+туди́ | oda | adv | | Ми ча́сто ї́здимо туди́ влі́тку. | Nyáron gyakran járunk oda. | |
+сюди́ | ide | adv | | Іди́ сюди́, тут ві́льно. | Gyere ide, itt van hely. | |
+авто́бус | busz | n.m | мн. авто́буси | Авто́бус уже́ на зупи́нці. | A busz már a megállóban van. | 🚌 |
+маршру́тка | marsrutka ; iránytaxi | n.f | мн. маршру́тки | Маршру́тка до Ху́ста по́вна. | A huszti marsrutka tele van. | 🚐 | kisbusz, fix útvonalon
+по́тяг | vonat | n.m | мн. по́тяги, род. по́тяга | Нічни́й по́тяг ї́де до Ки́єва. | Az éjszakai vonat Kijevbe megy. | 🚆 | így is: по́їзд
+вокза́л | pályaudvar ; állomás | n.m | мн. вокза́ли | Васи́ль ї́де на вокза́л. | Vaszil kimegy az állomásra. | 🚉 |
+зупи́нка | megálló | n.f | мн. зупи́нки | Зупи́нка навпро́ти апте́ки. | A megálló a patikával szemben van. | 🚏 |
+Цей авто́бус ї́де в центр? | Ez a busz a központba megy? | phr | | Ви́бачте, цей авто́бус ї́де в центр? | Elnézést, ez a busz a központba megy? | |
+Коли́ насту́пний по́тяг? | Mikor megy a következő vonat? | phr | | Скажі́ть, коли́ насту́пний по́тяг? | Mondja, mikor megy a következő vonat? | 🕒 |
+насту́пний | következő | adj | насту́пна, насту́пне, насту́пні | Насту́пний авто́бус о тре́тій. | A következő busz háromkor megy. | |
+З яко́ї ко́лії? | Melyik vágányról? | phr | | По́тяг до Льво́ва – з яко́ї ко́лії? | A lvivi vonat melyik vágányról indul? | 🛤️ |
+ваго́н | vagon ; kocsi (vonaton) | n.m | мн. ваго́ни | У нас п’я́тий ваго́н. | Az ötös kocsiban vagyunk. | 🚃 |
+мі́сце | hely ; ülőhely | n.n | мн. місця́ | Моє́ мі́сце бі́ля вікна́. | Az én helyem az ablaknál van. | 💺 |
+Скі́льки ко́штує прої́зд? | Mennyi a viteldíj? ; Mennyibe kerül az út? | phr | | Скажі́ть, скі́льки ко́штує прої́зд? | Mondja, mennyibe kerül egy út? | 💵 |
+Переда́йте, будь ла́ска, за прої́зд. | Adja előre a viteldíjat, kérem. | phr | | Переда́йте, будь ла́ска, за прої́зд. За двох! | Adja előre, kérem, a viteldíjat. Két főre! | | a pénz kézről kézre megy előre
+воді́й | sofőr | n.m | мн. водії́, род. водія́ | Наш та́то – воді́й. | Az apánk sofőr. | 🧑‍✈️ |
+Ви вихо́дите? | Leszáll? | phr | | Перепро́шую, ви вихо́дите? | Bocsánat, leszáll? | | tolakodás helyett ezt kérdezik
+Де мені́ вихо́дити? | Hol kell leszállnom? | phr | | Скажі́ть, де мені́ вихо́дити? | Mondja, hol kell leszállnom? | ❓ |
+на насту́пній зупи́нці | a következő megállónál | phr | | Я вихо́джу на насту́пній зупи́нці. | A következő megállónál szállok le. | |
+Зупині́ть, будь ла́ска. | Álljon meg, kérem. | phr | | Бі́ля шко́ли зупині́ть, будь ла́ска. | Az iskolánál álljon meg, kérem. | ✋ | hangosan, a sofőrnek
+Тут ві́льно? | Szabad ez a hely? | phr | | До́брий день! Тут ві́льно? | Jó napot! Szabad ez a hely? | |
+ві́льний | szabad | adj | ві́льна, ві́льне, ві́льні | Це оста́ннє ві́льне мі́сце. | Ez az utolsó szabad hely. | |
+Тут за́йнято. | Ez foglalt. | phr | | Ви́бачте, тут за́йнято. | Elnézést, ez foglalt. | ⛔ |
+че́рез | át ; múlva | prep | | Авто́бус бу́де че́рез п’ять хвили́н. | Öt perc múlva jön a busz. | |
+чека́ти | várni | v | я чека́ю, ти чека́єш, вони́ чека́ють; док. зачека́ти | Зачека́йте, будь ла́ска, хвили́нку! | Várjon egy percet, kérem! | ⏳ |
+Я чека́ю на авто́бус. | A buszt várom. | phr | | Я на зупи́нці, чека́ю на авто́бус. | A megállóban vagyok, a buszt várom. | | на + tárgyeset
+По́тяг запі́знюється. | Késik a vonat. | phr | | Ма́мо, по́тяг запі́знюється на годи́ну. | Anya, a vonat egy órát késik. | 🐢 |
+Ми вже ї́демо. | Már úton vagyunk. | phr | | Не хвилю́йтеся, ми вже ї́демо. | Ne aggódjanak, már jövünk. | |
+Щасли́вої доро́ги! | Jó utat! | phr | | Бува́й, щасли́вої доро́ги! | Szia, jó utat! | 👋 |
+
+## patterns
+Я йду в {магази́н}. = Megyek {a boltba}. | апте́ку = a patikába ; шко́лу = az iskolába ; це́ркву = a templomba ; центр = a központba
+Ми ї́демо на {вокза́л}. = {Az állomásra} megyünk. | робо́ту = Dolgozni ; пло́щу = A térre ; рі́чку = A folyóhoz ; база́р = A piacra
+Я ї́ду до {Льво́ва}. = {Lvivbe} utazom. | Мука́чева = Munkácsra ; Ки́єва = Kijevbe ; У́жгорода = Ungvárra ; Ху́ста = Husztra
+Оди́н квито́к до {Мука́чева}, будь ла́ска. = Egy jegyet kérek {Munkácsra}. | Льво́ва = Lvivbe ; Ки́єва = Kijevbe ; У́жгорода = Ungvárra ; Ху́ста = Husztra
+Цей авто́бус ї́де {в центр}? = Ez a busz {a központba} megy? | на вокза́л = az állomásra ; до шко́ли = az iskolához ; до Ху́ста = Husztra ; на база́р = a piacra
+
+## drills
+Я йду в {апте́ку}. = Megyek a patikába. | апте́ці ; апте́ка | hova? tárgyeset
+Ді́ти йдуть у {шко́лу}. = A gyerekek iskolába mennek. | шко́лі ; шко́ла | hova? -у
+Ми ї́демо до {Льво́ва}. = Lvivbe megyünk. | Львів ; Льво́ві | до + birtokos eset
+Ма́ма ї́де на {робо́ту}. = Anya munkába megy. | робо́ті ; робо́та | hova? на робо́ту
+Я {ї́ду} авто́бусом. = Busszal megyek. | йду ; ї́хати | járművel ї́хати
+Зупи́нка бли́зько, я {йду} пі́шки. = A megálló közel van, gyalog megyek. | ї́ду ; іти́ | gyalog іти́
+{Куди́} ти йдеш? = Hova mész? | Де ; Зві́дки | hova? куди́
+Та́то за́раз на {вокза́лі}. = Apa most az állomáson van. | вокза́л ; вокза́лу | itt hol?, nem hova?
+
+## dialog | A marsrutkán | Ungváron szállsz fel a huszti marsrutkára. Olena a város szélén vár a templomnál. | Fizess, és szállj le a jó helyen. | m
+P: Куди́ ї́дете? = Hova megy?
+M: Mondd, hogy Husztig! => До Ху́ста, будь ла́ска. = Husztig, kérem. | ху́ста
+P: П’ятдеся́т гри́вень. = Ötven hrivnya.
+M: Add oda, és kérdezd meg, szabad-e a hely! => Ось, будь ла́ска. Тут ві́льно? = Tessék. Szabad ez a hely? | ві́льно
+P: Так, сіда́йте. = Igen, üljön le.
+M: Kérdezd meg, hol kell leszállnod a templomhoz! => Де мені́ вихо́дити? Мені́ тре́ба до це́ркви. = Hol szálljak le? A templomhoz kell mennem. | вихо́дити ; це́ркви >> Я скажу́. = Majd szólok.
+O: Kérd meg, hogy szóljon a templomnál! => Скажі́ть, будь ла́ска, коли́ бу́де це́рква. = Szóljon, kérem, ha a templomhoz érünk. | це́рква >> До́бре, скажу́. = Jó, szólok.
+P: Молоди́й чолові́че, переда́йте за прої́зд! = Fiatalember, adja előre a viteldíjat!
+M: Nem érted, mit akar. Kérd meg, hogy ismételje el! => Повторі́ть, будь ла́ска. = Mondja még egyszer, kérem. | повторі́ть >> Гро́ші! Переда́йте водіє́ві! = A pénzt! Adja előre a sofőrnek!
+P: А це ва́ша це́рква. Ви вихо́дите? = Itt a temploma. Leszáll?
+M: Igen, kérd, hogy álljon meg! => Так, зупині́ть, будь ла́ска! = Igen, álljon meg, kérem! | зупині́ть
+O: Még nem a jó templom: a következő megállónál szállsz le. => Ні, на насту́пній зупи́нці. = Nem, a következő megállónál. | насту́пній >> До́бре. Ось і вона́. = Rendben. Itt is van.
+P: Щасли́во! = Minden jót!
+M: Köszönd meg, és köszönj el! => Дя́кую, до поба́чення! = Köszönöm, viszontlátásra! | дя́кую
+
+## story | Rossz irány | m
+Сього́дні Марк ї́де до Мука́чева. = Márk ma Munkácsra megy.
+Там його́ чека́є Богда́н. = Ott várja Bohdan.
+Марк купу́є квито́к і сіда́є в авто́бус. = Márk jegyet vesz, és felszáll a buszra.
+Бі́ля ньо́го сиди́ть ба́бця з ку́ркою. = Mellette egy nénike ül egy tyúkkal.
+«Куди́ ти ї́деш, си́нку?» = „Hova mész, fiam?”
+«До Мука́чева». = „Munkácsra.”
+«Ой! Цей авто́бус ї́де до У́жгорода!» = „Jaj! Ez a busz Ungvárra megy!”
+Марк кричи́ть: «Зупині́ть, будь ла́ска!» = Márk elkiáltja magát: „Álljon meg, kérem!”
+Воді́й сміє́ться: «Ба́бо Ні́но, ми ї́демо до Мука́чева!» = A sofőr nevet: „Nina néni, Munkácsra megyünk!”
+Ба́бця ка́же: «А я ду́мала, що до У́жгорода. То це мені́ тре́ба вихо́дити!» = A néni így szól: „Én meg azt hittem, Ungvárra. Akkor nekem kell leszállnom!”
+q: Hova akar menni Márk? | Munkácsra | Ungvárra | Husztra
+q: Ki ül mellette? | egy nénike tyúkkal | Bohdan | egy sofőr
+q: Ki volt rossz buszon? | a nénike | Márk | Bohdan

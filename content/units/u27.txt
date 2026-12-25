@@ -1,0 +1,105 @@
+# u27 | Folyamat vagy eredmény? | A2 | 14
+goal: Elmondod, mit csináltál a ház körül, mi van már kész, és mi nincs még.
+
+## grammar
+title: Múlt idő: csinálta vagy meg is csinálta
+rule: Múlt időben ugyanarra két ige van. A folyamatos azt mondja, mivel telt az idő: Я чита́в. A befejezett azt, hogy kész az eredmény: Я прочита́в. Gyakran egy előtag a különbség (роби́в, зроби́в), néha a tő (викида́в, ви́кинув). „До́вго”, „ці́лий день” mellé folyamatos jár.
+table: folyamat | eredmény
+row: роби́в | зроби́в
+row: прибира́в | прибра́в
+row: прав | ви́прав
+row: шука́в | знайшо́в
+ex: Я ці́лий день прибира́в. = Egész nap takarítottam.
+ex: Я вже прибра́в. = Már kitakarítottam.
+trap: A „Я роби́в це” nem azt jelenti, hogy elkészültél: ha kész, mondd, hogy Я це зроби́в.
+
+## items
+Що тре́ба зроби́ти? | Mit kell megcsinálni? | phr | | Ма́мо, що тре́ба зроби́ти? | Anya, mit kell megcsinálni? | 📝 |
+Ти вже зроби́в? | Megcsináltad már? | phr | | Ти вже зроби́в сніда́нок? | Megcsináltad már a reggelit? | | nőnek: зроби́ла
+Мені́ вдало́ся! | Sikerült! | phr | | Диви́сь, мені́ вдало́ся! Вона́ працю́є! | Nézd, sikerült! Működik! | 🙌 | szó szerint: „nekem sikerült”
+Ще не зроби́в. | Még nem csináltam meg. | phr | | Ви́бач, ще не зроби́в. | Bocsi, még nem csináltam meg. | ⏳ |
+прибира́ти | takarítani ; rendet rakni | v | я прибира́ю, ти прибира́єш, вони́ прибира́ють; док. прибра́ти | У субо́ту ми прибира́ємо кварти́ру. | Szombaton a lakást takarítjuk. | 🧹 |
+Я прибира́в ці́лий день. | Egész nap takarítottam. | phr | | Я прибира́в ці́лий день і ду́же вто́млений. | Egész nap takarítottam, és nagyon fáradt vagyok. | | folyamat: az időn van a hangsúly
+Я прибра́в у кімна́ті. | Kitakarítottam a szobában. | phr | | Ма́мо, я вже прибра́в у кімна́ті. | Anya, már kitakarítottam a szobában. | ✨ | eredmény: rend van
+пра́ти | mosni (ruhát) | v | я перу́, ти пере́ш, вони́ перу́ть; док. ви́прати | У неді́лю я не перу́. | Vasárnap nem mosok. | 🧺 |
+пра́льна маши́на | mosógép | phr | | На́ша пра́льна маши́на стара́, але́ до́бра. | A mosógépünk régi, de jó. | | szó szerint: „mosó gép”
+прасува́ти | vasalni | v | я прасу́ю, ти прасу́єш, вони́ прасу́ють; док. попрасува́ти | Бабу́ся прасу́є і слу́хає ра́діо. | A nagyi vasal, és rádiót hallgat. | |
+чи́стити | tisztítani ; pucolni | v | я чи́щу, ти чи́стиш, вони́ чи́стять; док. почи́стити | Дід чи́стить карто́плю на обі́д. | Nagypapa krumplit pucol ebédre. | | cipőre, zöldségre, fogra is
+части́на | rész ; egy része | n.f | мн. части́ни | Части́на робо́ти вже гото́ва. | A munka egy része már kész. | |
+Хто поми́в по́суд? | Ki mosogatott el? | phr | | Так чи́сто! Хто поми́в по́суд? | De tiszta minden! Ki mosogatott el? | 🍽️ |
+Ти ви́ніс сміття́? | Kivitted a szemetet? | phr | | Ма́рку, ти ви́ніс сміття́? | Márk, kivitted a szemetet? | 🗑️ | nőnek: ви́несла
+викида́ти | kidobni | v | я викида́ю, ти викида́єш, вони́ викида́ють; док. ви́кинути | Не викида́й хліб! | Ne dobd ki a kenyeret! | |
+лама́ти | törni ; elrontani | v | я лама́ю, ти лама́єш, вони́ лама́ють; док. злама́ти | Миха́йлик за́вжди щось лама́є. | Mihajlik mindig eltör valamit. | |
+Холоди́льник злама́вся. | Elromlott a hűtő. | phr | | Ой, холоди́льник злама́вся. | Jaj, elromlott a hűtő. | | szó szerint: „eltörte magát”
+ремонтува́ти | javítani ; szerelni ; felújítani | v | я ремонту́ю, ти ремонту́єш, вони́ ремонту́ють; док. відремонтува́ти | Та́то ремонту́є маши́ну ці́лий ра́нок. | Apa egész reggel az autót szereli. | 🔧 |
+Я сам це пола́годив. | Ezt én magam javítottam meg. | phr | | Диві́ться, я сам це пола́годив! | Nézzétek, ezt én magam javítottam meg! | 🛠️ | megjavítani: пола́годити
+губи́ти | elveszíteni ; elhagyni | v | я гублю́, ти гу́биш, вони́ гу́блять; док. загуби́ти | Я ча́сто гублю́ ключі́. | Gyakran elhagyom a kulcsaimat. | |
+Я загуби́в телефо́н. | Elvesztettem a telefonomat. | phr | | Здає́ться, я загуби́в телефо́н. | Azt hiszem, elvesztettem a telefonomat. | 📱 |
+Я до́вго шука́в ключі́. | Sokáig kerestem a kulcsokat. | phr | | Вра́нці я до́вго шука́в ключі́. | Reggel sokáig kerestem a kulcsokat. | 🔑 |
+знахо́дити | megtalálni (rendszeresen) | v | я знахо́джу, ти знахо́диш, вони́ знахо́дять; док. знайти́ | Ма́ма за́вжди все знахо́дить. | Anya mindig mindent megtalál. | 🔍 | múlt idő: знайшо́в, знайшла́
+Наре́шті знайшо́в! | Végre megtaláltam! | phr | | Ось вони́! Наре́шті знайшо́в! | Itt vannak! Végre megtaláltam! | 🎉 |
+Я вже прочита́в цю кни́гу. | Ezt a könyvet már elolvastam. | phr | | Дя́кую, але́ я вже прочита́в цю кни́гу. | Köszönöm, de ezt a könyvet már elolvastam. | 📖 |
+Я забу́в купи́ти хліб. | Elfelejtettem kenyeret venni. | phr | | Ой, ви́бач, я забу́в купи́ти хліб. | Jaj, bocsi, elfelejtettem kenyeret venni. | 🍞 |
+Я не встиг. | Nem volt rá időm. ; Nem értem rá. ; Lekéstem. | phr | | Я хоті́в попрасува́ти, але́ не встиг. | Akartam vasalni, de nem volt rá időm. | | nő mondja: не всти́гла
+чи́стий | tiszta | adj | чи́ста, чи́сте, чи́сті | Ось чи́стий рушни́к, будь ла́ска. | Tessék, itt egy tiszta törölköző. | |
+брудни́й | piszkos ; koszos | adj | брудна́, брудне́, брудні́ | Миха́йлик прийшо́в брудни́й, але́ щасли́вий. | Mihajlik koszosan, de boldogan jött haza. | |
+підло́га | padló | n.f | мн. підло́ги | Обере́жно, підло́га ще мо́кра. | Vigyázz, még vizes a padló. | |
+ми́ло | szappan | n.n | | У ва́нній нема́є ми́ла. | Nincs szappan a fürdőszobában. | 🧼 |
+річ | dolog ; tárgy ; holmi | n.f | мн. ре́чі | Це твої́ ре́чі на лі́жку? | A te holmid van az ágyon? | |
+поря́док | rend | n.m | род. поря́дку | Тепе́р у кімна́ті поря́док. | Most már rend van a szobában. | |
+гото́вий | kész ; készen álló | adj | гото́ва, гото́ве, гото́ві | Обі́д уже́ гото́вий, про́шу до сто́лу! | Kész az ebéd, tessék asztalhoz! | |
+ма́йже | majdnem | adv | | Я ма́йже все ви́прав. | Majdnem mindent kimostam. | |
+Ма́йже гото́во. | Majdnem kész. | phr | | Ще хвили́нку, ма́йже гото́во. | Még egy percet, majdnem kész. | |
+Ще тро́хи залиши́лося. | Még van egy kevés hátra. | phr | | Ще тро́хи залиши́лося, ті́льки підло́га. | Még van egy kevés hátra, csak a padló. | |
+що́йно | épp most ; az imént | adv | | Я що́йно поми́в підло́гу. | Épp most mostam fel a padlót. | |
+ле́две | alig ; nagy nehezen | adv | | Я ле́две знайшо́в твій телефо́н. | Nagy nehezen találtam meg a telefonodat. | |
+У ме́не вже нема́є сил. | Már nincs erőm. | phr | | Все, у ме́не вже нема́є сил. | Ennyi, már nincs erőm. | 😩 |
+Молоде́ць, га́рна робо́та! | Ügyes vagy, szép munka! | phr | | Так чи́сто! Молоде́ць, га́рна робо́та! | De tiszta! Ügyes vagy, szép munka! | 👏 | nőnek is: молоде́ць
+
+## patterns
+Я вже {зроби́в це}. = Már {megcsináltam}. | прибра́в = kitakarítottam ; ви́прав о́дяг = kimostam a ruhákat ; поми́в по́суд = elmosogattam ; купи́в хліб = vettem kenyeret
+Я ці́лий день {прибира́в}. = Egész nap {takarítottam}. | прав = mostam ; прасува́в = vasaltam ; ремонтува́в маши́ну = az autót szereltem ; чита́в = olvastam
+Ще не {прибра́в}. = Még nem {takarítottam ki}. | ви́прав = mostam ki ; попрасува́в = vasaltam ki ; поми́в підло́гу = mostam fel ; почи́стив карто́плю = pucoltam meg a krumplit
+Я забу́в {купи́ти хліб}. = Elfelejtettem {kenyeret venni}. | ви́нести сміття́ = kivinni a szemetet ; поми́ти по́суд = elmosogatni ; подзвони́ти ма́мі = felhívni anyát ; ви́прати о́дяг = kimosni a ruhákat
+Я до́вго шука́в {ключі́}. = Sokáig kerestem {a kulcsokat}. | телефо́н = a telefont ; ми́ло = a szappant ; окуля́ри = a szemüveget ; цю кни́гу = ezt a könyvet
+
+## drills
+Я {прочита́в} цю кни́гу за два дні. = Két nap alatt elolvastam ezt a könyvet. | чита́в ; чита́ю | „két nap alatt” kész: befejezett ige
+Вчо́ра я до́вго {шука́в} ключі́. = Tegnap sokáig kerestem a kulcsokat. | пошука́в ; знайшо́в | „sokáig” mellé folyamatos ige
+Наре́шті я {знайшо́в} телефо́н! = Végre megtaláltam a telefont! | шука́в ; знахо́див | „végre”: megvan az eredmény
+Я ці́лий день {прибира́в}. = Egész nap takarítottam. | прибра́в ; прибира́ти | egész nap tartó folyamat
+Диви́сь, я {ви́прав} усі́ ре́чі. = Nézd, kimostam az összes holmit. | прав ; перу́ | látható eredmény: ви́прав
+По́ки ти спа́ла, я дві годи́ни {прасува́в}. = Amíg aludtál, két órán át vasaltam. | попрасува́в ; попрасу́ю | „két órán át”: folyamatos ige
+Ти вже {ви́ніс} усе́ сміття́? = Kivitted már az összes szemetet? | вино́сив ; вино́сиш | „az összes”: kész eredmény, befejezett ige
+Оле́на вже {прибра́ла} в кімна́ті. = Olena már kitakarított a szobában. | прибра́в ; прибра́ли | nő: -ла végződés
+
+## dialog | Nagytakarítás szombaton | Olena dolgozott, te otthon maradtál takarítani. Most hazaért. | Számolj be arról, mi van kész, és mi nincs. | f
+P: Приві́т! Ну, що ти сього́дні роби́в? = Szia! Na, mit csináltál ma?
+M: Mondd, hogy egész nap takarítottál! => Я прибира́в ці́лий день. = Egész nap takarítottam. | прибира́в
+P: Ого́! А по́суд ти поми́в? = Hű! És el is mosogattál?
+M: Mondd, hogy igen, már mindent megcsináltál. => Так, я вже все зроби́в. = Igen, már mindent megcsináltam. | все ; зроби́в >> Молоде́ць! = Ügyes vagy!
+O: Mondd, hogy elmosogattál, és a szemetet is kivitted. => Так, поми́в. І сміття́ ви́ніс. = Igen, elmosogattam. És a szemetet is kivittem. | поми́в ; ви́ніс >> Молоде́ць! = Ügyes vagy!
+P: А хліб купи́в? = És kenyeret vettél?
+M: Valld be, hogy elfelejtettél kenyeret venni. => Ой, я забу́в купи́ти хліб. = Jaj, elfelejtettem kenyeret venni. | забу́в ; хліб
+P: До́бре. А чому́ пра́льна маши́на стої́ть у коридо́рі? = Jó. És miért áll a mosógép a folyosón?
+M: Mondd, hogy szerelgetted, és meg is javítottad. => Я її́ ремонтува́в і сам пола́годив. = Szereltem, és egyedül meg is javítottam. | ремонтува́в ; пола́годив
+O: Mondd, hogy nem működik, és még nem javítottad meg. => Вона́ не працю́є. Я ще не пола́годив. = Nem működik. Még nem javítottam meg. | не ; пола́годив
+P: Зрозумі́ло. Ти, мабу́ть, ду́же втоми́вся? = Értem. Biztos nagyon elfáradtál?
+M: Mondd, hogy már nincs erőd. => Так, у ме́не вже нема́є сил. = Igen, már nincs erőm. | сил
+P: Тоді́ сіда́й. Я зроблю́ тобі́ чай. = Akkor ülj le. Csinálok neked egy teát.
+M: Köszönd meg, de mondd, hogy előbb meg akarod találni a telefonodat. => Дя́кую! Але́ споча́тку я хо́чу знайти́ телефо́н. = Köszönöm! De előbb meg akarom találni a telefonomat. | знайти́ ; телефо́н
+
+## story | Tiszta telefon | m
+У субо́ту Оле́на була́ на робо́ті, а Марк був удо́ма. = Szombaton Olena dolgozott, Márk pedig otthon volt.
+Він прибира́в ці́лий день. = Egész nap takarított.
+Марк поми́в по́суд і підло́гу та ви́ніс сміття́. = Elmosogatott, felmosott és kivitte a szemetet.
+По́тім він ви́прав усі́ брудні́ ре́чі. = Aztán kimosta az összes koszos holmit.
+Уве́чері Оле́на сказа́ла: «Як чи́сто! Молоде́ць!» = Este Olena azt mondta: „De tiszta minden! Ügyes vagy!”
+Марк був ду́же ра́дий. = Márk nagyon örült.
+Але́ він не міг знайти́ свій телефо́н. = De nem találta a telefonját.
+Він шука́в до́вго: під лі́жком, у холоди́льнику, у смітті́. = Sokáig kereste: az ágy alatt, a hűtőben, a szemétben.
+Наре́шті Оле́на знайшла́ його́ в пра́льній маши́ні. = Végül Olena találta meg a mosógépben.
+«Ну що ж, телефо́н тепе́р теж чи́стий», – сказа́ла вона́. = „Na, most már a telefon is tiszta” – mondta.
+q: Mit csinált Márk egész nap? | takarított | dolgozott | vásárolt
+q: Mit nem talált este? | a telefonját | a kulcsait | a kenyeret
+q: Hol volt, amit keresett? | a mosógépben | a hűtőben | az ágy alatt

@@ -1,0 +1,111 @@
+# u14 | Egy átlagos napom | A1 | 7
+goal: Elmeséled, hogyan telik egy napod, és megkérdezed, a másik mit mikor és milyen gyakran csinál.
+
+## grammar
+title: A -ся végű igék
+rule: A -ся az ige végére tapad, és ragozáskor is ott marad: előbb ragozol, aztán hozzáteszed. Ilyen az ébredés, a mosakodás, az öltözés, a nevetés igéje. A „te” alak vége -шся.
+table: személy | прокида́тися
+row: я | прокида́юся
+row: ти | прокида́єшся
+row: він, вона́ | прокида́ється
+row: ми | прокида́ємося
+row: ви | прокида́єтеся
+row: вони́ | прокида́ються
+ex: Я прокида́юся ра́но. = Korán ébredek.
+ex: Вона́ за́вжди сміє́ться. = Mindig nevet.
+ex: О котрі́й ти поверта́єшся? = Hánykor érsz haza?
+trap: A -ся nem marad le a ragozásnál: nem „я вмива́ю”, ha magadat mosod, hanem я вмива́юся.
+
+## items
+О котрі́й ти встає́ш? | Hánykor kelsz? | phr | | О котрі́й ти встає́ш у субо́ту? | Hánykor kelsz szombaton? | ⏰ |
+Я прокида́юся о сьо́мій. | Hétkor ébredek. | phr | | Зазвича́й я прокида́юся о сьо́мій. | Általában hétkor ébredek. | |
+прокида́тися | ébredni ; felébredni | v | я прокида́юся, ти прокида́єшся, вони́ прокида́ються; док. проки́нутися | Марі́йка прокида́ється ду́же ра́но. | Marijka nagyon korán ébred. | |
+встава́ти | felkelni | v | я встаю́, ти встає́ш, вони́ встаю́ть; док. вста́ти | Ба́ба Га́нна встає́ о п’я́тій. | Hanna nagymama ötkor kel. | 🛌 |
+Я вмива́юся й сні́даю. | Megmosakszom és reggelizem. | phr | | Споча́тку я вмива́юся й сні́даю. | Először megmosakszom és reggelizem. | |
+одяга́тися | öltözni ; felöltözni | v | я одяга́юся, ти одяга́єшся, вони́ одяга́ються; док. одягну́тися | Миха́йлик до́вго одяга́ється. | Mihajlik sokáig öltözik. | 👕 |
+сні́дати | reggelizni | v | я сні́даю, ти сні́даєш, вони́ сні́дають; док. посні́дати | О во́сьмій ми сні́даємо. | Nyolckor reggelizünk. | 🍳 |
+По́тім я п’ю ка́ву. | Utána kávét iszom. | phr | | Я вмива́юся. По́тім я п’ю ка́ву. | Megmosakszom. Utána kávét iszom. | ☕ |
+Я йду на робо́ту. | Megyek dolgozni. | phr | | О во́сьмій я йду на робо́ту. | Nyolckor megyek dolgozni. | 🚶 | szó szerint: „megyek a munkába”
+Я працю́ю з до́му. | Otthonról dolgozom. | phr | | У п’я́тницю я працю́ю з до́му. | Pénteken otthonról dolgozom. | 💻 |
+обі́дати | ebédelni | v | я обі́даю, ти обі́даєш, вони́ обі́дають; док. пообі́дати | Богда́н обі́дає о дру́гій. | Bohdan kettőkor ebédel. | 🍲 |
+Я поверта́юся додо́му. | Hazamegyek. ; Hazaérek. | phr | | О шо́стій я поверта́юся додо́му. | Hatkor megyek haza. | 🏠 |
+поверта́тися | visszatérni ; hazajönni | v | я поверта́юся, ти поверта́єшся, вони́ поверта́ються; док. поверну́тися | Та́то пі́зно поверта́ється з робо́ти. | Apa későn jön haza a munkából. | |
+вече́ряти | vacsorázni | v | я вече́ряю, ти вече́ряєш, вони́ вече́ряють; док. повече́ряти | Сього́дні ми вече́ряємо в Марі́ї. | Ma Marijánál vacsorázunk. | 🍽️ |
+Ми вече́ряємо ра́зом. | Együtt vacsorázunk. | phr | | У неді́лю ми вече́ряємо ра́зом. | Vasárnap együtt vacsorázunk. | |
+Уве́чері ми ди́вимося фільм. | Este filmet nézünk. | phr | | Уве́чері ми ди́вимося фільм удо́ма. | Este itthon filmet nézünk. | 🎬 |
+диви́тися | nézni | v | я дивлю́ся, ти ди́вишся, вони́ ди́вляться; док. подиви́тися | Дід Степа́н ди́виться футбо́л. | Sztepan nagypapa focit néz. | 📺 |
+Що ти ро́биш уве́чері? | Mit csinálsz este? | phr | | Що ти ро́биш уве́чері в се́реду? | Mit csinálsz szerdán este? | | randihívás eleje is lehet
+Я про́сто відпочива́ю. | Csak pihenek. | phr | | Та так, я про́сто відпочива́ю. | Semmi különöset, csak pihenek. | 🛋️ |
+відпочива́ти | pihenni ; nyaralni | v | я відпочива́ю, ти відпочива́єш, вони́ відпочива́ють; док. відпочи́ти | Ма́ма відпочива́є в саду́. | Anya a kertben pihen. | |
+смія́тися | nevetni | v | я смію́ся, ти сміє́шся, вони́ смію́ться; док. засмія́тися | Оле́на гу́чно сміє́ться. | Olena hangosan nevet. | 😂 |
+Чого́ ти сміє́шся? | Min nevetsz? ; Miért nevetsz? | phr | | Оле́но, чого́ ти сміє́шся? | Olena, min nevetsz? | | чого́ itt: miért (beszélt nyelv)
+Я хо́чу спа́ти. | Álmos vagyok. ; Aludni akarok. | phr | | Ви́бач, я ду́же хо́чу спа́ти. | Ne haragudj, nagyon álmos vagyok. | 🥱 |
+спа́ти | aludni | v | я сплю, ти спиш, вони́ сплять; док. поспа́ти | У субо́ту я до́вго сплю. | Szombaton sokáig alszom. | 😴 |
+Я ляга́ю спа́ти пі́зно. | Későn fekszem le. | phr | | У п’я́тницю я ляга́ю спа́ти пі́зно. | Pénteken későn fekszem le. | |
+Він ще спить. | Még alszik. | phr | | Ти́хо, будь ла́ска! Він ще спить. | Csendet, kérlek! Még alszik. | 🤫 |
+Як спа́лося? | Hogy aludtál? ; Jól aludtál? | phr | | До́брого ра́нку! Як спа́лося? | Jó reggelt! Hogy aludtál? | | reggel ezt kérdezik a vendégtől
+Соло́дких снів! | Szép álmokat! | phr | | На добра́ніч, соло́дких снів! | Jó éjszakát, szép álmokat! | 🌙 | szó szerint: „édes álmokat”
+за́вжди | mindig | adv | | Васи́ль за́вжди жарту́є. | Vaszil mindig viccel. | |
+зазвича́й | általában ; rendszerint | adv | | Зазвича́й я не вече́ряю пі́зно. | Általában nem vacsorázom későn. | |
+ча́сто | gyakran | adv | | Яри́на ча́сто працю́є вночі́. | Jarina gyakran dolgozik éjszaka. | |
+і́ноді | néha | adv | | І́ноді ми обі́даємо в саду́. | Néha a kertben ebédelünk. | |
+ніко́ли | soha | adv | | Дід ніко́ли не п’є ка́ву. | A nagypapa soha nem iszik kávét. | | mellé кell a не is
+Я ніко́ли не сні́даю. | Soha nem reggelizem. | phr | | Дя́кую, але́ я ніко́ли не сні́даю. | Köszönöm, de sosem reggelizem. | | Marija ezt nehezen fogadja el
+споча́тку | először ; eleinte | adv | | Споча́тку чай, по́тім робо́та. | Először tea, aztán munka. | |
+Усе́ як за́вжди. | Minden a szokásos. | phr | | Як спра́ви? – Усе́ як за́вжди. | Mi újság? – Minden a szokásos. | |
+ко́жного дня | minden nap ; naponta | phr | | Я вчу украї́нську ко́жного дня. | Minden nap tanulok ukránul. | 📅 |
+раз на ти́ждень | hetente egyszer | phr | | Раз на ти́ждень я дзвоню́ ма́мі. | Hetente egyszer felhívom anyát. | |
+ра́нок | reggel (napszak) | n.m | мн. ра́нки, род. ра́нку | Сього́дні га́рний ра́нок. | Ma szép reggel van. | 🌅 | вра́нці: reggel (mikor?)
+ве́чір | este (napszak) | n.m | мн. вечори́, род. ве́чора | Це був чудо́вий ве́чір. | Csodás este volt. | 🌆 | уве́чері: este (mikor?)
+ніч | éjszaka (napszak) | n.f | мн. но́чі, род. но́чі | Яка́ ти́ха ніч! | Milyen csendes éjszaka! | 🌃 | вночі́: éjszaka (mikor?)
+
+## patterns
+Я {прокида́юся} о сьо́мій. = Hétkor {ébredek}. | встаю́ = kelek ; вмива́юся = mosakszom ; сні́даю = reggelizem ; поверта́юся = érek haza
+Оле́на {прокида́ється} ра́но. = Olena korán {ébred}. | встає́ = kel ; сні́дає = reggelizik ; вече́ряє = vacsorázik ; поверта́ється = ér haza
+О котрі́й ти {встає́ш}? = Hánykor {kelsz}? | прокида́єшся = ébredsz ; обі́даєш = ebédelsz ; поверта́єшся = érsz haza ; вече́ряєш = vacsorázol
+Уве́чері ми {ди́вимося фільм}. = Este {filmet nézünk}. | вече́ряємо ра́зом = együtt vacsorázunk ; відпочива́ємо = pihenünk ; сміємо́ся з жа́ртів та́та = apa viccein nevetünk ; п’ємо́ чай = teázunk
+Я ча́сто {смію́ся}. = Gyakran {nevetek}. | працю́ю з до́му = dolgozom otthonról ; встаю́ пі́зно = kelek későn ; дивлю́ся фі́льми = nézek filmeket ; обі́даю вдо́ма = ebédelek otthon
+
+## drills
+Я {прокида́юся} о шо́стій. = Hatkor ébredek. | прокида́ю ; прокида́ється | én: -юся, a -ся marad
+Ти ча́сто {сміє́шся}. = Gyakran nevetsz. | сміє́ш ; сміє́ться | te: -шся
+Вона́ до́вго {одяга́ється}. = Sokáig öltözik. | одяга́є ; одяга́єшся | ő: -ється
+Ми {ди́вимося} фільм. = Filmet nézünk. | ди́вимо ; ди́вляться | mi: -мося
+Ді́ти {смію́ться}. = A gyerekek nevetnek. | сміє́ться ; смію́ть | ők: -ються
+О котрі́й ви {поверта́єтеся}? = Hánykor érnek haza? | поверта́єте ; поверта́ємося | ti, önök: -єтеся
+Я ніко́ли {не сні́даю}. = Soha nem reggelizem. | сні́даю ; ні сні́даю | ніко́ли mellé kell a не
+Він ще {спить}. = Még alszik. | сплю ; спа́ти | ő alszik: спить
+
+## dialog | Reggeli a konyhában | Az első reggeled Olena szüleinél. Marija már rég a konyhában sürög. | Meséld el, hogy aludtál, és hogyan telik nálad egy nap. | f
+P: До́брого ра́нку! Як спа́лося? = Jó reggelt! Hogy aludtál?
+M: Mondd, hogy jól, és köszönd meg! => Ду́же до́бре, дя́кую. = Nagyon jól, köszönöm. | до́бре
+P: О котрі́й ти зазвича́й встає́ш? = Hánykor szoktál kelni?
+M: Hétkor ébredsz. => Я прокида́юся о сьо́мій. = Hétkor ébredek. | сьо́мій >> О сьо́мій? Я встаю́ о п’я́тій! = Hétkor? Én ötkor kelek!
+O: Mondd, hogy későn kelsz. => Зазвича́й я встаю́ пі́зно. = Általában későn kelek. | пі́зно >> Пі́зно? А я встаю́ о п’я́тій! = Későn? Én meg ötkor kelek!
+P: А по́тім що ро́биш? = És aztán mit csinálsz?
+M: Megmosakszol és kávézol. => Вмива́юся й п’ю ка́ву. = Megmosakszom és kávézom. | вмива́юся ; ка́ву
+P: Ка́ву? А сніда́нок? Ти що, не сні́даєш? = Kávé? És a reggeli? Te nem is reggelizel?
+M: Valld be, hogy soha nem reggelizel. => Я ніко́ли не сні́даю. = Soha nem reggelizem. | не сні́даю >> У на́шій ха́ті всі сні́дають. Сіда́й! = A mi házunkban mindenki reggelizik. Ülj le!
+O: Mondd, hogy néha reggelizel. => І́ноді сні́даю. = Néha reggelizem. | і́ноді >> Сього́дні то́чно сні́даєш. Сіда́й! = Ma biztosan reggelizel. Ülj le!
+P: А що ти ро́биш уве́чері? = És este mit csinálsz?
+M: Csak pihensz. => Я про́сто відпочива́ю. = Csak pihenek. | відпочива́ю
+O: Olenával filmet néztek. => Уве́чері ми з Оле́ною ди́вимося фільм. = Este filmet nézünk Olenával. | фільм
+P: До́бре. А тепе́р сіда́й і їж, по́ки гаря́че. = Jó. Most pedig ülj le, és egyél, amíg meleg.
+M: Nem értetted. Kérd meg, hogy mondja lassabban! => Пові́льніше, будь ла́ска. = Lassabban, kérem. | пові́льніше >> Їж, кажу́! = Egyél, ha mondom!
+
+## story | Ki alszik még? | m
+Субо́та, шо́ста годи́на ра́нку. = Szombat, reggel hat óra.
+Марк ще спить. = Márk még alszik.
+Марі́йка вже не спить. = Marijka már nem alszik.
+Вона́ ти́хо захо́дить у кімна́ту. = Halkan bemegy a szobába.
+«Ма́рку, о котрі́й ти встає́ш?» = „Márk, hánykor kelsz?”
+«О дев’я́тій», – ка́же Марк. = „Kilenckor” – mondja Márk.
+Марі́йка бере́ його́ телефо́н. = Marijka elveszi a telefonját.
+За хвили́ну вона́ ка́же: «Вже дев’я́та!» = Egy perc múlva azt mondja: „Már kilenc van!”
+Марк встає́, вмива́ється й одяга́ється. = Márk felkel, megmosakszik és felöltözik.
+А на ку́хні ти́хо: всі ще сплять. = A konyhában meg csend van: még mindenki alszik.
+Марк ди́виться на годи́нник: шо́ста со́рок. = Márk ránéz az órára: hat negyven.
+А Марі́йка сміє́ться. = Marijka meg nevet.
+q: Ki ébresztette fel Márkot? | Marijka | Olena | Marija
+q: Mikor akart Márk felkelni? | kilenckor | hatkor | hétkor
+q: Miért nevet Marijka? | mert becsapta Márkot az idővel | mert Márk elaludt a konyhában | mert Márk eltörte a telefont

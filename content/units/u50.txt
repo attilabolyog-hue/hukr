@@ -1,0 +1,104 @@
+# u50 | Gyerekekkel | B1 | 25
+goal: Játszol a gyerekekkel, mesét kérsz, megdicséred és figyelmezteted őket.
+
+## grammar
+title: Kicsinyítő képzők
+rule: Gyerekekkel kedveskedve a szavak végére -ик, -чик vagy -чка, -енька kerül: кіт → ко́тик, пес → пе́сик, рука́ → ру́чка. A szó neme nem változik: hímnemű -ик marad hímnemű, nőnemű -чка nőnemű.
+table: rendes szó | kedveskedő
+row: кіт | ко́тик
+row: пес | пе́сик
+row: рука́ | ру́чка
+row: ло́жка | ло́жечка
+ex: Диви́сь, яки́й га́рний ко́тик! = Nézd, milyen szép cica!
+ex: Дай мені́ ру́чку. = Add a kis kezed.
+trap: A gyerek neve megszólításban is változik: Марі́йка → Марі́йко, nem Марі́йка.
+
+## items
+Хо́чеш погра́тися? | Akarsz játszani? | phr | | Миха́йлику, хо́чеш погра́тися? | Mihajlik, akarsz játszani? | 🧸 |
+У що бу́демо гра́ти? | Mit játsszunk? | phr | | Ну, у що бу́демо гра́ти? | Na, mit játsszunk? | ❓ |
+гра́тися | játszani (játékszerrel, gyerek) | v | я гра́юся, ти гра́єшся, вони́ гра́ються; док. погра́тися | Марі́йка гра́ється з ля́лькою. | Marijka a babájával játszik. | 🧸 |
+Дава́й гра́ти в схо́ванки! | Bújócskázzunk! | phr | | Дощ іде́, дава́й гра́ти в схо́ванки! | Esik, bújócskázzunk! | 🙈 |
+хова́тися | elbújni ; bujkálni | v | я хова́юся, ти хова́єшся, вони́ хова́ються; док. схова́тися | Миха́йлик схова́вся під столо́м. | Mihajlik elbújt az asztal alá. | 🙈 |
+Припини́, бо впаде́ш! | Hagyd abba, mert leesel! | phr | | Миха́йлику, припини́, бо впаде́ш! | Mihajlik, hagyd abba, mert leesel! | ⚠️ |
+Я тебе́ знайшо́в! | Megtaláltalak! | phr | | Ага́, я тебе́ знайшо́в! | Aha, megtaláltalak! | 🔍 |
+Злови́ м’яч! | Kapd el a labdát! | phr | | Марі́йко, злови́ м’яч! | Marijka, kapd el a labdát! | ⚽ |
+лови́ти | elkapni (labdát) ; fogni (halat) | v | я ловлю́, ти ло́виш, вони́ ло́влять; док. злови́ти | Пе́сик ло́вить м’яч. | A kutyus elkapja a labdát. | |
+стриба́ти | ugrálni ; ugrani | v | я стриба́ю, ти стриба́єш, вони́ стриба́ють; док. стрибну́ти | Ді́ти стриба́ють на лі́жку. | A gyerekek az ágyon ugrálnak. | 🤸 |
+па́дати | esni ; elesni ; leesni | v | я па́даю, ти па́даєш, вони́ па́дають; док. впа́сти | Марі́йка впа́ла, але́ не пла́че. | Marijka elesett, de nem sír. | |
+Обере́жно, не впади́! | Vigyázz, le ne ess! | phr | | Там висо́ко. Обере́жно, не впади́! | Az magasan van. Vigyázz, le ne ess! | ⚠️ |
+Туди́ не мо́жна! | Oda nem szabad! | phr | | Миха́йлику, туди́ не мо́жна! | Mihajlik, oda nem szabad! | 🚫 |
+Поси́дь ти́хо, будь ла́ска. | Ülj csendben egy kicsit, légy szíves. | phr | | Ба́ба спить, поси́дь ти́хо, будь ла́ска. | A nagyi alszik, ülj csendben, légy szíves. | 🤫 |
+Дай мені́ ру́чку. | Add a kezed. (kisgyereknek) | phr | | Тут доро́га, дай мені́ ру́чку. | Itt az út, add a kezed. | ✋ |
+Дай п’ять! | Adj egy pacsit! | phr | | Молоде́ць! Дай п’ять! | Ügyes vagy! Adj egy pacsit! | 🖐️ |
+Яки́й ти вже вели́кий! | Milyen nagy vagy már! (fiúnak) | phr | | Ой, Миха́йлику, яки́й ти вже вели́кий! | Jaj, Mihajlik, milyen nagy vagy már! | 📏 |
+Яка́ ти розу́мниця! | De okos kislány vagy! | phr | | Сама́ прочита́ла? Яка́ ти розу́мниця! | Egyedül olvastad el? De okos vagy! | 🌟 | fiúnak: Яки́й ти розу́мник!
+Як га́рно ти намалюва́ла! | De szépen rajzoltál! (lánynak) | phr | | Це кіт? Як га́рно ти намалюва́ла! | Ez macska? De szépen rajzoltál! | 🎨 |
+Не плач, со́нечко. | Ne sírj, kincsem. | phr | | Не плач, со́нечко, все мине́. | Ne sírj, kincsem, elmúlik. | 🤗 |
+со́нечко | kincsem ; napocska ; katicabogár | n.n | мн. со́нечка | Іди́ сюди́, моє́ со́нечко. | Gyere ide, kincsem. | ☀️ | kedveskedő megszólítás
+Що тре́ба сказа́ти? | Mit kell mondani? | phr | | Ось цуке́рка. Що тре́ба сказа́ти? | Itt egy cukorka. Mit kell mondani? | 🍬 | a várt válasz: Дя́кую!
+Ще одну́ ло́жечку! | Még egy kanállal! | phr | | За ма́му ще одну́ ло́жечку! | Még egy kanállal anyu kedvéért! | 🥄 |
+че́мний | jól nevelt ; szófogadó ; udvarias | adj | че́мна, че́мне, че́мні | Сього́дні ти був ду́же че́мний. | Ma nagyon jól viselkedtél. | 😇 |
+Розка́жеш мені́ ка́зку? | Elmesélsz nekem egy mesét? | phr | | Ма́рку, розка́жеш мені́ ка́зку? | Márk, elmesélsz nekem egy mesét? | 📖 |
+ка́зка | mese | n.f | мн. казки́ | Ба́ба зна́є бага́то казо́к. | A nagyi sok mesét tud. | 📖 |
+Жили́ собі́ дід та ба́ба. | Élt egyszer egy öregember meg egy öregasszony. | phr | | Ну, слу́хай: жили́ собі́ дід та ба́ба. | Na, figyelj: élt egyszer egy öregember meg egy öregasszony. | 👵 | a népmesék kezdete
+коро́ль | király | n.m | род. короля́, мн. королі́ | У ка́зці жив до́брий коро́ль. | A mesében élt egy jó király. | 👑 |
+ко́тик | cica ; cicus | n.m | мн. ко́тики | Ко́тик спить на лі́жку. | A cica az ágyon alszik. | 🐱 |
+пе́сик | kutyus | n.m | мн. пе́сики | Наш пе́сик не куса́ється. | A kutyusunk nem harap. | 🐶 |
+за́йчик | nyuszi | n.m | мн. за́йчики | За́йчик лю́бить мо́ркву. | A nyuszi szereti a répát. | 🐰 |
+ведме́дик | maci | n.m | мн. ведме́дики | Без ведме́дика вона́ не засне́. | Maci nélkül nem alszik el. | 🧸 |
+і́грашка | játék (játékszer) | n.f | мн. і́грашки | Збери́ свої́ і́грашки. | Szedd össze a játékaidat. | 🧩 |
+ля́лька | baba (játék) | n.f | мн. ляльки́ | У ля́льки нова́ су́кня. | A babának új ruhája van. | 🪆 |
+маши́нка | kisautó | n.f | мн. маши́нки | Де моя́ черво́на маши́нка? | Hol a piros kisautóm? | 🚗 |
+му́льтик | rajzfilm ; mese (tévében) | n.m | мн. му́льтики | Оди́н му́льтик і спа́ти. | Egy mese, aztán alvás. | 📺 |
+хло́пчик | kisfiú | n.m | мн. хло́пчики | Той хло́пчик — мій племі́нник. | Az a kisfiú az unokaöcsém. | 👦 |
+ді́вчинка | kislány | n.f | мн. ді́вчинки | Ді́вчинка шука́є ма́му. | A kislány az anyukáját keresi. | 👧 |
+доро́слий | felnőtt | adj | доро́сла, доро́сле, доро́слі | Це розмо́ва для доро́слих. | Ez felnőtteknek való beszélgetés. | 🧑 |
+У яко́му ти кла́сі? | Hányadikos vagy? | phr | | Скажи́, у яко́му ти кла́сі? | Mondd, hányadikos vagy? | 🏫 |
+дитя́чий майда́нчик | játszótér | phr | | Ході́мо на дитя́чий майда́нчик! | Menjünk a játszótérre! | 🛝 |
+
+## patterns
+Диви́сь, яки́й {ко́тик}! = Nézd, micsoda {cica}! | пе́сик = kutyus ; за́йчик = nyuszi ; ведме́дик = maci
+Дава́й гра́ти {в схо́ванки}! = {Bújócskázzunk}! | в м’яч = Labdázzunk ; у футбо́л = Focizzunk ; в ка́рти = Kártyázzunk ; в шко́лу = Iskolásdizzunk
+Дай мені́ {ру́чку}. = Add ide {a kis kezed}. | ло́жечку = a kiskanalat ; маши́нку = a kisautót ; ля́льку = a babát ; ча́шечку = a kis bögrét
+Яки́й ти вже {вели́кий}! = Milyen {nagy} vagy már! | си́льний = erős ; розу́мний = okos ; висо́кий = magas ; доро́слий = felnőttes
+Розка́жеш мені́ {ка́зку}? = {Elmesélsz nekem egy mesét}? | істо́рію = Elmesélsz nekem egy történetet ; про шко́лу = Mesélsz nekem az iskoláról ; свій сон = Elmeséled nekem az álmodat ; про пе́сика = Mesélsz nekem a kutyusról
+
+## drills
+Диви́сь, яки́й га́рний {ко́тик}! = Nézd, milyen szép cica! | ко́тика ; ко́тику | ő az alany: alapalak
+Дай мені́ {ру́чку}. = Add a kis kezed. | ру́чка ; ру́чці | tárgyeset: -у
+{Марі́йко}, злови́ м’яч! = Marijka, kapd el a labdát! | Марі́йка ; Марі́йку | megszólítás: -о
+{Миха́йлику}, іди́ сюди́! = Mihajlik, gyere ide! | Миха́йлик ; Миха́йлика | megszólítás: -у
+Яка́ ти {розу́мниця}! = De okos vagy! (lánynak) | розу́мник ; розу́мний | lányról: розу́мниця
+Марі́йка гра́ється з {ля́лькою}. = Marijka a babával játszik. | ля́лька ; ля́льку | з (vel) után -ою
+Обере́жно, не {впади́}! = Vigyázz, le ne ess! | впа́сти ; впав | felszólítás: впади́
+Ще одну́ {ло́жечку}! = Még egy kanállal! | ло́жечка ; ло́жечки | одну́ után tárgyeset: -у
+
+## dialog | Bébiszitterkedés | Marijkára vigyázol, amíg a többiek boltban vannak. | Játssz vele, figyelmeztesd, és dicsérd meg! | f
+P: Ма́рку, мені́ ну́дно! = Márk, unatkozom!
+M: Kérdezd meg, akar-e játszani! => Хо́чеш погра́тися? = Akarsz játszani? | погра́тися
+P: Так! Ті́льки не в ляльки́, ти не вмі́єш. = Igen! Csak ne babázzunk, ahhoz te nem értesz.
+M: Javasold a bújócskát! => Дава́й гра́ти в схо́ванки! = Bújócskázzunk! | схо́ванки >> Ура́! Ти шука́єш! = Hurrá! Te vagy a hunyó!
+O: Kérdezd meg, mit játsszatok! => А в що бу́демо гра́ти? = És mit játsszunk? | гра́ти >> У схо́ванки! Ти шука́єш! = Bújócskát! Te vagy a hunyó!
+P: Я вже схова́лася. Шука́й! = Már elbújtam. Keress!
+M: Számolj el háromig, és indulj! => Раз, два, три, шука́ю! = Egy, két, há', megyek! | шука́ю
+P: Хі-хі... = Hihi...
+M: Megtaláltad a függöny mögött. Mondd neki! => Ага́, я тебе́ знайшо́в! = Aha, megtaláltalak! | знайшо́в
+P: Тепе́р я залі́зу на ша́фу! = Most felmászom a szekrényre!
+M: Állítsd le: oda nem szabad! => Ні, туди́ не мо́жна! = Nem, oda nem szabad! | мо́жна >> Ну до́бре... Тоді́ я намалю́ю тебе́. = Na jó... Akkor lerajzollak.
+P: Диви́сь, це ти. = Nézd, ez te vagy.
+M: Dicsérd meg a rajzát! => Як га́рно ти намалюва́ла! = De szépen rajzoltál! | га́рно ; намалюва́ла
+
+## story | Ki a király? | m
+Миха́йлик і Марі́йка гра́лися в короля́. = Mihajlik és Marijka királyosdit játszott.
+Короле́м був, звича́йно, Миха́йлик. = A király persze Mihajlik volt.
+На голові́ в ньо́го була́ ба́бина ми́ска. = A fején a nagyi tála volt.
+Марк був коне́м і носи́в короля́ по ха́ті. = Márk volt a ló, ő hordozta a királyt a házban.
+Марі́йка сказа́ла, що тепе́р коро́ль — ко́тик. = Marijka azt mondta, hogy mostantól a cica a király.
+Миха́йлик не хоті́в і запла́кав. = Mihajlik ezt nem akarta, és sírva fakadt.
+Ко́тик тим ча́сом сів у ді́дове крі́сло. = A cica közben leült a nagypapa foteljébe.
+Дід поверну́вся і не насмі́лився його́ прогна́ти. = A nagypapa visszajött, és nem merte elzavarni.
+«Ну, тепе́р я ба́чу, хто тут коро́ль», — сказа́в він. = „Na, most már látom, ki itt a király” – mondta.
+І сів на мале́нький стіле́ць. = És leült a kisszékre.
+q: Mi volt Mihajlik fején? | a nagyi tála | egy papírkorona | a nagypapa kalapja
+q: Mi volt Márk szerepe? | ló | király | cica
+q: Ki ült a nagypapa foteljébe? | a cica | Marijka | Mihajlik

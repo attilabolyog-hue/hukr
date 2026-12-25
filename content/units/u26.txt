@@ -1,0 +1,106 @@
+# u26 | Félidő: az én történetem | A1 | 13
+goal: Egy percben mesélsz magadról, és elbeszélgetsz egy idegennel.
+
+## grammar
+title: Ismétlés: az eddigi esetek egy helyen
+rule: A kérdés dönti el a végződést. Mit? tárgyeset: люблю́ ка́ву. Hol? helyhatározó: в мі́сті. Honnan, mi nélkül, kinek a? birtokos: з мі́ста, без ка́ви. Kinek? részes eset: мені́, тобі́. Mivel, kivel? з + -ом, -ою: з молоко́м.
+table: kérdés | példa
+row: ki? mi? | Це Украї́на.
+row: mit? | Я люблю́ Украї́ну.
+row: hol? | Я в Украї́ні.
+row: honnan? | Я з Украї́ни.
+row: nekem, neked | Мені́ подо́бається.
+row: mivel? kivel? | з Оле́ною
+ex: Я живу́ в Будапе́шті. = Budapesten lakom.
+ex: Я приї́хав з Уго́рщини з Оле́ною. = Magyarországról jöttem Olenával.
+trap: A з kétféle: „-ból” jelentésben birtokos (з Уго́рщини), „-val” jelentésben -ом, -ою (з Оле́ною).
+
+## items
+Розкажі́ть про се́бе. | Meséljen magáról! | phr | | Ма́рку, розкажі́ть про се́бе. | Márk, meséljen magáról! | 🗣️ |
+Я ви́ріс у мале́нькому мі́сті. | Kisvárosban nőttem fel. | phr | | Я ви́ріс у мале́нькому мі́сті в Уго́рщині. | Egy magyarországi kisvárosban nőttem fel. | 🏘️ | nő: ви́росла
+Я закінчи́в університе́т. | Elvégeztem az egyetemet. | phr | | Я закінчи́в університе́т у Будапе́шті. | Budapesten végeztem el az egyetemet. | 🎓 | nő: закінчи́ла
+університе́т | egyetem | n.m | мн. університе́ти | Яри́на не ходи́ла в університе́т. | Jarina nem járt egyetemre. | |
+профе́сія | szakma ; foglalkozás | n.f | мн. профе́сії | Яка́ у вас профе́сія? | Mi a foglalkozása? | |
+Чим ви займа́єтеся? | Mivel foglalkozik? | phr | | А чим ви займа́єтеся в Уго́рщині? | És mivel foglalkozik Magyarországon? | 💼 | munkára és szabadidőre is
+у ві́льний час | szabadidőben | phr | | Що ви ро́бите у ві́льний час? | Mit csinál a szabadidejében? | |
+хо́бі | hobbi | n.n | | Моє́ хо́бі — фотогра́фія. | A hobbim a fényképezés. | | nem ragozzuk
+спорт | sport | n.m | род. спо́рту | Богда́н не лю́бить спорт. | Bohdan nem szereti a sportot. | ⚽ |
+Я люблю́ подорожува́ти. | Szeretek utazni. | phr | | У ві́льний час я люблю́ подорожува́ти. | Szabadidőmben szeretek utazni. | 🧳 |
+пої́здка | utazás ; út | n.f | мн. пої́здки | Як ва́ша пої́здка? | Hogy telt az útja? | 🚗 |
+Я приї́хав на ти́ждень. | Egy hétre jöttem. | phr | | Я приї́хав на ти́ждень до батькі́в Оле́ни. | Egy hétre jöttem Olena szüleihez. | 🗓️ | nő: приї́хала
+Ви тут пе́рший раз? | Először jár itt? | phr | | Ви не місце́вий? Ви тут пе́рший раз? | Nem idevalósi? Először jár itt? | |
+Ви до́вго тут бу́дете? | Sokáig marad itt? | phr | | А ви до́вго тут бу́дете? | És sokáig marad itt? | ⏳ |
+Вам подо́бається в Украї́ні? | Tetszik magának itt, Ukrajnában? | phr | | Ну що, вам подо́бається в Украї́ні? | Na és, tetszik magának itt, Ukrajnában? | 🇺🇦 |
+Мені́ ду́же подо́баються го́ри. | Nagyon tetszenek a hegyek. | phr | | Тут га́рно, мені́ ду́же подо́баються го́ри. | Szép itt, nagyon tetszenek a hegyek. | ⛰️ |
+Як вам на́ша ку́хня? | Hogy ízlik a konyhánk? | phr | | Ї́жте, ї́жте! Як вам на́ша ку́хня? | Egyen csak! Hogy ízlik a konyhánk? | 🍲 |
+Лю́ди тут ду́же приві́тні. | Nagyon barátságosak itt az emberek. | phr | | Мені́ здає́ться, лю́ди тут ду́же приві́тні. | Úgy látom, itt nagyon barátságosak az emberek. | 😊 |
+Га́рна сього́дні пого́да, пра́вда? | Szép idő van ma, ugye? | phr | | О, га́рна сього́дні пого́да, пра́вда? | Ó, de szép idő van ma, ugye? | ☀️ | biztos beszélgetésindító
+Дава́йте на ти. | Tegeződjünk! | phr | | Я про́сто Богда́н. Дава́йте на ти. | Csak Bohdan vagyok. Tegeződjünk! | 🤝 |
+Ра́дий знайо́мству. | Örülök, hogy megismerhettem. | phr | | Я Іва́н. – Ра́дий знайо́мству. | Ivan vagyok. – Örvendek. | | nő: ра́да
+слу́хай | figyelj ; hallod | intj | | Слу́хай, а де Оле́на? | Figyelj csak, hol van Olena? | 👂 | magázva: слу́хайте
+до ре́чі | apropó ; egyébként | part | | До ре́чі, я ма́ю пита́ння. | Apropó, van egy kérdésem. | |
+о́тже | tehát ; szóval | conj | | О́тже, за́втра ми ї́демо в го́ри. | Szóval holnap megyünk a hegyekbe. | |
+взагалі́ | egyáltalán ; amúgy | adv | | Я взагалі́ не п’ю пи́ва. | Egyáltalán nem iszom sört. | |
+напри́клад | például | adv | | Я люблю́ спорт, напри́клад футбо́л. | Szeretem a sportot, például a focit. | |
+запи́тувати | kérdezni ; megkérdezni | v | я запи́тую, ти запи́туєш, вони́ запи́тують; док. запита́ти | Мо́жна вас щось запита́ти? | Kérdezhetek magától valamit? | ❓ |
+відповіда́ти | válaszolni ; felelni | v | я відповіда́ю, ти відповіда́єш, вони́ відповіда́ють; док. відпові́сти | Він відповіда́є украї́нською. | Ukránul válaszol. | |
+розповіда́ти | mesélni | v | я розповіда́ю, ти розповіда́єш, вони́ розповіда́ють; док. розпові́сти | Дід ча́сто розповіда́є про село́. | Nagypapa gyakran mesél a faluról. | |
+дізнава́тися | megtudni ; érdeklődni | v | я дізнаю́ся, ти дізнає́шся, вони́ дізнаю́ться; док. дізна́тися | Я хо́чу дізна́тися бі́льше. | Többet szeretnék megtudni. | |
+закі́нчувати | befejezni ; végezni | v | я закі́нчую, ти закі́нчуєш, вони́ закі́нчують; док. закінчи́ти | О котрі́й ти закі́нчуєш робо́ту? | Hánykor végzel a munkával? | |
+ціка́вий | érdekes | adj | ціка́ва, ціка́ве, ціка́ві | Яка́ ціка́ва істо́рія! | Milyen érdekes történet! | |
+важли́вий | fontos | adj | важли́ва, важли́ве, важли́ві | Сім’я́ для ме́не ду́же важли́ва. | A család nagyon fontos nekem. | ❗ |
+життя́ | élet | n.n | | У селі́ спокі́йне життя́. | Falun nyugodt az élet. | |
+світ | világ | n.m | род. сві́ту | Це найкра́щий борщ у сві́ті! | Ez a világ legjobb borscsa! | 🌍 |
+тради́ція | hagyomány ; szokás | n.f | мн. тради́ції | У нас є така́ тради́ція. | Nálunk van egy ilyen szokás. | |
+Ось така́ моя́ істо́рія. | Hát ez az én történetem. | phr | | Ну, ось така́ моя́ істо́рія. | Na, hát ez az én történetem. | 📖 |
+Оце́ так! | Ez igen! ; Na tessék! | phr | | Пі́шки з вокза́лу? Оце́ так! | Gyalog az állomásról? Ez igen! | 😲 |
+Та невже́? | Tényleg? ; Ne mondja! | phr | | Та невже́? Ви з Уго́рщини? | Ne mondja! Magyarországról jött? | 🤨 |
+Ну, мені́ вже пора́. | Na, nekem mennem kell. | phr | | Ну, мені́ вже пора́, бува́йте! | Na, nekem mennem kell, viszlát! | 👋 |
+Було́ приє́мно поговори́ти. | Jó volt beszélgetni. | phr | | Дя́кую, було́ приє́мно поговори́ти. | Köszönöm, jó volt beszélgetni. | |
+
+## patterns
+Я люблю́ {подорожува́ти}. = Szeretek {utazni}. | чита́ти = olvasni ; готува́ти = főzni ; танцюва́ти = táncolni ; гуля́ти в го́рах = a hegyekben sétálni
+Мені́ ду́же подо́бається {Закарпа́ття}. = Nagyon tetszik {Kárpátalja}. | ва́ше село́ = a falujuk ; У́жгород = Ungvár ; ва́ша ку́хня = a konyhájuk ; ця тради́ція = ez a hagyomány
+Я приї́хав на {ти́ждень}. = {Egy hétre} jöttem. | два дні = Két napra ; мі́сяць = Egy hónapra ; вихідні́ = A hétvégére ; Різдво́ = Karácsonyra
+Я живу́ в {Будапе́шті}. = {Budapesten} lakom. | мале́нькому мі́сті = Egy kisvárosban ; селі́ = Falun ; це́нтрі = A központban ; Уго́рщині = Magyarországon
+Я приї́хав з {Оле́ною}. = {Olenával} jöttem. | дру́гом = Egy baráttal ; сестро́ю = A lánytestvéremmel ; бра́том = A fiútestvéremmel ; ма́мою = Anyával
+
+## drills
+Я з {Уго́рщини}. = Magyarországról jöttem. | Уго́рщина ; Уго́рщині | honnan: birtokos, -и
+Я живу́ в {Уго́рщині}. = Magyarországon élek. | Уго́рщини ; Уго́рщину | hol: -і
+Я люблю́ {Украї́ну}. = Szeretem Ukrajnát. | Украї́на ; Украї́ні | mit: -у
+{Мені́} подо́бається тут. = Tetszik itt nekem. | Я ; Мене́ | подо́бається részes esetet kér
+Я приї́хав з {Оле́ною}. = Olenával jöttem. | Оле́ни ; Оле́ну | kivel: -ою
+Я ви́ріс у мале́нькому {мі́сті}. = Kisvárosban nőttem fel. | мі́сто ; мі́ста | hol: -і
+Я {закінчи́в} університе́т. = Elvégeztem az egyetemet. | закінчи́ла ; закінчи́ли | férfiként: -в
+Ка́ву без {молока́}, будь ла́ска. = Kávét tej nélkül, kérem. | молоко́ ; молоко́м | без után birtokos
+
+## dialog | A vonaton | A lvivi vonaton egy idős úr, Ivan bácsi ül veled szemben. | Beszélgess vele: mutatkozz be, és mesélj magadról. | m
+P: До́брий день! Га́рна сього́дні пого́да, пра́вда? = Jó napot! Szép idő van ma, ugye?
+M: Érts egyet, és mondd, hogy tetszenek a hegyek! => Так, і мені́ ду́же подо́баються го́ри. = Igen, és nagyon tetszenek a hegyek. | го́ри
+P: Ви не місце́вий? Зві́дки ви? = Nem idevalósi? Honnan jött?
+M: Mondd, hogy Magyarországról, egy kisvárosból! => Я з Уго́рщини, з мале́нького мі́ста. = Magyarországról, egy kisvárosból. | уго́рщини ; мі́ста
+P: Та невже́? І чим ви займа́єтеся? = Ne mondja! És mivel foglalkozik?
+M: Mondd, hogy marketingben dolgozol! => Я працю́ю в ма́ркетингу. = Marketingben dolgozom. | ма́ркетингу
+P: Оце́ так! А тут ви що ро́бите? = Ez igen! És itt mit csinál?
+M: Mondd, hogy egy hétre jöttél Olena családjához! => Я приї́хав на ти́ждень до сім’ї́ Оле́ни. = Egy hétre jöttem Olena családjához. | ти́ждень ; оле́ни
+O: Mondd, hogy a barátnőddel utazol! => Я ї́ду зі своє́ю ді́вчиною. = A barátnőmmel utazom. | ді́вчиною
+P: І як вам на́ша ку́хня? = És hogy ízlik a konyhánk?
+M: Dicsérd meg nagyon! => Ду́же сма́чно! Борщ — найкра́щий у сві́ті. = Nagyon finom! A borscs a legjobb a világon. | сма́чно
+P: О, ось уже́ моя́ ста́нція. = Ó, itt is az állomásom.
+M: Mondd, hogy jó volt beszélgetni! => Було́ приє́мно поговори́ти. = Jó volt beszélgetni. | поговори́ти >> І мені́! Щасли́вої доро́ги! = Nekem is! Jó utat!
+
+## story | Történet nagypapának | m
+За́втра в Ма́рка вели́кий день. = Holnap nagy napja lesz Márknak.
+Дід Степа́н хо́че послу́хати його́ істо́рію. = Sztepan nagypapa meg akarja hallgatni a történetét.
+Уве́чері Марк вчить слова́ пе́ред дзе́ркалом. = Este Márk a tükör előtt tanulja a szavakat.
+«Я ви́ріс у мале́нькому мі́сті. Я закінчи́в університе́т». = „Kisvárosban nőttem fel. Elvégeztem az egyetemet.”
+Оле́на слу́хає і посміха́ється. = Olena hallgatja és mosolyog.
+Вра́нці Марк почина́є розповіда́ти. = Reggel Márk mesélni kezd.
+Він гово́рить до́вго і без помило́к. = Sokáig beszél, hiba nélkül.
+А дід мовчи́ть і не відповіда́є. = De nagypapa hallgat, és nem válaszol.
+Ба́ба Га́нна ка́же: «Він спить!» = Hanna nagymama megszólal: „Alszik!”
+Дід відкрива́є о́чі: «Ще раз, будь ла́ска!» = Nagypapa kinyitja a szemét: „Még egyszer, légy szíves!”
+q: Kinek mesél Márk? | Sztepan nagypapának | Vaszilnak | Ivan bácsinak
+q: Hol gyakorol este? | a tükör előtt | a kertben | a vonaton
+q: Mit csinált nagypapa mesélés közben? | elaludt | nevetett | kiment

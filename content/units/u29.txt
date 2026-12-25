@@ -1,0 +1,105 @@
+# u29 | Milyen ember? | A2 | 15
+goal: Leírsz valakit (külső, természet), és elmondod, ki mivel foglalkozik.
+
+## grammar
+title: Foglalkozás: eszközhatározós eset
+rule: Бу́ти (múlt és jövő), працюва́ти és ста́ти után a foglalkozás ragot kap. Hímnemben -ом vagy -ем/-єм: інжене́р, інжене́ром. Nőnemben -ою/-ею: медсестра́, медсестро́ю. Jelen időben „van” nélkül marad az alapalak: Він інжене́р.
+table: alapalak | eszközhatározós
+row: інжене́р | інжене́ром
+row: ку́хар | ку́харем
+row: воді́й | водіє́м
+row: медсестра́ | медсестро́ю
+ex: Я працю́ю маркето́логом. = Marketingesként dolgozom.
+ex: Він був інжене́ром. = Mérnök volt.
+trap: Ne mondd, hogy „працю́ю маркето́лог”: a працю́ю után rag kell, маркето́логом.
+
+## items
+Яка́ вона́ люди́на? | Milyen ember ő (nő)? | phr | | Ти зна́єш Яри́ну? Яка́ вона́ люди́на? | Ismered Jarinát? Milyen ember? | 🤔 | férfiról: Яки́й він?
+Він ду́же до́бра люди́на. | Ő nagyon jó ember. | phr | | Пан Іва́н? Він ду́же до́бра люди́на. | Ivan bácsi? Ő nagyon jó ember. | | люди́на nőnemű, ezért до́бра
+Ким працю́є твій брат? | Mit dolgozik a bátyád? | phr | | Оле́но, а ким працю́є твій брат? | Olena, és mit dolgozik a bátyád? | 💼 | szó szerint: „kiként dolgozik”
+Я працю́ю маркето́логом. | Marketingesként dolgozom. | phr | | Я з Уго́рщини, я працю́ю маркето́логом. | Magyarországról jöttem, marketingesként dolgozom. | 📈 |
+Він працю́є водіє́м. | Sofőrként dolgozik. | phr | | Мій та́то? Він працю́є водіє́м. | Az apám? Sofőrként dolgozik. | 🚚 |
+Вона́ працю́є медсестро́ю. | Ápolónőként dolgozik. | phr | | Яри́на працю́є медсестро́ю в У́жгороді. | Jarina ápolónőként dolgozik Ungváron. | 🩺 |
+Він був інжене́ром. | Mérnök volt. | phr | | Мій дя́дько був інжене́ром на заво́ді. | A nagybátyám mérnök volt egy gyárban. | |
+Ким ти хо́чеш ста́ти? | Mi szeretnél lenni? | phr | | Миха́йлику, ким ти хо́чеш ста́ти? | Mihajlik, mi szeretnél lenni? | |
+обли́ччя | arc | n.n | | У дити́ни весе́ле обли́ччя. | Vidám arca van a gyereknek. | 🙂 |
+будіве́льник | építőmunkás ; építő | n.m | мн. будіве́льники | Наш сусі́д працю́є будіве́льником. | A szomszédunk építőmunkásként dolgozik. | 👷 |
+ку́хар | szakács | n.m | мн. кухарі́ | Миха́йлик хо́че ста́ти ку́харем. | Mihajlik szakács akar lenni. | 👨‍🍳 |
+Дід уже́ на пе́нсії. | Nagypapa már nyugdíjas. | phr | | Дід уже́ на пе́нсії, але́ працю́є. | Nagypapa már nyugdíjas, de dolgozik. | 👴 |
+става́ти | válni (valamivé) ; lenni | v | я стаю́, ти стає́ш, вони́ стаю́ть; док. ста́ти | Уве́чері стає́ хо́лодно. | Este hideg lesz. | | ста́ти ким: valamivé válni
+вигляда́ти | kinézni ; látszani | v | я вигляда́ю, ти вигляда́єш, вони́ вигляда́ють | Ти сього́дні вигляда́єш вто́мленим. | Ma fáradtnak látszol. | |
+Ви мо́лодо вигляда́єте! | Fiatalosan néz ki! | phr | | Ба́бо Га́нно, ви мо́лодо вигляда́єте! | Hanna nagyi, de fiatalosan néz ki! | 😊 | nagy sikerű bók
+молоди́й | fiatal | adj | молода́, молоде́, молоді́ | Наш учи́тель ще молоди́й. | A tanárunk még fiatal. | |
+стари́й | öreg ; régi | adj | стара́, старе́, старі́ | У ді́да стари́й кіт. | Nagypapának öreg macskája van. | | emberre udvariasabb: літні́й
+хоро́ший | jó ; rendes | adj | хоро́ша, хоро́ше, хоро́ші | Твій друг – хоро́ший хло́пець. | A barátod rendes fiú. | 👍 |
+розу́мний | okos | adj | розу́мна, розу́мне, розу́мні | Яка́ розу́мна дити́на! | Milyen okos gyerek! | 🧠 |
+весе́лий | vidám ; jókedvű | adj | весе́ла, весе́ле, весе́лі | Та́то Оле́ни за́вжди весе́лий. | Olena apja mindig jókedvű. | 😄 |
+спокі́йний | nyugodt | adj | спокі́йна, спокі́йне, спокі́йні | Богда́н ти́хий і спокі́йний. | Bohdan csendes és nyugodt. | 😌 |
+ще́дрий | nagylelkű ; bőkezű | adj | ще́дра, ще́дре, ще́дрі | Дя́дько ще́дрий, за́вжди щось прино́сить. | A nagybácsi bőkezű, mindig hoz valamit. | 🎁 |
+че́сний | becsületes ; őszinte | adj | че́сна, че́сне, че́сні | Він че́сний, йому́ мо́жна ві́рити. | Becsületes, lehet neki hinni. | |
+смішни́й | vicces ; nevetséges | adj | смішна́, смішне́, смішні́ | Та́то розповіда́є смішні́ істо́рії. | Apa vicces történeteket mesél. | 🤣 |
+ліни́вий | lusta | adj | ліни́ва, ліни́ве, ліни́ві | Наш кіт ду́же ліни́вий. | A macskánk nagyon lusta. | 🦥 |
+висо́кий | magas | adj | висо́ка, висо́ке, висо́кі | Мій брат висо́кий, як та́то. | A bátyám magas, mint apa. | |
+низьки́й | alacsony | adj | низька́, низьке́, низькі́ | Ба́ба низька́, але́ си́льна. | A nagyi alacsony, de erős. | |
+худи́й | sovány ; vékony | adj | худа́, худе́, худі́ | Ти таки́й худи́й, їж бі́льше! | Olyan sovány vagy, egyél többet! | | falun ezt hallani fogod
+хара́ктер | természet (emberé) ; jellem | n.m | | У не́ї си́льний хара́ктер. | Erős egyénisége van. | |
+Яки́й у ньо́го хара́ктер? | Milyen a természete? | phr | | Ти його́ зна́єш? Яки́й у ньо́го хара́ктер? | Ismered? Milyen a természete? | |
+воло́сся | haj | n.n | | Яке́ га́рне воло́сся! | Milyen szép haj! | 💇 | csak egyes számban
+У не́ї до́вге воло́сся. | Hosszú haja van (nőnek). | phr | | У не́ї до́вге воло́сся і зеле́ні о́чі. | Hosszú haja és zöld szeme van. | |
+У ньо́го ка́рі о́чі. | Barna szeme van (férfinak). | phr | | У ньо́го ка́рі о́чі, як у ма́ми. | Barna szeme van, mint az anyukájának. | 👀 | ка́рі: csak szemre mondják
+Він за́вжди жарту́є. | Mindig viccel. | phr | | Не слу́хай та́та, він за́вжди жарту́є. | Ne hallgass apára, mindig viccel. | 😜 |
+Вони́ зо́всім рі́зні. | Teljesen különbözőek. | phr | | Брат і сестра́, але́ вони́ зо́всім рі́зні. | Testvérek, de teljesen különbözőek. | |
+Ти таки́й до́брий! | Olyan jó vagy! ; Olyan kedves vagy! | phr | | Дя́кую, ти таки́й до́брий! | Köszi, olyan kedves vagy! | 🥰 | nőnek: така́ до́бра
+Він тро́хи ди́вний. | Kicsit fura. | phr | | Сусі́д? Він тро́хи ди́вний. | A szomszéd? Kicsit fura. | 🙃 |
+золота́ люди́на | aranyember ; drága ember | phr | | Твоя́ ма́ма – золота́ люди́на. | Anyukád aranyat ér. | 💛 | nőre és férfira is
+Вона́ до́сить серйо́зна. | Elég komoly (nő). | phr | | Вчи́телька? Вона́ до́сить серйо́зна. | A tanárnő? Elég komoly. | 🧐 |
+Він ма́ло гово́рить. | Keveset beszél. | phr | | Дід ма́ло гово́рить, але́ все чу́є. | Nagypapa keveset beszél, de mindent hall. | 🤐 |
+Усі́ його́ лю́блять. | Mindenki szereti. | phr | | Він весе́лий, усі́ його́ лю́блять. | Vidám, mindenki szereti. | ❤️ |
+
+## patterns
+Я працю́ю {маркето́логом}. = {Marketingesként} dolgozom. | інжене́ром = Mérnökként ; водіє́м = Sofőrként ; ку́харем = Szakácsként ; будіве́льником = Építőmunkásként
+Вона́ працю́є {медсестро́ю}. = {Ápolónőként} dolgozik. | вчи́телькою = Tanárnőként ; продавчи́нею = Eladóként ; лі́каркою = Orvosnőként ; переклада́чкою = Fordítóként
+Він був {інжене́ром}. = {Mérnök} volt. | водіє́м = Sofőr ; учи́телем = Tanár ; ку́харем = Szakács ; лі́карем = Orvos
+Я хо́чу ста́ти {ку́харем}. = {Szakács} akarok lenni. | лі́карем = Orvos ; вчи́телем = Tanár ; будіве́льником = Építőmunkás ; водіє́м = Sofőr
+У не́ї {до́вге воло́сся}. = {Hosszú haja} van. | зеле́ні о́чі = Zöld szeme ; до́брий хара́ктер = Jó természete ; вели́ка сім’я́ = Nagy családja ; нова́ робо́та = Új munkája
+
+## drills
+Я працю́ю {маркето́логом}. = Marketingesként dolgozom. | маркето́лог ; маркето́лога | працю́ю + eszközhatározós
+Він працю́є {водіє́м}. = Sofőrként dolgozik. | воді́й ; водія́ | воді́й ragozva: водіє́м
+Вона́ працю́є {медсестро́ю}. = Ápolónőként dolgozik. | медсестра́ ; медсестру́ | nőnemben -ою
+Він був {інжене́ром}. = Mérnök volt. | інжене́ру ; інжене́ра | був után eszközhatározós
+Він {інжене́р}. = Mérnök. | інжене́ром ; інжене́ра | jelen időben alapalak
+Миха́йлик хо́че ста́ти {ку́харем}. = Mihajlik szakács akar lenni. | ку́хар ; ку́харя | ста́ти után rag; -ем
+Ким працю́є твоя́ {сестра́}? = Mit dolgozik a nővéred? | сестро́ю ; сестру́ | ő az alany: alapalak
+Оле́на працю́є {вчи́телькою}. = Olena tanárnőként dolgozik. | вчи́телька ; вчи́тельку | nőnemben -ою
+
+## dialog | Hanna nagyi kíváncsi | A faluban, Hanna nagymama konyhájában. A nagyi mindent tudni akar rólad. | Mondd el, ki vagy, mit dolgozol, és mondj egy bókot. | f
+P: Ну, си́нку, а ким ти працю́єш? = Na, fiam, és mit dolgozol?
+M: Mondd, hogy marketingesként dolgozol. => Я працю́ю маркето́логом. = Marketingesként dolgozom. | маркето́логом
+P: Ким, ким? Що це таке́? = Micsodaként? Az meg mi?
+M: Magyarázd: reklámot csinálsz, az interneten dolgozol. => Я роблю́ рекла́му. Я працю́ю в інтерне́ті. = Reklámot csinálok. Az interneten dolgozom. | рекла́му
+P: А, рекла́му! А та́то твій ким працю́є? = Á, reklámot! És apád mit dolgozik?
+M: Mondd, hogy sofőr. => Він працю́є водіє́м. = Sofőrként dolgozik. | водіє́м >> О, як наш Васи́ль! = Ó, mint a mi Vaszilunk!
+O: Mondd, hogy mérnök volt, de már nyugdíjas. => Він був інжене́ром, а тепе́р на пе́нсії. = Mérnök volt, most meg nyugdíjas. | інжене́ром ; пе́нсії >> Ну то хай відпочива́є! = Na, hadd pihenjen!
+P: А ма́ма в те́бе яка́? = És milyen az anyukád?
+M: Mondd, hogy nagyon jókedvű, és mindenki szereti. => Вона́ ду́же весе́ла, усі́ її́ лю́блять. = Nagyon vidám, mindenki szereti. | весе́ла ; лю́блять
+P: Це до́бре. А ти чого́ таки́й худи́й? Їж пирі́г! = Az jó. Te meg miért vagy ilyen sovány? Egyél pitét!
+M: Köszönd meg, és mondd, hogy a nagyi aranyat ér. => Дя́кую! Ви золота́ люди́на! = Köszönöm! Maga aranyat ér! | дя́кую ; золота́
+P: Ой, яки́й розу́мний хло́пець! = Jaj, milyen okos fiú!
+M: Bókolj: mondd, hogy fiatalosan néz ki. => А ви мо́лодо вигляда́єте! = Maga meg fiatalosan néz ki! | мо́лодо
+P: Все, ти мені́ подо́баєшся. Візьми́ ще пирі́г! = Na, te tetszel nekem. Vegyél még pitét!
+
+## story | A nagy szakács | f
+Миха́йлику де́в’ять ро́ків. = Mihajlik kilencéves.
+Він хо́че ста́ти ку́харем. = Szakács akar lenni.
+Сього́дні він сам ва́рить суп. = Ma egyedül főz levest.
+Ма́ма на робо́ті: вона́ працю́є медсестро́ю. = Anya dolgozik: ápolónő.
+Миха́йлик бере́ сіль. Оди́н раз, два, три… п’ять! = Mihajlik fogja a sót. Egyszer, kétszer, háromszor… ötször!
+Марк пе́рший їсть суп. = Elsőnek Márk eszik a levesből.
+Миха́йлик пита́є: «Сма́чно?» = Mihajlik megkérdezi: „Finom?”
+Марк п’є молоко́ і ка́же: «Ду́же… ціка́во!» = Márk tejet iszik, és azt mondja: „Nagyon… érdekes!”
+Дід Степа́н ка́же че́сно: «Це не суп, це мо́ре!» = Sztepan nagypapa őszintén megmondja: „Ez nem leves, ez a tenger!”
+Миха́йлик ду́має і ка́же: «Тоді́ я бу́ду водіє́м». = Mihajlik gondolkodik, és azt mondja: „Akkor sofőr leszek.”
+q: Mi akart lenni Mihajlik az elején? | szakács | sofőr | orvos
+q: Mi volt a baj a levessel? | túl sós volt | hideg volt | túl kevés volt
+q: Ki mondta meg őszintén a véleményét? | Sztepan nagypapa | Márk | anya

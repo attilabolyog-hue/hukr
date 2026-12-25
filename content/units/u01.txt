@@ -1,0 +1,108 @@
+# u01 | Szia, én vagyok | A0 | 1
+goal: Köszönsz, bemutatkozol, megkérdezed a másik nevét, és elköszönsz.
+
+## grammar
+title: Nincs „vagyok”, „vagy”, „van”
+rule: Jelen időben az ukránból általában kimarad a létige. Egymás mellé teszed a két szót, és kész: Я Марк. Kérdésnél sem változik semmi, csak a hanglejtésed emelkedik: Ти Богда́н? Tagadni a не szóval tudsz: Я не Богда́н.
+table: magyarul | ukránul
+row: Márk vagyok. | Я Марк.
+row: Te vagy Bohdan? | Ти Богда́н?
+row: Ő Olena. | Це Оле́на.
+row: Ez nem tea. | Це не чай.
+ex: Я Марк. = Márk vagyok.
+ex: Ви Марі́я? = Ön Marija?
+ex: Це не ка́ва, це чай. = Ez nem kávé, ez tea.
+trap: Ne tegyél semmit a „vagyok” helyére: így jó, hogy Я Марк.
+
+## items
+До́брий день! | Jó napot! | phr | | До́брий день! Я Марк. | Jó napot! Márk vagyok. | ☀️ | napközben, bárkinek jó
+Приві́т! | Szia! (találkozáskor) | intj | | Приві́т, Богда́не! | Szia, Bohdan! | 👋 | csak akivel tegeződsz
+Як тебе́ зва́ти? | Hogy hívnak? | phr | | Приві́т! Як тебе́ зва́ти? | Szia! Hogy hívnak? | | tegeződve
+Мене́ зва́ти Марк. | Márknak hívnak. ; Márk vagyok. | phr | | До́брий день! Мене́ зва́ти Марк. | Jó napot! Márknak hívnak. | | szó szerint: „engem hívni Márk”
+Ду́же приє́мно. | Nagyon örülök. (bemutatkozáskor) ; Örvendek. | phr | | Ду́же приє́мно, я Марк. | Nagyon örülök, Márk vagyok. | 🤝 | szó szerint: „nagyon kellemes”
+Мені́ теж. | Én is. (örülök) ; Nekem is. | phr | | Ду́же приє́мно. – Мені́ теж. | Nagyon örülök. – Én is. | | válasz a Ду́же приє́мно-ra
+я | én | pron | | Це я. | Én vagyok az. | | többnyire kimondjuk, nem úgy, mint magyarul
+ти | te | pron | | Ти Богда́н? | Te vagy Bohdan? | | család, barátok, gyerekek
+ви | ön ; ti | pron | | Ви Марі́я? | Ön Marija? | | idősebbnek és idegennek mindig ez
+Як вас зва́ти? | Hogy hívják? (önt) | phr | | До́брий день! Як вас зва́ти? | Jó napot! Hogy hívják? | | udvarias változat
+Дя́кую! | Köszönöm! | intj | | Дя́кую, Оле́но! | Köszönöm, Olena! | 🙏 |
+будь ла́ска | kérem ; szívesen ; tessék | phr | | Чай, будь ла́ска. | Teát kérek. | | kérésre és köszönömre is ezt mondják
+він | ő (férfi) | pron | | Він Іва́н. | Ő Ivan. | 👨 |
+вона́ | ő (nő) | pron | | Вона́ Оле́на. | Ő Olena. | 👩 |
+це | ez ; ő az | pron | | Це чай. | Ez tea. | | tárgyra és emberre is
+Хто це? | Ki ez? ; Ki az? | phr | | Хто це? Це Оле́на? | Ki ez? Olena az? | | emberre kérdezel
+Що це? | Mi ez? | phr | | Що це? Це ка́ва? | Mi ez? Ez kávé? | | tárgyra kérdezel
+Це моя́ Оле́на. | Ő az én Olenám. | phr | | Знайо́мтеся, це моя́ Оле́на. | Ismerkedjetek meg, ő az én Olenám. | ❤️ |
+Як спра́ви? | Hogy vagy? ; Mi újság? | phr | | Приві́т, Богда́не! Як спра́ви? | Szia, Bohdan! Hogy vagy? | | szó szerint: „hogy a dolgok?”
+Як ви? | Hogy van? | phr | | До́брий ве́чір! Як ви? | Jó estét! Hogy van? | |
+До́бре, дя́кую. | Jól, köszönöm. | phr | | Як ви? – До́бре, дя́кую. | Hogy van? – Jól, köszönöm. | 👍 |
+А ти? | És te? | phr | | До́бре, дя́кую. А ти? | Jól, köszönöm. És te? | |
+А ви? | És ön? | phr | | Я Марк. А ви? | Márk vagyok. És ön? | |
+так | igen | part | | Так, це я. | Igen, én vagyok az. | ✅ |
+ні | nem (önálló válasz) | part | | Ні, я не Іва́н. | Nem, nem Ivan vagyok. | ❌ | mondatban: не
+Я з Уго́рщини. | Magyarországról jöttem. ; Magyarországi vagyok. | phr | | Мене́ зва́ти Марк, я з Уго́рщини. | Márknak hívnak, Magyarországról jöttem. | 🇭🇺 |
+ка́ва | kávé | n.f | | Це ка́ва? Дя́кую! | Ez kávé? Köszönöm! | ☕ | ha kéred: Ка́ву, будь ла́ска.
+чай | tea | n.m | | Це чай, будь ла́ска. | Ez tea, tessék. | 🍵 | ejtsd így: „csáj”
+вода́ | víz | n.f | | Це вода́? Так, вода́. | Ez víz? Igen, víz. | 💧 | a második szótag a hangsúlyos
+чи | vagy (választó kérdésben) | conj | | Ка́ва чи чай? | Kávé vagy tea? | | nem a „te vagy” szava: az ukránul kimarad
+друг | barát | n.m | мн. дру́зі | Він до́брий друг. | Ő jó barát. | 🧑‍🤝‍🧑 |
+ім’я́ | név ; keresztnév | n.n | мн. імена́ | Оле́на – га́рне ім’я́. | Az Olena szép név. | 📛 |
+Я ду́же ра́дий! | Nagyon örülök! (boldog vagyok) | phr | | До́брий ве́чір! Я ду́же ра́дий! | Jó estét! Nagyon örülök! | 😊 | férfi mondja így; nő: ра́да
+До́брого ра́нку! | Jó reggelt! | phr | | До́брого ра́нку! Ка́ва чи чай? | Jó reggelt! Kávé vagy tea? | 🌅 | délelőtt tízig
+До́брий ве́чір! | Jó estét! | phr | | До́брий ве́чір, це Марк. | Jó estét, Márk vagyok. | 🌙 |
+До поба́чення! | Viszontlátásra! | phr | | Дя́кую, до поба́чення! | Köszönöm, viszontlátásra! | 🚪 |
+Бува́й! | Szia! (búcsúzáskor) | intj | | Бува́й, Богда́не! | Szia, Bohdan! | | csak tegeződve, elköszönésnél
+До за́втра! | Holnap találkozunk! ; Viszlát holnap! | phr | | Дя́кую, Оле́но! До за́втра! | Köszönöm, Olena! Holnap találkozunk! | 📅 |
+На добра́ніч! | Jó éjszakát! | phr | | На добра́ніч, Оле́но! | Jó éjszakát, Olena! | 😴 |
+
+## patterns
+Мене́ зва́ти {Марк}. = {Márknak} hívnak. | Іва́н = Ivannak ; Богда́н = Bohdannak ; Васи́ль = Vaszilnak ; Степа́н = Sztepannak
+Це {Оле́на}. = Ő {Olena}. | Марі́я = Marija ; Яри́на = Jarina ; Васи́ль = Vaszil ; мій друг = a barátom
+Я не {Богда́н}, я Марк. = Nem {Bohdan} vagyok, hanem Márk. | Іва́н = Ivan ; Васи́ль = Vaszil ; Степа́н = Sztepan ; Петро́ = Petro
+Це {ка́ва} чи чай? = Ez {kávé} vagy tea? | вода́ = víz ; сік = gyümölcslé ; вино́ = bor ; компо́т = kompót
+Ви {Марі́я}? = Ön {Marija}? | па́ні Ната́лка = Natalka néni ; пан Іва́н = Ivan bácsi ; Васи́ль = Vaszil ; Га́нна = Hanna
+Він Іва́н, а вона́ {Марі́я}. = Ő Ivan, ő pedig {Marija}. | Оле́на = Olena ; Яри́на = Jarina ; Га́нна = Hanna ; Ната́лка = Natalka
+
+## drills
+{Я Марк}. = Márk vagyok. | Я є Марк ; Мене́ Марк | a „vagyok” egyszerűen kimarad
+{Хто} це? Це Богда́н. = Ki ez? Ő Bohdan. | Що ; Як | emberre хто, tárgyra що
+{Що} це? Це чай. = Mi ez? Ez tea. | Хто ; Як | tárgyra що
+{Мене́} зва́ти Марк. = Márknak hívnak. | Я ; Мені́ | „engem hívnak”: мене́
+Це Оле́на. {Вона́} з Украї́ни. = Ő Olena. Ukrajnából jött. | Він ; Ти | nőről: вона́
+Я ду́же {ра́дий}. = Nagyon örülök. | ра́да ; ра́ді | férfiként ра́дий
+Я {не} Іва́н, я Марк. = Nem Ivan vagyok, hanem Márk. | ні ; є | mondatban не, önállóan ні
+До́брий день, як {вас} зва́ти? = Jó napot, hogy hívják? | тебе́ ; ви | udvariasan: вас
+
+## dialog | Az első találkozás | Olena hazavisz a szüleihez. Az anyja, Marija nyit ajtót. | Köszönj, mutatkozz be, és válassz egy italt! | f
+P: До́брий день! Захо́дьте, будь ла́ска. = Jó napot! Jöjjön be, kérem.
+M: Köszönj vissza! => До́брий день! = Jó napot! | день
+O: Köszönj vissza, és köszönd meg! => До́брий день! Дя́кую! = Jó napot! Köszönöm! | дя́кую
+P: Я Марі́я, ма́ма Оле́ни. А ви Марк? = Marija vagyok, Olena anyukája. És ön Márk?
+M: Mondd, hogy igen, és hogy örülsz! => Так, я Марк. Ду́же приє́мно. = Igen, Márk vagyok. Nagyon örülök. | марк >> Мені́ теж ду́же приє́мно! = Én is nagyon örülök!
+P: Ви з Уго́рщини? = Magyarországról jött?
+M: Mondd, hogy igen, onnan! => Так, я з Уго́рщини. = Igen, Magyarországról. | уго́рщини
+P: Як ви? = Hogy van?
+M: Jól vagy. Köszönd meg, és kérdezz vissza! => До́бре, дя́кую. А ви? = Jól, köszönöm. És ön? | до́бре
+P: Теж до́бре. А це Васи́ль, та́то Оле́ни. = Én is jól. Ő pedig Vaszil, Olena apukája.
+M: Mondd meg Vaszilnak, hogy hívnak! => Мене́ зва́ти Марк. = Márknak hívnak. | марк
+P: Ка́ва чи чай, Ма́рку? = Kávé vagy tea, Márk?
+M: Kávét kérsz. => Ка́ву, будь ла́ска. = Kávét kérek. | ка́ву >> До́бре, одну́ хвили́нку! = Rendben, egy perc!
+O: Teát kérsz. => Чай, будь ла́ска. = Teát kérek. | чай >> До́бре, одну́ хвили́нку! = Rendben, egy perc!
+P: Ось, будь ла́ска. = Itt van, tessék.
+M: Köszönd meg! => Дя́кую! = Köszönöm! | дя́кую
+
+## story | Ki kopog? | f
+До́брий ве́чір! Це Оле́на. = Jó estét! Ő Olena.
+Оле́на вдо́ма. = Olena otthon van.
+Стук-стук! Хто це? = Kopp-kopp! Ki az?
+Це Марк. = Márk az.
+Марк з Уго́рщини. = Márk Magyarországról jött.
+Ма́ма Марі́я ду́же ра́да. = Marija mama nagyon örül.
+«Ка́ва чи чай, Ма́рку?» = „Kávé vagy tea, Márk?”
+«Ка́ву, будь ла́ска.» = „Kávét kérek.”
+А це Богда́н. = Ő pedig Bohdan.
+«Приві́т! Як тебе́ зва́ти?» = „Szia! Hogy hívnak?”
+«Мене́ зва́ти Марк. Ду́же приє́мно!» = „Márknak hívnak. Nagyon örülök!”
+q: Honnan jött Márk? | Magyarországról | Ungvárról | Lvivből
+q: Mit kér Márk? | kávét | teát | vizet
+q: Kinek mutatkozik be a végén? | Bohdannak | Vaszilnak | Marijának

@@ -1,0 +1,107 @@
+# u36 | Vendégségben | A2 | 18
+goal: Megérkezel, átadod az ajándékot, pohárköszöntőt mondasz, és szépen elbúcsúzol.
+
+## grammar
+title: Megszólítás: ма́мо, та́ту, Оле́но, Іва́не
+rule: Ha megszólítasz valakit, a neve végződése változik. -а → -о: Оле́на → Оле́но. -ія → -іє: Марі́я → Марі́є. -уся → -усю: бабу́ся → бабу́сю. Kemény mássalhangzó után többnyire -е: Іва́н → Іва́не, пан → па́не. Külön: та́то → та́ту, Марк → Ма́рку, Васи́ль → Васи́лю.
+table: róla beszélsz | hozzá beszélsz
+row: ма́ма | ма́мо
+row: та́то | та́ту
+row: Марі́я | Марі́є
+row: пан Іва́н | па́не Іва́не
+ex: Оле́но, ти гото́ва? = Olena, kész vagy?
+ex: Дя́кую, бабу́сю! = Köszönöm, nagyi!
+trap: A magyar név nem változik, az ukrán igen: ne azt mondd, hogy Дя́кую, ма́ма, hanem azt, hogy Дя́кую, ма́мо.
+
+## items
+Ма́мо, іди́ сюди́! | Anya, gyere ide! | phr | | Ма́мо, іди́ сюди́! Марк приї́хав. | Anya, gyere ide! Megjött Márk. | 👩 |
+Та́ту, сіда́й з на́ми! | Apa, ülj le közénk! | phr | | Та́ту, сіда́й з на́ми! Борщ уже́ на столі́. | Apa, ülj le közénk! A borscs már az asztalon van. | 🪑 |
+Оле́но, ти гото́ва? | Olena, kész vagy? | phr | | Оле́но, ти гото́ва? Нам уже́ час. | Olena, kész vagy? Ideje indulni. | |
+До́брий день, па́не Іва́не! | Jó napot, Ivan bácsi! | phr | | До́брий день, па́не Іва́не! Як ви? | Jó napot, Ivan bácsi! Hogy van? | | пан + név: udvarias megszólítás
+Бабу́сю, це для вас. | Nagyi, ez a magáé. | phr | | Бабу́сю, це для вас. З Уго́рщини. | Nagyi, ez a magáé. Magyarországról. | 🎁 |
+Па́ні Марі́є, все чудо́ве! | Marija néni, minden csodás! | phr | | Па́ні Марі́є, все чудо́ве, особли́во борщ! | Marija néni, minden csodás, főleg a borscs! | 😋 |
+Хто там? | Ki az? | phr | | Стук-стук! Хто там? | Kopp-kopp! Ki az? | 🚪 | ajtón át
+Ми так ра́ді вас ба́чити! | Úgy örülünk, hogy látjuk! | phr | | Захо́дьте! Ми так ра́ді вас ба́чити! | Jöjjön be! Úgy örülünk, hogy látjuk! | 🤗 |
+Дя́кую за запро́шення! | Köszönöm a meghívást! | phr | | До́брий ве́чір, дя́кую за запро́шення! | Jó estét, köszönöm a meghívást! | 💌 |
+Це невели́кий подару́нок. | Csak egy kis ajándék. | phr | | Ось, це невели́кий подару́нок. | Tessék, csak egy kis ajándék. | 🎁 |
+Ой, не тре́ба було́! | Jaj, nem kellett volna! | phr | | Кві́ти й торт? Ой, не тре́ба було́! | Virág és torta? Jaj, nem kellett volna! | 🙈 |
+кві́ти | virágok ; virág | n.pl | род. кві́тів | Ці кві́ти для господи́ні. | Ez a virág a háziasszonyé. | 💐 | páratlan szálat adj, a páros gyászé
+торт | torta | n.m | мн. торти́, род. то́рта | Ма́ма пече́ смачни́й торт. | Anya finom tortát süt. | 🎂 |
+цуке́рка | cukorka ; bonbon | n.f | мн. цуке́рки | Марі́йка хо́че ще цуке́рку. | Marijka még egy cukorkát akar. | 🍬 |
+сюрпри́з | meglepetés | n.m | мн. сюрпри́зи, род. сюрпри́зу | У ме́не для вас сюрпри́з. | Van egy meglepetésem maguknak. | 🎉 |
+дарува́ти | ajándékozni | v | я дару́ю, ти дару́єш, вони́ дару́ють; док. подарува́ти | Що ти дару́єш та́тові? | Mit ajándékozol apának? | 🎁 |
+госпо́дар | házigazda ; gazda | n.m | мн. госпо́дарі | Госпо́дар налива́є вино́. | A házigazda bort tölt. | |
+господи́ня | háziasszony | n.f | мн. господи́ні | Господи́ня за́раз на ку́хні. | A háziasszony most a konyhában van. | |
+ка́пці | papucs | n.pl | род. ка́пців | Ось ка́пці, підло́га холо́дна. | Itt a papucs, hideg a padló. | 🥿 |
+дороги́й | drága ; kedves (megszólításban) | adj | дорога́, дороге́, дорогі́ | Дороги́й дру́же, захо́дь! | Kedves barátom, gyere be! | | árnál is: drága
+ми́лий | aranyos ; kedves | adj | ми́ла, ми́ле, ми́лі | У Марі́йки ду́же ми́лий кіт. | Marijkának nagyon aranyos macskája van. | 🥰 |
+лю́бий | szeretett ; drágám | adj | лю́ба, лю́бе, лю́бі | Лю́бий, сіда́й бі́ля ме́не. | Drágám, ülj mellém. | ❤️ |
+Дорогі́ дру́зі! | Kedves barátaim! | phr | | Дорогі́ дру́зі! У ме́не тост. | Kedves barátaim! Mondanék egy köszöntőt. | 🗣️ |
+Хвили́нку ува́ги, будь ла́ска! | Egy percnyi figyelmet kérek! | phr | | Хвили́нку ува́ги, будь ла́ска! Та́то хо́че сказа́ти тост. | Egy kis figyelmet! Apa köszöntőt akar mondani. | 🔔 |
+тост | pohárköszöntő | n.m | мн. то́сти, род. то́сту | Дід Степа́н ка́же до́вгий тост. | Sztepan nagypapa hosszú pohárköszöntőt mond. | 🥂 |
+горі́лка | vodka ; pálinka | n.f | | Горі́лка вже на столі́. | A vodka már az asztalon van. | |
+ча́рка | kupica ; pálinkáspohár | n.f | мн. ча́рки | Ще одна́ ча́рка для Ма́рка! | Még egy kupicát Márknak! | 🥃 |
+ке́лих | talpas pohár | n.m | мн. ке́лихи, род. ке́лиха | Оле́на бере́ ке́лих вина́. | Olena elvesz egy pohár bort. | 🍷 |
+налива́ти | tölteni (italt) | v | я налива́ю, ти налива́єш, вони́ налива́ють; док. нали́ти | Та́то налива́є всім вино́. | Apa mindenkinek bort tölt. | |
+Мені́ не налива́йте, дя́кую. | Nekem ne töltsön, köszönöm. | phr | | Я за кермо́м, мені́ не налива́йте, дя́кую. | Vezetek, nekem ne töltsön, köszönöm. | ✋ |
+здоро́в’я | egészség | n.n | | Здоро́в’я – це найбі́льше бага́тство. | Az egészség a legnagyobb kincs. | |
+Ну, бу́дьмо! | Na, egészségünkre! | phr | | Ну, бу́дьмо! За вас! | Na, egészségünkre! Magukra! | 🍻 | szó szerint: „legyünk!”
+За здоро́в’я! | Egészségetekre! | phr | | За здоро́в’я! Дя́кую за обі́д. | Egészségetekre! Köszönöm az ebédet. | 🥂 | koccintáskor
+За на́шу зу́стріч! | A találkozásunkra! | phr | | Дорогі́ дру́зі, за на́шу зу́стріч! | Kedves barátaim, a találkozásunkra! | 🥂 |
+обійма́ти | megölelni | v | я обійма́ю, ти обійма́єш, вони́ обійма́ють; док. обійня́ти | Бабу́ся обійма́є ону́ка. | A nagyi megöleli az unokáját. | 🤗 |
+залиша́тися | maradni | v | я залиша́юся, ти залиша́єшся, вони́ залиша́ються; док. залиши́тися | Сього́дні я залиша́юся у вас. | Ma maguknál maradok. | |
+Посиді́ть ще хоч тро́хи! | Maradjanak még legalább egy kicsit! | phr | | Куди́ ви? Посиді́ть ще хоч тро́хи! | Hová mennek? Maradjanak még legalább egy kicsit! | 🪑 | szó szerint: „üljenek még”
+Нам уже́ час іти́. | Már ideje mennünk. | phr | | Вже пі́зно, нам уже́ час іти́. | Késő van, ideje mennünk. | 🕙 |
+проща́тися | búcsúzkodni | v | я проща́юся, ти проща́єшся, вони́ проща́ються; док. попроща́тися | Вони́ проща́ються бі́ля двере́й ці́лу годи́ну. | Egy teljes órát búcsúzkodnak az ajtóban. | 👋 |
+Дя́кую за га́рний ве́чір! | Köszönöm a szép estét! | phr | | Па́ні Марі́є, дя́кую за га́рний ве́чір! | Marija néni, köszönöm a szép estét! | 🌙 |
+Приїжджа́йте ще! | Jöjjenek máskor is! | phr | | До поба́чення! Приїжджа́йте ще! | Viszontlátásra! Jöjjenek máskor is! | 🚗 |
+
+## patterns
+Дя́кую, {ма́мо}! = Köszönöm, {anya}! | та́ту = apa ; бабу́сю = nagyi ; Оле́но = Olena ; па́не Іва́не = Ivan bácsi
+{Оле́но}, ти гото́ва? = {Olena}, kész vagy? | Яри́но = Jarina ; Ната́лко = Natalka ; Марі́йко = Marijka ; До́ню = Kislányom
+Дя́кую за {запро́шення}! = Köszönöm {a meghívást}! | обі́д = az ebédet ; подару́нок = az ajándékot ; кві́ти = a virágot ; допомо́гу = a segítséget
+За {на́шу зу́стріч}! = {A találkozásunkra}! | здоро́в’я = Az egészségre ; господи́ню = A háziasszonyra ; ва́шу роди́ну = A családjukra ; коха́ння = A szerelemre
+Бабу́сю, це для {вас}. = Nagyi, ez {a magáé}. | ва́шого са́ду = a kertjébe való ; вас і ді́да = a magáé és a nagypapáé ; ва́шої ку́хні = a konyhájába való ; ва́шої ха́ти = a házába való
+
+## drills
+{Ма́мо}, іди́ сюди́! = Anya, gyere ide! | Ма́ма ; Ма́му | megszólítás: -а → -о
+{Та́ту}, сіда́й з на́ми! = Apa, ülj le közénk! | Та́то ; Та́та | megszólításban та́то → та́ту
+{Оле́но}, ти гото́ва? = Olena, kész vagy? | Оле́на ; Оле́ну | megszólítás: -а → -о
+До́брий день, {па́не} Іва́не! = Jó napot, Ivan bácsi! | пан ; па́ну | megszólításban пан → па́не
+Дя́кую, {Марі́є}! = Köszönöm, Marija! | Марі́я ; Марі́ю | -ія → -іє
+{Бабу́сю}, це для вас. = Nagyi, ez a magáé. | Бабу́ся ; Бабу́со | -уся → -усю
+Приві́т, {Богда́не}! = Szia, Bohdan! | Богда́н ; Богда́на | mássalhangzó után -е
+Це подару́нок для {ма́ми}. = Ez ajándék anyának. | ма́мо ; ма́ма | róla beszélsz, nem hozzá
+
+## dialog | Megérkezés | Vasárnapi ebédre mész Olena szüleihez. Bekopogsz, Marija szól ki az ajtón. | Köszöntsd, add át az ajándékot, és utasítsd vissza udvariasan az italt. | f
+P: Хто там? = Ki az?
+M: Mondd, hogy te vagy az, Márk! => Це я, Марк. = Én vagyok, Márk. | марк
+P: Ой, Ма́рку! Захо́дь! Ми так ра́ді тебе́ ба́чити! = Jaj, Márk! Gyere be! Úgy örülünk neked!
+M: Szólítsd meg, és köszönd meg a meghívást! => Дя́кую за запро́шення, па́ні Марі́є! = Köszönöm a meghívást, Marija néni! | запро́шення ; марі́є
+P: Ось ка́пці. Сіда́й, будь як удо́ма. = Itt a papucs. Ülj le, érezd magad otthon.
+M: Add át a virágot: csak egy kis ajándék! => Це вам кві́ти, невели́кий подару́нок. = Ez virág magának, egy kis ajándék. | кві́ти ; подару́нок
+P: Ой, не тре́ба було́! Яки́й ти ми́лий! = Jaj, nem kellett volna! De kedves vagy!
+M: Mondd, hogy van egy tortád is a gyerekeknek! => А це торт для діте́й. = Ez meg torta a gyerekeknek. | торт
+O: Mondd, hogy a gyerekeknek cukorkát hoztál! => А це цуке́рки для діте́й. = Ez meg cukorka a gyerekeknek. | цуке́рки
+P: Васи́ль уже́ налива́є. Горі́лку чи вино́? = Vaszil már tölt is. Vodkát vagy bort?
+M: Vezetsz. Kérd udvariasan, hogy neked ne töltsenek! => Мені́ не налива́йте, дя́кую. Я за кермо́м. = Nekem ne töltsön, köszönöm. Vezetek. | налива́йте ; кермо́м
+P: То зали́шишся в нас до за́втра, і все! = Akkor maradsz nálunk holnapig, és kész!
+M: Egyezz bele, és emelj poharat a találkozásra! => До́бре, залиша́юся. За на́шу зу́стріч! = Jó, maradok. A találkozásunkra! | залиша́юся ; зу́стріч
+O: Hárítsd el: holnap dolgozol! => Дя́кую, але́ за́втра я працю́ю. = Köszönöm, de holnap dolgozom. | за́втра ; працю́ю
+P: Ну до́бре. Бу́дьмо! = Hát jó. Egészségünkre!
+
+## story | A hosszú búcsú | f
+Марк і Оле́на в го́стях у ба́би Га́нни. = Márk és Olena Hanna nagymamánál vendégeskednek.
+О дев’я́тій Марк ка́же: «Нам уже́ час іти́». = Kilenckor Márk megszólal: „Ideje mennünk.”
+Ба́ба ка́же: «Посиді́ть ще хоч тро́хи!» = A nagyi azt mondja: „Maradjatok még legalább egy kicsit!”
+Вона́ прино́сить чай і торт. = Teát és tortát hoz.
+Дід Степа́н ка́же ще оди́н тост. = Sztepan nagypapa még egy köszöntőt mond.
+О деся́тій вони́ вже бі́ля двере́й. = Tízkor már az ajtóban állnak.
+Там ба́ба дає́ їм са́ло, мед і вели́ку капу́сту. = Ott a nagyi szalonnát, mézet és egy nagy káposztát ad nekik.
+Всі зно́ву обійма́ються і проща́ються. = Mindenki megint ölelkezik és búcsúzkodik.
+Об одина́дцятій Марк уже́ в маши́ні. = Tizenegykor Márk végre az autóban ül.
+Ра́птом він ба́чить: на нога́х ще ба́бині ка́пці! = Egyszer csak észreveszi: még a nagyi papucsa van a lábán!
+І все почина́ється зно́ву. = És kezdődik minden elölről.
+q: Mikor mondja Márk, hogy menniük kell? | kilenckor | tízkor | tizenegykor
+q: Mit kapnak útravalónak? | szalonnát, mézet és káposztát | tortát és bort | virágot és cukorkát
+q: Mit vesz észre Márk az autóban? | A nagyi papucsa van a lábán. | Elfelejtette a kulcsot. | Nincs benzin.

@@ -1,0 +1,105 @@
+# u47 | Kórház és vészhelyzet | B1 | 24
+goal: Segítséget hívsz, meglátogatsz egy beteget, és továbbadod, mit mondott az orvos.
+
+## grammar
+title: Függő beszéd: що és щоб
+rule: Ha hírt adsz tovább, що jön, és marad az eredeti igeidő: Вона́ сказа́ла, що при́йде. Ha kérést vagy utasítást adsz tovább, щоб jön, utána múlt idejű alak: Лі́кар сказа́в, щоб я лежа́в.
+table: az orvos így mondta | te így adod tovább
+row: Все до́бре. | Лі́кар сказа́в, що все до́бре.
+row: Лежі́ть! | Лі́кар сказа́в, щоб я лежа́в.
+row: Я прийду́. | Він сказа́в, що при́йде.
+row: Не встава́йте! | Він сказа́в, щоб я не встава́в.
+ex: Ма́ма сказа́ла, що та́то в ліка́рні. = Anya azt mondta, hogy apa kórházban van.
+ex: Яри́на сказа́ла, щоб ми не хвилюва́лися. = Jarina azt mondta, hogy ne aggódjunk.
+trap: Utasításnál ne maradjon felszólító mód: nem „сказа́в, що лежі́ть”, hanem сказа́в, щоб я лежа́в.
+
+## items
+Ви́кличте швидку́! | Hívjon mentőt! ; Hívjanak mentőt! | phr | | Допоможі́ть! Ви́кличте швидку́! | Segítsen! Hívjon mentőt! | 🚑 | mentő: 103, egységes segélyhívó: 112
+швидка́ | mentő ; mentőautó | n.f | род. швидко́ї | Швидка́ стої́ть бі́ля буди́нку. | A mentő a ház előtt áll. | 🚑 | szó szerint: „gyors (segítség)”
+виклика́ти | hívni (mentőt, rendőrt) ; kihívni | v | я виклика́ю, ти виклика́єш, вони́ виклика́ють; док. ви́кликати | Тре́ба терміно́во ви́кликати лі́каря. | Sürgősen orvost kell hívni. | 📞 | párja csak hangsúlyban más: ви́кликати
+Тут люди́ні пога́но! | Itt valaki rosszul van! | phr | | Допоможі́ть, тут люди́ні пога́но! | Segítsenek, itt valaki rosszul van! | | szó szerint: „itt az embernek rossz”
+Він не ди́хає! | Nem lélegzik! (férfi) | phr | | Шви́дше, він не ди́хає! | Gyorsan, nem lélegzik! | |
+ди́хати | lélegezni ; levegőt venni | v | я ди́хаю, ти ди́хаєш, вони́ ди́хають | Мені́ ва́жко ди́хати. | Nehezen kapok levegőt. | 🫁 |
+Вона́ знеприто́мніла. | Elájult. (nő) | phr | | Ви́кличте швидку́, вона́ знеприто́мніла. | Hívjon mentőt, elájult. | | férfiról: Він знеприто́мнів.
+Тут ста́лася ава́рія! | Baleset történt itt! | phr | | До́брий день, тут ста́лася ава́рія! | Jó napot, baleset történt itt! | 💥 | közúti baleset; esésnél, sérülésnél: неща́сний ви́падок
+ава́рія | baleset (közúti) ; üzemzavar | n.f | мн. ава́рії | На доро́зі вели́ка ава́рія. | Nagy baleset van az úton. | |
+Що тут відбува́ється? | Mi folyik itt? ; Mi történik itt? | phr | | Ви́бачте, що тут відбува́ється? | Elnézést, mi történik itt? | ❓ |
+Яка́ ва́ша адре́са? | Mi a címe? | phr | | Спокі́йно. Яка́ ва́ша адре́са? | Nyugalom. Mi a címe? | 🏠 | a diszpécser első kérdése
+Швидка́ вже ї́де. | Már jön a mentő. | phr | | Не хвилю́йтеся, швидка́ вже ї́де. | Ne aggódjon, már jön a mentő. | |
+терміно́во | sürgősen ; azonnal | adv | | Нам терміно́во потрі́бен лі́кар. | Sürgősen orvos kell nekünk. | ⏱️ |
+небезпе́ка | veszély | n.f | | Не бі́йся, небезпе́ки вже нема́є. | Ne félj, már nincs veszély. | ⚠️ |
+полі́ція | rendőrség | n.f | | Хтось уже́ ви́кликав полі́цію? | Hívta már valaki a rendőrséget? | 🚓 | telefonszáma: 102
+поже́жа | tűz ; tűzvész | n.f | мн. поже́жі | У сусі́дів поже́жа, дзвони́ сто оди́н! | Tűz van a szomszédban, hívd a 101-et! | 🔥 |
+рятува́ти | menteni ; megmenteni | v | я ряту́ю, ти ряту́єш, вони́ ряту́ють; док. врятува́ти | Лікарі́ врятува́ли йому́ життя́. | Az orvosok megmentették az életét. | 🛟 |
+Де прийма́льне відді́лення? | Hol van a betegfelvétel? ; Hol van a sürgősségi osztály? | phr | | Ви́бачте, де прийма́льне відді́лення? | Elnézést, hol van a betegfelvétel? | 🏥 | ide viszik először a beteget
+У ньо́го зла́мана нога́. | Eltört a lába. (férfinak) | phr | | У ньо́го зла́мана нога́, він не мо́же йти. | Eltört a lába, nem tud menni. | | nőről: У не́ї зла́мана нога́.
+перело́м | törés (csonté) | n.m | мн. перело́ми | У ді́да перело́м руки́. | Nagypapának eltört a keze. | 🦴 |
+рентге́н | röntgen | n.m | | Споча́тку тре́ба зроби́ти рентге́н. | Először meg kell röntgenezni. | 🩻 |
+ра́на | seb | n.f | мн. ра́ни | Ра́на невели́ка, не хвилю́йся. | A seb nem nagy, ne aggódj. | 🩹 |
+кров | vér | n.f | род. кро́ві | У ньо́го на руці́ кров. | Vér van a kezén. | 🩸 |
+Що сказа́в лі́кар? | Mit mondott az orvos? | phr | | Ну, що сказа́в лі́кар? | Na, mit mondott az orvos? | 🩺 |
+Лі́кар сказа́в, що все до́бре. | Az orvos azt mondta, minden rendben. | phr | | Не плач, лі́кар сказа́в, що все до́бре. | Ne sírj, az orvos azt mondta, minden rendben. | 😌 |
+Лі́кар сказа́в, щоб я лежа́в. | Az orvos azt mondta, feküdjek. | phr | | Не мо́жу, лі́кар сказа́в, щоб я лежа́в. | Nem tudok, az orvos azt mondta, feküdjek. | 🛌 |
+лежа́ти | feküdni | v | я лежу́, ти лежи́ш, вони́ лежа́ть | Дід уже́ ти́ждень лежи́ть у ліка́рні. | Nagypapa már egy hete fekszik kórházban. | 🛌 |
+Вона́ сказа́ла, що при́йде. | Azt mondta, el fog jönni. (nő) | phr | | Я дзвони́в Оле́ні, вона́ сказа́ла, що при́йде. | Hívtam Olenát, azt mondta, eljön. | |
+пала́та | kórterem | n.f | мн. пала́ти | Його́ пала́та на дру́гому по́версі. | A kórterme az első emeleten van. | 🚪 | náluk a földszint az első по́верх, a дру́гий az első emelet
+У які́й він пала́ті? | Melyik kórteremben van? (férfi) | phr | | Ви́бачте, у які́й він пала́ті? | Elnézést, melyik kórteremben van? | |
+паціє́нт | beteg ; páciens | n.m | мн. паціє́нти | Паціє́нт спить, не буді́ть його́. | A beteg alszik, ne ébresszék fel. | |
+ро́дич | rokon ; hozzátartozó | n.m | мн. ро́дичі | Ви його́ ро́дич? | Ön a hozzátartozója? | 👪 | a kórházban biztosan megkérdezik
+Коли́ мо́жна його́ відві́дати? | Mikor lehet meglátogatni? | phr | | Скажі́ть, коли́ мо́жна його́ відві́дати? | Mondja, mikor lehet meglátogatni? | 🕓 |
+Дя́кую вам, до́кторе! | Köszönöm, doktor úr! | phr | | Ви нас заспоко́їли. Дя́кую вам, до́кторе! | Megnyugtatott minket. Köszönöm, doktor úr! | 🙏 | az orvost így szólítják meg: до́кторе
+хіру́рг | sebész | n.m | мн. хіру́рги | Хіру́рг при́йде пі́сля обі́ду. | A sebész ebéd után jön. | 👨‍⚕️ |
+опера́ція | műtét | n.f | мн. опера́ції | За́втра в ба́би опера́ція. | Holnap műtik a nagymamát. | |
+Опера́ція пройшла́ до́бре. | A műtét jól sikerült. | phr | | Не хвилю́йтеся, опера́ція пройшла́ до́бре. | Ne aggódjanak, a műtét jól sikerült. | ✅ |
+лікува́ти | gyógyítani ; kezelni | v | я ліку́ю, ти ліку́єш, вони́ ліку́ють; док. ви́лікувати | Цей лі́кар лікува́в мого́ та́та. | Ez az orvos kezelte az apámat. | 💊 |
+Його́ ско́ро ви́пишуть. | Hamarosan hazaengedik. (férfit) | phr | | Лі́кар ка́же, що його́ ско́ро ви́пишуть. | Az orvos szerint hamarosan hazaengedik. | 🏡 | szó szerint: „kiírják”
+Зачека́йте в коридо́рі. | Várjon a folyosón. | phr | | Зачека́йте в коридо́рі, будь ла́ска. | Várjon a folyosón, kérem. | 🪑 |
+Мені́ потрі́бен переклада́ч. | Tolmácsra van szükségem. | phr | | Ви́бачте, мені́ потрі́бен переклада́ч. | Elnézést, tolmácsra van szükségem. | 🗣️ |
+
+## patterns
+Лі́кар сказа́в, що {все до́бре}. = Az orvos azt mondta, hogy {minden rendben}. | це не перело́м = ez nem törés ; опера́ція пройшла́ до́бре = a műtét jól sikerült ; небезпе́ки нема́є = nincs veszély ; за́втра його́ ви́пишуть = holnap hazaengedik
+Лі́кар сказа́в, щоб я {лежа́в}. = Az orvos azt mondta, hogy {feküdjek}. | не встава́в = ne keljek fel ; пив бага́то води́ = igyak sok vizet ; прийшо́в за́втра = holnap jöjjek vissza ; зроби́в рентге́н = csináltassak röntgent
+Вона́ сказа́ла, що {при́йде}. = Azt mondta, hogy {el fog jönni}. | вже ї́де = már úton van ; не мо́же прийти́ = nem tud jönni ; у не́ї боли́ть нога́ = fáj a lába ; подзво́нить уве́чері = este telefonál
+Яри́на сказа́ла, щоб ми {зачека́ли в коридо́рі}. = Jarina azt mondta, hogy {várjunk a folyosón}. | не хвилюва́лися = ne aggódjunk ; йшли додо́му = menjünk haza ; прийшли́ о п’я́тій = ötre jöjjünk ; ви́кликали лі́каря = hívjunk orvost
+Ви́кличте {швидку́}! = Hívjon {mentőt}! | полі́цію = rendőrt ; лі́каря = orvost ; поже́жників = tűzoltókat ; таксі́ = taxit
+
+## drills
+Лі́кар сказа́в, {що} все до́бре. = Az orvos azt mondta, minden rendben. | щоб ; чи | hírt adsz tovább: що
+Лі́кар сказа́в, {щоб} я лежа́в. = Az orvos azt mondta, feküdjek. | що ; чи | utasítás: щоб
+Ма́ма сказа́ла, щоб я {подзвони́в}. = Anya azt mondta, telefonáljak. | подзвоню́ ; подзвони́ | щоб után múlt idejű alak
+Вона́ сказа́ла, що за́втра {при́йде}. = Azt mondta, holnap eljön. | прийшла́ ; прийти́ | jövőről szól: marad a jövő idő
+Яри́на сказа́ла, щоб ми не {хвилюва́лися}. = Jarina azt mondta, ne aggódjunk. | хвилю́ємося ; хвилю́йтеся | щоб ми + többes múlt alak
+Ви́кличте {швидку́}! = Hívjon mentőt! | швидка́ ; швидко́ї | tárgyeset: -у
+У {ньо́го} зла́мана нога́. = Eltört a lába. | його́ ; він | у után: ньо́го
+Коли́ мо́жна {його́} відві́дати? = Mikor lehet meglátogatni? | він ; йому́ | kit látogatsz meg: його́
+
+## dialog | A kórházban | Vaszil elesett, és eltört a lába. Bemész hozzá a kórházba. | Kérdezd meg, hol van, hogy van, és add tovább a híreket! | f
+P: До́брий день! Ви до ко́го? = Jó napot! Kihez jött?
+M: Mondd, hogy Vaszilhoz jöttél, és kérdezd meg, melyik kórteremben van! => До Василя́. У які́й він пала́ті? = Vaszilhoz. Melyik kórteremben van? | василя́ ; пала́ті
+P: А ви його́ ро́дич? = És ön a hozzátartozója?
+M: Mondd, hogy a lánya, Olena barátja vagy! => Я друг Оле́ни, його́ до́ньки. = Olenának, a lányának a barátja vagyok. | друг ; оле́ни >> До́бре, тре́тя пала́та. = Rendben, hármas kórterem.
+O: Mondd, hogy nem egészen, a lányának a barátja vagy! => Не зо́всім. Я друг його́ до́ньки. = Nem egészen. A lánya barátja vagyok. | друг ; до́ньки >> Зрозумі́ло. Тре́тя пала́та. = Értem. Hármas kórterem.
+P: Ті́льки зачека́йте хвили́нку, там хіру́рг. = Csak várjon egy percet, bent van a sebész.
+M: Kérdezd meg, hogy érzi magát! => Як він почува́ється? = Hogy érzi magát? | почува́ється
+P: Непога́но. У ньо́го перело́м, але́ опера́ція не потрі́бна. = Nem rosszul. Törése van, de műtét nem kell.
+M: Kérdezz vissza: műtét tehát nem lesz? => То́бто опера́ції не бу́де? = Tehát nem lesz műtét? | опера́ції
+P: Ні, не бу́де. Йому́ тре́ба лише́ лежа́ти. = Nem, nem lesz. Csak feküdnie kell.
+M: Telefonon Olena kérdezi, mi van. Mondd, hogy az orvos szerint minden rendben! => Лі́кар сказа́в, що все до́бре. = Az orvos azt mondta, minden rendben. | що ; до́бре
+O: Mondd Olenának, hogy az orvos azt mondta, az apja feküdjön! => Лі́кар сказа́в, щоб та́то лежа́в. = Az orvos azt mondta, hogy apa feküdjön. | щоб ; лежа́в
+P: Мо́жете вже захо́дити. = Már bemehet.
+M: Köszönd meg! => Ду́же дя́кую! = Nagyon köszönöm! | дя́кую
+
+## story | A nagypapa és az almafa | m
+Зра́нку дід Степа́н полі́з на я́блуню. = Reggel Sztepan nagypapa felmászott az almafára.
+Ба́ба крича́ла, щоб він не ліз. = A nagymama kiabált, hogy ne másszon fel.
+Але́ дід сказа́в, що він ще молоди́й. = De a nagypapa azt mondta, hogy ő még fiatal.
+За хвили́ну він уже́ лежа́в на землі́. = Egy perc múlva már a földön feküdt.
+Марк одра́зу ви́кликав швидку́. = Márk rögtön mentőt hívott.
+У ліка́рні ді́дові зроби́ли рентге́н. = A kórházban megröntgenezték a nagypapát.
+Перело́му не було́, ті́льки вели́кий синя́к. = Törés nem volt, csak egy nagy kék folt.
+Лі́кар сказа́в, щоб дід ти́ждень лежа́в. = Az orvos azt mondta, hogy a nagypapa egy hétig feküdjön.
+Уве́чері дід зно́ву стоя́в під я́блунею. = Este a nagypapa megint az almafa alatt állt.
+Він сказа́в, що лі́кар ще ду́же молоди́й. = Azt mondta, az orvos még nagyon fiatal.
+q: Mit csinált reggel a nagypapa? | felmászott az almafára | elment a boltba | kórházba ment dolgozni
+q: Ki hívott mentőt? | Márk | a nagymama | Olena
+q: Mit mondott az orvos? | egy hétig feküdjön | műteni kell | eltört a lába

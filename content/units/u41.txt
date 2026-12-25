@@ -1,0 +1,105 @@
+# u41 | Kert, állatok, falu | A2 | 21
+goal: Falun beszélgetsz az állatokról, a kertről és a termésről, és segítesz a ház körül.
+
+## grammar
+title: Többes birtokos eset mennyiség után
+rule: A бага́то, скі́льки, кі́лька, сті́льки és 5-től 20-ig a számok után többes birtokos eset jön. Hímnemű: -ів (днів), nő- és semlegesnemű: sokszor végződés nélkül (груш, я́блук). Néhány rendhagyó: куре́й, люде́й.
+table: többes | бага́то + …
+row: я́блука | я́блук
+row: гру́ші | груш
+row: дні | днів
+row: ку́ри | куре́й
+ex: У нас бага́то слив. = Sok szilvánk van.
+ex: У ді́да п’ять кіз. = A papának öt kecskéje van.
+trap: Magyarul „öt tyúk” egyes számban marad, ukránul п’ять куре́й, nem п’ять ку́рка.
+
+## items
+Скі́льки у вас куре́й? | Hány tyúkotok van? | phr | | Ді́ду, скі́льки у вас куре́й? | Papa, hány tyúkotok van? | 🐔 |
+п’ять куре́й | öt tyúk | phr | | У нас ті́льки п’ять куре́й. | Csak öt tyúkunk van. | 🐔 |
+твари́на | állat | n.f | мн. твари́ни, род. мн. твари́н | У дворі́ бага́то твари́н. | Sok állat van az udvaron. | 🐾 |
+коро́ва | tehén | n.f | мн. коро́ви, род. мн. корі́в | У сусі́да є дві коро́ви. | A szomszédnak két tehene van. | 🐄 |
+свиня́ | disznó | n.f | мн. сви́ні, род. мн. свине́й | Свиня́ лежи́ть і спить. | A disznó fekszik és alszik. | 🐖 |
+кінь | ló | n.m | мн. ко́ні, род. коня́ | У ді́да був га́рний кінь. | A papának szép lova volt. | 🐎 |
+коза́ | kecske | n.f | мн. ко́зи, род. мн. кіз | Коза́ з’ї́ла мою́ листі́вку. | A kecske megette a képeslapomat. | 🐐 |
+пі́вень | kakas | n.m | мн. пі́вні, род. пі́вня | Пі́вень співа́є ду́же ра́но. | A kakas nagyon korán kukorékol. | 🐓 |
+Пі́вень розбуди́в мене́. | A kakas felébresztett. | phr | | О п’я́тій пі́вень розбуди́в мене́. | Ötkor felébresztett a kakas. | ⏰ |
+ка́чка | kacsa | n.f | мн. качки́, род. мн. качо́к | Ка́чка пливе́ по рі́чці. | A kacsa úszik a folyón. | 🦆 |
+птах | madár | n.m | мн. птахи́, род. мн. птахі́в | На де́реві сиди́ть яки́йсь птах. | Egy madár ül a fán. | 🐦 |
+Тре́ба нагодува́ти куре́й. | Meg kell etetni a tyúkokat. | phr | | Вже ве́чір, тре́ба нагодува́ти куре́й. | Már este van, meg kell etetni a tyúkokat. | 🌾 |
+годува́ти | etetni | v | я году́ю, ти году́єш, вони́ году́ють; док. нагодува́ти | Ма́ма йде годува́ти свине́й. | Anya megy megetetni a disznókat. | |
+Як зва́ти ва́шого соба́ку? | Hogy hívják a kutyájukat? | phr | | Ви́бачте, як зва́ти ва́шого соба́ку? | Elnézést, hogy hívják a kutyáját? | 🐕 |
+Він не куса́ється? | Nem harap? | phr | | Яки́й вели́кий пес! Він не куса́ється? | De nagy kutya! Nem harap? | 🦷 |
+Не бі́йся, він до́брий. | Ne félj, szelíd. | phr | | Миха́йлику, не бі́йся, він до́брий. | Mihajlik, ne félj, szelíd. | |
+Мо́жна його́ погла́дити? | Megsimogathatom? | phr | | Яки́й га́рний кіт! Мо́жна його́ погла́дити? | De szép macska! Megsimogathatom? | ✋ |
+Що у вас росте́? | Mi terem nálatok? | phr | | Яки́й сад! Що у вас росте́? | Micsoda kert! Mi terem nálatok? | 🌱 |
+де́рево | fa | n.n | мн. дере́ва, род. мн. дере́в | Бі́ля ха́ти росте́ старе́ де́рево. | A ház mellett egy öreg fa áll. | 🌳 |
+трава́ | fű | n.f | мн. тра́ви | Коза́ їсть зеле́ну траву́. | A kecske zöld füvet eszik. | 🌿 |
+земля́ | föld (talaj) | n.f | мн. зе́млі | Пі́сля дощу́ земля́ мо́кра. | Eső után vizes a föld. | |
+по́ле | mező ; szántóföld | n.n | мн. поля́, род. мн. полі́в | Та́то зра́нку в по́лі. | Apa reggel óta a földeken van. | 🚜 |
+гру́ша | körte ; körtefa | n.f | мн. гру́ші, род. мн. груш | Ця гру́ша ду́же соло́дка. | Ez a körte nagyon édes. | 🍐 |
+сли́ва | szilva ; szilvafa | n.f | мн. сли́ви, род. мн. слив | Цього́ ро́ку бага́то слив. | Idén sok a szilva. | 🟣 |
+виногра́д | szőlő | n.m | род. виногра́ду | Наш виногра́д уже́ соло́дкий. | A szőlőnk már édes. | 🍇 |
+бага́то я́блук | sok alma | phr | | У садку́ бага́то я́блук. | Sok alma van a kertben. | 🍎 |
+Я́блука вже сти́глі. | Az alma már érett. | phr | | Подиви́ся, я́блука вже сти́глі. | Nézd, az alma már érett. | 🍏 |
+Вони́ ще зеле́ні. | Még zöldek. | phr | | Не рви сли́ви, вони́ ще зеле́ні. | Ne szedd le a szilvát, még zöld. | |
+Візьмі́ть із собо́ю я́блук! | Vigyen magával almát! | phr | | Ви вже йдете́? Візьмі́ть із собо́ю я́блук! | Már mennek? Vigyenek magukkal almát! | 🎒 |
+урожа́й | termés | n.m | род. урожа́ю | Урожа́й був пога́ний. | Rossz volt a termés. | 🧺 |
+Га́рний урожа́й цього́ ро́ку! | Jó termés van idén! | phr | | Ого́, га́рний урожа́й цього́ ро́ку! | Hű, jó termés van idén! | 🌽 |
+Це все з на́шого горо́ду. | Mindez a mi kertünkből van. | phr | | Бери́ помідо́ри, це все з на́шого горо́ду. | Vegyél paradicsomot, mind a mi kertünkből való. | 🍅 |
+сади́ти | ültetni | v | я саджу́, ти са́диш, вони́ са́дять; док. посади́ти | Навесні́ ми са́димо карто́плю. | Tavasszal krumplit ültetünk. | |
+полива́ти | locsolni ; öntözni | v | я полива́ю, ти полива́єш, вони́ полива́ють; док. поли́ти | Ба́ба щове́чора полива́є кві́ти. | A nagyi minden este locsolja a virágokat. | 💧 |
+Тре́ба поли́ти огірки́. | Meg kell locsolni az uborkát. | phr | | Дощу́ нема́є, тре́ба поли́ти огірки́. | Nincs eső, meg kell locsolni az uborkát. | 🥒 |
+збира́ти | szedni ; gyűjteni | v | я збира́ю, ти збира́єш, вони́ збира́ють; док. зібра́ти | За́втра бу́демо збира́ти виногра́д. | Holnap szőlőt fogunk szedni. | |
+Ході́мо збира́ти гриби́! | Menjünk gombát szedni! | phr | | Дощ скінчи́вся, ході́мо збира́ти гриби́! | Elállt az eső, menjünk gombászni! | 🍄 |
+кі́лька днів | néhány nap | phr | | Я тут бу́ду кі́лька днів. | Néhány napig leszek itt. | 📅 |
+сті́льки люде́й | ennyi ember | phr | | Ого́, сті́льки люде́й на весі́ллі! | Hű, ennyi ember az esküvőn! | 👥 |
+У селі́ ду́же ти́хо. | A faluban nagy a csend. ; Nagyon csendes a falu. | phr | | Мені́ тут подо́бається, у селі́ ду́же ти́хо. | Tetszik itt nekem, a faluban nagy a csend. | 🤫 |
+Яке́ сві́же пові́тря! | Milyen friss a levegő! | phr | | Яке́ сві́же пові́тря у вас! | Milyen friss a levegő nálatok! | 🌬️ |
+
+## patterns
+У нас бага́то {я́блук}. = Sok {almánk} van. | груш = körténk ; слив = szilvánk ; куре́й = tyúkunk ; кві́тів = virágunk
+Скі́льки у вас {куре́й}? = Hány {tyúkotok} van? | корі́в = tehenetek ; кіз = kecskétek ; качо́к = kacsátok ; свине́й = disznótok
+Тре́ба поли́ти {огірки́}. = Meg kell locsolni {az uborkát}. | помідо́ри = a paradicsomot ; кві́ти = a virágokat ; капу́сту = a káposztát ; де́рево = a fát
+Я бу́ду тут {кі́лька днів}. = {Néhány napig} leszek itt. | п’ять днів = Öt napig ; де́сять днів = Tíz napig ; бага́то днів = Sok napig ; кі́лька ти́жнів = Néhány hétig
+Ході́мо збира́ти {гриби́}! = Menjünk {gombát} szedni! | я́блука = almát ; гру́ші = körtét ; виногра́д = szőlőt ; сли́ви = szilvát
+
+## drills
+У садку́ бага́то {я́блук}. = Sok alma van a kertben. | я́блука ; я́блуко | бага́то után többes birtokos
+У нас п’ять {куре́й}. = Öt tyúkunk van. | ку́ри ; ку́рка | öttől: többes birtokos
+Я бу́ду тут кі́лька {днів}. = Néhány napig leszek itt. | дні ; день | кі́лька után: днів
+Ого́, сті́льки {люде́й}! = Hű, ennyi ember! | лю́ди ; люди́на | rendhagyó: лю́ди → люде́й
+Цього́ ро́ку бага́то {груш}. = Idén sok a körte. | гру́ші ; гру́ша | nőnemű: végződés nélkül
+У сусі́да дві {коро́ви}. = A szomszédnak két tehene van. | корі́в ; коро́ва | 2, 3, 4 után: коро́ви
+Скі́льки у вас {качо́к}? = Hány kacsátok van? | качки́ ; ка́чка | скі́льки után többes birtokos
+Візьмі́ть із собо́ю {я́блук}! = Vigyen magával almát! | я́блукам ; я́блуками | „egy kevés”: többes birtokos
+
+## dialog | Hanna nagymama udvarában | Először jársz Hanna nagymamánál a faluban. Egy nagy kutya szalad eléd. | Kérdezz a kutyáról és a kertről, és segíts! | f
+P: Захо́дь, Ма́рку! Не стій бі́ля хві́ртки. = Gyere be, Márk! Ne állj a kiskapunál!
+M: Kérdezd meg, nem harap-e a kutya! => А соба́ка не куса́ється? = És a kutya nem harap? | куса́ється
+P: Не бі́йся, він до́брий. Ті́льки лю́бить усі́х обли́зувати. = Ne félj, szelíd. Csak szeret mindenkit nyalogatni.
+M: Kérdezd meg, hogy hívják a kutyát! => Як його́ зва́ти? = Hogy hívják? | зва́ти
+P: Ру́дик. Ходи́, покажу́ тобі́ горо́д. = Rudik. Gyere, megmutatom a veteményest.
+M: Dicsérd meg: sok az alma! => Ого́, скі́льки у вас я́блук! = Hű, mennyi almátok van! | я́блук
+O: Mondd, hogy friss a levegő, és csend van! => Яке́ сві́же пові́тря! І ти́хо. = Milyen friss a levegő! És csend van. | пові́тря
+P: Так, і цього́ ро́ку га́рний урожа́й. Але́ огірки́ хо́чуть пи́ти. = Igen, és idén jó a termés. De az uborka szomjas.
+M: Ajánld fel, hogy meglocsolod! => Я мо́жу їх поли́ти. = Meg tudom locsolni. | поли́ти >> Яки́й ти молоде́ць! = De ügyes vagy!
+P: А по́тім тре́ба загна́ти куре́й у куря́тник. = Aztán meg be kell terelni a tyúkokat az ólba.
+M: Nem érted, mit kell csinálni. Kérd, hogy mondja lassabban! => Говорі́ть пові́льніше, будь ла́ска. = Beszéljen lassabban, kérem. | пові́льніше
+P: Ну, ку́ри! Вони́ ма́ють спа́ти там, у ха́тці. = Hát a tyúkok! Ott kell aludniuk, a házikóban.
+M: Mondd, hogy érted, és kérdezd meg, hány tyúk van! => Зрозумі́ло. А скі́льки у вас куре́й? = Értem. És hány tyúkotok van? | скі́льки ; куре́й
+P: Двана́дцять і оди́н пі́вень. Уда́чі! = Tizenkettő, meg egy kakas. Sok szerencsét!
+
+## story | A tizenharmadik tyúk | f
+Уве́чері Марк заганя́в куре́й. = Este Márk terelte be a tyúkokat.
+Ба́ба сказа́ла, що їх двана́дцять. = A nagyi azt mondta, hogy tizenkettő van.
+Марк порахува́в: їх трина́дцять! = Márk megszámolta: tizenhárom!
+Він порахува́в ще раз. = Még egyszer megszámolta.
+Зно́ву трина́дцять. = Megint tizenhárom.
+Трина́дцята ку́рка була́ руда́ і з вели́кими зуба́ми. = A tizenharmadik tyúk vörös volt, és nagy fogai voltak.
+«Ба́бо, ва́ші ку́ри ма́ють зу́би?» – спита́в Марк. = „Nagyi, a maguk tyúkjainak van foguk?” – kérdezte Márk.
+Ба́ба ви́йшла з вели́кою па́лицею. = A nagyi egy nagy bottal jött ki.
+Це була́ лиси́ця! = Egy róka volt!
+Тепе́р у селі́ всі зна́ють, що Марк годува́в лиси́цю. = Most az egész falu tudja, hogy Márk rókát etetett.
+q: Hány tyúkot mondott a nagyi? | tizenkettőt | tizenhármat | ötöt
+q: Mi volt furcsa a tizenharmadikon? | nagy fogai voltak | fehér volt | kukorékolt
+q: Mi volt az valójában? | róka | kutya | macska

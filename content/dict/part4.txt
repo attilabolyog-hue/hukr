@@ -1,0 +1,2000 @@
+6001	elfordulni
+6002	letépni, leszakítani
+6003	eltörölni, lemondani
+6004	megkeresni, felkutatni
+6005	hozzájárulás; betét
+6006	beleragadni; pórul járni
+6007	megtartani, visszatartani
+6008	behúzni, belerángatni
+6009	nagybácsi
+6010	-
+6011	fejtörő
+6012	készülni
+6013	gomba
+6014	som
+6015	buta liba
+6016	jövevény, idegen
+6017	zárt; zárkózott
+6018	elszomorítani
+6019	megszokni, hozzászokni
+6020	messziről
+6021	visszajáró (pénz)
+6022	felrepülni; lerepülni
+6023	ismerős (nő)
+6024	megvetni, lenézni
+6025	megörülni
+6026	azonnal, rögtön
+6027	indián
+6028	infarktus
+6029	szendvics
+6030	kategória
+6031	kozák
+6032	kampó; kerülő
+6033	szidni
+6034	vadászat	ло́ви
+6035	lapát
+6036	mágikus, varázslatos
+6037	fém-, fémből való
+6038	azonnal, pillanatok alatt
+6039	-
+6040	rajzfilm
+6041	söpredék, csőcselék
+6042	szemben
+6043	vmivel szemben
+6044	neveletlen ember
+6045	mindketten
+6046	ebédelni
+6047	megvédeni
+6048	kivizsgálás, vizsgálat
+6049	öltöztetni, felvenni (ruhát)
+6050	pánikolni
+6051	kisasszony
+6052	pocsékul, rosszul
+6053	túlozni
+6054	törés (csonté); fordulat
+6055	kilátás, perspektíva
+6056	megsúgni, javasolni
+6057	segítség, erősítés
+6058	eredmény, összegzés
+6059	pirula
+6060	vállvetve
+6061	kívánság
+6062	tekintélyes, komoly
+6063	szoba; nyugalom
+6064	megvágni; felvágni
+6065	megreggelizni
+6066	elsüllyedni; vízbe fulladni
+6067	igaz, őszinte
+6068	mosoda, mosókonyha
+6069	eladó
+6070	prostituált
+6071	kétségbeesés
+6072	szakadás; szakítás
+6073	bővítés, tágulás
+6074	szimuláció; színlelés
+6075	dicső; derék
+6076	közösség
+6077	felfejteni (varrást)
+6078	összenyomás, szorítás
+6079	vetélytárs, ellenfél
+6080	apuci
+6081	technikailag
+6082	börtön-
+6083	felöltöztetni; díszíteni
+6084	-
+6085	fantasztikusan
+6086	gerinc; hegygerinc
+6087	teljesen
+6088	varázslat; báj
+6089	gyakorta
+6090	hallatszik
+6091	Istenke
+6092	nyíltan
+6093	tüdő
+6094	sátor
+6095	rosszul, nem jól
+6096	unoka (fiú)
+6097	húzni kezdeni; elhúzni
+6098	veszekedés
+6099	kereskedő
+6100	gyakrabban
+6101	legalább
+6102	-
+6103	-
+6104	abszurdum, képtelenség
+6105	autó, kocsi
+6106	szülői; apai
+6107	őrültség
+6108	bowling
+6109	szemöldök
+6110	udvariasság
+6111	-
+6112	hozzáfogni; megfogni
+6113	kivezetni; eltávolítani (foltot)
+6114	látványosság
+6115	váltságdíj; kivásárlás
+6116	betölteni (kort); megtelni
+6117	kitenni (járműből); elültetni
+6118	kialudni magát
+6119	kiönteni (egy keveset); leönteni
+6120	elindulni, útnak indulni
+6121	félretenni
+6122	Gestapo
+6123	rothadni
+6124	rabló
+6125	görög (férfi)
+6126	fegyelem; tantárgy
+6127	szűz; díva
+6128	megtudni
+6129	expedíció
+6130	öö, hmm
+6131	táplálás; áramellátás
+6132	zsír
+6133	biztosítás, ellátás; szoftver
+6134	befejeződni
+6135	becsukódni, bezárulni
+6136	összefutni; egybeesni
+6137	-
+6138	agyar, szemfog
+6139	vérzés
+6140	kukorica
+6141	bedőlni (csalásnak)
+6142	khm
+6143	pofon
+6144	utazó, vándor
+6145	marabu
+6146	masszázs
+6147	mikroba, kórokozó
+6148	-
+6149	fülhallgató
+6150	meglét, rendelkezésre állás
+6151	baj, gond
+6152	ingatlan
+6153	üzemanyag
+6154	lövöldözés, tűzharc
+6155	felkészülni
+6156	piknik
+6157	pletyka
+6158	hódoló, rajongó
+6159	befedni, lefedni
+6160	rendőr
+6161	szülés
+6162	megkegyelmezni
+6163	adag
+6164	hozni (járművel)
+6165	kénytelen lenni
+6166	részes (vmiben), érintett
+6167	áttörni, átverekedni magát
+6168	lenyelni
+6169	behatolni
+6170	belépő, igazolvány
+6171	megvizsgálás, elbírálás
+6172	szétesés, bomlás
+6173	terjesztés, elterjedés
+6174	betegszállító, ápoló
+6175	sertéshús
+6176	szenátus
+6177	szirup
+6178	megkóstolni
+6179	kutyuska; ravasz (fegyveren)
+6180	szalmaszál; szívószál
+6181	leengedni; lehúzni (vizet)
+6182	nyögni
+6183	szigorúan
+6184	műszaki, technikai
+6185	kereskedelmi
+6186	egy kicsikét
+6187	figyelmes
+6188	felcser, mentőápoló
+6189	étkezés, táplálkozás
+6190	hmmm
+6191	tartálykocsi, ciszterna
+6192	olvasás
+6193	csokoládé (tábla)
+6194	csitt, pszt
+6195	bogyó
+6196	-
+6197	bolondokháza
+6198	bombázni
+6199	brandy
+6200	fontosabb, hogy	важливі́ше
+6201	vminek megfelelően
+6202	ennek megfelelően
+6203	kinyílni
+6204	vihar, zivatar
+6205	legalább, minimum
+6206	mínusz; hátrány
+6207	mínusz
+6208	lehorzsolni; letépni (sokat)
+6209	lángolni
+6210	-
+6211	görcs
+6212	hosszan tartó
+6213	gránát; gránátalma
+6214	gróf; gráf
+6215	romantikus (ember)
+6216	agresszió
+6217	igazgatóság, adminisztráció
+6218	akkumulátor
+6219	egyesület; asszociáció
+6220	kacat, limlom
+6221	zászlóalj
+6222	szelet (csoki, müzli)
+6223	szegénység
+6224	bemenni, belépni
+6225	bevenni (gyógyszert); megtenni
+6226	télen
+6227	tanulmányozás
+6228	nyeremény
+6229	vonítani, üvölteni
+6230	mérés; dimenzió
+6231	kideríteni, tisztázni
+6232	takarodó; riadó vége
+6233	nyolcvan
+6234	szamár
+6235	egyébként, bár
+6236	de, viszont
+6237	harmónia, összhang
+6238	-
+6239	határ
+6240	dudaszó, sípjel
+6241	tüntetés; bemutató
+6242	jedi
+6243	hadosztály
+6244	diploma, oklevél
+6245	örökre
+6246	egyenlő (vmivel)
+6247	apróság, csekélység
+6248	bácsika
+6249	evolúció
+6250	szomj, sóvárgás
+6251	kegyetlenség
+6252	rágógumi
+6253	osztag
+6254	megfojtani
+6255	fogadni (tétre)
+6256	lázadás, zendülés
+6257	megjegyzés, észrevétel
+6258	meghatóan
+6259	többnyire
+6260	szükség lenni (vmire)	знадобля́тися
+6261	híresség
+6262	lám, nézd csak
+6263	nocsak!, ejha!
+6264	denevér
+6265	egyetemváros, kampusz
+6266	morzsa; csöppnyi
+6267	kupa, serleg
+6268	unokahúg, unokanővér
+6269	zug, sarok
+6270	kedves, nyájas
+6271	az orvosé	лі́карів
+6272	felszámolni, megszüntetni
+6273	irodalmi
+6274	babácska
+6275	kisbaba, picur
+6276	kis híd
+6277	a legfontosabb
+6278	olló
+6279	kevés, szűkösen
+6280	csomag
+6281	papírdarabka
+6282	legény
+6283	szállítás
+6284	puccs, fordulat
+6285	hüvely (testrész); kardhüvely
+6286	gyalogság
+6287	lemez, lapocska; fogszabályzó
+6288	fizetés, bér
+6289	javulás, javítás
+6290	összehasonlítás
+6291	fajta; kőzet
+6292	terjedni
+6293	jobb kéz
+6294	törekvés, vágy
+6295	mosás
+6296	bemutatni, prezentálni
+6297	megparancsolni
+6298	kísértet, rémkép
+6299	roham
+6300	lebonyolítás, megtartás
+6301	üresség
+6302	rehabilitáció
+6303	reagálni
+6304	rap
+6305	megszólalás, replika
+6306	töprengés, gondolat
+6307	számítás; elszámolás
+6308	finom étel, csemege
+6309	örökség
+6310	elégetni
+6311	színházi előadás
+6312	szaki, szakértő
+6313	késni
+6314	szomjúság
+6315	történni
+6316	állva
+6317	kivégezni
+6318	hajvágás, frizura
+6319	taco
+6320	lődörögni, kóborolni
+6321	rózsa
+6322	dohány
+6323	betörni, berontani
+6324	lent, alul
+6325	vmi alján
+6326	főnix
+6327	háttér
+6328	részlet, töredék
+6329	kémikus
+6330	jószág, marha
+6331	kukacok, férgek
+6332	tizennégy
+6333	tizenhat
+6334	varrat, varrás
+6335	csokoládés, csokoládé-
+6336	szemellenző
+6337	törzskar; központ (stáb)
+6338	egyszerűbb
+6339	fiatal legény
+6340	rovar
+6341	vmi körül
+6342	gondnokság, gyámság
+6343	-
+6344	patak; áramlat
+6345	elcsábítani, kísértésbe vinni
+6346	beesett, beroskadt
+6347	a kisfiúé
+6348	férjezettség, házasság (nőé)
+6349	ragasztani
+6350	kékülni
+6351	holtág, csendes öböl	за́водь
+6352	autóbaleset
+6353	narancs
+6354	-
+6355	nagyi
+6356	menekült
+6357	testvérek, atyafiak
+6358	bandavezér, vezér
+6359	felvenni (ruhát); felöltöztetni
+6360	teve
+6361	haszon; kényelem (виго́да)
+6362	elismerés; beismerés
+6363	kifejezés; arckifejezés
+6364	kihúzni, előhúzni
+6365	vélemény, értékelés
+6366	vakmerően, kétségbeesetten
+6367	tizennyolc
+6368	üdvözlő
+6369	felfogni, megérteni
+6370	visszhangozni, rákontrázni
+6371	puska
+6372	-
+6373	hősködni
+6374	szó esni (vmiről)
+6375	elveszíteni; tönkretenni
+6376	farmernadrág
+6377	elvinni (odáig); besúgni
+6378	-
+6379	másolat; felvétel (filmnél)
+6380	mellény
+6381	attól függően
+6382	meggyújtani
+6383	rosszul
+6384	különösen, többek között
+6385	szonda
+6386	földönkívüli
+6387	istenemre
+6388	vaddisznó
+6389	fülke
+6390	jelöltség
+6391	hintó
+6392	cica
+6393	hajógerinc
+6394	mozi
+6395	végső, vég-
+6396	klón
+6397	kényelem, komfort
+6398	halottkém
+6399	szépen
+6400	vakond
+6401	meredek part, szakadék széle
+6402	valahová
+6403	hajlandó, kész; takaros
+6404	káromkodni; veszekedni
+6405	betű
+6406	zseblámpa
+6407	íjász
+6408	dühös, ádáz
+6409	marihuána
+6410	metamfetamin	метамфетамі́н
+6411	mechanizmus, szerkezet
+6412	mítosz
+6413	erkölcsi
+6414	múzsa
+6415	készség, jártasság
+6416	előre
+6417	vmivel szemben, ellenére
+6418	fütyülni (vmire)
+6419	erőszak
+6420	keresztül-kasul, teljesen át
+6421	elégedetlen
+6422	lábacska; láb (bútoré)
+6423	orr (cipőé); zokni
+6424	kiszolgálás; karbantartás
+6425	feléleszteni
+6426	partizán
+6427	átírni, lemásolni
+6428	pecsét
+6429	föld alatti
+6430	pingvin
+6431	úszás
+6432	ostobán, butául
+6433	kibékülni
+6434	felébe, fele-fele arányban
+6435	portál
+6436	aktatáska; tárca
+6437	összeveszni
+6438	középen
+6439	vmi közepén
+6440	mosó- (mosáshoz való)
+6441	megdöbbentő, lenyűgöző
+6442	elfogadás; felvétel
+6443	tisztességesen, rendesen
+6444	birodalom (német)
+6445	röntgen
+6446	mondat
+6447	megkockáztatni
+6448	agyonlőni
+6449	hetven
+6450	tizenhét
+6451	nevettetni
+6452	megmentő, megváltó
+6453	stabil
+6454	csoportvezető; falubíró
+6455	elektromos áram
+6456	megtörténni (baj)
+6457	összetűzés
+6458	tangó
+6459	csótány
+6460	ukrán (nyelv, nő)
+6461	rendszer, berendezkedés
+6462	szökőkút
+6463	hopp
+6464	tégla
+6465	polgári, civil
+6466	civil (személy)
+6467	csáó	ча́о
+6468	négysoros vers
+6469	tisztelet, megbecsülés
+6470	iratmegsemmisítő
+6471	bundácska
+6472	jenki
+6473	ásni, túrni
+6474	Istenke	бо́женько
+6475	hívek
+6476	megnősíteni
+6477	verseny (futam)
+6478	vád alatt álló
+6479	vádlott
+6480	bosszút állni
+6481	nehezebben; bonyolultabban
+6482	kísértés
+6483	táncos
+6484	apáé
+6485	rábeszélni
+6486	ügyeletes
+6487	sakk
+6488	gyakorlati szakember
+6489	rossz, gonosz
+6490	lógni, függni	висі́ти
+6491	romantika
+6492	automatikusan
+6493	óvatosan; rendesen, pontosan
+6494	egy cseppet sem
+6495	antenna
+6496	elsősegélydoboz
+6497	nemes
+6498	Istenkém!	бо́жечко
+6499	kóborolni; erjedni
+6500	ébresztőóra
+6501	medvebocs, maci
+6502	óriási
+6503	kitalálni
+6504	túlélni
+6505	kitenni, kiállítani
+6506	rámeredni (tágra nyílt szemmel)
+6507	nevelés, neveltetés
+6508	rábeszélni, meggyőzni
+6509	birtoklás; birtok
+6510	beledöfni, beleszúrni
+6511	hármasban
+6512	utcai
+6513	bejárati; bejövő
+6514	galéria, képtár
+6515	csuklás
+6516	csodabogár, fura alak
+6517	gyerekek, gyereksereg
+6518	-
+6519	nyomtatás; sajtó
+6520	nyomtató-, nyomdai
+6521	elektromos
+6522	érzelmi; érzelmes
+6523	szennyezés
+6524	zavargás
+6525	meghódítani
+6526	elgondolás, terv
+6527	felesleges dolog
+6528	merénylet
+6529	elhallgatni (vmit)	замовча́ти
+6530	meghitten, otthonosan
+6531	védett
+6532	infláció
+6533	szikra
+6534	történelmi
+6535	kanyon
+6536	kvart (űrmérték)
+6537	sapka (ellenzős)
+6538	dobás; rohanás
+6539	kovács
+6540	kombináció
+6541	üstökös
+6542	kommunista
+6543	alkotmány
+6544	ajtófélfa; halraj
+6545	limonádés
+6546	lótusz
+6547	-
+6548	lá (zenei hang)
+6549	utazás, kirándulás
+6550	csipkével díszíteni
+6551	erősebben
+6552	hátborzongató
+6553	közeledés
+6554	érthetetlenül
+6555	a közelben
+6556	vmihez közel
+6557	elviselhetetlen
+6558	vádlott
+6559	feldolgozás, megmunkálás
+6560	meggyógyulni, felépülni
+6561	hopp!
+6562	leereszkedni; lesüllyedni
+6563	-
+6564	darázs
+6565	szilánk, repesz
+6566	gazember, alávaló
+6567	padre, atya
+6568	esernyő
+6569	félbeszakítani
+6570	átalakítás, átváltozás
+6571	megemelni; előléptetni
+6572	felemelt
+6573	vállalat
+6574	felépített
+6575	hízni, teltebbé válni
+6576	felkelő (nő)
+6577	mindenütt
+6578	összekapcsolás, ötvözet
+6579	-
+6580	halotti tor
+6581	észrevehetően
+6582	megszagolni
+6583	sietség
+6584	poszter
+6585	tisztelendő
+6586	szerzetesszent
+6587	nagyszerűen
+6588	rejtett
+6589	tartomány; vidék
+6590	köz, sikátor
+6591	tiltakozás
+6592	kiürülni, elnéptelenedni
+6593	örülni
+6594	szerkesztés	редакту́ра
+6595	levetkőzni
+6596	fütyülni
+6597	szenteste
+6598	szkennelés
+6599	kincsesház
+6600	elkövetni (rosszat)
+6601	titkosszolgálat
+6602	forgatókönyvíró
+6603	alkotás, munkásság
+6604	mappa, dosszié
+6605	meggyilkolt nő
+6606	vendégül látva lenni, lakmározni
+6607	termés
+6608	ajkak
+6609	feminista (nő)
+6610	pénzügyek
+6611	Frankenstein-szörny
+6612	csitt!
+6613	varázsló
+6614	csöppnyi
+6615	sál
+6616	rövidnadrág, sort
+6617	zajongani; zúgni
+6618	-
+6619	hosszában
+6620	vmi mentén
+6621	felnőtt, megnőtt
+6622	nahát!
+6623	lám
+6624	-
+6625	a végén
+6626	vminek a vége felé
+6627	punk
+6628	meghúzni; elhúzni
+6629	bevallani
+6630	tipikus, jellemző
+6631	kékség
+6632	lakó-, lakott
+6633	előleg
+6634	akvárium
+6635	algoritmus
+6636	ellenméreg
+6637	-
+6638	argó, zsargon
+6639	bla-bla-bla
+6640	szerencsére
+6641	kegyelem; áldás
+6642	Istenanya
+6643	lét, létezés
+6644	hiba, fogyatékosság
+6645	ostyácska	ва́фелька
+6646	ventilátor
+6647	meghatározás
+6648	kihajtás; kiutazás, kiszállás
+6649	felszállás (repülőé)
+6650	kimondani, kiejteni
+6651	kipróbálni, próbára tenni	випро́бувати
+6652	lógni	висі́ти
+6653	kimerült
+6654	megjavítani, felújítani
+6655	érződni
+6656	tudás, készség
+6657	nyilvánvalóan
+6658	bevezetés; felvétel (egyetemre)
+6659	beavatkozni
+6660	tiszteletdíj, honorárium
+6661	hopp
+6662	bűnös (ember)
+6663	dübörgés, robaj
+6664	guru
+6665	demó	де́мо
+6666	hosszúság
+6667	sejtés, találgatás
+6668	utolérni
+6669	elérhető, hozzáférhető
+6670	porig
+6671	megérinteni
+6672	hatékonyság
+6673	sajnálat
+6674	élve, elevenen
+6675	asszonyka
+6676	elvinni, beszállítani
+6677	tartalék, pót-
+6678	töltött (fegyver, elem)
+6679	védekezni
+6680	elvarázsolt
+6681	kapocs; nyom, támpont
+6682	illúzió
+6683	valószínűleg
+6684	irónia
+6685	karaoke
+6686	pocsékul
+6687	befejezni	кі́нчити
+6688	iránytű
+6689	csempész
+6690	koordinátor
+6691	fasírt
+6692	nyúl (házi)
+6693	lombkorona
+6694	vásárlás
+6695	kurátor, témavezető
+6696	légió
+6697	hárs
+6698	líra
+6699	magnó
+6700	halottasház
+6701	fagy
+6702	bölcsen
+6703	szivattyú, pumpa
+6704	független
+6705	az égvilágon semmi
+6706	megbeszélés, vita
+6707	hártya; burok
+6708	kerülő; megkerülés
+6709	leírni (vmit)
+6710	éjfélkor
+6711	mindjárt, bármelyik percben
+6712	tisztítás
+6713	pásztor
+6714	átadódni; terjedni
+6715	megpihenni, szusszanni
+6716	üldözés
+6717	pince, földalatti üreg
+6718	dalocska
+6719	sötétség
+6720	lassú
+6721	lefeküdni
+6722	megkönnyíteni	поле́гшити
+6723	helyet cserélni; megváltozni
+6724	portás (szállodai)
+6725	fáradozni; aggódni
+6726	temetés
+6727	bemutatkozni
+6728	panasz, kifogás; igény
+6729	prefektus
+6730	kiváltság
+6731	külváros
+6732	előrejelzés
+6733	távirányító; vezérlőpult
+6734	városháza
+6735	régió, térség
+6736	nézegetni; megvizsgálni
+6737	elhelyezni
+6738	nyomozni, kivizsgálni
+6739	kiábrándítani, csalódást okozni
+6740	önvédelem
+6741	sógor
+6742	mérges, haragos
+6743	bánat, gyász
+6744	ízlelgetni; ízleni
+6745	bátran
+6746	nyugodtabban
+6747	-
+6748	lelkiismeret
+6749	jóváhagyni, helyeselni
+6750	hajlamos
+6751	táblázat; tábla
+6752	tiszafa
+6753	pulóver, melegítőfelső
+6754	közvetítés (adás)
+6755	bugyi, alsónadrág
+6756	vonzás; vonzódás
+6757	érteni (vmihez), felfogni
+6758	szövődmény; bonyodalom
+6759	eltávolítani; elhárítani
+6760	szurdok; hasadék
+6761	fázis
+6762	növényvilág
+6763	-
+6764	dicséret, hála
+6765	vegyszer
+6766	udvarias, illedelmes
+6767	világos, pontos
+6768	remekmű
+6769	sofőr
+6770	jogi
+6771	hattyú
+6772	kereslet
+6773	édesgyökér
+6774	török (férfi)
+6775	kávéfőző ibrik (dzsezva)
+6776	rakodni, megrakni
+6777	őr
+6778	őr-, őrségi
+6779	megvizsgálni, kikutatni
+6780	körös-körül
+6781	vmi körül
+6782	-
+6783	fogoly (hadi)
+6784	fogságba esett
+6785	vesztegetni (időt)
+6786	évek; életkor	літа́
+6787	szerencse- (játék); szenvedélyes
+6788	vicc
+6789	illat, aroma
+6790	művész, előadóművész
+6791	atlasz (csigolya); óriás
+6792	fecsegés
+6793	bumm
+6794	bandita, gengszter
+6795	parti
+6796	csata, harc
+6797	fúrás
+6798	könyvelés
+6799	lecsillapodni
+6800	-
+6801	előnyösen, kifizetődően
+6802	döntő
+6803	felnevelni
+6804	visszahívni; félrehívni
+6805	kikapcsolni, lekapcsolni
+6806	ág; vasúti vonal
+6807	vizecske, víz
+6808	kapus
+6809	harmadszor
+6810	bejáratos
+6811	pázsit, gyep
+6812	faág, gally
+6813	hegyi
+6814	influenza
+6815	puff
+6816	puffanás
+6817	fogorvos
+6818	vadul
+6819	vadember
+6820	diagnózis
+6821	életfogytiglani; örök
+6822	késő estig
+6823	jelenteni, beszámolni
+6824	addig
+6825	bevétel, jövedelem
+6826	homokdűne
+6827	elektron
+6828	rágni
+6829	eltévedni
+6830	behajtani (állatot); beleszúrni
+6831	megcsörrenni; felhívni
+6832	elintézni, megjavítani
+6833	gyulladás
+6834	megtöltött; kitöltött
+6835	zavarban lévő, feldúlt
+6836	gyűlés, összejövetel
+6837	lemászni, leszállni
+6838	impulzus, lökés
+6839	befejezni
+6840	ék
+6841	talpraesett, eszes
+6842	kozmetikum, smink
+6843	kerek
+6844	karika; szakkör
+6845	kung-fu
+6846	logikusan
+6847	logó
+6848	palást, talár
+6849	polgármesteri hivatal
+6850	fiatalasszony; jérce
+6851	fagyasztott
+6852	hab (mousse)
+6853	nyaklánc, gyöngysor
+6854	célozgatni
+6855	illegálisan
+6856	na-a
+6857	vádemelés, vád
+6858	óvatosság
+6859	becsapni, csalni
+6860	kiszolgálni
+6861	ó-ó-ó
+6862	délben
+6863	taps
+6864	horda
+6865	eredeti
+6866	sajátosság
+6867	a tiszté
+6868	paranoiás
+6869	bizonyára
+6870	aláírni
+6871	pisilni
+6872	léc; mérce
+6873	csempe; rezsó; tábla (csoki)
+6874	lassan
+6875	tegnapelőtt
+6876	fél, egyik fele
+6877	tévesen
+6878	egyfolytában
+6879	tarkó
+6880	lassacskán; halkan
+6881	zavarni
+6882	takarítás
+6883	kezdetleges, primitív
+6884	figyelni (vmire), hallgatózni
+6885	elhangozni
+6886	lepedő
+6887	ebihal
+6888	tolni, tuszkolni
+6889	aláírni; házasságot bejegyeztetni
+6890	elhelyezkedő
+6891	harmat
+6892	kézirat
+6893	öngyilkos (ember)
+6894	világítani; ragyogni
+6895	megszenteltetni
+6896	szekció; szakkör
+6897	szívverés
+6898	falusi, vidéki
+6899	szike
+6900	láda
+6901	reggelizni
+6902	szövetség, egyesület
+6903	gyors, kiadós
+6904	működésbe lépni, beválni
+6905	-
+6906	fáradt
+6907	állvány; függőleges cső
+6908	nyíl; óramutató
+6909	-
+6910	titokzatos
+6911	tökfej
+6912	sürgős
+6913	tífusz
+6914	tofu	то́фу
+6915	szervátültetés
+6916	kip-kop
+6917	kínálni (étellel)
+6918	úú
+6919	tényező
+6920	-
+6921	-
+6922	trükk, poén; zseton
+6923	formaság
+6924	izgalom, aggodalom
+6925	sebész
+6926	előcsarnok
+6927	horog (ütés)
+6928	huligán
+6929	teáskanna
+6930	részben
+6931	becsületesség
+6932	űrrepülő; ingajárat
+6933	dudor; toboz
+6934	-
+6935	selyem
+6936	főhadiszállás, székház
+6937	meglökni
+6938	grafika
+6939	hosszabb
+6940	unoka (lány)
+6941	gyúlékony
+6942	unoka (lány)
+6943	amott, messze
+6944	fegyvercső torkolata
+6945	megszokott
+6946	megállítani
+6947	kövecske; szauna kövei
+6948	lopott
+6949	könyörögni
+6950	online mód	онла́йн
+6951	online	онла́йн
+6952	falikép, pannó	панно́
+6953	útkereszteződés
+6954	fújni kezdeni
+6955	a szomszédé
+6956	japán (férfi)
+6957	óda
+6958	-
+6959	bot	па́лка
+6960	felmerülni, előállni
+6961	-
+6962	előfizető
+6963	tekintély
+6964	adrenalin
+6965	selyemfiú
+6966	anarchia, fejetlenség
+6967	nagyi
+6968	-
+6969	üzletember
+6970	hányni
+6971	csavargó
+6972	bárhol
+6973	bourbon (whisky)
+6974	burrito	бурі́то
+6975	hüvely (vagina)
+6976	fontosság
+6977	felvenni (ruhát)
+6978	esti
+6979	kizárás; kivétel
+6980	kiugrani
+6981	kibírni, elviselni
+6982	halogatni; félretenni
+6983	pénzmosás; lemosás
+6984	viszonyulni; tartozni (vmihez)
+6985	viszonylag
+6986	vmivel kapcsolatban
+6987	hátrálás; behúzás; kitérő
+6988	vizuális
+6989	bezárólag
+6990	saját kezűleg
+6991	elhelyezkedni
+6992	csavargó
+6993	fékezni
+6994	hajkurászni, kergetni
+6995	gekkó
+6996	hercegnő
+6997	gong
+6998	veréb
+6999	szivacs
+7000	hangos
+7001	ajtó- (ajtóhoz tartozó)
+7002	-
+7003	kereskedő; díler
+7004	párbeszéd
+7005	körzet; parcella
+7006	elérni telefonon
+7007	megérni (vmeddig)
+7008	drága, értékes
+7009	érzelmesen
+7010	lelkesedés
+7011	sajnálni; kímélni
+7012	rémség, borzalom
+7013	pocak, pocakocska
+7014	elfogyni, hiányozni
+7015	bekukkantani
+7016	szerelmesek
+7017	biztosíték; biztonsági zár
+7018	megfertőzni
+7019	leszúrni, levágni
+7020	les, rajtaütés
+7021	beültetni; börtönbe juttatni
+7022	elítélt
+7023	elítélt
+7024	izgatott, felajzott
+7025	-
+7026	bűnös, bűnözői
+7027	lelet, talált dolog
+7028	immunitás
+7029	inzulin
+7030	joghurt
+7031	árok
+7032	karél (férfi)
+7033	ketchup
+7034	temető
+7035	kiáltás, csatakiáltás
+7036	babakocsi; tolószék
+7037	vígjáték, komédia
+7038	kommuna
+7039	vásárolni
+7040	üdülőhely
+7041	-
+7042	jaj!, bajocska
+7043	odú, vacok
+7044	-
+7045	kedves, szívecském
+7046	mecset
+7047	elmúlni
+7048	szótlanul, csendben
+7049	félbe, kétfelé
+7050	küldeni
+7051	kijelölt
+7052	beállított; ráhangolt
+7053	közeledni, rátörni
+7054	rátörni (érzés); nekimenni
+7055	rávarrni; sokat varrni
+7056	ártani, kárt okozni
+7057	hiányosság, hiba
+7058	alábecsülni
+7059	szokatlanul
+7060	olvashatatlan; válogatás nélküli
+7061	váratlan
+7062	hűha!
+7063	megszállás
+7064	eredeti (példány)
+7065	átfogni; elfogni (érzés)
+7066	ujjacska
+7067	személy
+7068	felemelkedni
+7069	hamisítvány
+7070	az önök módján
+7071	játszani egy kicsit
+7072	-
+7073	összekapcsolni, ötvözni
+7074	lassan
+7075	vmi ellenére
+7076	elúszni, úszni kezdeni
+7077	elúszni, úszni kezdeni
+7078	elkészítés
+7079	megalázni
+7080	megalázóan
+7081	felgyorsítani
+7082	felvarrni
+7083	gondocska
+7084	elrepülni
+7085	kérni
+7086	nyilvánosan
+7087	féltékenység
+7088	regisztráció, bejegyzés
+7089	rezidencia
+7090	-
+7091	síkság
+7092	megfordulni; kibontakozni
+7093	feldühödni
+7094	fejlesztés, kidolgozás
+7095	összezúzni
+7096	bánya (érc)
+7097	heten
+7098	szív-; szívélyes
+7099	család
+7100	gyufa
+7101	csontváz
+7102	sebesség
+7103	nyikorgás
+7104	szeméttelep; kuka
+7105	szmoking
+7106	lövedék; sporteszköz
+7107	mellbimbó; cumi
+7108	alkohol, szesz
+7109	állásinterjú, elbeszélgetés
+7110	összeszorítani
+7111	szomszédos
+7112	ragyogás, fénykör
+7113	szilárdan, határozottan
+7114	bűzleni
+7115	sötétség
+7116	néni
+7117	cipelni, rángatni
+7118	eleget nézni (vmit)
+7119	könyörgéssel rávenni
+7120	reggel
+7121	befelé
+7122	vusu
+7123	-
+7124	ravaszság, fortély
+7125	-
+7126	varázslás
+7127	-
+7128	zsinór, cipőfűző
+7129	tükörtojás, rántotta
+7130	kinövés
+7131	gyerünk!
+7132	gyerünk, rajta
+7133	szállítani, kézbesíteni
+7134	megérni (gyümölcs)
+7135	-
+7136	elaludt
+7137	megbetegedett
+7138	átrakni, áthelyezni
+7139	megjelenni, felbukkanni
+7140	koszorúslány
+7141	jócskán, alaposan
+7142	özvegyi
+7143	palack (gáz); tömlő
+7144	banálisan, elcsépelten
+7145	banki
+7146	-
+7147	ostor; csapás
+7148	bombázó (repülő)
+7149	undorító, ronda
+7150	piszkosan
+7151	bunker
+7152	bevezetni; beírni
+7153	fenséges
+7154	kiadás, kiadvány
+7155	keletkezett, felmerült
+7156	kipróbálni, tesztelni
+7157	kifejezően; érthetően
+7158	letörölni, megtörölni
+7159	vonítás
+7160	feltárás, észlelés
+7161	látogatás
+7162	gyí!
+7163	kis tűz, fényecske
+7164	bíbelődni, vacakolni
+7165	megállapított; felszerelt
+7166	ugatás
+7167	-
+7168	gravitációs
+7169	grófnő
+7170	polgári
+7171	mulatság, buli
+7172	gulyás
+7173	régiség; elévülés
+7174	részletesen
+7175	jakuzzi
+7176	terepjáró, dzsip
+7177	harangozó
+7178	sárgadinnye
+7179	pótlólag, ráadásul
+7180	őrjárat
+7181	kutatni, vizsgálni
+7182	dosszié, akta
+7183	ingovány
+7184	nyilvánosság, a többség
+7185	dadogni
+7186	bezárás
+7187	férjes, férjezett
+7188	aggodalom
+7189	fertőzés
+7190	beragadt	застря́лий
+7191	késleltetni; őrizetbe venni
+7192	leszaladni; eltelni (idő)
+7193	izgatni, ébreszteni
+7194	felhívás; megkeresés
+7195	meghibbant
+7196	lerombolt
+7197	eszménykép, ideál
+7198	császár (német)
+7199	tőke
+7200	motorháztető
+7201	katalizátor
+7202	határozottan
+7203	kenguru
+7204	tőr
+7205	zseb-
+7206	fejedelem, herceg
+7207	kártérítés, kompenzáció
+7208	rendőr (angol)
+7209	bizalmas jelleg, titoktartás
+7210	koncepció, elképzelés
+7211	barna
+7212	rongyok, göncök
+7213	-
+7214	könyök
+7215	metélt tészta
+7216	smink
+7217	cókmók, motyó
+7218	csalogatni, vonzani
+7219	bosszúálló
+7220	metafora
+7221	hegyfok
+7222	hittérítői
+7223	erő, hatalom
+7224	mondván, úgymond
+7225	morfium
+7226	megbízhatóan
+7227	megtöltött, teli
+7228	ragaszkodni (vmihez)
+7229	beállítani, hangolni
+7230	támadás, offenzíva
+7231	megboldogult, halott
+7232	ügyetlen, esetlen
+7233	ideges; ideg-
+7234	sértetlen
+7235	ostrom
+7236	megkerülni; körbejárni
+7237	felöltözni
+7238	kerületi; kerülő (út)
+7239	műtő
+7240	alapított
+7241	villa, különálló ház
+7242	annál is inkább
+7243	szállítani
+7244	sorban elpusztulni
+7245	ijedt, megrémült
+7246	perui
+7247	peso
+7248	köpni
+7249	megölni (sokakat); beverni
+7250	elnyelni
+7251	házaspár
+7252	párbaj, összecsapás
+7253	megkönnyebbülni
+7254	polc
+7255	pisilni egyet	попі́сяти
+7256	jól bekajálni
+7257	különféleképpen
+7258	követő
+7259	franciául
+7260	elterjedés, terjesztés
+7261	prezentáció, bemutató
+7262	vonzani
+7263	lepihenni
+7264	jóindulat, rokonszenv
+7265	ébredés
+7266	prototípus
+7267	egyenesen
+7268	lelkileg
+7269	indítás
+7270	rider (fellépési feltételek)
+7271	ajánlás, javaslat
+7272	próbálni (színházban)
+7273	-
+7274	felismerni
+7275	-
+7276	mentő (ember), életmentő
+7277	szauna
+7278	letelepíteni
+7279	szivar
+7280	rövidítés; csökkentés
+7281	gyengülni
+7282	szolgálati, hivatali
+7283	finomság, nyamm!
+7284	mesterlövész
+7285	szólóban
+7286	szóló
+7287	ének
+7288	közösen
+7289	spóra
+7290	felszerelés
+7291	gondosan
+7292	biztosítás
+7293	szomszédság
+7294	lépcsőfok
+7295	a jelen, napjaink
+7296	traktor
+7297	triász, hármas
+7298	tulipán
+7299	gyilkosság
+7300	egyetem (biz.)
+7301	magabiztosság; bizonyosság
+7302	szűrő
+7303	ha-ha-ha
+7304	kunyhó, viskó
+7305	bátorság
+7306	elhúzni, meglépni
+7307	hivatalnok, tisztviselő
+7308	csip
+7309	gyapjú; szőr
+7310	havonta
+7311	minden reggel
+7312	jüan
+7313	szerencsétlen, szegény
+7314	vmi körül
+7315	körös-körül
+7316	mélyebb
+7317	fogíny
+7318	felfelé
+7319	belülről
+7320	vmin belülről
+7321	külföldi (ember)
+7322	-
+7323	lakó (nő)
+7324	pillanat
+7325	panamakalap
+7326	bocsánatkérés
+7327	pardon
+7328	-
+7329	dísz, ékszer
+7330	egyensúly
+7331	megivott
+7332	taktika
+7333	halkabban
+7334	kopp
+7335	-
+7336	minél hamarabb
+7337	beúszni; befolyni
+7338	beúszni; befolyni
+7339	-
+7340	célozni
+7341	liget, erdőcske
+7342	Uram, irgalmazz!
+7343	rádium	ра́дій
+7344	automata, automatikus
+7345	alternatíva
+7346	ámen
+7347	anális
+7348	névtelen
+7349	antianyag
+7350	kupola; fürdő
+7351	barikád
+7352	gyorsan
+7353	keringő
+7354	őrizni, őrködni
+7355	oldalra, félre
+7356	előadó; végrehajtó
+7357	kiirtás, megsemmisítés
+7358	kifejezni
+7359	kicsúszni, kisiklani
+7360	bámulni (meresztett szemmel)
+7361	elszakadni; felszállni
+7362	cselló
+7363	vitamin
+7364	rendkívül
+7365	vmi következtében
+7366	belépni; felvételizni
+7367	szén (elem)
+7368	csomó; csomópont
+7369	kampó, horog
+7370	nemzedék; generálás
+7371	méltóan
+7372	szavazás
+7373	-
+7374	katonaszökevény
+7375	távolság
+7376	repeta; adalék
+7377	kitalálni, rájönni
+7378	beletenni (erőfeszítést)
+7379	úti, közúti
+7380	megbízás, feladat
+7381	tapasztalt
+7382	drámaian
+7383	önzés
+7384	európai
+7385	zselé
+7386	csődör
+7387	eladósodni, tartozni
+7388	szennyezett
+7389	elfelejtett
+7390	kívánni; feladni (rejtvényt)
+7391	jóvátenni; elsimítani
+7392	bevonni
+7393	belekeveredett
+7394	beragadt, elakadt
+7395	lelkesen
+7396	leverni; letéríteni
+7397	megfőzni
+7398	honnan
+7399	megvalósulni
+7400	feltörés, betörés
+7401	kényelmesebben
+7402	külföldi
+7403	hohó
+7404	gavallér, lovag
+7405	négyzet alakú
+7406	kecsua (nép)
+7407	rávetni magát; rohanni
+7408	szelep; billentyű
+7409	kattogás, kattanás
+7410	búra; sapka
+7411	priccs, kórházi ágy
+7412	vágány; keréknyom
+7413	biztos (rendőr-); komisszár
+7414	sorhajókapitány
+7415	versenytárs
+7416	verseny, konkurencia
+7417	kémelhárítás
+7418	másolás
+7419	dugó
+7420	labirintus
+7421	tapsi-tapsi
+7422	szántóföld
+7423	kezeltetni magát
+7424	kebel, öl; méh
+7425	megijedni, félni
+7426	mágneses
+7427	kenőcs
+7428	mániákus
+7429	álcázás
+7430	macsó
+7431	emlékirat	мемуа́р
+7432	kardforgató
+7433	kegyes	милости́вий
+7434	gondolkodni
+7435	seprű
+7436	hm
+7437	monitor
+7438	legokosabb
+7439	ami jár (vkinek)
+7440	kitartóan
+7441	gyönyörködni, kiélvezni
+7442	heteró (biz.)	натура́л
+7443	ébren, a valóságban
+7444	unokaöcs
+7445	ismeretlenek
+7446	jelentéktelen
+7447	cérnácska
+7448	semmirekellő
+7449	borító
+7450	omlett
+7451	bérelni
+7452	mérgezés
+7453	partnerség
+7454	-
+7455	átnézés; felülvizsgálat
+7456	átvágni, keresztezni
+7457	rejtőzködni, bujkálni
+7458	megakadályozni; zavarni
+7459	iható, ivó-
+7460	ivás; ital
+7461	pelenka
+7462	gyanúsan
+7463	alattomos
+7464	-
+7465	viselkedni; bedőlni (vminek)
+7466	hőstett
+7467	összekapcsolni, egyesíteni
+7468	tűzoltó
+7469	megfosztás; megszabadítás
+7470	mutatott; javallott
+7471	megjavítani, jobbá tenni
+7472	törülköző
+7473	imádkozni
+7474	úszni egyet
+7475	közvetítő
+7476	arrébb húzódni
+7477	rendbe szedni magát; eltűnni
+7478	felkelteni (figyelmet)
+7479	vezetni (vmihez), okozni
+7480	bosszúság, kellemetlenség
+7481	bemutatni
+7482	áttörni; kiszakadni
+7483	örömet szerezni
+7484	riport
+7485	egyenlet
+7486	felkutatni
+7487	ünnepi
+7488	azaz
+7489	család (rendszertani)
+7490	torlódás, tömörülés
+7491	gyenge
+7492	gyengeség
+7493	nevetségesen
+7494	szocializmus
+7495	alhatnékja lenni, aludni
+7496	megtervezni
+7497	kifizetni, törleszteni
+7498	felbukkanni; telni (idő)
+7499	sportoló
+7500	istálló
+7501	nyögés, sóhaj
+7502	kíséret
+7503	szárazon
+7504	összejönni, találkozni
+7505	termesz
+7506	terrorizmus
+7507	nénike
+7508	pszt!
+7509	vécé-, toalett-
+7510	megállás (nem áll le)
+7511	urna; kuka (utcai)
+7512	rajongó
+7513	szövetségi
+7514	Facebook
+7515	filozófus
+7516	-
+7517	kisfiú, srác
+7518	horvát (férfi)
+7519	hagyma (vöröshagyma)
+7520	őrülten
+7521	kotorászni; vágni (vmit, szleng)
+7522	skála
+7523	roham, ostrom
+7524	apu (táj.)
+7525	ellentétes; szemközti
+7526	-
+7527	bánat, sóvárgás
+7528	takarmány, állateledel
+7529	lemaradni
+7530	átgondolni
+7531	cumi
+7532	rokonság
+7533	-
+7534	-
+7535	hasznos dolog
+7536	logika
+7537	-
+7538	megcibálni (fülét); letépni
+7539	csalóka látszat, ámítás
+7540	feldíszíteni	прикра́сити
+7541	bőgés, üvöltés
+7542	szexisen
+7543	nyomban, utána
+7544	kürtölni, trombitálni
+7545	özvegyasszony
+7546	feltárni, felmutatni
+7547	holló
+7548	eltemetett
+7549	sütni, pirítani
+7550	darab (nagy)
+7551	ügynökség, iroda
+7552	iPhone
+7553	ambíció
+7554	-
+7555	katonai, hadsereg-
+7556	doktorandusz
+7557	hát persze
+7558	gazdag ember
+7559	-
+7560	méh (rovar)
+7561	többé-kevésbé	бі́льш-ме́нш
+7562	bohóc
+7563	közeli; felebarát
+7564	buddha
+7565	bungaló
+7566	főzés
+7567	udvariasan
+7568	hála
+7569	előcsarnok
+7570	kirepülni; felszállni (repülő)
+7571	vétkes, okozó
+7572	igazolni; felmenteni
+7573	termeszteni, nevelni
+7574	látogatás
+7575	tükröződés; ábrázolás
+7576	kimutatás, jegyzék
+7577	elutasítani
+7578	-
+7579	beletenyerelni, bajba keveredni
+7580	tartalom
+7581	sofőr-, vezetői
+7582	vezetés (járműé)
+7583	hínár, alga
+7584	ügyes
+7585	belevágódni, beleütközni	вріза́тися
+7586	ajkak
+7587	fék
+7588	genetikai
+7589	éhezni
+7590	torok
+7591	hormon
+7592	réges-régen	давни́м-давно́
+7593	tizenkettedik
+7594	dementor	деме́нтор
+7595	kislány
+7596	igazolás; tájékoztatás
+7597	méltóan
+7598	drámai
+7599	sörétes puska
+7600	duett
+7601	sütő
+7602	hatékony
+7603	hatékonyan
+7604	szánalmasan
+7605	zseton
+7606	hátrafelé
+7607	kielégíteni, teljesíteni
+7608	beszorulni, elakadni
+7609	függőség
+7610	mandzsettagomb
+7611	fertőzött
+7612	alapított
+7613	behúzni; elhúzni (időt)
+7614	észrevenni; megjegyezni
+7615	jövevény, betévedt
+7616	megtakarítás; megőrzés
+7617	növelés, növekedés
+7618	földi
+7619	felszállás; felemelkedés
+7620	elgyötört, kimerült
+7621	ábrázolni
+7622	külső, megjelenés
+7623	összeszedett, koncentrált
+7624	implantátum
+7625	rokkant-
+7626	befektetni
+7627	hozzávaló
+7628	kincstár
+7629	kandalló
+7630	karát
+7631	tizenegynéhány
+7632	filmsztár
+7633	munkaközösség, kollektíva
+7634	parancsnok
+7635	futószalag
+7636	másolni
+7637	hitel-
+7638	mászkálni
+7639	törni
+7640	könnyedén, gyengéden
+7641	limonádé, üdítő
+7642	postás
+7643	melltartó
+7644	maximálisan
+7645	anyuci
+7646	lázálom, félrebeszélés
+7647	mhm
+7648	hmmm
+7649	móló
+7650	felügyelet
+7651	megnyomni
+7652	talált
+7653	újból
+7654	megtölteni
+7655	irány
+7656	nem nehéz
+7657	csúnyán
+7658	ügyefogyott, balfék
+7659	jegyzet
+7660	megkapni
+7661	kiürülni, elnéptelenedni
+7662	-
+7663	fogadás (tét)	парі́
+7664	parkolás
+7665	átválogatni; túlzásba vinni
+7666	alakváltó, farkasember
+7667	összekeverni, eltéveszteni
+7668	bánat, szomorúság
+7669	másfél
+7670	felállni, felkelni
+7671	késő, kései
+7672	zarándok
+7673	műanyag
+7674	csúszni-mászni
+7675	ismétlődni
+7676	rebesgetni
+7677	lélegezni egy kicsit
+7678	elosztani; megosztani
+7679	jelölés, jel
+7680	megetetni
+7681	kegyelem
+7682	komp
+7683	sorrend; következetesség
+7684	másnaposság
+7685	terjeszteni
+7686	alkalmas, használható
+7687	leszállás, földet érés
+7688	megérkezés
+7689	elfogadott	прийня́тий
+7690	felbecsülni, kiszámolni
+7691	pult (bolti)
+7692	kikötő, móló
+7693	-
+7694	lakni, élni
+7695	elnevezni (gúnynéven)
+7696	áthaladni (járművel)
+7697	undorítóan
+7698	kitartani (egy ideig)
+7699	csemegekukorica; búzácska
+7700	örömteli, vidám
+7701	ereklye
+7702	írás (érme oldala)
+7703	kockázatosan
+7704	nevelni, termeszteni
+7705	mentő-
+7706	árva
+7707	megveszni, megőrülni
+7708	szkenner, letapogató
+7709	sznob
+7710	fajta; minőség
+7711	elöl
+7712	vmi előtt
+7713	téli álom
+7714	öregecske
+7715	falacska; oldalfal
+7716	visszatartani
+7717	szigorú
+7718	diák-
+7719	besúgó
+7720	lejtő
+7721	tabu
+7722	úgy-úgy
+7723	terminál
+7724	tornádó
+7725	transz
+7726	helybeli
+7727	egyáltalán; általában
+7728	felismerni
+7729	uff
+7730	hamisítvány
+7731	zongora
+7732	jellemzés; jellemző
+7733	bátran
+7734	üzemcsarnok, műhely
+7735	teljes
+7736	cseh (férfi)
+7737	zsaroló
+7738	lódarázs
+7739	shilling
+7740	kémkedni
+7741	zajosan
+7742	bőkezűen
+7743	kiskutya
+7744	júdás
+7745	élénken, fényesen
+7746	szándékozni
+7747	szögletesre csiszolt
+7748	-
+7749	leszaladni; eltelni (idő)
+7750	rövidebb
+7751	műtéti; operációs
+7752	mindennapi élet, életmód
+7753	motor (motorkerékpár)
+7754	-
+7755	viszonozni; megbosszulni
+7756	inkább akarni
+7757	a messzeség
+7758	megfenyegetni
+7759	karate
+7760	kínai nő
+7761	színes
+7762	szándékosan
+7763	a lehetetlen
+7764	szerencsétlen nő
+7765	böjt
+7766	lehangolt, nyomott
+7767	becsukni, behajtani
+7768	érdekesebben
+7769	mechanika
+7770	-
+7771	unoka (fiú)
+7772	-
+7773	-
+7774	letörni, lehasítani
+7775	-
+7776	barna (szem)
+7777	szerelő
+7778	ágyfüggöny, baldachin
+7779	apát
+7780	vész-; balesetveszélyes
+7781	autóstop
+7782	aktívan
+7783	fasor, sétány
+7784	alkoholista
+7785	hangár
+7786	műtárgy, lelet
+7787	askenázi
+7788	bankautomata
+7789	megszakítás nélkül
+7790	biztonságosabban
+7791	munkanélküli (ember)
+7792	munkanélküli
+7793	beszélgetés
+7794	oldalvást
+7795	buborék
+7796	mérleg
+7797	kölcsönös viszony
+7798	meghatározott
+7799	kiásni
+7800	kikapcsolt
+7801	igazolni; mentegetni
+7802	kifejezés, szólás
+7803	nevelő
+7804	-
+7805	bátor
+7806	távoli, félreeső
+7807	visszaszámlálás
+7808	rekesz, részleg
+7809	négyszemközt
+7810	elkapni
+7811	mozgatni
+7812	ősszel
+7813	tanítás, tan
+7814	vipera
+7815	hamburger
+7816	mogyoró, dió (kicsi)
+7817	humusz
+7818	küldöttség
+7819	egyenes ütés (boksz)
+7820	valódi; érvényes
+7821	a baráté
+7822	járvány
+7823	mohó
+7824	leforrázni, lefőzni (teát)
+7825	hátsó rész
+7826	ingyen; hiába
+7827	nyúl
+7828	begyógyulni; élni kezdeni
+7829	felhívás, felszólítás
+7830	varázsige; könyörgés
+7831	alig
+7832	berepülni; beugrani
+7833	bemászni
+7834	összesöpörni
+7835	-
+7836	megtakarítás
+7837	meggyújtani
+7838	alkalmazni
+7839	vmi mellett, oldalán
+7840	oldalról
+7841	-
+7842	haszon, nyereség
+7843	összejönni; egyezni
+7844	kiskortól fogva
+7845	ismert, neves
+7846	motorcsónak
+7847	kvóta
+7848	befejezés, vég
+7849	gúnynév; állat neve
+7850	kanca
+7851	konvoj, kíséret
+7852	megkoronázni
+7853	kedve lenni, furdalni
+7854	rák (tarisznyarák)
+7855	tájkép, látkép
+7856	sportcipő
+7857	láz
+7858	manőver
+7859	mexikói
+7860	mobil (telefon)
+7861	ügyes vagy!, talpraesett	молодчи́нка
+7862	apáca
+7863	behozni (lemaradást)
+7864	zsoldos; bérenc
+7865	célzás, utalás
+7866	náci
+7867	hűtlen
+7868	nekrológ
+7869	a szükséges
+7870	felülmúlhatatlanul
+7871	igazságtalanság
+7872	egész jól, lekopogva
+7873	szaglás; szimat
+7874	fordulat (körbe)
+7875	kudarc, pofára esés
+7876	leereszkedni; süllyedni
+7877	szántani
+7878	átvezetni; átutalni
+7879	várható lenni
+7880	túladagolás
+7881	jegyzék, lista
+7882	áthelyezés, mozgás
+7883	átkelő; átmenet
+7884	írás
+7885	síp
+7886	cipősarok; válogatás
+7887	unokaöcs
+7888	unokahúg
+7889	összeverekedni; összetörni
+7890	bánásmód; kezelés
+7891	vezetgetni; mozgatni
+7892	ismételten
+7893	megsimogatni
+7894	gondolatban
+7895	megbolondulni
+7896	megszabadulni
+7897	hagyatkozni (vkire)
+7898	elhunyt
+7899	téves, hibás
+7900	-
+7901	sebesült (nő)
+7902	egyenlően, fele-fele
+7903	összehasonlítható
+7904	hiba; szívhiba
+7905	küldönc
+7906	eltemetett (ember)
+7907	postai
+7908	vigyázni (vmire, egy ideig)
+7909	ideutazni, látogatóba jönni
+7910	odaszorítani, rátenni
+7911	prioritás, elsőbbség
+7912	lebonyolított
+7913	provokáció
+7914	áthaladás; utazás (járaton)
+7915	átkozni
+7916	melléfogás, célt tévesztés
+7917	elveszett holmi; eltűnés
+7918	nyújtani (kezet)
+7919	pártfogolt
+7920	profil; arcél
+7921	szakszervezet
+7922	virágzás, jólét
+7923	álnév
+7924	madár; baromfi
+7925	bömbölni, morogni
+7926	rodeó
+7927	összetörni
+7928	eltérés, nézetkülönbség
+7929	kinyitni; feltárni
+7930	szellemileg
+7931	tágulni, bővülni
+7932	romboló
+7933	szalonna
+7934	közérzet
+7935	szerény
+7936	bűz
+7937	fenyő	сосна́
+7938	wellness, spa
+7939	szakember
+7940	énekesnő
+7941	teljes mértékben	сповна́
+7942	alkotni, kitenni (összeget)
+7943	tűzőgép
+7944	őr, őrző
+7945	szumóbirkózó
+7946	kísérő
+7947	időzítő
+7948	távirat
+7949	tipikusan
+7950	tik (rángás); szérű
+7951	eltalálni
+7952	ász
+7953	pfuj!
+7954	csoportosulás
+7955	folyamodni; sikerülni
+7956	ünnepélyesen
+7957	berendezés; beállítás
+7958	vízbe fulladni, elsüllyedni
+7959	pontosítani
+7960	alakítani, formálni
+7961	alapvető
+7962	hibás, téves
+7963	fortélyok
+7964	jégkorong
+7965	fellegvár
+7966	idézni
+7967	csip
+7968	olvasó
+7969	cupp
+7970	négyszáz
+7971	sárm, báj
+7972	felsorakozni
+7973	házassági
+7974	függöny
+7975	bőkezű
+7976	arc (orca)
+7977	-
+7978	marhahús
+7979	szilárd, ellenálló
+7980	áthajtás; párlás
+7981	kehely
+7982	fémrúd, tömb
+7983	él, lap (kristályé); határ
+7984	-
+7985	lóháton	верхи́
+7986	együtt, csapatostul
+7987	folt (ruhán)
+7988	szia!, üdv!
+7989	szidni, korholni
+7990	szépfiú
+7991	dobálni, hajítani
+7992	szembe, elébe
+7993	vki elé
+7994	vádlott
+7995	megvádolt
+7996	azután
+7997	vmi után
+7998	heves, szenvedélyes
+7999	fenyegetés
+8000	beszállásolás

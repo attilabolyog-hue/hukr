@@ -1,0 +1,110 @@
+# u08 | Nagyon finom! | A1 | 4
+goal: Megdicséred az ételt, és udvariasan nemet mondasz a harmadik adagra.
+
+## grammar
+title: Finom: смачни́й, смачна́, смачне́, смачні́
+rule: A melléknév vége a főnévhez igazodik: hímnemnél -ий, nőnemnél -а, semleges nemnél -е, többes számnál -і. Ugyanez az alak kell a mondat végén is: Ка́ва смачна́. A яки́й („milyen”) és a таки́й („olyan”) is így változik: яки́й борщ, яка́ ка́ва.
+table: a főnév neme | példa
+row: hímnem | смачни́й борщ
+row: nőnem | смачна́ ка́ва
+row: semleges nem | смачне́ м’я́со
+row: többes szám | смачні́ варе́ники
+ex: Суп ще гаря́чий. = A leves még forró.
+ex: Яке́ сві́же молоко́! = De friss ez a tej!
+ex: Голубці́ ду́же смачні́. = Nagyon finom a töltött káposzta.
+trap: A magyar „finom” nem változik a főnév előtt, ezért könnyű elrontani: nem смачни́й, hanem смачна́ ка́ва.
+
+## items
+Ду́же сма́чно! | Nagyon finom! | phr | | О, ду́же сма́чно! Дя́кую! | Ó, nagyon finom! Köszönöm! | 😋 | főnév nélkül сма́чно, főnévvel смачни́й
+смачни́й | finom ; ízletes | adj | смачна́, смачне́, смачні́ | Ма́мо, суп ду́же смачни́й! | Anya, nagyon finom a leves! | |
+яки́й | milyen ; micsoda | pron | яка́, яке́, які́ | Які́ варе́ники ти хо́чеш? | Milyen vareniket kérsz? | | felkiáltásban: „de…!”
+Яки́й смачни́й борщ! | De finom ez a borscs! ; Milyen finom borscs! | phr | | Спра́вді, яки́й смачни́й борщ! | Tényleg, de finom ez a borscs! | |
+Яка́ смачна́ ка́ва! | De finom ez a kávé! ; Milyen finom kávé! | phr | | Яка́ смачна́ ка́ва! Мо́жна ще? | De finom ez a kávé! Kaphatok még? | |
+Як сма́чно па́хне! | De jó illata van! ; De jó illat van! | phr | | Як сма́чно па́хне! Це голубці́? | De jó illat van! Ez töltött káposzta? | 👃 | szó szerint: „milyen finoman illatozik”
+Ви чудо́во готу́єте! | Csodásan főz! | phr | | Па́ні Марі́є, ви чудо́во готу́єте! | Marija néni, csodásan főz! | 👩‍🍳 |
+спра́вді | tényleg ; valóban | adv | | Борщ спра́вді смачни́й! | Tényleg finom a borscs! | | kérdésként is jó: Спра́вді?
+до́брий | jó ; kedves | adj | до́бра, до́бре, до́брі | Дід Степа́н ду́же до́брий. | Sztepan nagypapa nagyon jó ember. | | emberre: jószívű; ételre: finom
+га́рний | szép ; jó | adj | га́рна, га́рне, га́рні | У вас ду́же га́рна кварти́ра. | Nagyon szép a lakásuk. | |
+таки́й | olyan ; ilyen | pron | така́, таке́, такі́ | Ді́ти такі́ весе́лі! | Olyan vidámak a gyerekek! | |
+гаря́чий | forró ; meleg | adj | гаря́ча, гаря́че, гаря́чі | Ой, чай ду́же гаря́чий! | Jaj, nagyon forró a tea! | 🔥 | ételre, italra, tárgyra
+холо́дний | hideg | adj | холо́дна, холо́дне, холо́дні | Ка́ва вже холо́дна. | Már kihűlt a kávé. | 🧊 |
+сві́жий | friss | adj | сві́жа, сві́же, сві́жі | Це сві́же молоко́? | Friss ez a tej? | |
+Хліб ще те́плий. | Még meleg a kenyér. | phr | | Візьмі́ть, хліб ще те́плий. | Vegyen, még meleg a kenyér. | |
+дома́шній | házi ; otthoni | adj | дома́шня, дома́шнє, дома́шні | Це дома́шнє вино́, спро́буйте! | Ez házi bor, kóstolja meg! | 🏡 | lágy végű: -ій, -я, -є, -і
+соло́дкий | édes | adj | соло́дка, соло́дке, соло́дкі | Цей чай ду́же соло́дкий. | Ez a tea nagyon édes. | 🍯 |
+пирі́г | pite ; sütemény | n.m | мн. пироги́, род. пирога́ | Ба́бо, яки́й вели́кий пирі́г! | Nagyi, de nagy pite! | 🥧 | lehet húsos vagy káposztás is
+Ще шмато́чок? | Még egy szeletet? ; Még egy falatot? | phr | | Пирі́г ще те́плий. Ще шмато́чок? | Még meleg a pite. Kérsz még egy szeletet? | 🍰 |
+Візьмі́ть ще! | Vegyen még! ; Vegyetek még! | phr | | Візьмі́ть ще! Варе́ники дома́шні. | Vegyen még! Házi varenik. | | tegezve: Візьми́ ще!
+До́бре, але́ ті́льки тро́хи. | Jó, de csak egy kicsit. | phr | | Вино́? До́бре, але́ ті́льки тро́хи. | Bort? Jó, de csak egy kicsit. | 🤏 |
+варе́ники | varenik ; töltött tészta | n.pl | | Миха́йлик їсть варе́ники зі смета́ною. | Mihajlik tejfölös vareniket eszik. | 🥟 | olyan, mint a derelye
+голубці́ | töltött káposzta | n.pl | | Васи́ль ду́же лю́бить голубці́. | Vaszil nagyon szereti a töltött káposztát. | | többes szám; egy darab: голубе́ць
+Це ви самі́ готува́ли? | Ezt ön főzte? ; Saját kezűleg készítette? | phr | | Які́ голубці́! Це ви самі́ готува́ли? | Micsoda töltött káposzta! Ezt ön főzte? | |
+сала́т | saláta | n.m | мн. сала́ти | Яри́на їсть ті́льки сала́т. | Jarina csak salátát eszik. | 🥗 |
+Спро́буй ось це! | Ezt kóstold meg! | phr | | Богда́не, спро́буй ось це! | Bohdan, ezt kóstold meg! | | önözve: Спро́буйте
+Що це таке́? | Hát ez meg mi? ; Mi ez? | phr | | Ой, а що це таке́? | Jé, hát ez meg mi? | |
+Тут є м’я́со? | Van ebben hús? | phr | | Сма́чно па́хне! А тут є м’я́со? | Jó az illata! És van ebben hús? | |
+Тро́хи го́стро, але́ сма́чно. | Kicsit csípős, de finom. | phr | | Ну як? – Тро́хи го́стро, але́ сма́чно. | Na, milyen? – Kicsit csípős, de finom. | 🌶️ |
+вели́кий | nagy | adj | вели́ка, вели́ке, вели́кі | Ой, яки́й вели́кий соба́ка! | Jaj, de nagy kutya! | 🐘 | a соба́ка -а végű, mégis hímnemű
+мале́нький | kicsi ; kis | adj | мале́нька, мале́ньке, мале́нькі | На́ше село́ ду́же мале́ньке. | Nagyon kicsi a falunk. | 🐜 |
+та | és ; meg | conj | | Оле́на та Марк уже́ тут. | Olena és Márk már itt van. | | ugyanaz, mint az і
+Ти нічо́го не їси́! | Nem is eszel semmit! | phr | | Ма́рку, ти нічо́го не їси́! | Márk, hiszen nem is eszel semmit! | | a második tányér után is ezt hallod
+про́сто | egyszerűen ; csak | adv | | Я про́сто не хо́чу ї́сти. | Egyszerűen nem vagyok éhes. | |
+бі́льше | több ; többet ; jobban | adv | | Бі́льше нічо́го, дя́кую. | Mást nem kérek, köszönöm. | | tagadásban: „többé, már nem”
+Я бі́льше не мо́жу. | Nem bírok többet. ; Nem megy több. | phr | | Сма́чно, але́ я бі́льше не мо́жу. | Finom, de nem bírok többet. | |
+Спаси́бі, я вже наї́вся. | Köszönöm, már jóllaktam. | phr | | Ще тро́хи? – Спаси́бі, я вже наї́вся. | Még egy kicsit? – Köszönöm, már jóllaktam. | | férfi mondja így; nő: наї́лася
+Ні, дя́кую, я си́тий. | Nem, köszönöm, tele vagyok. ; Nem, köszönöm, jóllaktam. | phr | | Візьмі́ть ще! – Ні, дя́кую, я си́тий. | Vegyen még! – Nem, köszönöm, tele vagyok. | | férfi mondja így; nő: си́та
+Все було́ ду́же сма́чно. | Minden nagyon finom volt. | phr | | Дя́кую, все було́ ду́же сма́чно. | Köszönöm, minden nagyon finom volt. | | ezt illik mondani, amikor felállsz az asztaltól
+На здоро́в’я! | Egészségedre! (evés után) ; Váljék egészségére! | phr | | Ду́же сма́чно, дя́кую! – На здоро́в’я! | Nagyon finom, köszönöm! – Egészségedre! | | az étel dicséretére felelik; koccintáskor inkább Бу́дьмо!
+Да́йте, будь ла́ска, реце́пт. | Adja meg a receptet, kérem! ; Megadná a receptet? | phr | | Яки́й сала́т! Да́йте, будь ла́ска, реце́пт. | Micsoda saláta! Adja meg a receptet, kérem! | | orvosi receptre is реце́пт
+
+## patterns
+Яки́й смачни́й {борщ}! = De finom ez a {borscs}! | суп = leves ; сала́т = saláta ; пирі́г = pite ; хліб = kenyér
+Яка́ смачна́ {ка́ва}! = De finom ez a {kávé}! | карто́пля = krumpli ; ковбаса́ = kolbász ; смета́на = tejföl ; ї́жа = kaja
+Голубці́ ду́же {смачні́}. = Nagyon {finom} a töltött káposzta. | гаря́чі = forró ; вели́кі = nagy ; сві́жі = friss ; га́рні = szép
+Ой, {чай гаря́чий}! = Jaj, {forró a tea}! | ка́ва гаря́ча = forró a kávé ; молоко́ гаря́че = forró a tej ; варе́ники гаря́чі = forró a varenik ; суп гаря́чий = forró a leves
+Це {сві́жий хліб}? = Ez {friss kenyér}? | сві́жа ковбаса́ = friss kolbász ; сві́же м’я́со = friss hús ; сві́жі я́йця = friss tojás ; сві́жий сала́т = friss saláta
+У вас ду́же {га́рна кварти́ра}. = Nagyon {szép a lakásuk}. | га́рне село́ = szép a falujuk ; вели́ка сім’я́ = nagy a családjuk ; смачни́й пирі́г = finom a pitéjük ; весе́лі ді́ти = vidámak a gyerekeik
+
+## drills
+Яка́ {смачна́} карто́пля! = De finom ez a krumpli! | смачни́й ; смачне́ | nőnem: -а
+Суп ще {гаря́чий}. = A leves még forró. | гаря́ча ; гаря́че | a суп hímnemű: -ий
+Яке́ {сві́же} молоко́! = De friss ez a tej! | сві́жий ; сві́жа | -о végű főnév: -е
+Голубці́ ду́же {смачні́}. = Nagyon finom a töltött káposzta. | смачна́ ; смачни́й | többes szám: -і
+{Яки́й} вели́кий стіл! = De nagy asztal! | Яка́ ; Яке́ | a стіл hímnemű: яки́й
+Вода́ ду́же {холо́дна}. = Nagyon hideg a víz. | холо́дний ; холо́дне | nőnem: -а
+Все ду́же {сма́чно}! = Minden nagyon finom! | смачни́й ; смачна́ | főnév nélkül: сма́чно
+Це {дома́шня} ковбаса́? = Ez házi kolbász? | дома́шній ; дома́шнє | nőnem, lágy vég: -я
+
+## dialog | Hanna nagymama nem ismer nemet | Hanna nagymamánál ebédeltek a faluban, és már a második tányérnál tartasz. | Dicsérd meg az ételt, és kedvesen mondj nemet, amikor már nem bírod! | f
+P: Ну що, Ма́рку, сма́чно? = Na, Márk, ízlik?
+M: Dicsérd meg a borscsot! => Так! Яки́й смачни́й борщ! = Igen! De finom ez a borscs! | смачни́й ; борщ >> На здоро́в’я! = Egészségedre!
+O: Mondd neki, hogy csodásan főz! => Так! Ви чудо́во готу́єте! = Igen! Csodásan főz! | чудо́во ; готу́єте >> Ой, дя́кую! = Jaj, köszönöm!
+P: А ось дома́шні голубці́. Бери́, бери́! = Itt meg a házi töltött káposzta. Vegyél csak, vegyél!
+M: Fogadd el, de csak keveset kérj! => До́бре, але́ ті́льки тро́хи. = Jó, de csak egy kicsit. | тро́хи >> Ось, будь ла́ска! = Itt van, tessék!
+O: Előbb kérdezd meg, van-e benne hús! => А тут є м’я́со? = És van ebben hús? | м’я́со >> Так, м’я́со і рис. = Igen, hús meg rizs.
+P: Спро́буй зі смета́ною! Ну як? = Kóstold meg tejföllel! Na, milyen?
+M: Nagyon ízlik. Kérd el a receptet! => Ду́же сма́чно! Да́йте, будь ла́ска, реце́пт. = Nagyon finom! Adja meg a receptet, kérem! | реце́пт >> Реце́пт? Реце́пт – це я! = Recept? A recept én vagyok!
+P: А тепе́р пирі́г! Соло́дкий і ще те́плий. = És most a pite! Édes, és még meleg.
+M: Már tele vagy. Köszönd meg, és mondd, hogy jóllaktál! => Спаси́бі, я вже наї́вся. = Köszönöm, már jóllaktam. | наї́вся
+O: Mondd, hogy finom, de nem bírsz többet! => Сма́чно, але́ я бі́льше не мо́жу. = Finom, de nem bírok többet. | бі́льше ; мо́жу
+P: Та ну, ти ж ма́йже нічо́го не з’їв! = Ugyan már, hiszen szinte semmit sem ettél!
+M: Ezt nem értetted. Kérd meg, hogy mondja el még egyszer! => Ви́бачте, я не розумі́ю. Ще раз, будь ла́ска. = Elnézést, nem értem. Még egyszer, kérem. | раз
+P: Ти нічо́го не їси́! Ще шмато́чок? = Nem is eszel semmit! Még egy szeletet?
+M: Mondd, hogy minden nagyon finom volt, de tele vagy! => Дя́кую, все було́ ду́же сма́чно, але́ я си́тий. = Köszönöm, minden nagyon finom volt, de tele vagyok. | сма́чно ; си́тий >> Ну до́бре, до́бре. = Na jól van, jól van.
+P: Тоді́ візьми́ пирі́г додо́му! = Akkor vidd haza a pitét!
+M: Erre már nem lehet nemet mondani. Köszönd meg szépen! => Ду́же дя́кую! = Nagyon köszönöm! | дя́кую
+
+## story | Csípős tréfa | m
+Богда́н ду́же весе́лий хло́пець. = Bohdan nagyon vidám fiú.
+«Ма́рку, спро́буй ось це! Це соло́дкий пе́рець». = „Márk, ezt kóstold meg! Ez édes paprika.”
+Але́ пе́рець не соло́дкий. Він ду́же го́стрий! = De a paprika nem édes. Nagyon csípős!
+Марк їсть і ду́має. = Márk eszik, és gondolkodik.
+«Спра́вді, яки́й смачни́й пе́рець! Мо́жна ще?» = „Tényleg, de finom ez a paprika! Kaphatok még?”
+«Ще?! Але́ він таки́й го́стрий!» = „Még?! De hiszen olyan csípős!”
+«Го́стрий? Ні. Я з Уго́рщини!» = „Csípős? Nem. Én magyar vagyok!”
+Тепе́р пе́рець їсть Богда́н. = Most Bohdan eszik a paprikából.
+«Ой! Де вода́? Де холо́дна вода́?» = „Jaj! Hol a víz? Hol van hideg víz?”
+А ба́ба Га́нна гово́рить: «Пе́рець мале́нький, а уро́к вели́кий!» = Hanna nagymama meg azt mondja: „Kicsi a paprika, de nagy a lecke!”
+q: Mit mond Bohdan a paprikáról? | hogy édes | hogy csípős | hogy házi
+q: Mit szól Márk a paprikához? | kér még belőle | vizet kér rá | nem kóstolja meg
+q: Ki jár pórul a végén? | Bohdan | Márk | Hanna nagymama

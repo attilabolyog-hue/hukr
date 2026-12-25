@@ -1,0 +1,104 @@
+# u31 | Telefon és üzenetek | A2 | 16
+goal: Telefonálsz, üzenetet hagysz, és boldogulsz, ha rossz a vonal.
+
+## grammar
+title: Részes eset: kinek?
+rule: A „-nak, -nek” nőnemben -і: ма́ма, ма́мі; Оле́на, Оле́ні. Hímnemű embernél többnyire -ові: брат, бра́тові; та́то, та́тові. Névmások: мені́, тобі́, йому́, їй, нам, вам, їм. Дзвони́ти is ezt kéri: дзвоню́ ма́мі (magyarul „felhívom anyát”).
+table: ki? | kinek?
+row: ма́ма | ма́мі
+row: Оле́на | Оле́ні
+row: брат | бра́тові
+row: він | йому́
+ex: Подзвони́ ма́мі! = Hívd fel anyát!
+ex: Я дав бра́тові ключі́. = Odaadtam a kulcsokat a bátyámnak.
+trap: Magyarul „anyát hívom”, ukránul részes eset: дзвоню́ ма́мі, nem „ма́му”.
+
+## items
+Алло́, хто це? | Halló, ki az? | phr | | Алло́, хто це? Я вас не зна́ю. | Halló, ki az? Nem ismerem. | 📞 |
+Слу́хаю вас. | Tessék! ; Hallgatom. | phr | | До́брий день, слу́хаю вас. | Jó napot, tessék! | | hivatalos helyen így veszik fel a telefont
+Мо́жна Оле́ну? | Beszélhetnék Olenával? | phr | | До́брий ве́чір! Мо́жна Оле́ну? | Jó estét! Beszélhetnék Olenával? | | szó szerint: „lehet Olenát?”
+Її́ за́раз нема́є. | Ő most nincs itt (nő). | phr | | Ви́бачте, її́ за́раз нема́є. | Elnézést, most nincs itt. | | férfiról: Його́ за́раз нема́є
+Що їй переда́ти? | Mit üzen neki (nőnek)? | phr | | Її́ нема́є вдо́ма. Що їй переда́ти? | Nincs itthon. Mit üzen neki? | |
+Я передзвоню́ пізні́ше. | Később visszahívom. | phr | | Дя́кую, я передзвоню́ пізні́ше. | Köszönöm, később visszahívom. | 🔁 |
+Передзвони́ мені́, будь ла́ска. | Hívj vissza, kérlek. | phr | | Я на робо́ті. Передзвони́ мені́, будь ла́ска. | Dolgozom. Hívj vissza, kérlek. | 📲 | udvarias: Передзвоні́ть
+Подзвони́ ма́мі! | Hívd fel anyát! | phr | | Вже ве́чір. Подзвони́ ма́мі! | Már este van. Hívd fel anyát! | 👩 |
+Одну́ секу́нду, я запишу́. | Egy pillanat, felírom. | phr | | Но́мер? Одну́ секу́нду, я запишу́. | A szám? Egy pillanat, felírom. | 📝 |
+Я дав бра́тові ключі́. | Odaadtam a kulcsokat a bátyámnak. | phr | | У ме́не їх нема́є, я дав бра́тові ключі́. | Nincsenek nálam, a bátyámnak adtam a kulcsokat. | 🔑 |
+Переда́й усі́м приві́т! | Üdvözlök mindenkit! ; Add át mindenkinek az üdvözletem! | phr | | Ну, бува́й! Переда́й усі́м приві́т! | Na, szia! Üdvözlök mindenkit! | 👋 |
+телефо́н | telefon | n.m | мн. телефо́ни | Мій телефо́н лежи́ть на столі́. | A telefonom az asztalon van. | 📱 |
+но́мер | szám ; telefonszám ; szoba (szállodában) | n.m | мн. номери́ | Да́йте мені́ ваш но́мер, будь ла́ска. | Adja meg a számát, kérem. | 🔢 |
+алло́ | halló | intj | | Алло́! Ма́мо, це ти? | Halló! Anya, te vagy az? | | csak telefonban
+дзвіно́к | hívás ; csengetés | n.m | мн. дзвінки́, род. дзвінка́ | Я чека́ю на важли́вий дзвіно́к. | Fontos hívást várok. | 🔔 |
+повідо́млення | üzenet | n.n | мн. повідо́млення | Я отри́мав твоє́ повідо́млення. | Megkaptam az üzeneted. | 💬 |
+надсила́ти | küldeni | v | я надсила́ю, ти надсила́єш, вони́ надсила́ють; док. надісла́ти | Ма́ма щодня́ надсила́є нам фо́то. | Anya mindennap küld nekünk fotót. | 📤 |
+отри́мувати | kapni | v | я отри́мую, ти отри́муєш, вони́ отри́мують; док. отри́мати | Я ча́сто отри́мую повідо́млення від Богда́на. | Gyakran kapok üzenetet Bohdantól. | 📥 |
+Скинь мені́ фо́то! | Küldd át a fotót! ; Küldj egy fotót! | phr | | Яки́й соба́ка! Скинь мені́ фо́то! | Micsoda kutya! Küldj róla fotót! | 📷 | laza: szó szerint „dobd nekem”
+слу́хати | hallgatni ; figyelni | v | я слу́хаю, ти слу́хаєш, вони́ слу́хають; док. послу́хати | Дід слу́хає нови́ни по ра́діо. | Nagypapa a híreket hallgatja a rádióban. | 👂 |
+чу́ти | hallani | v | я чу́ю, ти чу́єш, вони́ чу́ють; док. почу́ти | Ти чу́єш мене́? | Hallasz engem? | |
+Пога́но чу́ти. | Rosszul hallani. | phr | | Алло́! Ви́бачте, ду́же пога́но чу́ти. | Halló! Bocsánat, nagyon rosszul hallani. | |
+Я вас не чу́ю. | Nem hallom önt. | phr | | Алло́? Алло́! Я вас не чу́ю. | Halló? Halló! Nem hallom. | 🙉 |
+Говорі́ть голосні́ше, будь ла́ска. | Beszéljen hangosabban, kérem. | phr | | Тут шу́мно. Говорі́ть голосні́ше, будь ла́ска. | Itt zaj van. Beszéljen hangosabban, kérem. | 🔊 |
+го́лосно | hangosan | adv | | Ді́ти го́лосно співа́ють. | A gyerekek hangosan énekelnek. | 📢 |
+ти́хо | halkan ; csendben | adv | | Ти́хо, бабу́ся спить. | Csend, alszik a nagyi. | 🤫 |
+го́лос | hang (emberi) | n.m | мн. голоси́ | У те́бе га́рний го́лос. | Szép hangod van. | 🗣️ |
+зв’язо́к | térerő ; kapcsolat ; vonal | n.m | род. зв’язку́ | У селі́ пога́ний зв’язо́к. | A faluban rossz a térerő. | 📶 |
+Зв’язо́к пропада́є. | Szakadozik a vonal. ; Elmegy a térerő. | phr | | Стрива́й, зв’язо́к пропада́є. | Várj, szakadozik a vonal. | |
+інтерне́т | internet | n.m | | Тут нема́є інтерне́ту. | Itt nincs internet. | 🌐 |
+Яки́й паро́ль від вай-фа́ю? | Mi a wifi jelszava? | phr | | Ви́бачте, яки́й паро́ль від вай-фа́ю? | Elnézést, mi a wifi jelszava? | 🔐 |
+ві́део | videó | n.n | | Ось ві́део з на́шого весі́лля. | Itt egy videó az esküvőnkről. | 🎥 | nem ragozzuk
+комп’ю́тер | számítógép | n.m | мн. комп’ю́тери | Богда́н ці́лий день за комп’ю́тером. | Bohdan egész nap a gépnél ül. | 💻 |
+заря́дка | töltő | n.f | мн. заря́дки | Ти не ба́чив мою́ заря́дку? | Nem láttad a töltőmet? | 🔌 | jelenthet reggeli tornát is
+У ме́не сі́ла батаре́я. | Lemerült az aksim. | phr | | Ви́бач, у ме́не сі́ла батаре́я. | Bocsi, lemerült az aksim. | 🪫 | szó szerint: „leült az elem”
+Мо́жна заряди́ти телефо́н? | Feltölthetem a telefonomat? | phr | | Па́ні Ната́лко, мо́жна заряди́ти телефо́н? | Natalka néni, feltölthetem a telefonomat? | 🔋 |
+поя́снювати | magyarázni | v | я поя́снюю, ти поя́снюєш, вони́ поя́снюють; док. поясни́ти | Богда́н поя́снює ді́дові, де кно́пка. | Bohdan magyarázza a nagypapának, hol a gomb. | |
+хтось | valaki | pron | | Хтось тобі́ дзво́нить. | Valaki hív téged. | |
+яки́йсь | valamilyen ; valami ; egy bizonyos | pron | яка́сь, яке́сь, які́сь | Вам дзвони́в яки́йсь чолові́к. | Valami férfi kereste telefonon. | |
+Ви помили́лися но́мером. | Rossz számot hívott. | phr | | Ні, тут нема́є Іва́на. Ви помили́лися но́мером. | Nem, itt nincs Ivan. Rossz számot hívott. | ❌ |
+Я за́раз не мо́жу говори́ти. | Most nem tudok beszélni. | phr | | Я в авто́бусі, за́раз не мо́жу говори́ти. | Buszon vagyok, most nem tudok beszélni. | 🔇 |
+
+## patterns
+Подзвони́ {ма́мі}! = Hívd fel {anyát}! | та́тові = apát ; бра́тові = a bátyádat ; Оле́ні = Olenát ; ба́бі Га́нні = Hanna nagyit
+Я напишу́ {тобі́}. = Majd írok {neked}. | вам = önnek ; йому́ = neki (férfinak) ; їй = neki (nőnek) ; їм = nekik
+Я дав {бра́тові} ключі́. = Odaadtam {a bátyámnak} a kulcsokat. | ма́мі = anyának ; та́тові = apának ; Яри́ні = Jarinának ; сусі́дові = a szomszédnak
+Переда́й приві́т {ба́бі}! = Add át az üdvözletem {a nagyinak}! | ді́дові = nagypapának ; сестрі́ = a nővérednek ; Богда́нові = Bohdannak ; батька́м = a szüleidnek
+Я надішлю́ {Оле́ні} фо́то. = Elküldöm a fotót {Olenának}. | ма́мі = anyának ; дру́гові = a barátomnak ; вам = önnek ; тобі́ = neked
+
+## drills
+Подзвони́ {ма́мі}! = Hívd fel anyát! | ма́му ; ма́ма | дзвони́ти + részes eset
+Я дав {бра́тові} ключі́. = Odaadtam a bátyámnak a kulcsokat. | брат ; бра́та | hímnemű személy: -ові
+Я напишу́ {тобі́}. = Majd írok neked. | тебе́ ; ти | „neked”: тобі́
+Що {їй} переда́ти? = Mit üzen neki (a nőnek)? | її́ ; вона́ | „neki” nőről: їй
+Переда́й приві́т {та́тові}! = Üdvözlöm apádat! | та́та ; та́то | kinek? részes eset
+Я надішлю́ {Оле́ні} фо́то. = Elküldöm a fotót Olenának. | Оле́ну ; Оле́на | kinek? nőnemben -і
+Зателефону́йте {мені́} за́втра. = Hívjon fel holnap. | мене́ ; я | telefonálni valakinek: мені́
+Ба́бо, я {вам} передзвоню́. = Nagyi, visszahívom. | вас ; ви | „önnek”: вам
+
+## dialog | Hívás Olenáéknál | Olena telefonja ki van kapcsolva, ezért az anyja számát hívod. Marija veszi fel. | Kérd Olenát, hagyj üzenetet, és birkózz meg a rossz vonallal. | f
+P: Алло́! Слу́хаю. = Halló! Tessék.
+M: Köszönj, mondd a neved, és kérd Olenát. => До́брий ве́чір! Це Марк. Мо́жна Оле́ну? = Jó estét! Márk vagyok. Beszélhetnék Olenával? | марк ; оле́ну
+P: Ой, Ма́рку! Її́ за́раз нема́є, вона́ в сусі́дки. = Jaj, Márk! Most nincs itt, a szomszédasszonynál van.
+M: Kérdezd meg, mikor jön haza. => А коли́ вона́ бу́де вдо́ма? = És mikor lesz otthon? | коли́
+P: Шш… бу́де… го…ди́ну… = Sss… lesz… ó… ra…
+M: Mondd, hogy rosszul hallod, és beszéljen hangosabban. => Пога́но чу́ти. Говорі́ть голосні́ше, будь ла́ска. = Rosszul hallani. Beszéljen hangosabban, kérem. | голосні́ше
+P: ЧЕ́РЕЗ ГОДИ́НУ! Що їй переда́ти? = EGY ÓRA MÚLVA! Mit üzensz neki?
+M: Mondd, hogy hívjon vissza. => Неха́й вона́ мені́ передзво́нить. = Hívjon vissza. | передзво́нить
+O: Mondd, hogy később visszahívod. => Дя́кую, я передзвоню́ пізні́ше. = Köszönöm, később visszahívom. | передзвоню́
+P: До́бре. А як там твоя́ ма́ма? = Jó. És hogy van az anyukád?
+M: Mondd, hogy jól van, és üdvözli őket. => До́бре, дя́кую. Передає́ вам приві́т. = Jól van, köszönöm. Üdvözli önöket. | приві́т >> Дя́кую, ду́же приє́мно! = Köszönöm, nagyon kedves!
+P: І ти їй переда́й приві́т від нас усі́х! = Te is add át neki mindannyiunk üdvözletét!
+M: Ígérd meg, mondd, hogy lemerülőben az aksid, és köszönj el. => До́бре! У ме́не сіда́є батаре́я. До поба́чення! = Rendben! Merül az aksim. Viszonthallásra! | батаре́я
+
+## story | Rossz címzett | f
+Марк сиди́ть в авто́бусі й пи́ше повідо́млення. = Márk a buszon ül, és üzenetet ír.
+Він хо́че написа́ти Оле́ні: «Я тебе́ ду́же люблю́!» = Azt akarja írni Olenának: „Nagyon szeretlek!”
+Але́ доро́га пога́на, і Марк натиска́є не ту кно́пку. = De rossz az út, és Márk rossz gombot nyom meg.
+Повідо́млення отри́мує пан Іва́н, сусі́д. = Az üzenetet Ivan bácsi, a szomszéd kapja meg.
+Че́рез хвили́ну пан Іва́н дзво́нить Ма́ркові. = Egy perc múlva Ivan bácsi felhívja Márkot.
+«Дя́кую, Ма́рку, – ка́же він. – Ти теж хоро́ший хло́пець». = „Köszönöm, Márk – mondja. – Te is rendes fiú vagy.”
+«Але́ в ме́не вже є дружи́на». = „De nekem már van feleségem.”
+Марк червоні́є і поя́снює йому́, що помили́вся. = Márk elpirul, és elmagyarázza neki, hogy tévedett.
+Уве́чері все село́ вже зна́є цю істо́рію. = Estére már az egész falu tudja a történetet.
+А Оле́на пи́ше Ма́ркові: «А мені́?» = Olena pedig ezt írja Márknak: „És nekem?”
+q: Kinek akart írni Márk? | Olenának | Ivan bácsinak | az anyjának
+q: Ki kapta meg az üzenetet? | Ivan bácsi | Bohdan | Marija
+q: Mit kérdez a végén Olena? | hogy ő mikor kap ilyet | hogy hol van Márk | hogy ki az az Ivan

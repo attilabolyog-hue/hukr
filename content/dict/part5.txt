@@ -1,0 +1,2000 @@
+8001	újonnan jött, jövevény
+8002	előszoba
+8003	csirkefogó, kópé
+8004	posztó
+8005	hosszan, tartósan
+8006	intézmény
+8007	szenyóra
+8008	-
+8009	fúró, fúrógép
+8010	vagy valami ilyesmi
+8011	autógyár
+8012	iPad	айпа́д
+8013	antibiotikum
+8014	fegyvertár, arzenál
+8015	fattyú
+8016	bankett, díszvacsora
+8017	kifogástalanul
+8018	nemesen
+8019	bolha
+8020	bozon
+8021	bombázás
+8022	golyóálló mellény
+8023	szultán anyja (validé)
+8024	ostya, gofri
+8025	lecsillapítani, megfékezni
+8026	beütni magát, nekiütközni
+8027	nagylelkűen
+8028	vidámabban
+8029	esküvői
+8030	kiűzni, kikergetni
+8031	ellopott, elrabolt
+8032	művelni, csinálni (csínyt)
+8033	nevelni
+8034	kitalálni (rejtvényt), megfejteni
+8035	reagálni (egyszer)
+8036	megkülönböztetni
+8037	visszaverés, ellenállás
+8038	wiki	ві́кі
+8039	vikomt
+8040	bekapcsolt; beleszámított
+8041	farkas-
+8042	vízellátás
+8043	háborús, katonai
+8044	makacs, kitartó
+8045	vmi folyamán, vmi alatt
+8046	folyamatosan, végig
+8047	ráérni; időben elkészülni
+8048	megtestesítés, megvalósítás
+8049	rohangálni
+8050	népirtás
+8051	globális, világméretű
+8052	-
+8053	városka
+8054	közvélemény, nyilvánosság
+8055	üveghuta
+8056	díszlet, dekoráció
+8057	kitoloncolni, deportálni
+8058	kiivott
+8059	helyénvalóan
+8060	utánaküldeni
+8061	elegendő
+8062	szellemesen
+8063	drón
+8064	haver, cimbora	друга́н
+8065	példány
+8066	betöltés, letöltés; rakodás
+8067	elesett, elhunyt
+8068	halálos áldozat, elesett
+8069	benézni, bekukkantani
+8070	törvényjavaslat	законопрое́кт
+8071	bezárt
+8072	betervezni
+8073	belegabalyodni, összezavarodni
+8074	nyugtatni
+8075	nagyon régi, elavult
+8076	elsötétülés; fogyatkozás
+8077	kijelenteni
+8078	közelről
+8079	meggyalázni, szégyenbe hozni
+8080	beleegyezni
+8081	megerőszakolni
+8082	nagydarab ember
+8083	közösülés
+8084	érteni vmihez
+8085	aranyom (kedveskedés)
+8086	gyógyulás
+8087	birodalmi
+8088	intuíció, megérzés
+8089	spanyol (nyelv)
+8090	pocsolya, tócsa
+8091	csapda (vas)
+8092	sildes sapka
+8093	muffin, kuglóf
+8094	kiborg
+8095	csapat-; parancsnoki
+8096	feltétlenül, nagyon
+8097	erős, szilárd
+8098	láncocska, nyaklánc
+8099	ragadni, tapadni
+8100	levélke; lap (papír)
+8101	mérőóra
+8102	február
+8103	majmocska
+8104	vándorolni, utazgatni
+8105	manipulálni
+8106	márkás; bélyeg-
+8107	visszavágó
+8108	orvos, egészségügyis
+8109	citromfű
+8110	művész
+8111	jelölés, címke
+8112	modul
+8113	készpénz
+8114	a leírtak
+8115	feszültség, megterhelés
+8116	-
+8117	rábukkanni, belebotlani
+8118	helytelenül
+8119	röviddel előtte
+8120	jószívű, nem haragos
+8121	érthetetlen
+8122	komolytalanul
+8123	igazságtalan
+8124	hiány
+8125	homályosan, nem világosan
+8126	fülke (falban); piaci rés
+8127	megvitatás alatt lenni
+8128	meglopni, kirabolni
+8129	fordulat; forgalom (pénz)
+8130	sértően
+8131	kinyilatkoztatás
+8132	sügér
+8133	opera
+8134	közvélemény-kutatás, felmérés
+8135	művelt, tanult
+8136	elintézni, kiállítani (iratot)
+8137	hazafi
+8138	adó (rádió), jeladó
+8139	harangjáték, csengés
+8140	tárgyalások
+8141	fodrász, borbély
+8142	felvidítani, bátorítani
+8143	elkapni, felkapni
+8144	pehely
+8145	angolul; angolosan
+8146	locsolni, öntözni
+8147	megjavítani, jobbá tenni
+8148	porter (sör)
+8149	csomag, küldemény
+8150	gúny tárgya, nevetség
+8151	a régi módon
+8152	ellátás, szállítás
+8153	ágynemű, ágy	пості́ль
+8154	titokban, lopva
+8155	elmagyarázni
+8156	veleszületett, született
+8157	szavazni (leadni szavazatot)
+8158	kölcsönzés, bérlés
+8159	profi módon, szakszerűen
+8160	profi
+8161	letolás, fejmosás
+8162	püré
+8163	járási, kerületi
+8164	maradék, maradvány
+8165	ricinus
+8166	morogni, hörögni
+8167	változat, fajta
+8168	sokféle, változatos
+8169	szétválni, kettéoszlani
+8170	ingerült, bosszús
+8171	okos lány, ügyes
+8172	rock and roll
+8173	görkorcsolya; roller (festő)
+8174	szarkazmus, gúny
+8175	fütty
+8176	sorozat-
+8177	jóllakott; laktató
+8178	szkafander, űrruha
+8179	kripta
+8180	dicsőíteni
+8181	egyházi szolga, ministráns
+8182	spektrum
+8183	felfogni, fogadni (vhogyan)
+8184	ereszkedés, lejtő; ravasz
+8185	ösztönözni, serkenteni
+8186	elfáradni
+8187	parkoló, megállóhely
+8188	elérni (vmeddig)
+8189	táncosnő
+8190	cipelni, vonszolni
+8191	törékeny, kecses
+8192	örvendeztetni, vigasztalni
+8193	tavaly
+8194	tragikusan
+8195	előzetes (film); pótkocsi
+8196	háromszög
+8197	ide-oda	туди́-сюди́
+8198	fúj, pfuj
+8199	kétszer, kétszeresen
+8200	bemászni
+8201	kedvenc
+8202	letörölni
+8203	jelenség, fenomén
+8204	-
+8205	fényképezőgép
+8206	-
+8207	keresztecske; x jel
+8208	borravaló
+8209	érzés, érzék
+8210	suttogás
+8211	zsinór, kábel
+8212	szerencsés ember, mázlista
+8213	boka
+8214	teljes erőből
+8215	-
+8216	minél messzebbre
+8217	valahogy
+8218	érdekesebb
+8219	após (feleség apja)
+8220	szétrakni, kihajtani
+8221	leggyorsabb
+8222	megszégyeníteni, szidni
+8223	szegény, szerencsétlen
+8224	pocsék dolog, gáz
+8225	gyerünk
+8226	go (játék)
+8227	hang-
+8228	műhely
+8229	megmosott
+8230	vám
+8231	-
+8232	égési sérülés
+8233	cölöp, karó
+8234	elülső, első
+8235	vállalkozási szerződés
+8236	egymás után, sorban
+8237	megesküdni
+8238	esküdt
+8239	esküdt-
+8240	búcsúztatás; temetés
+8241	tinta
+8242	halálra ítélt, eleve elveszett
+8243	mászni, kúszni
+8244	újonc (nő)
+8245	lassabb
+8246	letartóztatott
+8247	letartóztatott személy
+8248	sok, rengeteg
+8249	lehetőleg, ajánlott
+8250	bumm, hopp
+8251	határtalanul
+8252	lakoma
+8253	látcső, távcső
+8254	bosszantani, idegesíteni
+8255	közelség, meghittség
+8256	ragyogás, csillogás
+8257	blokád
+8258	blues
+8259	-
+8260	zsemle, péksütemény
+8261	megóvni
+8262	fent
+8263	vminek a tetején
+8264	belélegezni
+8265	szerencse
+8266	mázlista	везу́нчик
+8267	húsvét
+8268	eltávolítás, törlés
+8269	kilégzés
+8270	kivinni, elviselni
+8271	kiúszni; következni (vmiből)
+8272	eldöntött, megoldott
+8273	lenyomozni, meglesni
+8274	csíny
+8275	visszaverni; visszaszerezni
+8276	valószínűség
+8277	viasz
+8278	beadni (injekciót), megszúrni
+8279	tulajdonság
+8280	valóban, bizony
+8281	visszaút
+8282	meggyőződni
+8283	mindenféle
+8284	fátyol
+8285	vau
+8286	morogni (kutya)
+8287	láz; forróság
+8288	oltani
+8289	-
+8290	mustár
+8291	dicsfény, glória
+8292	hintázni, ringatózni
+8293	melegíteni
+8294	hagyni magát; sikerülni
+8295	unokatestvéri
+8296	egyre inkább
+8297	bemondó
+8298	gyerekes dolog
+8299	ráadás, kiegészítés
+8300	kihallgatni, faggatni
+8301	elszállítani (célba)
+8302	bosszantóan
+8303	szilánk, forgács	дру́зка
+8304	párbaj
+8305	fülledten
+8306	eh
+8307	biztosítani, ellátni
+8308	beindulni; megjelenni
+8309	birtokba venni
+8310	megfélemlíteni
+8311	megfagyni
+8312	behunyni (szemet)
+8313	elpusztulni, odaveszni
+8314	eltűnt személy
+8315	lemondás (trónról)
+8316	névnap
+8317	indián nő; indiai nő
+8318	álmatlanság	інсо́мнія
+8319	cseppecske
+8320	csepp
+8321	kommunikáció, összeköttetés
+8322	kondenzátum, pára
+8323	társasház, lakópark
+8324	crème brûlée
+8325	kultusz
+8326	lasagne	лаза́нья
+8327	folyni, ömleni
+8328	fogó, vadász
+8329	madeira (bor)
+8330	madrigál
+8331	maestro
+8332	manikűr
+8333	maraton
+8334	jelzőfény; jeladó
+8335	kibékülni; beletörődni
+8336	mi (hang)
+8337	-
+8338	szerzetes
+8339	erkölcsileg, lelkileg
+8340	hangya
+8341	mutagén
+8342	viszont (válaszként)
+8343	térdre
+8344	ihletni, lelkesíteni
+8345	felpumpálni; kigyúrni
+8346	beállítani, rendbe hozni
+8347	mindenekelőtt
+8348	erőszakkal
+8349	érintetlen, szűz
+8350	szokatlan
+8351	elpusztíthatatlan
+8352	nem hivatalosan
+8353	elfogadhatatlanul
+8354	alacsonyan, mélyen
+8355	újdonság
+8356	hordágy
+8357	szertartás
+8358	beérni vmivel; bánni vkivel
+8359	szarvasborjú, őzgida	оленя́
+8360	hopp
+8361	elsajátítani; úrrá lenni
+8362	operatív tiszt, nyomozó
+8363	végleges
+8364	kirakó, puzzle
+8365	-
+8366	mentős	параме́дик
+8367	páros
+8368	patt
+8369	idő előtt, korán
+8370	meggyőzően
+8371	átdolgozni, újracsinálni
+8372	sörike, egy kis sör
+8373	porszívó
+8374	megkérdezni, kérdezősködni
+8375	félteke
+8376	odalopózni; összeválogatódni
+8377	engedelmeskedni, behódolni
+8378	-
+8379	sírós ember, nyafogó
+8380	plasztika
+8381	bepiszkítani, foltot ejteni
+8382	felakasztani magát
+8383	elbeszélő költemény
+8384	tűzoltó-, tűz-
+8385	hivatás, elhivatottság
+8386	befedni, takarni
+8387	-
+8388	megtapogatni
+8389	elhelyezni
+8390	írogatni (egy ideig)
+8391	összehasonlítani
+8392	üresen
+8393	malac
+8394	beavatni; szentelni
+8395	beszélgetni (egy kicsit)
+8396	megszorítani, megnyomni
+8397	főtisztelendő (nő)
+8398	odaszögezni, beverni
+8399	üdvözlet, köszöntés
+8400	odasöpörni; befutni
+8401	leparkolt
+8402	megszüntetés, leállítás
+8403	odasimulni
+8404	vonzani, odahúzni
+8405	áldozás, úrvacsora
+8406	problémásan
+8407	lejátszó
+8408	átlőni
+8409	az ellenkezője
+8410	megelőzés
+8411	hűvösen
+8412	pszichológia
+8413	horgászni, halászni
+8414	horgászat, halászat
+8415	miseruha
+8416	családfa, származás
+8417	megfejteni, rájönni
+8418	megszerezni, keríteni
+8419	szétkergetni, feloszlatni
+8420	elszámolni, fizetni
+8421	széttépni, megszakítani
+8422	kategória, osztály; kisülés
+8423	szétállni, utat engedni
+8424	magas, jól megtermett
+8425	összedőlni, pusztulni
+8426	kormányrúd (hajón)
+8427	szívélyesen
+8428	kis park, tér
+8429	nyüszíteni, nyafogni
+8430	inkább; gyorsabban
+8431	szilva
+8432	helyesen, találóan
+8433	szmájli
+8434	különleges ügynök
+8435	fogyasztás
+8436	öregecske, öreg bácsi
+8437	sztereó	сте́рео
+8438	feliratozás
+8439	szuperül	супе́рово
+8440	jegy, szelvény, sorszám
+8441	tetoválás
+8442	tűrhetetlenül várni
+8443	méreg, toxin
+8444	transzformátor
+8445	törvényszék, tribunál
+8446	bulizni, lógni (haverokkal)	туси́ти
+8447	vécécsésze
+8448	-
+8449	hajszárító
+8450	előny (versenyben)
+8451	kemoterápia	хіміотерапі́я
+8452	éjjel-nappal
+8453	időnként
+8454	pirulni, vörösödni
+8455	váltakozás; ügyelet
+8456	erény
+8457	csitt
+8458	sapkácska
+8459	űrsikló
+8460	csalás
+8461	-
+8462	akasztófa
+8463	sziszegés, sercegés
+8464	sisak
+8465	alma- (almás)
+8466	boszorkány (baba-jaga)
+8467	jászkeszeg
+8468	horgony
+8469	jógi
+8470	lerövidíteni, csökkenteni
+8471	nevelőnő
+8472	logikus (tudós)
+8473	vékony húr	стру́нка
+8474	fejecske; gombfej
+8475	csípni, szúrni
+8476	fentről
+8477	kaszálni
+8478	megfelelő, kellő
+8479	megjelölni
+8480	megtévesztés, káprázat
+8481	adóhivatal
+8482	megigazítani, kijavítani
+8483	signore (olasz úr)
+8484	édesség
+8485	nyírni (hajat)
+8486	baráté, elvtársé
+8487	hosszában
+8488	vmi mentén
+8489	cseh (nyelv)
+8490	cseh
+8491	negyed
+8492	rongy
+8493	kora reggel
+8494	alacsonyabb
+8495	csúcs
+8496	mennyezet
+8497	összefutni, találkozni
+8498	színésznő
+8499	gyémánt
+8500	erkölcstelenül
+8501	aréna, küzdőtér
+8502	papírlap, ív
+8503	aszfalt
+8504	-
+8505	könyvtáros
+8506	szegény asszony
+8507	jótékonyság
+8508	ragyogóan, remekül
+8509	sápadt
+8510	bevezetés, beadás
+8511	a távolban
+8512	ítélet (esküdtszéké)
+8513	verszta (kb. 1 km)
+8514	western (film)
+8515	gyártás, elkészítés
+8516	eldönteni (mit akar)
+8517	vetélés
+8518	oktató, tanár
+8519	elvégzett, teljesített
+8520	megváltani, kivásárolni
+8521	szőlő
+8522	végzős (diák)
+8523	elterelni a figyelmét
+8524	lemosni
+8525	mostantól
+8526	elküldés; indulás
+8527	újjáéleszteni
+8528	visszaadni, lejátszani
+8529	kártérítés, megtérítés
+8530	kirakat
+8531	népgyűlés
+8532	rost, szál
+8533	feltámadás
+8534	kézzel
+8535	megmenekülni
+8536	megállapítás, felszerelés
+8537	vízbe fojtani; elsüllyeszteni
+8538	teljesen (szétrombolva)
+8539	hárem
+8540	gárda
+8541	gettó
+8542	undorító, ronda
+8543	himnusz
+8544	elméletileg
+8545	tompítani; vedelni
+8546	hangosabb
+8547	háziasszony, gazdasszony
+8548	vendégszeretet
+8549	hun
+8550	kisliba
+8551	tízparancsolat
+8552	hiba, rendellenesség
+8553	főnyeremény	джекпо́т
+8554	csőr
+8555	lányos, leány-
+8556	gyerekek, gyerekecskék
+8557	csatlakozni
+8558	nemrég még
+8559	belépési engedély; tűrés
+8560	elérni
+8561	mindeddig
+8562	expressz
+8563	elemi, alapvető
+8564	egység
+8565	hé
+8566	jázmin
+8567	feledés
+8568	befejeződni
+8569	ingyen	зада́рма
+8570	késlekedni, feltartóztatódni
+8571	szájzug-gyulladás
+8572	megdermedni
+8573	elgondolkodni
+8574	szédülés
+8575	beprogramozott
+8576	tisztogatás; megtisztítás
+8577	növelni, nagyítani
+8578	növekedni
+8579	izgalom, ingerlés
+8580	kialudni, elhalványulni
+8581	meglepődni
+8582	elvadult
+8583	tehetséges, ügyes
+8584	letépni; meghiúsítani
+8585	elájulni
+8586	gúnyolódás, kínzás
+8587	elmozdítani
+8588	elcsúszás; földcsuszamlás
+8589	idiótaság
+8590	informátor, besúgó
+8591	ion
+8592	-
+8593	kaja
+8594	megveszni; dühöngeni
+8595	karaván
+8596	pacemaker
+8597	gesztenye
+8598	bűnbánat, megbánás
+8599	kipa (zsidó sapka)
+8600	cica
+8601	kérvényezés, közbenjárás
+8602	korty
+8603	pata
+8604	ponty
+8605	alacsony, tömzsi ember
+8606	tolvaj
+8607	műszaki rajz
+8608	kritikus
+8609	vérontás	кровопроли́ття
+8610	keményített
+8611	nagy menő	крутя́к
+8612	medál
+8613	szakács
+8614	ügyesen
+8615	lottó, tombola
+8616	mágus
+8617	madonna
+8618	medál, medalion
+8619	-
+8620	mérték (ruhához)
+8621	metán
+8622	vámhivatal
+8623	-
+8624	bölcs
+8625	-
+8626	megtelni; berúgni
+8627	tavasszal
+8628	megadott, nyújtott
+8629	becsapni, rászedni
+8630	csali
+8631	nevű, nevezett; fogadott
+8632	legnehezebb
+8633	letakarni; megteríteni
+8634	megjavítani, beállítani
+8635	leírás, megírás
+8636	megtölteni
+8637	kölcsönbe
+8638	drogos (nő)
+8639	erőszaktevő
+8640	negatív (film)
+8641	negatívan, rosszul
+8642	illetlenül
+8643	végtelenül
+8644	meghibásodás, üzemzavar
+8645	unalmasan
+8646	kiütés (boksz)
+8647	hányinger
+8648	óvni, védeni
+8649	számítás
+8650	azonban
+8651	dísz, ékesség
+8652	ópium
+8653	orális, szájon át
+8654	vmitől távol
+8655	félre, távol
+8656	magához térni
+8657	felölelni, átfogni
+8658	dög; szemétláda
+8659	zacskócska, tasak
+8660	uralkodás, uralom
+8661	szabadalom
+8662	Pentagon; ötszög
+8663	meggyőző
+8664	cigiszünet
+8665	félbeszakítani
+8666	metszéspont, keresztezés
+8667	elfogni, elkapni
+8668	őszibarack
+8669	figyelmesen, éberen
+8670	emelni, növelni
+8671	felemelni
+8672	hegy lába, talpazat
+8673	tudatalatti
+8674	erősítő
+8675	csel, fondorlat
+8676	tervezés
+8677	mellék-
+8678	lekvár
+8679	gazember, rosszcsont
+8680	eloltani; kifizetni (adósságot)
+8681	szobalány
+8682	az új módon
+8683	meggyógyulni; meghízni
+8684	meglazulni; megkönnyebbülni
+8685	megmenteni
+8686	település; letelepedés
+8687	hivatkozás, link
+8688	felerősíteni
+8689	szerencséje lenni
+8690	özönvíz
+8691	harmadszor
+8692	lökés
+8693	irányítani, kormányozni
+8694	megzabolázni
+8695	megdöbbent
+8696	kinevezni, kitűzni
+8697	halálra ítélt ember
+8698	vminek szentelve lenni
+8699	gyorsulás
+8700	megjelenni álmában
+8701	szenvedélyesen
+8702	visszatartani, megfogni
+8703	kalauz
+8704	szélhámos, csavargó
+8705	megfázás
+8706	virágozni, jól menni
+8707	kimutatni, tanúsítani
+8708	puff (ülőke)
+8709	csomó (zöldség), nyaláb
+8710	ragu
+8711	örömmel
+8712	radar
+8713	rádióállomás
+8714	törekedni; szakadni
+8715	reagálás
+8716	reflex
+8717	körülnézni, megnézni
+8718	szétszedni; kivenni (írást)
+8719	luxus, pompa
+8720	napirend, házirend
+8721	ellazítani
+8722	aprítani, vágni
+8723	kézfogás
+8724	rutin
+8725	japán cseresznye
+8726	nőstény
+8727	szaracén
+8728	szaúdi
+8729	viszketni
+8730	bizonyítvány, anyakönyvi kivonat
+8731	sziszegni
+8732	gördeszka
+8733	nyomkereső
+8734	megmenekülni
+8735	csobbanás; fellángolás
+8736	acél-
+8737	mosni (ruhát); törölni
+8738	patak
+8739	a jelenkor
+8740	jóváhagyás
+8741	történni, végbemenni
+8742	terminátor
+8743	terror
+8744	türelmes
+8745	szorosan, szűken
+8746	takács (kis)
+8747	rendesen, értelmesen
+8748	paradicsom- (paradicsomos)
+8749	alkudozni
+8750	tra-ta-ta
+8751	puff, bumm
+8752	remegés
+8753	hármas; Szentháromság
+8754	diadal
+8755	tökfilkó
+8756	tu-tu
+8757	görény
+8758	nappal
+8759	útpadka, útszél
+8760	egyedülálló, egyedi
+8761	megmenteni
+8762	talpon maradni, ellenállni
+8763	fenntartás, eltartás
+8764	bajuszfesték
+8765	foxtrott
+8766	pisztráng
+8767	huh
+8768	hippi
+8769	hip-hop	хіп-хо́п
+8770	cunami
+8771	csónakos
+8772	furcsán
+8773	portás, ajtónálló
+8774	rejtjel, kód
+8775	fiók (bútoré)
+8776	óránként
+8777	mindennapi, napi
+8778	vasárnaponként
+8779	ifjúkori, fiatalos
+8780	a lehető legjobban
+8781	fúrni
+8782	nyomozó (zsaru)
+8783	-
+8784	tat (hajó fara)
+8785	vörös hajú ember
+8786	taktikus
+8787	odaállítani, hozzátenni
+8788	amott, nézd ott
+8789	japán
+8790	ügyvédé
+8791	szivárgás
+8792	-
+8793	hanyatlás
+8794	kezdés, bevezető (mese)
+8795	kígyóé, sárkányé
+8796	olasz (férfi)
+8797	gurítani
+8798	helyenként
+8799	mól
+8800	fejés (tejhozam)
+8801	vaktában	о́сліп
+8802	szívesen
+8803	lassanként, apránként
+8804	ősi, ősöktől való
+8805	pihe
+8806	élesen, hirtelen
+8807	szorosan, feszesen
+8808	japán nő
+8809	fehérje; szemfehérje (біло́к)
+8810	legyőzni
+8811	legelső
+8812	kiürülni
+8813	pontosabb
+8814	szusi
+8815	lehetetlen
+8816	nehezebb
+8817	aktíva, vagyon
+8818	aneurizma
+8819	boltív
+8820	archívum, levéltár
+8821	audió, hanganyag
+8822	árverés
+8823	csaló
+8824	cirkusz, felfordulás
+8825	basszus
+8826	törvénytelenség
+8827	szakadék, mélység
+8828	feneketlen
+8829	nyomtalanul
+8830	banda (zenekar)
+8831	beton
+8832	-
+8833	biológiai
+8834	robbanófej
+8835	istenség
+8836	borscs
+8837	kulcstartó
+8838	hazudós ember
+8839	undorítóan
+8840	borotva
+8841	foglalás
+8842	gerenda
+8843	lázadó
+8844	morogni, zsörtölődni
+8845	vezetés (ügyeké)
+8846	veterán
+8847	elvett, felvett
+8848	kivenni
+8849	megmosni
+8850	kivételesen
+8851	kiesni
+8852	megelőzni
+8853	kimerültség
+8854	kimeríteni
+8855	rezegni
+8856	elterelni a figyelmét
+8857	elvenni; kivonni
+8858	bedobni
+8859	ki tudja hányadszor
+8860	feltámadni
+8861	egészen közelről
+8862	megállni a lábán, kibírni
+8863	megvalósítani
+8864	gáz-
+8865	zűrzavar, hangzavar
+8866	felhevíteni, felizgatni
+8867	nemi szervek
+8868	májgyulladás
+8869	hip-hop	гіп-го́п
+8870	borotválkozás
+8871	útonálló, haramia
+8872	borsó
+8873	bűnös
+8874	közösség, község
+8875	darts
+8876	jelmondat
+8877	bemutatni, mutatni
+8878	napocska
+8879	olcsóbban
+8880	kellemetlen érzés
+8881	életfogytig
+8882	egy csomóba, össze	доку́пи
+8883	leküzdeni
+8884	elérni (amit akar)
+8885	ősi, ókori
+8886	nyíl (dárdácska), darts-nyíl
+8887	baráti
+8888	butácska
+8889	é-é-é
+8890	elegánsan
+8891	hellén, görög
+8892	eszpresszó
+8893	táplálni
+8894	élni (vhogy: jól/rosszul)
+8895	nős
+8896	letartóztatott személy
+8897	letartóztatott
+8898	vétkezni, hibázni
+8899	függöny; zsanér
+8900	idő előtt, előre
+8901	dadogós ember
+8902	nyuszi
+8903	jegyzetfüzet	записни́к
+8904	segíteni (bajon)
+8905	nyugtató
+8906	figyelmeztetés; kikötés
+8907	elhomályosulás
+8908	behúzni, elhúzni
+8909	elragadtatni, rákapni
+8910	felébreszteni; felizgatni
+8911	leesni, összedőlni
+8912	mindenhonnan
+8913	leszűkülni (vmire); felkelni
+8914	vétkezni
+8915	felemelkedni
+8916	elszabadulni, lezuhanni
+8917	bűnözés
+8918	ártalmatlanítani
+8919	töltött húspogácsa
+8920	letépni, meghiúsítani
+8921	levágni
+8922	fogacska; gerezd (fokhagyma)
+8923	meggyógyítani
+8924	azonosítani
+8925	monogram, kezdőbetű
+8926	kapucni
+8927	katolikus
+8928	kanyaró
+8929	hajlítani; elálmosít
+8930	csűr, pajta
+8931	kozák
+8932	gubó
+8933	kamra, raktár
+8934	földrész, kontinens
+8935	konyak
+8936	használat
+8937	szilícium-
+8938	kritikus, válságos
+8939	körözni, keringeni
+8940	bankjegy
+8941	harapni, csípni
+8942	uszony, békatalp
+8943	csatahajó
+8944	erdész
+8945	homlok-, frontális
+8946	zálogház
+8947	lumen
+8948	matrac
+8949	higany
+8950	mondatni, szó esni
+8951	divatos
+8952	divatosan
+8953	tej- (tejes)
+8954	sárgarépa
+8955	répácska	мо́рквинка
+8956	bosszantó, tolakodó
+8957	szert tenni vmire
+8958	nyújtás, biztosítás
+8959	megihletni, fellelkesíteni
+8960	felvenni (ruhát)
+8961	legmenőbb
+8962	legerősebb
+8963	önteni, tölteni
+8964	berúgni (leinni magát)	напили́тися
+8965	altatás, narkózis
+8966	beköszönte vminek
+8967	lényegtelen
+8968	szüntelenül
+8969	az elkerülhetetlen
+8970	elkerülhetetlenül
+8971	megengedhetetlenül
+8972	idegeskedni
+8973	tisztátalanul
+8974	képtelenség
+8975	éjszakázni
+8976	omlás, összeomlás
+8977	korlátozni
+8978	átgondolni
+8979	felháborítóan
+8980	uborka
+8981	kölni
+8982	magányos ember, remete
+8983	megnősülni
+8984	kiáltás, felkiáltás
+8985	megszállt
+8986	fizetni (vmiért)
+8987	elbeszélés, novella
+8988	madárijesztő; kitömött állat
+8989	kapott
+8990	csomagolni
+8991	szédülni
+8992	párduc
+8993	paradoxon
+8994	bénulás
+8995	paranoia
+8996	plébániai
+8997	öv, szíj
+8998	undorítóan, pocsékul
+8999	disznóság
+9000	járőr-
+9001	járőr
+9002	torok, pofa (ragadozóé)
+9003	túlzás
+9004	túlterhelés; átrakás
+9005	meggyőződés
+9006	haladni, mozogni
+9007	fodrászat
+9008	íródni (hogyan írják)
+9009	felemelni; cserbenhagyni
+9010	meglökni; ösztökélni
+9011	összeházasodni
+9012	megduplázni
+9013	szép szóval, békésen
+9014	egyesített, kombinált
+9015	kölcsön
+9016	hívás, hívó szó
+9017	összetörni, eltörni
+9018	politbüro
+9019	tanácsot kérni
+9020	kezeskedni
+9021	vetés
+9022	meglazítani, gyengíteni
+9023	hallgatni vkire
+9024	felmerülni, előállni
+9025	kopogni
+9026	potenciálisan
+9027	felmelegedés
+9028	eldicsekedni
+9029	suttogva
+9030	igazmondóan, hitelesen
+9031	hozzálátni; meggyökerezni
+9032	felpróbálni	приміря́ти
+9033	megalázni
+9034	nyomtató
+9035	híve vminek (nő)
+9036	irányzék, célkereszt
+9037	érintettség, részesség
+9038	ráadásul, amellett
+9039	mi köze hozzá
+9040	átfutni, végigfutni
+9041	lezajlani
+9042	provokálni
+9043	móresre tanítani
+9044	eltartani, etetni
+9045	kocsikázni egyet
+9046	elhibázni, mellélőni
+9047	időköz, rés
+9048	ülni (egy ideig)
+9049	haladás; népszerűsítés
+9050	ellentét
+9051	babácska, kisbaba
+9052	gyökeresen
+9053	javítani, szerelni
+9054	visszapattanás, gellert kapott lövés
+9055	ritkaság
+9056	mályva; orbánc
+9057	szórakoztatni
+9058	pompás, fényűző
+9059	feltárás, felnyitás
+9060	meggyújtani, felhevíteni
+9061	körözés alatt állni
+9062	tudatosan
+9063	szentély
+9064	titokban
+9065	papnevelde, szeminárium
+9066	szerviz; kiszolgálás
+9067	ülésszak; vizsgaidőszak
+9068	jelezni, dudálni
+9069	almabor, cider
+9070	nyereg
+9071	ledobálni magáról; összeadni
+9072	jogar
+9073	skorpió
+9074	pala-
+9075	székesegyház
+9076	édességek
+9077	spagetti
+9078	megállni
+9079	énekes
+9080	cinkostárs, társtettes
+9081	remény, várakozás
+9082	leitatni
+9083	okozni, kiváltani
+9084	egyszerűsíteni
+9085	besötétedni
+9086	ösztöndíj
+9087	sztoikus
+9088	kivégzett
+9089	lefényképezni
+9090	hasonlóság
+9091	billog, bélyeg
+9092	táncparkett
+9093	tapas	та́пас
+9094	tévéműsor, tévéshow
+9095	borjú
+9096	tik-tak
+9097	tészta (nyers)
+9098	és hasonlók
+9099	topp
+9100	vonzódás; huzat (kéményben)
+9101	elbocsátott
+9102	megmaradni; visszatartani magát
+9103	minta, díszítés
+9104	rendelet
+9105	urán
+9106	szépség (külső)
+9107	mosolyogni
+9108	rámeredni
+9109	képződni
+9110	hármasban
+9111	szép, klassz
+9112	bab
+9113	bűvész
+9114	balek; vagány
+9115	franco (szállítási paritás)
+9116	sült krumpli
+9117	alap, alapozás
+9118	farkinca; lófarok
+9119	hóvihar
+9120	-
+9121	negyed dollár (érme)
+9122	chili
+9123	-
+9124	őrület, hév
+9125	szekrényke
+9126	suttogni
+9127	károsan
+9128	sokkolni
+9129	csitt, pszt
+9130	tömör, szoros
+9131	percenként
+9132	bárány (kicsi)
+9133	kovácsolt
+9134	határozott, döntő
+9135	gyakoribb
+9136	legkisebb
+9137	vak (nő)
+9138	gyilkos
+9139	mókus
+9140	rovat, oszlop (űrlapon)	графа́
+9141	-
+9142	tolvajé
+9143	baloldaliak
+9144	bátor, férfias
+9145	vacakság, butaság
+9146	megjutalmazni, kitüntetni
+9147	mintha
+9148	mintha
+9149	az új (dolog)
+9150	félmillió	півмільйо́на
+9151	póló (sport)
+9152	négykézláb
+9153	sírva fakadni
+9154	bátrabban
+9155	megemészteni; elviselni
+9156	eleget tenni (kedvében járni)
+9157	kocsma
+9158	sonka
+9159	spanyol
+9160	aprítani; szemerkélni
+9161	háló; hálózat
+9162	legfontosabb
+9163	-
+9164	légi katasztrófa
+9165	adminisztrátor, recepciós
+9166	alapismeret; az (betű)
+9167	aktív
+9168	americano (kávé)	америка́но
+9169	ammónium
+9170	amulett
+9171	végbélnyílás
+9172	apartman, lakosztály	апарта́менти
+9173	apokalipszis
+9174	hapci
+9175	afrikai
+9176	csöbör, dézsa	бадя́
+9177	ostor, korbács
+9178	ingyen
+9179	eredménytelenül
+9180	álmatlanság
+9181	berill
+9182	-
+9183	bifsztek
+9184	áldani
+9185	imádkozó sáska
+9186	isteni módon
+9187	bordói (bor, szín)
+9188	adós
+9189	fedélzeti
+9190	testvériség
+9191	fogszabályzó	бре́кети
+9192	egyházi iskola
+9193	üres állás
+9194	-
+9195	teher-
+9196	lekvár, befőtt
+9197	varsói
+9198	behozni, importálni
+9199	tízszer annyian
+9200	választott; válogatott
+9201	száműzetés, kiűzés
+9202	vödör-
+9203	meggyógyulni, felépülni
+9204	kivenni
+9205	kihalni
+9206	végighallgatni
+9207	jól nevelt
+9208	visszhang
+9209	lebeszélni; megtagadni
+9210	viszonylagosság
+9211	tükrözni, ábrázolni
+9212	leszívni
+9213	eltérés
+9214	megtéríteni (kárt)
+9215	találóan, pontosan
+9216	megmozdulni
+9217	figyelembe venni
+9218	vminek ellenére
+9219	megvigasztalni, örömet szerezni
+9220	közönségesen, vulgárisan
+9221	tanároké	вчи́телів
+9222	megtisztelni, megemlékezni
+9223	gallon
+9224	gengszter
+9225	szégyenletes
+9226	szégyenletesen
+9227	ruhásszekrény; ruhatár
+9228	hektár
+9229	zselé, gél
+9230	legfőbb ügyész
+9231	undorítóan
+9232	zöldhályog
+9233	serke (tetűpete)
+9234	genny; trágya
+9235	órácska
+9236	becézgetni
+9237	grandiózusan
+9238	guava
+9239	kollégium, munkásszálló
+9240	ajtócska
+9241	párviadal
+9242	-
+9243	betét, letét
+9244	gyermekotthon
+9245	kölyök, gyerkőc
+9246	jó alaposan
+9247	megszerezni, kitermelni
+9248	zaklatás; követelés
+9249	kihallgatni
+9250	ösvény; sáv, szőnyegcsík
+9251	tökéletesen
+9252	betartás
+9253	betartani
+9254	harkály
+9255	egzotikus
+9256	spórolni, takarékoskodni
+9257	kisajátító
+9258	extrém, szélsőséges
+9259	elektronikus
+9260	zsidó nő
+9261	egyiptomi (férfi)
+9262	blézer, kiskabát
+9263	tréfamester
+9264	koldus
+9265	adományozni, feláldozni
+9266	éltető
+9267	babona
+9268	hosszában (vmilyen hosszú)
+9269	lefagyni; lebegni
+9270	gondterhelt
+9271	kedve támadni vmire
+9272	rögzíteni
+9273	bevonás
+9274	dagasztás, keverék
+9275	beáztatni
+9276	bevinni
+9277	tagadni, ellentmondani
+9278	késés
+9279	kitölteni
+9280	elhanyagolt
+9281	váratlanul érni; felugrani
+9282	elszomorodni
+9283	megfázás
+9284	érdeklődni vmi iránt
+9285	eltéveszteni, összezavarodni
+9286	gabona
+9287	perverzió
+9288	felépített
+9289	meghívott
+9290	halogatni
+9291	messziről
+9292	megszabadulni
+9293	csillagocska
+9294	egyetértés, béke
+9295	felhőszakadás, zápor
+9296	lemászni
+9297	csökkentés
+9298	szakértő
+9299	zászló, lobogó
+9300	kivágni, levágni
+9301	szemtelenség, vakmerőség
+9302	idióta, ostoba
+9303	utánzat, imitáció
+9304	laktanya
+9305	kanna (virág)
+9306	gyökeresen
+9307	karib (indián)
+9308	szereplőválogatás
+9309	kvadráns
+9310	négyzet
+9311	sietni
+9312	kelta
+9313	savanyodni
+9314	klincs (boksz)
+9315	könyv-
+9316	kobra
+9317	kobza (koboz)
+9318	nyelni
+9319	lenyelni
+9320	koka
+9321	harisnyanadrág
+9322	oszlop; menetoszlop
+9323	-
+9324	komód
+9325	kárpótolni, ellensúlyozni
+9326	tudósító
+9327	copf; kasza
+9328	kiscica
+9329	cseppecske, pötty
+9330	fedő, kupak
+9331	nőstény nyúl
+9332	köbméter
+9333	fürdés, fürdetés
+9334	kupon
+9335	dohányzás
+9336	padocska; bódé
+9337	búvónyílás
+9338	-
+9339	síléc
+9340	arcocska
+9341	felszámolás
+9342	lencse (optikai)
+9343	lámpa, zseblámpa
+9344	lobbi
+9345	nép, emberek
+9346	düh
+9347	mesterségbeli tudás
+9348	tészta (makaróni)
+9349	valószínűtlenül
+9350	kisgyereké
+9351	ápoló (férfi)	медбра́т
+9352	medúza
+9353	molnár
+9354	akaratlanul
+9355	megfontolás, elmélkedés
+9356	ifjú pár
+9357	puhatestű
+9358	azonnal
+9359	monológ
+9360	monopólium
+9361	homály, sötétség
+9362	emberke, fickó
+9363	kagyló(héj)
+9364	szemtelenség
+9365	naiv
+9366	rárontani, nekiesni
+9367	rágalom
+9368	rendbe jönni
+9369	beállítani
+9370	körvonalazódni
+9371	előző nap
+9372	vminek előestéjén
+9373	azonnal (halálos ütés)
+9374	sorsára hagyva
+9375	tisztába (leírva)
+9376	kerítőháló
+9377	rosszkor, későn
+9378	alábecsülni
+9379	olcsón
+9380	szokatlanul, rendkívül
+9381	megszámlálhatatlan
+9382	többször is	неодноразо́во
+9383	egyszerűen, könnyedén
+9384	hibás, rossz (gép)
+9385	nem véletlenül
+9386	éjszakácska
+9387	akt (kép)
+9388	nyam
+9389	nyam-nyam	ням-ня́м
+9390	felújítani, frissíteni
+9391	levágni, lenyesni
+9392	megsüketülni
+9393	egyetlen gyerek; magányos
+9394	tavi
+9395	jaj-jaj
+9396	opál
+9397	operálni
+9398	siratni
+9399	hűtés
+9400	értékelni
+9401	megbolondulni, elképedni
+9402	vezetni (élén állni)
+9403	dohányzás; égetés
+9404	kisasszony
+9405	papaja
+9406	ocsmány, pocsék
+9407	lelkipásztor
+9408	túlzott adag; végigpengetés
+9409	kiszámítható
+9410	előest, küszöb
+9411	mindenekelőtt
+9412	győzködni, meggyőzni
+9413	gőgös, beképzelt
+9414	víz alatti
+9415	gyanús
+9416	felgyújtani
+9417	alhadnagy
+9418	levágni, megnyesni
+9419	pint
+9420	legyőzni, leküzdeni
+9421	aggodalom
+9422	mindenkor, állandóan
+9423	elnyelni
+9424	elnyomni, leverni
+9425	csodálkozás
+9426	pozitívan
+9427	elhagyni
+9428	vászon
+9429	emberségesen, rendesen
+9430	narancssárga
+9431	segítőnő
+9432	felfűzni (gyöngyöt)
+9433	poncsó
+9434	hullani, potyogni
+9435	előzetesen
+9436	hamutartó
+9437	utódok
+9438	elsüllyesztés; vízbe fojtás
+9439	megdicsérni magát, eldicsekedni
+9440	ellopni, elcsenni
+9441	tiszteletbeli, díszes
+9442	jelölt, aspiráns
+9443	vevőkészülék
+9444	kellemesen
+9445	szólás, mondás
+9446	kísérteties
+9447	beállítani (hívatlanul)
+9448	elaltatni
+9449	elhelyezni, beszerezni
+9450	felesküdni
+9451	odahúzni, odavonzani
+9452	megbuktatni; elrontani
+9453	kitartani
+9454	fogamzásgátló
+9455	szembenállás
+9456	professzorasszony
+9457	pszichológiai, lelki
+9458	köldökzsinór
+9459	rabszolgatartó
+9460	rákocska
+9461	tépni; hányni
+9462	reaktor
+9463	szerkesztés
+9464	kis étterem
+9465	népszavazás
+9466	zokogni
+9467	családi
+9468	meggazdagodni
+9469	szétesni, összedőlni
+9470	észrevenni, kivenni (szemmel)
+9471	szétszórt
+9472	pompásan
+9473	szaporodni
+9474	elkezdeni
+9475	csalódást okozni
+9476	meghallani, kivenni
+9477	röfögés
+9478	higany
+9479	egyujjas kesztyű
+9480	meder
+9481	kertész
+9482	szaké
+9483	szedán
+9484	tálalószekrény
+9485	rokonszenvesen
+9486	szingularitás
+9487	árvaház
+9488	szikla
+9489	szilánk, szálka
+9490	szkarn (kőzet)
+9491	ledobni
+9492	szerénység
+9493	csúszós
+9494	édesen
+9495	csicsikálni
+9496	ügyes, fürge
+9497	emlős
+9498	igyekezet
+9499	öregedés
+9500	ösztönzés
+9501	összeszorítani
+9502	mobil- (mobilhálózati)
+9503	szuvenír, emléktárgy
+9504	lelkiismeretesen
+9505	társadalmi, köz-
+9506	félidő
+9507	talizmán
+9508	tenisz
+9509	belgyógyász; terapeuta
+9510	türelem
+9511	súrlódás
+9512	hátország
+9513	örülni; vigasztalódni
+9514	finoman, vékonyan
+9515	alku, árverés
+9516	szállítás
+9517	lövészárok; árok
+9518	trikó; melegítőnadrág
+9519	recsegni, ropogni
+9520	tompítani (kést)
+9521	turné
+9522	börtön, sitt
+9523	oldalra
+9524	ultra (szurkoló)
+9525	támaszték, ütköző
+9526	mosoly	у́смішка
+9527	képződmény, képződés
+9528	odamondani, odacsapni
+9529	figurácska
+9530	döntő (sport)
+9531	flöss (póker)
+9532	aranyeső	форзи́ція
+9533	fényképalbum
+9534	francia nő
+9535	működni
+9536	megvesztegethető hivatalnok
+9537	dicsekedni
+9538	ravaszul
+9539	keresztelés
+9540	penész
+9541	szemérmes, szűzies
+9542	pohárka
+9543	gőg, felvágás
+9544	kofferecske, táska
+9545	padlás	черда́к
+9546	has, pocak
+9547	fekete áfonya
+9548	érzékenység
+9549	Chardonnay	шардоне́
+9550	bányász
+9551	sor (emberekből), sorfal
+9552	feje tetejére	шкере́берть
+9553	megdöbbent, sokkolt
+9554	spenót
+9555	srapnel
+9556	hamiskártyás
+9557	sógor (feleség bátyja)
+9558	boldogabb	щасливі́ший
+9559	oltás (növényé)
+9560	rés, hasadék
+9561	szorosan
+9562	naponta
+9563	igazságügy
+9564	világosság, egyértelműség
+9565	özvegyi
+9566	egyeztetni, összevetni
+9567	dagály; beáramlás
+9568	meghívott
+9569	bonyolultabb, nehezebb
+9570	arab (nyelv)
+9571	sőt
+9572	nahát
+9573	sőt, hiszen
+9574	-
+9575	sikeresen, jól
+9576	lóháton; púpozva
+9577	tölcsér, kráter
+9578	jobbra
+9579	gazdáé
+9580	csodával határos módon
+9581	igazgatóké	дире́кторів
+9582	drágábban
+9583	megbutulni
+9584	bevallani, beismerni
+9585	keményebben, menőbben
+9586	nyári
+9587	miniszteré
+9588	üledék
+9589	rengeteg, őserdő
+9590	ültetni
+9591	állítani, tenni
+9592	idegen, kívülálló
+9593	idegenek, kívülállók
+9594	folyamatosan, egész idő alatt
+9595	vmi folyamán
+9596	ragadós
+9597	erősebb
+9598	sugarak
+9599	domolykó (hal)	голове́нь
+9600	egy pillanat alatt
+9601	befeketíteni
+9602	bórax
+9603	-
+9604	alkimista
+9605	alkímia
+9606	szerető (férfi)	ама́нт
+9607	aminosav
+9608	analógia, hasonlóság
+9609	kérdőív, űrlap
+9610	fellebbezés
+9611	artéria, verőér
+9612	építészet
+9613	asztma
+9614	bizonyítvány (érettségi)
+9615	pofaszakáll; tartályok
+9616	felelőtlenül
+9617	ártatlan
+9618	munkanélküliség
+9619	gondtalan
+9620	sikertelenül
+9621	bébi	бе́йбі
+9622	benzol
+9623	bingó
+9624	életrajz
+9625	biológus
+9626	könyörgés
+9627	áldás
+9628	blokkolás, letiltás
+9629	tékozló
+9630	blúz
+9631	a csudába	бля́ха-му́ха
+9632	istenkáromlás
+9633	hajléktalan
+9634	bonjour	бонжу́р
+9635	harcos; birkózó
+9636	szemölcs
+9637	szünet; bréktánc
+9638	hazudós nő
+9639	ócskavas
+9640	bika; nagydarab fickó
+9641	sugárút, körút
+9642	motyogás
+9643	kissé nehezen
+9644	vákuum
+9645	udvarias
+9646	betörni, behatolni
+9647	tisztelendő
+9648	bedőlni; viselkedni
+9649	hajlat, kanyar
+9650	elűzött, száműzött
+9651	elmondani (beszédet)
+9652	villa (evőeszköz)
+9653	túlélt	ви́жилий
+9654	kiszabadítani
+9655	csavarhúzó
+9656	szakasztott olyan; öntött
+9657	meggyógyulni
+9658	villásdugó; villa
+9659	sugározni
+9660	rászánni magát
+9661	felnőni, növekedni
+9662	kivágni	вируба́ти
+9663	kilakoltatás
+9664	kitartani, helytállni
+9665	lőni (egyet)
+9666	kivonat
+9667	feltárt, észlelt
+9668	kiválogatás
+9669	régóta
+9670	távolodni
+9671	megjegyezni; megünnepelni
+9672	kikapcsolás, lekapcsolás
+9673	kiküldetés, szolgálati út
+9674	elidegenedés
+9675	névjegykártya
+9676	nyolcszáz
+9677	elhelyezkedni; berendezkedni
+9678	tüzes, tűz-	вогняни́й
+9679	vajdasági
+9680	falkavezér, vezér
+9681	kiáltani, ordítani
+9682	röplabda
+9683	szőrös
+9684	beleilleszkedni
+9685	belekeveredni
+9686	világméretű, világ-
+9687	megállapítani, felszerelni
+9688	érett
+9689	szökevény
+9690	megállni (vmit nem tenni)
+9691	meghúzni magát; eliszkolni
+9692	gombóc (fagylalt)
+9693	rongy, felmosórongy
+9694	kergetőzni, hajszolni
+9695	hárpia
+9696	hélium
+9697	higiénia
+9698	sima; kövér (гладки́й)
+9699	goblin
+9700	hé
+9701	holokauszt
+9702	zsivaj, moraj
+9703	-
+9704	kergetni, üldözni
+9705	katonai kórház
+9706	grandiózus
+9707	rágni
+9708	pénzecske
+9709	bizony, valóban
+9710	messzeség
+9711	nyaraló
+9712	dezodor
+9713	küldött
+9714	tapintatos, kényes
+9715	-
+9716	tépni, nyúzni
+9717	dzsörzé
+9718	csengettyű; harangvirág
+9719	furcsaság, csoda
+9720	diktafon
+9721	postakocsi
+9722	diplomata; diplomatatáska
+9723	lejáratni
+9724	óvoda
+9725	cukorbetegség
+9726	dézsa, hordó
+9727	eltűnni (hova lett)
+9728	tökfej
+9729	elvinni (odáig)
+9730	megengedett lenni
+9731	dokumentum-
+9732	nagyra becsülni, félteni
+9733	pontosan, biztosan
+9734	szervusz	дра́стуй
+9735	lelkileg
+9736	evakuálni, kimenekíteni
+9737	evolúciós
+9738	különcködve
+9739	kapzsiság	жа́дібність
+9740	rémület
+9741	élénken
+9742	ficsúr
+9743	csalihal
+9744	akadály, zavar
+9745	beindulni
+9746	eloltani
+9747	túl messze
+9748	kötekedő
+9749	túl kicsi
+9750	agyongyötörni, megkínozni
+9751	megparancsolni, meghagyni	запові́сти
+9752	betűrni; tankolni
+9753	alkatrész
+9754	megfertőződni
+9755	kereset
+9756	torna; töltő
+9757	alapító
+9758	főbe lőni magát
+9759	rajtakapni
+9760	rögzíteni
+9761	érdeklődés, érdekeltség
+9762	szeméttelep
+9763	fennhéjázóan, lenézően
+9764	valahonnan
+9765	meghatott	зворуше́ний
+9766	vészes, pusztító
+9767	alkalmas, ügyes
+9768	letépni, lenyúzni
+9769	megvalósítás
+9770	megvalósítani, végrehajtani
+9771	földmérő
+9772	felzabálni
+9773	versenyezni
+9774	lemosni
+9775	levetkőzni; filmezni
+9776	lehordani; elkoptatni
+9777	vakmerő, szemtelen
+9778	játék-
+9779	izabellaszőlő
+9780	elszigetelni, elkülöníteni
+9781	utánozni
+9782	inhalátor
+9783	inkvizítor
+9784	oktató
+9785	igaz, valódi
+9786	kabaré
+9787	kábeles
+9788	üst, bogrács
+9789	kalibrálás
+9790	kővé válni
+9791	country (zene)
+9792	kápolna
+9793	cappuccino
+9794	bűnhődni, gyötrődni
+9795	kataklizma
+9796	katalógus
+9797	katolikus
+9798	-
+9799	kebab	кеба́б
+9800	kormányozni, irányítani
+9801	forrni
+9802	foszlány, darabka
+9803	kulcsocska
+9804	művelni (rosszat)
+9805	kolhoz
+9806	ingadozás, rezgés
+9807	overál, kezeslábas
+9808	kongresszusi képviselő
+9809	zeneakadémia
+9810	konzul
+9811	konzulátus
+9812	ellenőr
+9813	bizalmasan
+9814	gebe
+9815	ásás
+9816	rúgás, seggbe rúgás	копня́к
+9817	korona (pénz)
+9818	kozmológia
+9819	szabó
+9820	szépasszony
+9821	crack (drog)
+9822	kiabálós ember
+9823	kritika, bírálat
+9824	jobbágy
+9825	-
+9826	kukucs
+9827	kiscsirke
+9828	csípőfogó
+9829	korsó, bögre
+9830	jól kijönni; javítani
+9831	lézerharc	лазерта́г
+9832	lakáj
+9833	mancsocska; drágám
+9834	talán, alighanem
+9835	róka
+9836	képmutató
+9837	vessző, szőlőtő
+9838	likőr
+9839	limuzin
+9840	megszámlált, kevés
+9841	logikus
+9842	elvonási tünet; tördelés
+9843	hangzani
+9844	dühöngeni
+9845	vizsla; zsaru
+9846	vizsla-
+9847	mágnes
+9848	autórádió
+9849	majonéz
+9850	mozsártál
+9851	maximális, legnagyobb
+9852	rajzolás, festés
+9853	mániákus (nő)	манія́чка
+9854	pazarlás
+9855	masszív, tömör
+9856	machete
+9857	meteorit
+9858	irgalmasan
+9859	mikrofelvétel	мікрозні́мок
+9860	moly
+9861	ásvány
+9862	hely, környék
+9863	mobil (telefon)
+9864	zsineg
+9865	közeledni, odaérni
+9866	terhelés, rakodás
+9867	találomra
+9868	nekihajtani, elütni
+9869	leghíresebb
+9870	legszebb
+9871	bérelni, felvenni (munkást)
+9872	legfiatalabb
+9873	legidősebb
+9874	legboldogabb	найщасливі́ший
+9875	rádobni
+9876	ráordítani
+9877	megijedni
+9878	végezetül
+9879	elindulni
+9880	belefutni (bajba)
+9881	ihlet, lelkesedés
+9882	létfontosságú, sürgető
+9883	nemlét, feledés
+9884	nem megfelelő
+9885	azonnali, sürgős
+9886	negatív
+9887	helytelenül, ostobán
+9888	ismeretlen
+9889	kényelmetlenség
+9890	nehéz, nem könnyű
+9891	meggondolatlanul
+9892	többször is
+9893	bajban (nem tréfadolog)
+9894	legyőzhetetlen
+9895	disznóság, felháborító dolog
+9896	észrevétlen
+9897	végtelen
+9898	önkívület
+9899	hallatlanul
+9900	elég jó
+9901	új módon
+9902	sorszámozott
+9903	tehetséges
+9904	páncélzat, vért
+9905	zab
+9906	felöltözni
+9907	ózon
+9908	ohm
+9909	unokáé
+9910	fűtés
+9911	éjfél
+9912	megsiratni
+9913	eke (faeke)
+9914	orgia
+9915	légfrissítő	освіжува́ч
+9916	megvilágítani
+9917	világítás
+9918	offshore
+9919	-
+9920	panzió, üdülő
+9921	paszternák
+9922	pékség
+9923	pokoli
+9924	nyugdíjas
+9925	felülmúlni	переве́ршити
+9926	túllépés
+9927	repülés (út), átrepülés
+9928	időnként
+9929	félmilliárd	півмілья́рда
+9930	áll (testrész)
+9931	bekapcsolni, csatlakoztatni
+9932	megvesztegetni
+9933	emelkedés; lelkesültség
+9934	aláírt
+9935	aláírás (folyamata)
+9936	illegalitás, földalatti
+9937	hamisítani
+9938	pickup (autó)
+9939	hüllő
+9940	lejátszó
+9941	eljátszadozni
+9942	megverés
+9943	futkosás (ügyintézés)
+9944	ismétlés
+9945	pusztulás, romlás
+9946	romlani
+9947	annál inkább
+9948	szundítani
+9949	adomány
+9950	alázatosan
+9951	pártfogó
+9952	korcs
+9953	lassacskán
+9954	észrevett
+9955	hasmenés
+9956	figyelmeztetni
+9957	előd
+9958	feltölteni, kiegészíteni
+9959	beszélgetni egy kicsit
+9960	egyetértés, megértés
+9961	szót érteni
+9962	portfólió
+9963	erősödni
+9964	posztumusz
+9965	beszállító
+9966	engedni, átadni
+9967	fáradozni
+9968	erősebb
+9969	befesteni
+9970	tisztességgel
+9971	uralkodónő
+9972	szabálysértés
+9973	jobbkezes	правша́
+9974	zászlócska
+9975	takarító
+9976	takarítónő
+9977	odaszaladni
+9978	jövevény (nő)
+9979	elnyomni, nyomasztani
+9980	-
+9981	megbékélés
+9982	például
+9983	gyorsulni
+9984	szolgálatot tenni
+9985	odatapadni; ráállni (vmire)
+9986	becsatolni (övet)
+9987	szenvedélyes
+9988	eltitkolás, rejtegetés
+9989	belekötni, rátapadni
+9990	folytatni, vezetni
+9991	gondviselés
+9992	eladott
+9993	húzódni (út)
+9994	nyomon követni
+9995	megfázni
+9996	elnyúlni
+9997	szivárogni, folyni
+9998	álnév
+9999	pocak, has
+10000	puncs

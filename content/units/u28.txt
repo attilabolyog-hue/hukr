@@ -1,0 +1,106 @@
+# u28 | Ruhák, színek, méretek | A2 | 14
+goal: Ruhát veszel: méretet és színt kérsz, felpróbálod, dicsérsz, és ha kell, visszaviszed.
+
+## grammar
+title: Melléknév a tárgyesetben
+rule: Ruhadarabnál a melléknév együtt változik a főnévvel. Nőnemben -а/-я helyett -у/-ю lesz: си́ня соро́чка, de купу́ю си́ню соро́чку. Hímnemű tárgynál (си́ній светр), semleges nemben és többes számban nem változik semmi: Я купи́в нові́ штани́.
+table: alapalak | tárgyeset
+row: си́ня соро́чка | си́ню соро́чку
+row: чо́рна ку́ртка | чо́рну ку́ртку
+row: те́плий светр | те́плий светр
+row: нові́ штани́ | нові́ штани́
+ex: Я шука́ю си́ню соро́чку. = Kék inget keresek.
+ex: Я купи́в нові́ штани́. = Vettem egy új nadrágot.
+trap: Nőnemben a melléknév is változik: nem „си́ня соро́чку”, hanem си́ню соро́чку.
+
+## items
+Мо́жна помі́ряти? | Felpróbálhatom? | phr | | Га́рна ку́ртка! Мо́жна помі́ряти? | Szép kabát! Felpróbálhatom? | |
+Де приміря́льня? | Hol van a próbafülke? | phr | | Ви́бачте, де тут приміря́льня? | Elnézést, hol van itt a próbafülke? | 🚪 |
+Яки́й у вас ро́змір? | Milyen méretet hord? | phr | | Молоди́й чолові́че, яки́й у вас ро́змір? | Fiatalember, milyen méretet hord? | 📏 | ezt kérdezi az eladó
+Я шука́ю си́ню соро́чку. | Kék inget keresek. | phr | | До́брий день! Я шука́ю си́ню соро́чку. | Jó napot! Kék inget keresek. | 👔 |
+о́дяг | ruházat ; ruha (általában) | n.m | род. о́дягу | Тут продаю́ть чолові́чий о́дяг. | Itt férfiruhát árulnak. | | csak egyes számban
+соро́чка | ing | n.f | мн. сорочки́ | Ця соро́чка ду́же га́рна. | Ez az ing nagyon szép. | 👔 |
+футбо́лка | póló | n.f | мн. футбо́лки | Да́йте, будь ла́ска, чо́рну футбо́лку. | Kérnék egy fekete pólót. | 👕 |
+штани́ | nadrág | n.pl | род. штані́в | Ці штани́ мені́ завели́кі. | Ez a nadrág túl nagy rám. | 👖 | ukránul mindig többes szám
+су́кня | (női) ruha | n.f | мн. су́кні | Оле́на купи́ла черво́ну су́кню. | Olena vett egy piros ruhát. | 👗 |
+светр | pulóver | n.m | мн. све́три | Візьми́ светр, уве́чері хо́лодно. | Vigyél pulóvert, este hideg van. | |
+ку́ртка | dzseki ; kabát | n.f | мн. ку́ртки | У Ма́рка нова́ ку́ртка. | Márknak új kabátja van. | 🧥 |
+взуття́ | cipő ; lábbeli | n.n | род. взуття́ | Зніма́йте взуття́, будь ла́ска. | Vegye le a cipőjét, kérem. | 👞 | gyűjtőnév; vendégségben gyakran hallod
+ша́пка | sapka | n.f | мн. шапки́ | Де моя́ те́пла ша́пка? | Hol van a meleg sapkám? | 🧢 |
+ро́змір | méret | n.m | мн. ро́зміри | Це не мій ро́змір. | Ez nem az én méretem. | |
+нови́й | új | adj | нова́, нове́, нові́ | У ме́не нови́й телефо́н. | Új telefonom van. | 🆕 |
+Я купи́в нові́ штани́. | Vettem egy új nadrágot. | phr | | Диви́сь, я купи́в нові́ штани́. | Nézd, vettem egy új nadrágot. | 🛍️ |
+мі́ряти | próbálni (ruhát) ; mérni | v | я мі́ряю, ти мі́ряєш, вони́ мі́ряють; док. помі́ряти | Оле́на мі́ряє вже п’я́ту су́кню. | Olena már az ötödik ruhát próbálja. | |
+ко́лір | szín | n.m | мн. кольори́, род. ко́льору | Яки́й твій улю́блений ко́лір? | Mi a kedvenc színed? | 🎨 |
+Є і́нший ко́лір? | Van más színben? | phr | | Мені́ подо́бається. Є і́нший ко́лір? | Tetszik. Van más színben? | |
+бі́лий | fehér | adj | бі́ла, бі́ле, бі́лі | На свя́то я одягну́ бі́лу соро́чку. | Az ünnepre fehér inget veszek fel. | ⚪ |
+чо́рний | fekete | adj | чо́рна, чо́рне, чо́рні | Чо́рний кіт спить на мої́й ку́ртці. | A fekete macska a kabátomon alszik. | ⚫ |
+Я візьму́ цю чо́рну ку́ртку. | Ezt a fekete kabátot kérem. | phr | | До́бре, я візьму́ цю чо́рну ку́ртку. | Jó, ezt a fekete kabátot kérem. | 🧥 | szó szerint: „elveszem”
+черво́ний | piros ; vörös | adj | черво́на, черво́не, черво́ні | Ба́ба Га́нна лю́бить черво́ний ко́лір. | Hanna nagyi szereti a piros színt. | 🔴 |
+си́ній | (sötét)kék | adj | си́ня, си́нє, си́ні | Твій си́ній светр на стільці́. | A kék pulóvered a széken van. | 🔵 | lágy tövű: си́ня, си́нє
+зеле́ний | zöld | adj | зеле́на, зеле́не, зеле́ні | Мені́ ли́чить зеле́ний ко́лір? | Jól áll nekem a zöld szín? | 🟢 |
+жо́втий | sárga | adj | жо́вта, жо́вте, жо́вті | Марі́йка ма́є жо́вту ша́пку. | Marijkának sárga sapkája van. | 🟡 |
+сі́рий | szürke | adj | сі́ра, сі́ре, сі́рі | Сього́дні не́бо сі́ре. | Ma szürke az ég. | |
+Є бі́льший ро́змір? | Van nagyobb méret? | phr | | Замале́нька. Є бі́льший ро́змір? | Túl kicsi. Van nagyobb méret? | |
+Є ме́нший ро́змір? | Van kisebb méret? | phr | | Завели́ка. Є ме́нший ро́змір? | Túl nagy. Van kisebb méret? | |
+Це мені́ мале́. | Ez kicsi rám. | phr | | Ні, дя́кую, це мені́ мале́. | Nem, köszönöm, ez kicsi rám. | |
+Це мені́ завели́ке. | Ez nagy rám. | phr | | Дя́кую, але́ це мені́ завели́ке. | Köszönöm, de ez nagy rám. | |
+Якра́з мій ро́змір! | Pont az én méretem! | phr | | О, якра́з мій ро́змір! | Ó, pont az én méretem! | 👌 |
+Тобі́ ду́же ли́чить! | Nagyon jól áll neked! | phr | | Яка́ соро́чка! Тобі́ ду́же ли́чить! | Micsoda ing! Nagyon jól áll neked! | 😍 |
+Ти чудо́во вигляда́єш! | Csodásan nézel ki! | phr | | Оле́но, ти сього́дні чудо́во вигляда́єш! | Olena, ma csodásan nézel ki! | ✨ |
+Яка́ га́рна су́кня! | Milyen szép ruha! | phr | | Яка́ га́рна су́кня! Вона́ нова́? | Milyen szép ruha! Új? | 👗 |
+Я ще поду́маю. | Még gondolkodom rajta. | phr | | Дя́кую, я ще поду́маю. | Köszönöm, még gondolkodom rajta. | 🤔 | udvarias „nem” a boltban
+Мо́жна це поверну́ти? | Vissza lehet ezt hozni? | phr | | Ось чек. Мо́жна це поверну́ти? | Itt a blokk. Vissza lehet ezt hozni? | ↩️ |
+Я хо́чу це обміня́ти. | Szeretném ezt kicserélni. | phr | | До́брий день, я хо́чу це обміня́ти. | Jó napot, szeretném ezt kicserélni. | 🔄 |
+Не підійшо́в ро́змір. | Nem volt jó a méret. | phr | | Ви́бачте, не підійшо́в ро́змір. | Elnézést, nem volt jó a méret. | |
+Що мені́ одягну́ти? | Mit vegyek fel? | phr | | У нас го́сті. Що мені́ одягну́ти? | Vendégeink jönnek. Mit vegyek fel? | |
+Одягни́ те́плу ша́пку! | Vegyél fel meleg sapkát! | phr | | Надво́рі моро́з. Одягни́ те́плу ша́пку! | Kint fagy van. Vegyél fel meleg sapkát! | 🥶 |
+
+## patterns
+Я шука́ю {си́ню соро́чку}. = {Kék inget} keresek. | чо́рну ку́ртку = Fekete kabátot ; те́плу ша́пку = Meleg sapkát ; бі́лу футбо́лку = Fehér pólót ; те́плий светр = Meleg pulóvert
+Я купи́в {нові́ штани́}. = Vettem {egy új nadrágot}. | нову́ соро́чку = egy új inget ; нови́й светр = egy új pulóvert ; нове́ взуття́ = új cipőt ; зеле́ну ша́пку = egy zöld sapkát
+Я візьму́ {цю чо́рну ку́ртку}. = {Ezt a fekete kabátot} kérem. | цю си́ню соро́чку = Ezt a kék inget ; цей сі́рий светр = Ezt a szürke pulóvert ; цю черво́ну су́кню = Ezt a piros ruhát ; ці чо́рні штани́ = Ezt a fekete nadrágot
+Одягни́ {те́плу ша́пку}! = Vegyél fel {meleg sapkát}! | те́плий светр = meleg pulóvert ; чи́сту соро́чку = tiszta inget ; те́плу ку́ртку = meleg kabátot ; сухе́ взуття́ = száraz cipőt
+Мо́жна помі́ряти {цю соро́чку}? = Felpróbálhatom {ezt az inget}? | цю зеле́ну ку́ртку = ezt a zöld kabátot ; цей си́ній светр = ezt a kék pulóvert ; ці сі́рі штани́ = ezt a szürke nadrágot ; цю жо́вту футбо́лку = ezt a sárga pólót
+
+## drills
+Я шука́ю {си́ню} соро́чку. = Kék inget keresek. | си́ня ; си́нє | nőnemű tárgy: -ю
+Я купи́в {нові́} штани́. = Vettem egy új nadrágot. | нову́ ; нови́х | többes számú tárgy nem változik
+Оле́на мі́ряє {черво́ну} су́кню. = Olena a piros ruhát próbálja. | черво́на ; черво́ний | nőnemű tárgy: -у
+Я візьму́ цей {сі́рий} светр. = Ezt a szürke pulóvert kérem. | сі́ру ; сі́рого | hímnemű tárgy nem változik
+Одягни́ {те́плу} ша́пку! = Vegyél fel meleg sapkát! | те́пла ; те́плий | ша́пку nőnemű tárgyeset
+Да́йте, будь ла́ска, {бі́лу} футбо́лку. = Kérnék egy fehér pólót. | бі́ла ; бі́ле | nőnemű tárgy: -у
+Де моя́ {чо́рна} ку́ртка? = Hol van a fekete kabátom? | чо́рну ; чо́рний | ez alany, nem tárgy
+Ми купи́ли {нове́} взуття́. = Új cipőt vettünk. | нову́ ; нова́ | semleges tárgy nem változik
+
+## dialog | A ruhaboltban | Olena születésnapjára készülsz, és inget keresel egy ungvári boltban. Natalka néni segít. | Kérj kék inget, próbáld fel, és vedd meg. | f
+P: До́брий день! Вам допомогти́? = Jó napot! Segíthetek?
+M: Mondd, hogy kék inget keresel. => До́брий день! Я шука́ю си́ню соро́чку. = Jó napot! Kék inget keresek. | си́ню ; соро́чку
+P: Ось га́рна си́ня соро́чка. Яки́й у вас ро́змір? = Itt egy szép kék ing. Milyen méretet hord?
+M: Mondd, hogy L-es, és kérdezd meg, felpróbálhatod-e. => Ель. Мо́жна помі́ряти? = L-es. Felpróbálhatom? | помі́ряти
+P: Так, звича́йно. Приміря́льня там, ліво́руч. = Persze. A próbafülke ott van, balra.
+P: Ну як вона́? = Na, milyen?
+M: Mondd, hogy kicsi rád, és kérj nagyobbat. => Вона́ мені́ мала́. Є бі́льший ро́змір? = Kicsi rám. Van nagyobb méret? | мала́ ; бі́льший >> Так, ось вам ікс-ель. = Igen, itt egy XL-es.
+O: Mondd, hogy pont a méreted, és megveszed. => Якра́з мій ро́змір! Я її́ візьму́. = Pont az én méretem! Megveszem. | ро́змір ; візьму́ >> Чудо́во! = Remek!
+P: Вам ду́же ли́чить! А ку́ртку не хо́чете? У нас зни́жка. = Nagyon jól áll! És kabátot nem szeretne? Akció van.
+M: Kérdezz vissza: nem értetted, mi van a boltban. => Ви́бачте, що у вас? Повторі́ть, будь ла́ска. = Elnézést, mi van önöknél? Ismételje meg, kérem. | повторі́ть
+P: Зни́жка. Ку́ртки сього́дні деше́вші. = Akció. A kabátok ma olcsóbbak.
+M: Udvariasan hárítsd el: még gondolkodsz. => Дя́кую, я ще поду́маю. = Köszönöm, még gondolkodom rajta. | поду́маю
+P: До́бре. Тоді́ соро́чка – сімсо́т гри́вень. = Rendben. Akkor az ing hétszáz hrivnya.
+M: Kérdezd meg, vissza lehet-e hozni. => А її́ мо́жна поверну́ти? = És vissza lehet hozni? | поверну́ти
+P: Так, чотирна́дцять днів. Збережі́ть чек. = Igen, tizennégy napig. Tartsa meg a blokkot.
+
+## story | A meglepetés | f
+Марк хо́че зроби́ти Оле́ні сюрпри́з. = Márk meg akarja lepni Olenát.
+Він іде́ в магази́н і купу́є зеле́ну су́кню. = Elmegy a boltba, és vesz egy zöld ruhát.
+«Яки́й ро́змір?» – пита́є па́ні Ната́лка. = „Milyen méret?” – kérdezi Natalka néni.
+Марк не зна́є. Він ка́же: «Вели́кий!» = Márk nem tudja. Azt mondja: „Nagy!”
+Уве́чері Оле́на мі́ряє су́кню. = Este Olena felpróbálja a ruhát.
+Су́кня ду́же, ду́же вели́ка. = A ruha nagyon-nagyon nagy.
+Оле́на сміє́ться, а Марк черво́ний. = Olena nevet, Márk pedig elvörösödik.
+Тут захо́дить ба́ба Га́нна. = Ekkor belép Hanna nagyi.
+Вона́ мі́ряє су́кню і ка́же: «Якра́з мій ро́змір!» = Felpróbálja a ruhát, és azt mondja: „Pont az én méretem!”
+Тепе́р ба́ба вигляда́є чудо́во і ду́же ра́да. = A nagyi most csodásan néz ki, és nagyon örül.
+q: Milyen színű ruhát vett Márk? | zöldet | pirosat | kéket
+q: Mi volt a baj a ruhával? | túl nagy volt | túl kicsi volt | nem volt szép
+q: Ki örült végül a ruhának? | Hanna nagymama | Jarina | Marija

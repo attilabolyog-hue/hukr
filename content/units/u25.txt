@@ -1,0 +1,105 @@
+# u25 | Orvosnál, gyógyszertárban | A1 | 13
+goal: Elmondod a panaszod, gyógyszert kérsz, és megérted, hogyan kell szedni.
+
+## grammar
+title: Kell, szabad: тре́ба, мо́жна, пови́нен
+rule: A тре́ба (kell) és a мо́жна (szabad) nem változik: мені́ тре́ба, вам не мо́жна. A пови́нен viszont egyezik azzal, akinek kell valami: я пови́нен (férfi), вона́ пови́нна, ви пови́нні. Mindhárom után az ige alapalakja áll.
+table: ki | ukránul
+row: én (férfi) | я пови́нен пи́ти
+row: ő (nő) | вона́ пови́нна пи́ти
+row: ön ; önök | ви пови́нні пи́ти
+row: nekem kell | мені́ тре́ба пи́ти
+row: nem szabad | вам не мо́жна пи́ти
+ex: Я пови́нен лежа́ти. = Feküdnöm kell.
+ex: Вам не мо́жна пали́ти. = Nem szabad dohányoznia.
+trap: A пови́нен mellé alanyeset kell (я пови́нен), a тре́ба mellé részes eset (мені́ тре́ба).
+
+## items
+Мені́ потрі́бен лі́кар. | Orvosra van szükségem. | phr | | Допоможі́ть, мені́ потрі́бен лі́кар. | Segítsenek, orvosra van szükségem. | 🆘 |
+лі́кар | orvos | n.m | мн. лікарі́ | Лі́кар за́раз при́йде. | Az orvos mindjárt jön. | 👨‍⚕️ | orvosnőre is mondják
+медсестра́ | ápolónő ; nővér | n.f | мн. медсе́стри | Яри́на працю́є медсестро́ю. | Jarina ápolónőként dolgozik. | 👩‍⚕️ |
+ліка́рня | kórház | n.f | мн. ліка́рні | Ліка́рня бі́ля це́нтру. | A kórház a központ mellett van. | 🏥 |
+че́рга | sor ; sorban állás | n.f | мн. че́рги | Тут вели́ка че́рга. | Itt nagy a sor. | | „Ki az utolsó?”: Хто оста́нній?
+Я запи́саний на деся́ту. | Tízre van időpontom. | phr | | До́брий день, я запи́саний на деся́ту. | Jó napot, tízre van időpontom. | 🕙 | nő: запи́сана
+страхува́ння | biztosítás | n.n | | У ме́не є страхува́ння. | Van biztosításom. | |
+На що ска́ржитеся? | Mi a panasza? | phr | | Сіда́йте. На що ска́ржитеся? | Üljön le. Mi a panasza? | | ezt kérdezi az orvos
+Відкри́йте рот. | Nyissa ki a száját! | phr | | Відкри́йте рот і скажі́ть «а». | Nyissa ki a száját, és mondja: „á”! | 👄 |
+Ди́хайте глибо́ко. | Lélegezzen mélyeket! | phr | | Не говорі́ть, ди́хайте глибо́ко. | Ne beszéljen, lélegezzen mélyeket! | 🫁 |
+Роздягні́ться до по́яса. | Vetkőzzön le derékig! | phr | | Будь ла́ска, роздягні́ться до по́яса. | Kérem, vetkőzzön le derékig! | 👕 |
+Покажі́ть, де боли́ть. | Mutassa meg, hol fáj! | phr | | Ляга́йте і покажі́ть, де боли́ть. | Feküdjön le, és mutassa, hol fáj! | 👉 |
+Це серйо́зно? | Ez komoly? | phr | | Лі́карю, це серйо́зно? | Doktor úr, ez komoly? | 😟 |
+ана́ліз | laborvizsgálat ; lelet | n.m | мн. ана́лізи | Ана́ліз бу́де за́втра. | A lelet holnap lesz meg. | 🧪 |
+Тре́ба зроби́ти ана́ліз. | Laborvizsgálat kell. | phr | | Спе́ршу тре́ба зроби́ти ана́ліз кро́ві. | Először vérvizsgálat kell. | 🩸 |
+уко́л | injekció | n.m | мн. уко́ли | Я не люблю́ уко́лів. | Nem szeretem az injekciót. | 💉 |
+Вам не мо́жна встава́ти. | Nem szabad felkelnie. | phr | | Лежі́ть, вам не мо́жна встава́ти. | Feküdjön, nem szabad felkelnie. | 🛌 |
+Прийді́ть че́рез ти́ждень. | Jöjjön vissza egy hét múlva! | phr | | Все до́бре, прийді́ть че́рез ти́ждень. | Minden rendben, jöjjön egy hét múlva! | 📅 |
+лі́ки | gyógyszer | n.pl | род. лі́ків | Ці лі́ки ду́же дорогі́. | Ez a gyógyszer nagyon drága. | 💊 | ukránul mindig többes szám
+Щось від бо́лю, будь ла́ска. | Valami fájdalomcsillapítót kérek. | phr | | У ме́не боли́ть зуб. Щось від бо́лю, будь ла́ска. | Fáj a fogam. Fájdalomcsillapítót kérek. | | szó szerint: „valamit fájdalomtól”
+Щось від ка́шлю, будь ла́ска. | Valamit köhögés ellen kérek. | phr | | До́брий день! Щось від ка́шлю, будь ла́ска. | Jó napot! Valamit köhögés ellen kérek. | |
+табле́тка | tabletta | n.f | мн. табле́тки | Ви́пий табле́тку і лежи́. | Vegyél be egy tablettát, és feküdj! | 💊 |
+сиро́п | szirup ; kanalas orvosság | n.m | мн. сиро́пи | Сиро́п соло́дкий, не бі́йся. | Édes a szirup, ne félj! | |
+кра́плі | csepp ; cseppek | n.pl | род. кра́пель | Ось кра́плі для но́са. | Itt az orrcsepp. | 💧 |
+мазь | kenőcs | n.f | мн. ма́зі | Ця мазь для спи́ни. | Ez a kenőcs a hátra való. | 🧴 |
+пла́стир | sebtapasz | n.m | мн. пла́стирі | У вас є пла́стир? | Van sebtapasza? | 🩹 |
+реце́пт | recept | n.m | мн. реце́пти | Ось ваш реце́пт. | Itt a receptje. | 📝 | ételre is ugyanez
+Потрі́бен реце́пт? | Kell hozzá recept? | phr | | На ці табле́тки потрі́бен реце́пт? | Ehhez a tablettához kell recept? | |
+алергі́я | allergia | n.f | мн. алергі́ї | У ді́да алергі́я на мед. | A nagypapa allergiás a mézre. | 🤧 |
+У ме́не алергі́я на горі́хи. | Allergiás vagyok a diófélékre. | phr | | Ви́бачте, у ме́не алергі́я на горі́хи. | Bocsánat, allergiás vagyok a diófélékre. | 🌰 | dió, mogyoró, mandula; a földimogyoró külön: ара́хіс
+прийма́ти | szedni ; bevenni | v | я прийма́ю, ти прийма́єш, вони́ прийма́ють; док. прийня́ти | Ви прийма́єте які́сь лі́ки? | Szed valamilyen gyógyszert? | |
+Як це прийма́ти? | Hogyan kell szedni? | phr | | Дя́кую. А як це прийма́ти? | Köszönöm. És hogyan kell szedni? | ❓ |
+три ра́зи на день | naponta háromszor | phr | | Пи́йте сиро́п три ра́зи на день. | Igya a szirupot naponta háromszor! | |
+по одні́й табле́тці | egy-egy tablettát | phr | | Вра́нці й уве́чері по одні́й табле́тці. | Reggel és este egy-egy tablettát. | |
+пе́ред | előtt | prep | | Ми́йте ру́ки пе́ред обі́дом. | Ebéd előtt mosson kezet! | | utána: -ом, -ою, -ею
+пе́ред ї́жею | étkezés előtt | phr | | Кра́плі — пе́ред ї́жею. | A cseppeket étkezés előtt kell bevenni. | |
+пі́сля ї́жі | étkezés után | phr | | Цю табле́тку пи́йте пі́сля ї́жі. | Ezt a tablettát étkezés után vegye be! | 🍽️ |
+ко́жен | minden ; mindegyik | pron | ко́жна, ко́жне, ко́жні | Ко́жен ра́нок я п’ю лі́ки. | Minden reggel gyógyszert szedek. | |
+пови́нен | kell ; köteles | adj | пови́нна, пови́нне, пови́нні | Я пови́нен бі́льше відпочива́ти. | Többet kell pihennem. | | nő mondja: пови́нна
+Ви пови́нні бага́то пи́ти. | Sokat kell innia. | phr | | У вас температу́ра, ви пови́нні бага́то пи́ти. | Lázas, sokat kell innia. | 🥤 |
+му́сити | muszáj ; kénytelen | v | я му́шу, ти му́сиш, вони́ му́сять | Ви́бач, я му́шу йти. | Bocs, muszáj mennem. | |
+
+## patterns
+Щось від {ка́шлю}, будь ла́ска. = Valamit {köhögés} ellen kérek. | бо́лю = fájdalom ; засту́ди = megfázás ; алергі́ї = allergia ; температу́ри = láz
+Я пови́нен {лежа́ти}. = {Feküdnöm kell}. | бі́льше спа́ти = Többet kell aludnom ; прийма́ти лі́ки = Gyógyszert kell szednem ; іти́ до лі́каря = Orvoshoz kell mennem ; бага́то пи́ти = Sokat kell innom
+Вам не мо́жна {встава́ти}. = Nem szabad {felkelnie}. | працюва́ти = dolgoznia ; пали́ти = dohányoznia ; пи́ти пи́во = sört innia ; ї́сти го́стре = csípőset ennie
+Прийма́йте це {три ра́зи на день}. = Ezt {naponta háromszor} szedje! | пе́ред ї́жею = étkezés előtt ; пі́сля ї́жі = étkezés után ; вра́нці = reggel ; пе́ред сном = lefekvés előtt
+У ме́не алергі́я на {горі́хи}. = Allergiás vagyok {a diófélékre}. | мед = a mézre ; молоко́ = a tejre ; полуни́цю = az eperre ; коті́в = a macskára
+
+## drills
+Я {пови́нен} відпочива́ти. = Pihennem kell. | пови́нна ; пови́нні | férfiként: пови́нен
+Оле́на {пови́нна} прийти́. = Olenának jönnie kell. | пови́нен ; пови́нні | nőről: пови́нна
+Ви {пови́нні} бага́то пи́ти. = Sokat kell innia. | пови́нен ; пови́нна | ви mellett: пови́нні
+{Мені́} тре́ба до лі́каря. = Orvoshoz kell mennem. | Я ; Мене́ | тре́ба mellett részes eset
+Вам не мо́жна {встава́ти}. = Nem szabad felkelnie. | встаєте́ ; встава́йте | мо́жна után alapalak
+Щось від {ка́шлю}, будь ла́ска. = Valamit köhögés ellen kérek. | ка́шель ; ка́шлем | від után birtokos
+Пи́йте це пе́ред {ї́жею}. = Ezt étkezés előtt igya! | ї́жа ; ї́жі | пе́ред után -ею
+Я {му́шу} йти. = Muszáj mennem. | му́сиш ; му́сити | я alak: му́шу
+
+## dialog | A gyógyszertárban | Köhögsz, és bementél egy gyógyszertárba Huszton. | Kérj gyógyszert, és tudd meg, hogyan szedd. | f
+P: До́брий день! Слу́хаю вас. = Jó napot! Tessék, hallgatom.
+M: Kérj valamit köhögés ellen! => Щось від ка́шлю, будь ла́ска. = Valamit köhögés ellen kérek. | ка́шлю
+P: А температу́ра є? Го́рло боли́ть? = Láza van? Fáj a torka?
+M: Mondd, hogy lázad nincs, de fáj a torkod! => Температу́ри нема́є, але́ боли́ть го́рло. = Lázam nincs, de fáj a torkom. | нема́є ; го́рло
+O: Mondd, hogy lázad is van! => Так, температу́ра тако́ж є. = Igen, lázam is van. | температу́ра
+P: У вас є алергі́я на які́сь лі́ки? = Allergiás valamilyen gyógyszerre?
+M: Mondd, hogy nem, csak a diófélékre! => Ні, лише́ на горі́хи. = Nem, csak a diófélékre. | горі́хи
+P: До́бре. Ось сиро́п і табле́тки для го́рла. = Rendben. Itt egy szirup és tabletta a torkára.
+M: Kérdezd meg, hogyan kell szedni! => Як це прийма́ти? = Hogyan kell szedni? | прийма́ти
+P: Сиро́п три ра́зи на день пі́сля ї́жі, табле́тки — по одні́й ко́жні чоти́ри годи́ни. = A szirupot naponta háromszor étkezés után, a tablettából egyet négyóránként.
+M: Ez gyors volt. Kérd meg, hogy írja le! => Напиші́ть, будь ла́ска. = Írja le, kérem! | напиші́ть
+P: Звича́йно. Ось, я написа́ла на коро́бці. = Persze. Tessék, ráírtam a dobozra.
+M: Kérdezd meg, mennyit fizetsz! => Дя́кую. Скі́льки з ме́не? = Köszönöm. Mennyit fizetek? | скі́льки >> Дві́сті гри́вень. Швидко́го оду́жання! = Kétszáz hrivnya. Mielőbbi gyógyulást!
+
+## story | Hanna nagymama receptje | f
+У Ма́рка ка́шель уже́ три дні. = Márk már három napja köhög.
+Яри́на ка́же: «Тобі́ тре́ба до лі́каря». = Jarina azt mondja: „Orvoshoz kell menned.”
+Лі́кар слу́хає Ма́рка і пи́ше реце́пт. = Az orvos meghallgatja Márkot, és receptet ír.
+«Сиро́п три ра́зи на день», — ка́же він. = „Szirup naponta háromszor” – mondja.
+Удо́ма ба́ба Га́нна вже чека́є. = Otthon már várja Hanna nagymama.
+У не́ї свої́ лі́ки: цибу́ля з ме́дом. = Neki saját gyógyszere van: hagyma mézzel.
+«Лі́кар не зна́є, а я зна́ю!» = „Az orvos nem tudja, de én igen!”
+Марк не хо́че, але́ му́сить з’ї́сти ло́жку. = Márk nem akarja, de le kell nyelnie egy kanállal.
+Вра́нці ка́шлю вже нема́є. = Reggelre elmúlik a köhögés.
+Ба́ба ра́да, а Марк не зна́є, що допомогло́. = A nagyi örül, Márk meg nem tudja, mi segített.
+q: Mit ír fel az orvos? | szirupot | injekciót | kenőcsöt
+q: Mi a nagymama gyógyszere? | hagyma mézzel | mézes tea | szilvapálinka
+q: Mi történik reggelre? | elmúlik a köhögés | Márk lázas lesz | kórházba mennek

@@ -1,0 +1,107 @@
+# u44 | Érzések és vigasztalás | A2 | 22
+goal: Kimondod, hogy örülsz vagy aggódsz, megvigasztalsz valakit, és részvétet fejezel ki.
+
+## grammar
+title: Okot mondani: бо, тому́ що, тому́
+rule: Бо és тому́ що azt jelenti: „mert”, utánuk jön az ok. Бо a hétköznapibb. Тому́ azt jelenti: „ezért”, utána a következmény jön. Az „örülök, hogy” mondat: Я ра́дий, що… (nő: ра́да).
+table: szerkezet | mit vezet be
+row: бо | az okot (mert)
+row: тому́ що | az okot (mert)
+row: тому́ | a következményt (ezért)
+row: ра́дий, що | aminek örülsz (hogy)
+ex: Я не йду, бо хво́рий. = Nem megyek, mert beteg vagyok.
+ex: Я хво́рий, тому́ не йду. = Beteg vagyok, ezért nem megyek.
+ex: Я ра́дий, що ти тут. = Örülök, hogy itt vagy.
+trap: Az egyedül álló тому́ nem „mert”, hanem „ezért”: a „mert” тому́ що vagy бо.
+
+## items
+Що ста́лося? | Mi történt? | phr | | Оле́но, ти пла́чеш? Що ста́лося? | Olena, te sírsz? Mi történt? | ❓ |
+Чому́ ти таки́й сумни́й? | Miért vagy ilyen szomorú? | phr | | Та́ту, чому́ ти таки́й сумни́й? | Apa, miért vagy ilyen szomorú? | 😔 | nőnek: така́ сумна́
+бо | mert | conj | | Я йду спа́ти, бо вже пі́зно. | Megyek aludni, mert már késő. | |
+тому́ | ezért ; emiatt | conj | | Іде́ дощ, тому́ ми вдо́ма. | Esik, ezért itthon vagyunk. | |
+тому́ що я тебе́ люблю́ | mert szeretlek | phr | | Я приї́хав, тому́ що я тебе́ люблю́. | Azért jöttem, mert szeretlek. | ❤️ |
+Я ра́дий, що ти тут. | Örülök, hogy itt vagy. | phr | | Сіда́й! Я ра́дий, що ти тут. | Ülj le! Örülök, hogy itt vagy. | 🤗 | nő: ра́да
+Я так ра́дий за те́бе! | Úgy örülök a sikerednek! | phr | | Нова́ робо́та? Я так ра́дий за те́бе! | Új munka? Úgy örülök a sikerednek! | 🎉 | szó szerint: „örülök érted”
+щасли́вий | boldog | adj | щасли́ва, щасли́ве, щасли́ві | Сього́дні дід ду́же щасли́вий. | A nagypapa ma nagyon boldog. | 😄 |
+сумни́й | szomorú | adj | сумна́, сумне́, сумні́ | Марі́йка сумна́, бо кіт уті́к. | Marijka szomorú, mert elszökött a macska. | 😢 |
+злий | mérges ; gonosz | adj | зла, зле, злі | Васи́ль злий, бо маши́на не ї́де. | Vaszil mérges, mert nem indul az autó. | 😠 |
+само́тній | magányos | adj | само́тня, само́тнє, само́тні | Наш сусі́д тепе́р ду́же само́тній. | A szomszédunk most nagyon magányos. | |
+хвилюва́тися | aggódni ; izgulni | v | я хвилю́юся, ти хвилю́єшся, вони́ хвилю́ються | Не тре́ба так хвилюва́тися. | Nem kell így aggódni. | 😟 |
+Я хвилю́юся за ма́му. | Aggódom anya miatt. | phr | | Ма́ма в ліка́рні, я хвилю́юся за ма́му. | Anya kórházban van, aggódom miatta. | |
+боя́тися | félni | v | я бою́ся, ти бої́шся, вони́ боя́ться | Миха́йлик бої́ться соба́к. | Mihajlik fél a kutyáktól. | 😨 |
+сумува́ти | hiányolni ; búsulni | v | я суму́ю, ти суму́єш, вони́ суму́ють | Ба́ба суму́є за ону́ками. | A nagyi hiányolja az unokáit. | |
+Я сумува́в за тобо́ю. | Hiányoztál. | phr | | Наре́шті ти вдо́ма! Я сумува́в за тобо́ю. | Végre itthon vagy! Hiányoztál. | 🫂 | férfi mondja; nő: сумува́ла
+пла́кати | sírni | v | я пла́чу, ти пла́чеш, вони́ пла́чуть | Мале́нька ді́вчинка пла́че на ву́лиці. | Egy kislány sír az utcán. | 😭 |
+Не плач! | Ne sírj! | phr | | Не плач! Ми його́ зна́йдемо. | Ne sírj! Megtaláljuk. | |
+Не перейма́йся так. | Ne bánkódj ennyire. ; Ne törődj vele ennyire. | phr | | Це лиш ча́шка. Не перейма́йся так. | Ez csak egy csésze. Ne bánkódj ennyire. | |
+Все нала́годиться. | Minden rendbe jön. | phr | | Не бі́йся, все нала́годиться. | Ne félj, minden rendbe jön. | 🌈 |
+Трима́йся, дру́же! | Kitartás, barátom! | phr | | Я з тобо́ю. Трима́йся, дру́же! | Veled vagyok. Kitartás, barátom! | 💪 |
+Я тебе́ розумі́ю. | Megértelek. | phr | | Мені́ теж було́ ва́жко. Я тебе́ розумі́ю. | Nekem is nehéz volt. Megértelek. | |
+Ти не сам. | Nem vagy egyedül. | phr | | Подзвони́ мені́. Ти не сам. | Hívj fel. Nem vagy egyedül. | | nőnek: не сама́
+підтри́мувати | támogatni ; mellette állni | v | я підтри́мую, ти підтри́муєш, вони́ підтри́мують; док. підтри́мати | Оле́на за́вжди мене́ підтри́мує. | Olena mindig mellettem áll. | |
+душа́ | lélek | n.f | мн. ду́ші | Моя́ ба́ба ма́є до́бру ду́шу. | A nagymamámnak jó lelke van. | |
+почуття́ | érzés | n.n | мн. почуття́ | Ва́жко говори́ти про почуття́. | Nehéz az érzésekről beszélni. | |
+наді́я | remény | n.f | мн. наді́ї | Наді́я є за́вжди. | Remény mindig van. | | női név is: Наді́я
+біль | fájdalom | n.m | род. бо́лю | Цей біль коли́сь мине́. | Ez a fájdalom egyszer elmúlik. | |
+відчува́ти | érezni | v | я відчува́ю, ти відчува́єш, вони́ відчува́ють; док. відчу́ти | Я відчува́ю, що щось не так. | Érzem, hogy valami nincs rendben. | |
+помира́ти | meghalni | v | я помира́ю, ти помира́єш, вони́ помира́ють; док. поме́рти | Ду́же ва́жко, коли́ помира́є та́то. | Nagyon nehéz, amikor meghal az ember apja. | | a „поме́р” tárgyilagos; kímélőbb: його́ вже нема́є
+Щи́ро вам співчува́ю. | Őszinte részvétem. | phr | | Я чув про ва́шу бабу́сю. Щи́ро вам співчува́ю. | Hallottam a nagymamájáról. Őszinte részvétem. | 🕯️ |
+Ца́рство йому́ небе́сне. | Nyugodjon békében. (férfiról) | phr | | До́брий був чолові́к. Ца́рство йому́ небе́сне. | Jó ember volt. Nyugodjon békében. | ✝️ | nőről: ца́рство їй небе́сне
+Мені́ ду́же жаль. | Nagyon sajnálom. | phr | | Мені́ ду́же жаль, що так ста́лося. | Nagyon sajnálom, hogy így történt. | |
+се́рдитися | haragudni ; mérgelődni | v | я се́рджуся, ти се́рдишся, вони́ се́рдяться; док. розсе́рдитися | Ма́ма не вмі́є до́вго се́рдитися. | Anya nem tud sokáig haragudni. | |
+Не се́рдься на ме́не. | Ne haragudj rám. | phr | | Я запізни́вся, не се́рдься на ме́не. | Elkéstem, ne haragudj rám. | 🙏 |
+Проба́ч мені́, будь ла́ска. | Bocsáss meg, kérlek. | phr | | Я забу́в подзвони́ти. Проба́ч мені́, будь ла́ска. | Elfelejtettem telefonálni. Bocsáss meg, kérlek. | 🥺 | erősebb, mint a ви́бач
+пробача́ти | megbocsátani | v | я пробача́ю, ти пробача́єш, вони́ пробача́ють; док. проба́чити | Ба́ба всім усе́ пробача́є. | A nagyi mindenkinek mindent megbocsát. | |
+Це моя́ вина́. | Ez az én hibám. | phr | | Не кричи́ на діте́й, це моя́ вина́. | Ne kiabálj a gyerekekkel, az én hibám. | |
+Я не хоті́в тебе́ обра́зити. | Nem akartalak megbántani. | phr | | Проба́ч, я не хоті́в тебе́ обра́зити. | Bocsáss meg, nem akartalak megbántani. | | nő: не хоті́ла
+Нічо́го, бува́є. | Semmi baj, előfordul. | phr | | Розби́в ча́шку? Нічо́го, бува́є. | Eltörted a csészét? Semmi baj, előfordul. | 😌 |
+заспоко́юватися | megnyugodni | v | я заспоко́ююся, ти заспоко́юєшся, вони́ заспоко́юються; док. заспоко́їтися | Ді́ти шви́дко заспоко́юються. | A gyerekek gyorsan megnyugszanak. | 😮‍💨 |
+
+## patterns
+Я ра́дий, що {ти тут}. = Örülök, hogy {itt vagy}. | ти приї́хав = megjöttél ; у вас усе́ до́бре = nálatok minden rendben ; ми ра́зом = együtt vagyunk ; ти не се́рдишся = nem haragszol
+Я хвилю́юся, бо {ма́ма не дзво́нить}. = Aggódom, mert {anya nem telefonál}. | вже ду́же пі́зно = már nagyon késő ; на ву́лиці те́мно = sötét van kint ; Оле́ни ще нема́є = Olena még nincs itt
+Він сумни́й, тому́ що {ї́де додо́му}. = Szomorú, mert {hazamegy}. | не ма́є робо́ти = nincs munkája ; захворі́в його́ пес = megbetegedett a kutyája ; лі́то закінчи́лося = vége a nyárnak
+{Іде́ дощ}, тому́ ми вдо́ма. = {Esik}, ezért itthon vagyunk. | Ду́же хо́лодно = Nagyon hideg van ; Ма́ма хво́ра = Anya beteg ; Маши́на не ї́де = Nem megy az autó
+Я хвилю́юся за {ма́му}. = Aggódom {anya} miatt. | та́та = apa ; Оле́ну = Olena ; бра́та = a bátyám ; діте́й = a gyerekek ; вас = maga
+
+## drills
+Я не йду, {бо} хво́рий. = Nem megyek, mert beteg vagyok. | тому́ ; що | az ok jön: бо
+Я хво́рий, {тому́} не йду. = Beteg vagyok, ezért nem megyek. | бо ; тому́ що | következmény: тому́
+Я ра́дий, {що} ти тут. = Örülök, hogy itt vagy. | чи ; тому́ | „örülök, hogy”: що
+Я приї́хав, {тому́ що} люблю́ тебе́. = Azért jöttem, mert szeretlek. | тому́ ; але́ | ok: тому́ що
+Вона́ пла́че, {бо} їй бо́ляче. = Sír, mert fáj neki. | тому́ ; чи | miért sír: бо
+Вже пі́зно, {тому́} йди спа́ти. = Már késő, ezért menj aludni. | бо ; тому́ що | „ezért”: тому́
+Я хвилю́юся за {ма́му}. = Aggódom anya miatt. | ма́ма ; ма́мі | за + tárgyeset: ма́му
+Марк {ра́дий}, що всі здоро́ві. = Márk örül, hogy mindenki egészséges. | ра́да ; ра́ді | egy férfi: ра́дий
+
+## dialog | Olena aggódik | Este Olena a konyhában ül, és majdnem sír. | Kérdezd meg, mi a baj, és nyugtasd meg! | f
+P: Ох, Ма́рку… = Jaj, Márk…
+M: Kérdezd meg, mi történt! => Що ста́лося? = Mi történt? | ста́лося
+O: Kérdezd meg, miért ilyen szomorú! => Чому́ ти така́ сумна́? = Miért vagy ilyen szomorú? | сумна́
+P: Ба́ба Га́нна в ліка́рні. = Hanna nagymama kórházban van.
+M: Mondd, hogy nagyon sajnálod! => Мені́ ду́же жаль. = Nagyon sajnálom. | жаль
+P: У не́ї висо́кий тиск і слабе́ се́рце, і лікарі́ ще мовча́ть. = Magas a vérnyomása, gyenge a szíve, és az orvosok még nem mondanak semmit.
+M: Ez túl gyors volt. Kérd meg, hogy mondja lassabban! => Пові́льніше, будь ла́ска. = Lassabban, légy szíves. | пові́льніше >> У ба́би пога́не се́рце. = Rossz a nagyi szíve.
+O: Kérdezz vissza: a szíve? => Се́рце? = A szíve? | се́рце >> Так, се́рце. = Igen, a szíve.
+P: Я так хвилю́юся. = Annyira aggódom.
+M: Nyugtasd meg: ne féljen, minden rendbe jön! => Не бі́йся, все нала́годиться. = Ne félj, minden rendbe jön. | нала́годиться
+P: А якщо́ ні? Я не мо́жу не пла́кати. = És ha nem? Nem tudom abbahagyni a sírást.
+M: Mondd, hogy nincs egyedül, és te vele vagy! => Ти не сама́, я з тобо́ю. = Nem vagy egyedül, veled vagyok. | сама́ ; тобо́ю
+P: Дя́кую. Я ра́да, що ти тут. = Köszönöm. Örülök, hogy itt vagy.
+M: Ajánld fel, hogy holnap együtt bementek hozzá! => За́втра пої́демо до не́ї ра́зом. = Holnap együtt bemegyünk hozzá. | за́втра ; ра́зом
+
+## story | Eltűnt a cica | f
+У субо́ту Марі́йка гра́ла у дворі́. = Szombaton Marijka az udvaron játszott.
+Ра́птом кі́шка Му́рка зни́кла. = Egyszer csak eltűnt Murka, a cica.
+Марі́йка пла́че, бо ду́же лю́бить Му́рку. = Marijka sír, mert nagyon szereti Murkát.
+«Не плач, ми її́ зна́йдемо», — ка́же Марк. = „Ne sírj, megtaláljuk”, mondja Márk.
+Вони́ шука́ють у саду́, у гаражі́ і на ву́лиці. = Keresik a kertben, a garázsban és az utcán.
+Ба́ба Га́нна теж хвилю́ється. = Hanna nagymama is aggódik.
+Марк уже́ сумни́й, тому́ що ско́ро ніч. = Márk már szomorú, mert mindjárt itt az éjszaka.
+Аж тут із ша́фи чу́ти «няв». = És akkor a szekrényből nyávogás hallatszik.
+Му́рка спить у капелю́сі ді́да Степа́на. = Murka Sztepan nagypapa kalapjában alszik.
+А під не́ю тро́є мале́ньких котеня́т! = Alatta pedig három apró kiscica!
+Марі́йка така́ щасли́ва, що зно́ву пла́че. = Marijka olyan boldog, hogy megint sír.
+q: Ki tűnt el? | a cica | a kutya | Mihajlik
+q: Hol találták meg? | a nagypapa kalapjában | a garázsban | a kertben
+q: Miért sír Marijka a végén? | örömében | mert a cica megkarmolta | mert haza kell mennie

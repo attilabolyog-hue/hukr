@@ -1,0 +1,103 @@
+# u30 | Kivel, mivel? | A2 | 15
+goal: Elmondod, kivel és mivel csinálsz valamit, mi a hobbid, és játékba hívsz másokat.
+
+## grammar
+title: A „-val, -vel”: з + eszközhatározós
+rule: Azt, hogy kivel, a з (néha зі) és egy rag fejezi ki: hímnemben -ом/-ем, nőnemben -ою/-ею. з дру́гом, з Оле́ною. Névmások: зі мно́ю, з тобо́ю, з ним, з не́ю, з на́ми, з ва́ми, з ни́ми. Eszközhöz nem kell з: ї́хати маши́ною, рі́зати ноже́м.
+table: ki? | kivel?
+row: друг | з дру́гом
+row: Оле́на | з Оле́ною
+row: я | зі мно́ю
+row: вони́ | з ни́ми
+ex: Я живу́ з Оле́ною. = Olenával élek.
+ex: Ми ї́демо маши́ною. = Autóval megyünk.
+trap: Eszköz elé ne tegyél з-t: рі́зати ноже́м, nem „з ноже́м”.
+
+## items
+З ким ти живе́ш? | Kivel élsz? ; Kivel laksz? | phr | | А ти, Яри́но, з ким ти живе́ш? | És te, Jarina, kivel laksz? | 🏠 |
+Я живу́ з Оле́ною. | Olenával élek. | phr | | Я живу́ з Оле́ною в Будапе́шті. | Olenával élek Budapesten. | ❤️ |
+Ході́мо з на́ми! | Gyere velünk! ; Gyertek velünk! | phr | | Ми йдемо́ гуля́ти. Ході́мо з на́ми! | Sétálni megyünk. Gyere velünk! | 🚶 |
+Мо́жна з ва́ми? | Mehetek veletek? ; Csatlakozhatok? | phr | | Ви на ри́нок? Мо́жна з ва́ми? | A piacra mentek? Mehetek veletek? | 🙋 |
+Я з тобо́ю. | Veled vagyok. ; Veled tartok. | phr | | Не бі́йся, я з тобо́ю. | Ne félj, veled vagyok. | 🤝 |
+Хто пі́де зі мно́ю? | Ki jön velem? | phr | | Я йду по хліб. Хто пі́де зі мно́ю? | Kenyérért megyek. Ki jön velem? | |
+Це ду́же кру́то! | Ez nagyon menő! ; Ez nagyon király! | phr | | Ти гра́єш на гіта́рі? Це ду́же кру́то! | Gitározol? Ez nagyon menő! | 🤩 | laza, fiatalos
+Я познайо́мився з її́ бра́том. | Megismerkedtem a bátyjával. | phr | | У Мука́чеві я познайо́мився з її́ бра́том. | Munkácson megismerkedtem a bátyjával. | 🤝 | nő mondja: познайо́милася
+Ми дру́жимо з ни́ми. | Jóban vagyunk velük. ; Barátok vagyunk velük. | phr | | Це на́ші сусі́ди, ми дру́жимо з ни́ми. | Ők a szomszédaink, jóban vagyunk velük. | |
+компа́нія | társaság ; baráti kör ; cég | n.f | мн. компа́нії | У нас весе́ла компа́нія. | Vidám társaság vagyunk. | 👥 |
+між | között | prep | | Кіт спить між на́ми. | A macska közöttünk alszik. | |
+над | fölött ; felett | prep | | Ла́мпа виси́ть над столо́м. | A lámpa az asztal fölött lóg. | | над után eszközhatározós
+під | alatt ; alá | prep | | Соба́ка лежи́ть під столо́м. | A kutya az asztal alatt fekszik. | |
+займа́тися | foglalkozni ; űzni (sportot) | v | я займа́юся, ти займа́єшся, вони́ займа́ються | Богда́н займа́ється спо́ртом. | Bohdan sportol. | |
+Я займа́юся спо́ртом. | Sportolok. | phr | | Вра́нці я займа́юся спо́ртом. | Reggel sportolok. | 🏃 |
+Чим ти ціка́вишся? | Mi érdekel? ; Mivel szeretsz foglalkozni? | phr | | Розкажи́, чим ти ціка́вишся? | Mesélj, mi érdekel? | |
+користува́тися | használni | v | я користу́юся, ти користу́єшся, вони́ користу́ються | Дід не користу́ється телефо́ном. | Nagypapa nem használ telefont. | | magyarul tárgy, ukránul eszközhatározós
+прово́дити | tölteni (időt) | v | я прово́джу, ти прово́диш, вони́ прово́дять; док. провести́ | Лі́то ми прово́димо в селі́. | A nyarat falun töltjük. | |
+співа́ти | énekelni | v | я співа́ю, ти співа́єш, вони́ співа́ють; док. заспіва́ти | Ба́ба Га́нна га́рно співа́є. | Hanna nagyi szépen énekel. | 🎤 |
+Я не вмі́ю співа́ти. | Nem tudok énekelni. | phr | | Ні-ні, я не вмі́ю співа́ти! | Nem, nem, én nem tudok énekelni! | 🙅 | mentség; úgyse fogadják el
+пі́сня | dal ; ének | n.f | мн. пісні́ | Це моя́ улю́блена пі́сня. | Ez a kedvenc dalom. | 🎵 |
+гіта́ра | gitár | n.f | мн. гіта́ри | У Богда́на нова́ гіта́ра. | Bohdannak új gitárja van. | 🎸 |
+Він гра́є на гіта́рі. | Gitározik. | phr | | Мій друг гра́є на гіта́рі. | A barátom gitározik. | | hangszer: гра́ти на
+гра | játék | n.f | мн. і́гри | Це ціка́ва гра. | Ez érdekes játék. | 🎲 |
+ка́рти | kártya | n.pl | род. карт | Де мої́ ка́рти? | Hol vannak a kártyáim? | 🃏 |
+Дава́й погра́ємо в ка́рти! | Kártyázzunk! | phr | | Уве́чері ну́дно. Дава́й погра́ємо в ка́рти! | Unalmas az este. Kártyázzunk! | 🃏 |
+кома́нда | csapat | n.f | мн. кома́нди | На́ша кома́нда сього́дні ви́грала. | Ma nyert a csapatunk. | |
+Ти гра́єш у ша́хи? | Sakkozol? | phr | | Ма́рку, а ти гра́єш у ша́хи? | Márk, te sakkozol? | | játék: гра́ти в/у
+Які́ тут пра́вила? | Mik itt a szabályok? | phr | | Зачека́йте, які́ тут пра́вила? | Várjatok, mik itt a szabályok? | 📜 |
+Твоя́ че́рга! | Te jössz! | phr | | Ну, Ма́рку, твоя́ че́рга! | Na, Márk, te jössz! | 👉 |
+Ти ви́грав! | Nyertél! | phr | | Бра́во, ти ви́грав! | Bravó, nyertél! | 🏆 | nőnek: ви́грала
+Я програ́в. | Vesztettem. | phr | | Все, я програ́в. Ще раз? | Ennyi, vesztettem. Még egyszer? | | nő mondja: програ́ла
+м’яч | labda | n.m | мн. м’ячі́, род. м’яча́ | Миха́йлик гра́ється з м’яче́м. | Mihajlik labdázik. | ⚽ |
+велосипе́д | kerékpár ; bicikli | n.m | мн. велосипе́ди | Я ї́ду в село́ велосипе́дом. | Biciklivel megyek a faluba. | 🚲 |
+пла́вати | úszni | v | я пла́ваю, ти пла́ваєш, вони́ пла́вають | Улі́тку ми пла́ваємо в рі́чці. | Nyáron a folyóban úszunk. | 🏊 |
+бі́гати | futni ; futkározni | v | я бі́гаю, ти бі́гаєш, вони́ бі́гають | Оле́на бі́гає щора́нку. | Olena minden reggel fut. | 🏃‍♀️ |
+малюва́ти | rajzolni ; festeni (képet) | v | я малю́ю, ти малю́єш, вони́ малю́ють; док. намалюва́ти | Марі́йка малю́є кота́. | Marijka macskát rajzol. | 🎨 |
+будува́ти | építeni | v | я буду́ю, ти буду́єш, вони́ буду́ють; док. збудува́ти | Сусі́д буду́є нови́й буди́нок. | A szomszéd új házat épít. | 🏗️ |
+по́друга | barátnő (baráti) | n.f | мн. по́други | Моя́ по́друга га́рно співа́є. | A barátnőm szépen énekel. | 👭 | nem szerelem; a párodra: ді́вчина
+ї́хати маши́ною | autóval menni | phr | | До У́жгорода ми бу́демо ї́хати маши́ною. | Ungvárra autóval megyünk majd. | 🚗 | з nélkül
+рі́зати ноже́м | késsel vágni | phr | | Хліб тре́ба рі́зати ноже́м. | A kenyeret késsel kell vágni. | 🔪 | eszköz: з nélkül
+
+## patterns
+Я живу́ з {Оле́ною}. = {Olenával} élek. | бра́том = A bátyámmal ; сестро́ю = A nővéremmel ; дру́гом = Egy barátommal ; батька́ми = A szüleimmel
+Ході́мо {з на́ми}! = {Gyere velünk}! | зі мно́ю = Gyere velem ; з Богда́ном = Menjünk Bohdannal ; з ді́дом = Menjünk nagypapával ; з дітьми́ = Menjünk a gyerekekkel
+Мо́жна з {ва́ми}? = Mehetek {veletek}? | тобо́ю = veled ; ним = vele (fiúval) ; не́ю = vele (lánnyal) ; ни́ми = velük
+Я займа́юся {спо́ртом}. = {Sporttal} foglalkozom. | му́зикою = Zenével ; ма́ркетингом = Marketinggel ; фотогра́фією = Fotózással ; ремо́нтом = Felújítással
+Я ї́ду {маши́ною}. = {Autóval} megyek. | авто́бусом = Busszal ; по́їздом = Vonattal ; велосипе́дом = Biciklivel ; таксі́ = Taxival
+
+## drills
+Я живу́ з {Оле́ною}. = Olenával élek. | Оле́ну ; Оле́ні | з után nőnemben -ою
+Я говори́в з її́ {бра́том}. = Beszéltem a bátyjával. | брат ; бра́та | з után hímnemben -ом
+Хто пі́де зі {мно́ю}? = Ki jön velem? | мене́ ; мені́ | „velem”: зі мно́ю
+Ми дру́жимо з {ни́ми}. = Jóban vagyunk velük. | вони́ ; їх | „velük”: з ни́ми
+Хліб рі́жуть {ноже́м}. = A kenyeret késsel vágják. | з ноже́м ; ніж | eszköz з nélkül
+Богда́н займа́ється {спо́ртом}. = Bohdan sportol. | спорт ; спо́рту | займа́тися + eszközhatározós
+Ла́мпа виси́ть над {столо́м}. = A lámpa az asztal fölött lóg. | стіл ; столі́ | над után eszközhatározós
+Він гра́є {на гіта́рі}. = Gitározik. | з гіта́рою ; в гіта́ру | hangszer: на + helyhatározós
+
+## dialog | Este Sztepan nagypapánál | Vacsora után a nagypapa kártyát vesz elő. Bohdan már ül az asztalnál. | Szállj be a játékba, kérdezd meg a szabályokat, és ne sértődj meg. | m
+P: Ма́рку, ти гра́єш у ка́рти? = Márk, kártyázol?
+M: Mondd, hogy igen, és kérdezd meg, csatlakozhatsz-e. => Так! Мо́жна з ва́ми? = Igen! Csatlakozhatok? | з ва́ми
+P: Сіда́й. Бу́деш гра́ти з Богда́ном. = Ülj le. Bohdannal leszel.
+M: Kérdezd meg, mik a szabályok. => До́бре. А які́ тут пра́вила? = Jó. És mik itt a szabályok? | пра́вила
+P: Пра́вило одне́: дід за́вжди виграє́. = Egy szabály van: mindig a nagypapa nyer.
+M: Kérj ismétlést, mert nem vagy biztos benne, hogy jól hallottad. => Як? Ще раз, будь ла́ска. = Hogy? Még egyszer, kérem. | ще раз
+P: Жарту́ю! Ну, твоя́ че́рга. = Viccelek! Na, te jössz.
+M: Mondd, hogy nem érted a játékot, és Bohdan segítsen. => Я не розумі́ю. Богда́не, допоможи́! = Nem értem. Bohdan, segíts! | допоможи́
+P: Не бі́йся, Богда́н з тобо́ю… Ех, ви все одно́ програ́ли! А тепе́р, мо́же, пі́сню? Заспіва́єш? = Ne félj, Bohdan veled van… Eh, mégis vesztettetek! És most talán egy dalt? Énekelsz?
+M: Szabadkozz: nem tudsz énekelni. => Ні, я не вмі́ю співа́ти. = Nem, nem tudok énekelni. | не вмі́ю >> Все одно́ співа́й! = Akkor is énekelj!
+O: Mondd, hogy igen, de Bohdan gitározzon. => Так, але́ хай Богда́н гра́є на гіта́рі. = Igen, de Bohdan gitározzon. | гіта́рі >> От і до́бре! = Na, ez jó!
+P: Дава́йте ра́зом! Раз, два, три! = Gyerünk, együtt! Egy, kettő, három!
+
+## story | A nagypapa titka | f
+Уве́чері Марк гра́є з ді́дом Степа́ном у ка́рти. = Este Márk kártyázik Sztepan nagypapával.
+Дід виграє́ раз, два, три… = A nagypapa nyer egyszer, kétszer, háromszor…
+Марк ду́має: «Щось тут не так». = Márk azt gondolja: „Itt valami nem stimmel.”
+Під столо́м сиди́ть кіт. = Az asztal alatt ül a macska.
+Над столо́м виси́ть стара́ ла́мпа. = Az asztal fölött egy régi lámpa lóg.
+А між ді́дом і кото́м лежи́ть ша́пка. = A nagypapa és a macska között pedig egy sapka hever.
+Ра́птом кіт почина́є гра́тися з ша́пкою. = A macska hirtelen játszani kezd a sapkával.
+Під ша́пкою лежа́ть чоти́ри ка́рти! = A sapka alatt négy kártya van!
+Дід сміє́ться: «Це не я, це кіт!» = A nagypapa nevet: „Nem én voltam, hanem a macska!”
+Ба́ба Га́нна ка́же: «З цим ді́дом я живу́ шістдеся́т ро́ків!» = Hanna nagyi azt mondja: „Ezzel a vénemberrel élek hatvan éve!”
+q: Kivel kártyázik Márk? | Sztepan nagypapával | Bohdannal | Vaszillal
+q: Hol voltak az elrejtett kártyák? | a sapka alatt | a lámpa fölött | a macska alatt
+q: Kit hibáztat a nagypapa? | a macskát | Márkot | a nagyit

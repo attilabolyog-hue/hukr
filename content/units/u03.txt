@@ -1,0 +1,107 @@
+# u03 | Ki kicsoda a családban | A0 | 2
+goal: Megkérdezed, ki kicsoda, megnevezed a családtagokat, és megmondod, kit hogy hívnak.
+
+## grammar
+title: Három nem: він, вона́, воно́
+rule: Ukránul minden főnév він, вона́ vagy воно́, a tárgyak is. Ezt többnyire a szó vége árulja el: ha mássalhangzó, akkor він, ha -а vagy -я, akkor вона́, ha -о vagy -е, akkor воно́. A та́то -о-ra végződik, de férfi, ezért він.
+table: szó | névmás
+row: брат, син, чай | він
+row: ма́ма, сестра́, ка́ва | вона́
+row: сло́во, вино́ | воно́
+row: та́то, діду́сь | він
+ex: Це Васи́ль. Він та́то Оле́ни. = Ő Vaszil. Olena apukája.
+ex: Це Марі́йка. Вона́ ще мале́нька. = Ő Marijka. Még kicsi.
+ex: Це вино́. Воно́ з Уго́рщини. = Ez bor. Magyarországról való.
+trap: A magyar „ő” nem árulja el a nemet, az ukrán igen: Olena nem він, hanem вона́.
+
+## items
+сім’я́ | család | n.f | мн. сі́м’ї | Це Марк, а це сім’я́ Оле́ни. | Ő Márk, ez pedig Olena családja. | 👨‍👩‍👧 |
+Познайо́мтеся, це Марк. | Ismerkedjetek meg, ő Márk. ; Bemutatom Márkot. | phr | | Ма́мо, та́ту, познайо́мтеся, це Марк. | Anya, apa, bemutatom Márkot. | 🤝 |
+Ласка́во про́симо! | Isten hozott! ; Üdvözlünk! | phr | | Ласка́во про́симо, Ма́рку! Ка́ва чи чай? | Isten hozott, Márk! Kávé vagy tea? | 🏡 | kapuban hallod, táblákon olvasod
+А це хто? | És ő kicsoda? ; És ő ki? | phr | | Це Богда́н. А це хто? | Ő Bohdan. És ő kicsoda? | | fényképre mutatva is jó
+хто | ki ; kicsoda | pron | | Хто бу́де ка́ву? | Ki kér kávét? | | emberre; tárgyra: що
+ма́ма | anya ; anyuka | n.f | мн. ма́ми | Як ма́ма? – До́бре, дя́кую. | Hogy van anyukád? – Jól, köszönöm. | 👩 | megszólítva: ма́мо
+та́то | apa ; apuka | n.m | мн. та́ти | Васи́ль – та́то Богда́на. | Vaszil Bohdan apukája. | 👨 | megszólítva: та́ту
+Це ма́ма Оле́ни. | Ő Olena anyukája. | phr | | Познайо́мся, це ма́ма Оле́ни. | Bemutatom, ő Olena anyukája. | | a birtokos áll hátul: Оле́на, Оле́ни
+батьки́ | szülők | n.pl | род. батькі́в | Васи́ль і Марі́я – батьки́ Оле́ни. | Vaszil és Marija Olena szülei. | 👫 |
+брат | fiútestvér (báty vagy öcs) ; testvér | n.m | мн. брати́ | Богда́н – до́брий брат. | Bohdan jó testvér. | 👦 |
+Це брат Оле́ни. | Ő Olena bátyja. ; Ő Olena öccse. ; Ő Olena testvére. | phr | | А він хто? – Це брат Оле́ни. | És ő kicsoda? – Olena bátyja. | |
+сестра́ | lánytestvér (nővér vagy húg) ; testvér | n.f | мн. се́стри | Оле́на – сестра́ Богда́на. | Olena Bohdan húga. | 👧 |
+ста́рший брат | báty (idősebb fiútestvér) | phr | | Миха́йлик – ста́рший брат Марі́йки. | Mihajlik Marijka bátyja. | | öcs: моло́дший брат
+моло́дша сестра́ | húg (fiatalabb lánytestvér) | phr | | Це Марі́йка, моло́дша сестра́ Миха́йлика. | Ő Marijka, Mihajlik húga. | | nővér: ста́рша сестра́
+Як його́ зва́ти? | Hogy hívják? (férfit) | phr | | Весе́лий хло́пець! Як його́ зва́ти? | Vidám srác! Hogy hívják? | | férfiról, fiúról
+Його́ зва́ти Богда́н. | Bohdannak hívják. | phr | | Це мій друг. Його́ зва́ти Богда́н. | Ő a barátom. Bohdannak hívják. | |
+Як її́ зва́ти? | Hogy hívják? (nőt) | phr | | Це ва́ша до́нька? Як її́ зва́ти? | Ő a lánya? Hogy hívják? | | nőről, lányról
+Її́ зва́ти Марі́я. | Marijának hívják. | phr | | Це ма́ма. Її́ зва́ти Марі́я. | Ő az anyukám. Marijának hívják. | |
+Хто вона́? | Ki ő? (nő) ; Kicsoda ő? | phr | | Га́рна ді́вчина! Хто вона́? | Szép lány! Ki ő? | | férfiról: Хто він?
+вони́ | ők | pron | | Вони́ брат і сестра́. | Ők testvérek. | 👥 |
+воно́ | ő (semleges nemnél) ; az | pron | | Це вино́. Воно́ ду́же до́бре. | Ez bor. Nagyon finom. | | ilyen szó: вино́, сло́во, ім’я́
+син | fiú (valakinek a fia) | n.m | мн. сини́ | Богда́н – син Марі́ї. | Bohdan Marija fia. | |
+до́нька | lány (valakinek a lánya) | n.f | мн. до́ньки | Оле́на – до́нька Василя́. | Olena Vaszil lánya. | |
+дити́на | gyerek | n.f | мн. ді́ти | Дити́на ще не розумі́є. | A gyerek még nem érti. | 🧒 | fiúra is nőnemű: -а a vége
+ді́ти | gyerekek | n.pl | род. діте́й | Ді́ти, це Марк! | Gyerekek, ő Márk! | 🚸 |
+Яка́ га́рна дити́на! | De szép gyerek! ; Milyen szép gyerek! | phr | | Це Марі́йка? Яка́ га́рна дити́на! | Ő Marijka? De szép gyerek! | 😍 |
+Вона́ ще мале́нька. | Ő még kicsi. (lány) | phr | | Марі́йка не зна́є, вона́ ще мале́нька. | Marijka nem tudja, ő még kicsi. | | fiúra: Він ще мале́нький.
+бабу́ся | nagymama | n.f | мн. бабу́сі | Бабу́ся Га́нна ду́же весе́ла. | Hanna nagymama nagyon vidám. | 👵 | röviden: ба́ба
+діду́сь | nagypapa | n.m | мн. дідусі́ | Діду́сь Степа́н гово́рить пові́льно. | Sztepan nagypapa lassan beszél. | 👴 | röviden: дід
+чолові́к | férfi ; férj | n.m | мн. чоловіки́ | Васи́ль – чолові́к Марі́ї. | Vaszil Marija férje. | 🧔 | a szövegből derül ki, melyik
+дружи́на | feleség | n.f | мн. дружи́ни | А це дружи́на па́на Іва́на. | Ő pedig Ivan bácsi felesége. | 👰 |
+чолові́к і дружи́на | férj és feleség | phr | | Степа́н і Га́нна – чолові́к і дружи́на. | Sztepan és Hanna férj és feleség. | 💑 |
+Він одру́жений? | Nős? ; Ő nős? | phr | | Це мій друг Іва́н. – Він одру́жений? | Ő a barátom, Ivan. – Nős? | 💍 | nőről: Вона́ замі́жня?
+Вона́ замі́жня? | Férjnél van? | phr | | А па́ні Ната́лка? Вона́ замі́жня? | És Natalka néni? Férjnél van? | | csak nőről
+хло́пець | fiú (srác) | n.m | мн. хло́пці | Марк – до́брий хло́пець. | Márk rendes srác. | 👱‍♂️ | az is, akivel egy lány jár
+ді́вчина | lány (fiatal nő) ; barátnő | n.f | мн. дівча́та | Оле́на – ду́же га́рна ді́вчина. | Olena nagyon szép lány. | 👱‍♀️ | моя́ ді́вчина: a barátnőm
+люди́на | ember | n.f | мн. лю́ди | Степа́н – ду́же до́бра люди́на. | Sztepan nagyon jó ember. | 🧍 | férfira is nőnemű: до́бра люди́на
+Він ду́же весе́лий. | Ő nagyon vidám. (férfi) ; Nagyon vidám ember. | phr | | Це пан Іва́н. Він ду́же весе́лий. | Ő Ivan bácsi. Nagyon vidám ember. | 😄 | nőről: весе́ла
+Вона́ вчи́телька. | Ő tanárnő. ; Ő tanár. ; Ő tanítónő. | phr | | Оле́на зна́є, вона́ вчи́телька. | Olena tudja, hiszen tanár. | 👩‍🏫 | férfi: вчи́тель
+Це не брат, а друг. | Ő nem a testvérem, hanem a barátom. | phr | | Хто він? – Це не брат, а друг. | Ki ő? – Nem a testvérem, hanem a barátom. | | не…, а…: nem…, hanem…
+Це вся сім’я́. | Ez az egész család. ; Itt az egész család. | phr | | Ось ма́ма, та́то, ді́ти. Це вся сім’я́. | Itt van anya, apa, a gyerekek. Ez az egész család. | |
+
+## patterns
+Це {Богда́н}, він ду́же весе́лий. = Ő {Bohdan}, nagyon vidám. | Васи́ль = Vaszil ; діду́сь Степа́н = Sztepan nagypapa ; пан Іва́н = Ivan bácsi ; Миха́йлик = Mihajlik
+Це {бабу́ся Га́нна}, вона́ ду́же весе́ла. = Ő {Hanna nagymama}, nagyon vidám. | Яри́на = Jarina ; Марі́йка = Marijka ; ма́ма Оле́ни = Olena anyukája ; па́ні Ната́лка = Natalka néni
+Це {ма́ма} Оле́ни. = Ő Olena {anyukája}. | та́то = apukája ; брат = bátyja ; бабу́ся = nagymamája ; діду́сь = nagypapája
+Його́ зва́ти {Богда́н}. = {Bohdannak} hívják. | Васи́ль = Vaszilnak ; Степа́н = Sztepannak ; Миха́йлик = Mihajliknak ; Іва́н = Ivannak
+Її́ зва́ти {Марі́я}. = {Marijának} hívják. | Га́нна = Hannának ; Яри́на = Jarinának ; Ната́лка = Natalkának ; Марі́йка = Marijkának
+Це не сестра́, а {дружи́на}. = Nem a húga, hanem {a felesége}. | ма́ма = az anyukája ; до́нька = a lánya ; ді́вчина = a barátnője ; бабу́ся = a nagymamája
+
+## drills
+Це ма́ма. {Вона́} ду́же весе́ла. = Ő az anyukám. Nagyon vidám. | Він ; Воно́ | nőről: вона́
+Це та́то. {Він} ду́же весе́лий. = Ő az apukám. Nagyon vidám. | Воно́ ; Вона́ | férfi, hiába -о a vége
+Це ка́ва. {Вона́} з Уго́рщини. = Ez kávé. Magyarországról való. | Воно́ ; Він | -а a vége: вона́
+Це чай. {Він} ду́же до́брий. = Ez tea. Nagyon finom. | Воно́ ; Вона́ | mássalhangzó a végén: він
+Це га́рне сло́во. Що {воно́} зна́чить? = Ez szép szó. Mit jelent? | він ; вона́ | -о a vége: воно́
+Це брат Оле́ни. Як {його́} зва́ти? = Ő Olena bátyja. Hogy hívják? | її́ ; він | férfiról: його́
+Це ба́ба Оле́ни. Як {її́} зва́ти? = Ő Olena nagymamája. Hogy hívják? | його́ ; вона́ | nőről: її́
+{Вони́} брат і сестра́. = Ők testvérek. | Він ; Вона́ | többen vannak: вони́
+
+## dialog | Ki kicsoda? | Vasárnapi ebéd Olenáéknál, tele a ház. Olena bátyja, Bohdan ül melletted, vele tegeződsz. | Tudd meg, ki kicsoda, és kit hogy hívnak! | m
+P: Приві́т, Ма́рку! Ласка́во про́симо! = Szia, Márk! Isten hozott!
+M: Köszönj vissza, és kérdezd meg, hogy van! => Приві́т, Богда́не! Як спра́ви? = Szia, Bohdan! Hogy vagy? | спра́ви
+P: Ду́же до́бре! Диви́сь, це вся сім’я́. = Nagyon jól! Nézd, itt az egész család.
+M: Egy idős nénit látsz. Kérdezd meg, ki ő! => А хто вона́? = És ő kicsoda? | хто ; вона́
+O: Egy idős bácsit látsz. Kérdezd meg, ki ő! => А хто він? = És ő kicsoda? | хто ; він
+P: Це ба́ба Га́нна, а це дід Степа́н. = Ő Hanna nagymama, ő pedig Sztepan nagypapa.
+M: Egy kislány szalad el mellettetek. Kérdezd meg, hogy hívják! => А як її́ зва́ти? = És őt hogy hívják? | її́ ; зва́ти
+P: Це Марі́йка. Вона́ ще мале́нька. = Ő Marijka. Még kicsi.
+M: Dicsérd meg a kislányt! => Яка́ га́рна дити́на! = De szép gyerek! | га́рна >> Так, і ду́же весе́ла! = Igen, és nagyon vidám!
+P: Ба́бо, познайо́мтеся, це Марк! = Nagyi, bemutatom Márkot!
+M: Mondd Hanna nagymamának, hogy nagyon örülsz! => Ду́же приє́мно! = Nagyon örülök! | приє́мно
+O: Köszönj neki udvariasan, és mondd meg a neved! => До́брий день! Мене́ зва́ти Марк. = Jó napot! Márknak hívnak. | марк
+P: Ба́ба ка́же: яки́й га́рний хло́пець! = A nagyi azt mondja: milyen helyes fiú!
+M: Köszönd meg szépen a bókot! => Ду́же дя́кую! = Nagyon köszönöm! | дя́кую
+
+## story | Csupa Ivan | m
+Це сім’я́ па́на Іва́на. = Ez Ivan bácsi családja.
+Оле́на ка́же: «Познайо́мтеся, це Марк!» = Olena azt mondja: „Ismerkedjetek meg, ő Márk!”
+Пан Іва́н ду́же ра́дий. = Ivan bácsi nagyon örül.
+«А це хто?» – «Це син. Його́ зва́ти Іва́н.» = „És ő kicsoda?” – „A fiam. Ivannak hívják.”
+«Теж Іва́н?» – «Так!» = „Ő is Ivan?” – „Igen!”
+А ось ще хло́пець, він мале́нький. = És itt még egy fiú, ő kicsi.
+«Як його́ зва́ти?» – «Теж Іва́н!» = „Őt hogy hívják?” – „Őt is Ivannak!”
+«А ді́вчина? Іва́нна?» = „És a lány? Ivanna?”
+«Ні, її́ зва́ти Марі́я.» = „Nem, őt Marijának hívják.”
+«Ласка́во про́симо, Ма́рку! Тепе́р ти теж Іва́н!» = „Isten hozott, Márk! Mostantól te is Ivan vagy!”
+q: Hogy hívják Ivan bácsi fiát? | Ivannak | Bohdannak | Vaszilnak
+q: Hogy hívják a lányt? | Marijának | Ivannának | Olenának
+q: Mi lett Márk új neve? | Ivan | Sztepan | Mihajlik

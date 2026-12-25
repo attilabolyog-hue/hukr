@@ -1,0 +1,109 @@
+# u13 | Hány óra, milyen nap? | A1 | 7
+goal: Megkérdezed, hány óra van és milyen nap van, és megbeszélsz egy egyszerű találkozót.
+
+## grammar
+title: Mikor? О дру́гій, у се́реду, вра́нці
+rule: Az órát az о szóval mondod, és a szám vége -ій lesz: о дру́гій, о сьо́мій. A naphoz у vagy в kell, utána tárgyeset: у се́реду, у неді́лю. A napszak magában áll: вра́нці, вдень, уве́чері. A fél és a negyed pont úgy működik, mint magyarul: пів на тре́тю annyi, mint fél három.
+table: mikor? | ukránul
+row: kettőkor | о дру́гій
+row: fél háromkor | о пів на тре́тю
+row: szerdán | у се́реду
+row: péntek este | у п’я́тницю вве́чері
+row: reggel | вра́нці
+ex: Уро́к о п’я́тій годи́ні. = Öt órakor van az óra.
+ex: У се́реду я працю́ю. = Szerdán dolgozom.
+ex: Уве́чері ми вдо́ма. = Este otthon vagyunk.
+trap: A nap neve ne maradjon alapalakban: nem у середа́, hanem у се́реду.
+
+## items
+час | idő | n.m | род. ча́су | У нас ще є час. | Még van időnk. | ⏳ | Kárpátalján van ки́ївський és місце́вий час: egy óra eltérés
+годи́на | óra (60 perc) | n.f | мн. годи́ни; 5 годи́н | Щодня́ я вчу́ся одну́ годи́ну. | Naponta egy órát tanulok. | ⏰ | a tanóra уро́к
+Котра́ годи́на? | Hány óra van? ; Mennyi az idő? | phr | | Ви́бачте, котра́ годи́на? | Elnézést, hány óra van? | | szó szerint: „hányadik óra?”
+За́раз дру́га годи́на. | Most két óra van. | phr | | Котра́ годи́на? – За́раз дру́га годи́на. | Hány óra van? – Most két óra van. | 🕑 | 1, 3, 4 óra: пе́рша, тре́тя, четве́рта
+пів на тре́тю | fél három | phr | | Вже пів на тре́тю, де Богда́н? | Már fél három, hol van Bohdan? | 🕝 | ugyanaz a logika, mint magyarul
+чверть на шо́сту | negyed hat | phr | | Ой, вже чверть на шо́сту! | Jaj, már negyed hat van! | | háromnegyed hat: за чверть шо́ста
+хвили́на | perc | n.f | мн. хвили́ни; 5 хвили́н | Я тут уже́ де́сять хвили́н. | Már tíz perce itt vagyok. | ⏱️ | ismerős innen: Одну́ хвили́нку!
+коли́ | mikor | adv | | Коли́ ти працю́єш? | Mikor dolgozol? | |
+О котрі́й годи́ні? | Hány órakor? ; Hánykor? | phr | | О котрі́й годи́ні сніда́нок? | Hány órakor van a reggeli? | | röviden: О котрі́й?
+о дру́гій годи́ні | két órakor ; kettőkor | phr | | За́втра уро́к о дру́гій годи́ні. | Holnap két órakor van az óra. | | 5–8-kor: о п’я́тій, о шо́стій, о сьо́мій, о во́сьмій
+о сьо́мій ве́чора | este hétkor | phr | | Конце́рт о сьо́мій ве́чора. | A koncert este hétkor van. | | 9–12-kor: о дев’я́тій, о деся́тій, об одина́дцятій, о двана́дцятій
+че́рез п’ять хвили́н | öt perc múlva | phr | | Я бу́ду че́рез п’ять хвили́н. | Öt perc múlva ott vagyok. | |
+че́рез годи́ну | egy óra múlva | phr | | Авто́бус че́рез годи́ну. | Egy óra múlva jön a busz. | |
+день | nap | n.m | мн. дні; 5 днів | Ми тут ті́льки два дні. | Csak két napig vagyunk itt. | | ismerős innen: До́брий день!
+сього́дні | ma | adv | | Сього́дні я не працю́ю. | Ma nem dolgozom. | |
+за́втра | holnap | adv | | За́втра магази́н зачи́нений. | Holnap zárva van a bolt. | | ismerős innen: До за́втра!
+Яки́й сього́дні день? | Milyen nap van ma? | phr | | Ви́бач, яки́й сього́дні день? | Bocs, milyen nap van ma? | 📅 |
+понеді́лок | hétfő | n.m | у понеді́лок | У понеді́лок я працю́ю. | Hétfőn dolgozom. | | по + неді́ля: „a vasárnap utáni”
+вівто́рок | kedd | n.m | у вівто́рок | Уро́к у вівто́рок, о шо́стій. | Az óra kedden van, hatkor. | | régi szóból: a „második” nap
+середа́ | szerda | n.f | у се́реду | У се́реду Яри́на не працю́є. | Szerdán Jarina nem dolgozik. | | a hét közepe, innen jön a magyar szerda is
+Сього́дні середа́. | Ma szerda van. | phr | | Ні, сього́дні середа́, а не четве́р. | Nem, ma szerda van, nem csütörtök. | | „van” itt sem kell
+четве́р | csütörtök | n.m | у четве́р | У четве́р база́р не працю́є. | Csütörtökön nincs nyitva a piac. | | a „negyedik”, mint a чоти́ри
+п’я́тниця | péntek | n.f | у п’я́тницю | Сього́дні вже п’я́тниця! | Ma már péntek van! | | az „ötödik”, mint a п’ять
+субо́та | szombat | n.f | у субо́ту | У субо́ту в нас го́сті. | Szombaton vendégeink lesznek. | |
+неді́ля | vasárnap | n.f | у неді́лю | За́втра неді́ля, вся сім’я́ вдо́ма. | Holnap vasárnap, otthon van az egész család. | | régen: „nem dolgozós” nap
+ти́ждень | hét (7 nap) | n.m | мн. ти́жні; 5 ти́жнів | У ме́не є ще ти́ждень. | Van még egy hetem. | 🗓️ | a hetes szám viszont сім
+на вихідни́х | hétvégén ; a hétvégén | phr | | На вихідни́х ми в селі́. | Hétvégén falun vagyunk. | | szó szerint: „a szabadnapokon”
+вра́нці | reggel | adv | | Вра́нці я п’ю ка́ву. | Reggel kávét iszom. | 🌅 |
+вдень | nappal ; napközben | adv | | Вдень ба́ба Га́нна тро́хи спить. | Napközben Hanna nagymama alszik egy kicsit. | ☀️ |
+уве́чері | este | adv | | Уве́чері Богда́н не ма́є ча́су. | Este Bohdan nem ér rá. | 🌙 | így is mondják: вве́чері
+у п’я́тницю вве́чері | péntek este | phr | | Що ти ро́биш у п’я́тницю вве́чері? | Mit csinálsz péntek este? | |
+у неді́лю вра́нці | vasárnap reggel | phr | | У неді́лю вра́нці всі ще сплять. | Vasárnap reggel még mindenki alszik. | |
+ра́но | korán | adv | | Шо́ста годи́на? Це ду́же ра́но! | Hat óra? Az nagyon korán van! | 🐓 |
+пі́зно | későn ; késő | adv | | Чому́ так пі́зно? | Miért ilyen későn? | |
+Вже пі́зно. | Már késő van. | phr | | Вже пі́зно, на добра́ніч! | Már késő van, jó éjszakát! | | ezzel udvariasan el lehet indulni haza
+Ти ма́єш час? | Ráérsz? ; Van időd? | phr | | Приві́т! Ти ма́єш час? | Szia! Ráérsz? | | udvariasan: Ви ма́єте час?
+Я за́раз не ма́ю ча́су. | Most nem érek rá. ; Most nincs időm. | phr | | Ви́бач, я за́раз не ма́ю ча́су. | Bocs, most nem érek rá. | |
+Коли́ вам зру́чно? | Mikor lenne jó önnek? ; Mikor alkalmas önnek? | phr | | Коли́ вам зру́чно? У субо́ту? | Mikor lenne jó önnek? Szombaton? | | tegezve: Коли́ тобі́ зру́чно?
+Мені́ підхо́дить. | Nekem jó. ; Nekem megfelel. | phr | | О шо́стій? Так, мені́ підхо́дить. | Hatkor? Igen, nekem jó. | 👍 |
+Я запі́знююся, ви́бач. | Késem, bocs. ; Bocs, elkések. | phr | | Де́сять хвили́н! Я запі́знююся, ви́бач. | Tíz perc! Késem, bocs. | 🏃 | udvariasan: ви́бачте
+До субо́ти! | Szombaton találkozunk! ; Viszlát szombaton! | phr | | Дя́кую за ка́ву, до субо́ти! | Köszönöm a kávét, szombaton találkozunk! | | ugyanígy: до понеді́лка, до середи́, до неді́лі
+
+## patterns
+Уро́к о {дру́гій}. = {Kettőkor} van az óra. | п’я́тій = Ötkor ; шо́стій = Hatkor ; во́сьмій = Nyolckor ; деся́тій = Tízkor
+У {субо́ту} я вдо́ма. = {Szombaton} otthon vagyok. | понеді́лок = Hétfőn ; се́реду = Szerdán ; четве́р = Csütörtökön ; неді́лю = Vasárnap
+За́раз {дру́га} годи́на. = Most {két} óra van. | тре́тя = három ; п’я́та = öt ; сьо́ма = hét ; двана́дцята = tizenkét
+За́раз пів на {тре́тю}. = Most fél {három} van. | четве́рту = négy ; шо́сту = hat ; во́сьму = nyolc ; деся́ту = tíz
+Ти ма́єш час {за́втра}? = Ráérsz {holnap}? | уве́чері = este ; у п’я́тницю = pénteken ; на вихідни́х = a hétvégén ; о шо́стій = hatkor
+Я бу́ду че́рез {п’ять хвили́н}. = {Öt perc} múlva ott vagyok. | де́сять хвили́н = Tíz perc ; дві хвили́ни = Két perc ; годи́ну = Egy óra ; дві годи́ни = Két óra
+
+## drills
+Уро́к о {дру́гій} годи́ні. = Két órakor van az óra. | дру́га ; дру́гу | „-kor”: о és -ій végződés
+За́раз {тре́тя} годи́на. = Most három óra van. | три ; тре́тій | „hányadik óra”: тре́тя
+Яри́на не працю́є в {се́реду}. = Jarina szerdán nem dolgozik. | середа́ ; середі́ | napnál у/в és tárgyeset
+Я вдо́ма в {неді́лю}. = Vasárnap otthon vagyok. | неді́ля ; неді́лі | -я helyett -ю
+За́раз пів на {шо́сту}. = Most fél hat van. | шо́ста ; шо́стій | пів на után -у a vége
+{Вра́нці} ми п’ємо́ чай. = Reggel teát iszunk. | Ра́нок ; Ра́нку | a „reggel” egy szó: вра́нці
+Я бу́ду че́рез {годи́ну}. = Egy óra múlva ott vagyok. | годи́на ; годи́ні | че́рез után tárgyeset
+До {субо́ти}, Богда́не! = Szombaton találkozunk, Bohdan! | субо́ту ; субо́та | до után birtokos eset
+
+## dialog | Saslik szombaton | Bohdan felhív, mert a hétvégén saslikot süt az udvaron. | Egyeztessetek napot és időpontot! | m
+P: Приві́т, Ма́рку! Ти ма́єш час у п’я́тницю? = Szia, Márk! Ráérsz pénteken?
+M: Pénteken dolgozol. Mondd meg neki! => Ні, у п’я́тницю я працю́ю. = Nem, pénteken dolgozom. | працю́ю
+O: Nem érsz rá. Kérdezz rá a szombatra! => Ні, я не ма́ю ча́су. А в субо́ту? = Nem, nem érek rá. És szombaton? | субо́ту
+P: До́бре, тоді́ в субо́ту! У нас шашлики́. = Jó, akkor szombaton! Saslik lesz.
+M: Szombaton ráérsz. Kérdezd meg, hánykor! => У субо́ту я ма́ю час. О котрі́й годи́ні? = Szombaton ráérek. Hány órakor? | котрі́й
+P: О пів на тре́тю. Ні, чека́й, о чверть на четве́рту! = Fél háromkor. Nem, várj, negyed négykor!
+M: Belezavarodtál. Kérd, hogy mondja még egyszer! => Ви́бач, ще раз, будь ла́ска. = Bocs, még egyszer, légy szíves. | раз
+O: Kérdezz vissza: fél három vagy negyed négy? => О пів на тре́тю чи о чверть на четве́рту? = Fél háromkor vagy negyed négykor? | пів ; чверть
+P: О чверть на четве́рту! Тобі́ зру́чно? = Negyed négykor! Jó neked?
+M: Mondd, hogy neked jó! => Так, мені́ підхо́дить. = Igen, nekem jó. | підхо́дить
+O: Neked ez korán van. Javasold az öt órát! => Тро́хи ра́но. А о п’я́тій? = Egy kicsit korán van. És ötkor? | п’я́тій >> О п’я́тій? Теж до́бре! = Ötkor? Az is jó!
+P: А Оле́на? Вона́ теж ма́є час? = És Olena? Ő is ráér?
+M: Olena szombaton nem dolgozik. Mondd meg neki! => Так, у субо́ту вона́ не працю́є. = Igen, szombaton nem dolgozik. | не ; працю́є
+P: Чудо́во! Бува́й! = Remek! Szia!
+M: Köszönj el úgy, hogy szombaton találkoztok! => До субо́ти, Богда́не! = Szombaton találkozunk, Bohdan! | субо́ти
+
+## story | Egy órával korábban | f
+Неді́ля. Обі́д у ба́би Га́нни о дру́гій. = Vasárnap van. Hanna nagymamánál kettőkor van az ebéd.
+На телефо́ні дру́га годи́на, і Марк уже́ тут. = A telefon két órát mutat, és Márk már ott is van.
+Але́ на столі́ ще нічо́го нема́є. = De az asztalon még nincs semmi.
+«Ма́рку, чому́ так ра́но? За́раз пе́рша!» – ка́же ба́ба Га́нна. = „Márk, miért ilyen korán? Egy óra van!” – mondja Hanna nagymama.
+Марк ду́має: «Як пе́рша? Вже дру́га!» = Márk gondolkodik: „Hogyhogy egy? Már kettő van!”
+«На телефо́ні час ки́ївський, а в нас місце́вий», – ка́же дід Степа́н. = „A telefonon kijevi idő van, nálunk meg helyi” – mondja Sztepan nagypapa.
+Місце́вий час таки́й, як в Уго́рщині. = A helyi idő ugyanaz, mint Magyarországon.
+«Ви́бачте, я ду́же ра́но!» = „Elnézést, nagyon korán jöttem!”
+«Нічо́го страшно́го! Ось пе́рший пирі́г, ще гаря́чий». = „Semmi baj! Itt az első pite, még forró.”
+Тепе́р у неді́лю Марк живе́ за ки́ївським ча́сом. = Azóta Márk vasárnaponként kijevi idő szerint él.
+q: Hány óra van a nagymamánál, amikor Márk megérkezik? | egy | kettő | három
+q: Miért jött Márk egy órával korábban? | a telefonja kijevi időt mutat | összekeverte a napokat | Olena rossz órát mondott
+q: Mit kap Márk, amiért korán jött? | egy forró pitét | egy üveg mézet | egy tányér levest

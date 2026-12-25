@@ -1,0 +1,105 @@
+# u23 | A ház és az udvar | A1 | 12
+goal: Körbevezetnek a házban, érted, mi hol van, és megdicséred az otthonukat.
+
+## grammar
+title: A birtokos eset a бі́ля, пі́сля, без, для, до, від után
+rule: Ezek után a szó végződése megváltozik. Nőnemben -а helyett -и: робо́та → пі́сля робо́ти. Semlegesben -о helyett -а: вікно́ → бі́ля вікна́. Hímnemben többnyire -а vagy -у: стіл → бі́ля стола́, центр → від це́нтру.
+table: alapalak | elöljáróval
+row: вікно́ | бі́ля вікна́
+row: робо́та | пі́сля робо́ти
+row: цу́кор | без цу́кру
+row: Оле́на | для Оле́ни
+row: ра́нок | від ра́нку
+ex: Лі́жко стої́ть бі́ля вікна́. = Az ágy az ablak mellett áll.
+ex: Це подару́нок для ма́ми. = Ez ajándék anyának.
+trap: Magyarul rag vagy névutó áll a szó után, ukránul elöljáró a szó előtt, és a szó vége is változik: без Оле́ни, nem без Оле́на.
+
+## items
+Захо́дьте, будь ла́ска! | Jöjjön be, tessék! ; Fáradjanak be! | phr | | О, це ви! Захо́дьте, будь ла́ска! | Ó, maguk azok! Fáradjanak be! | 🚪 |
+Почува́йтеся як удо́ма. | Érezze otthon magát! | phr | | Сіда́йте, почува́йтеся як удо́ма. | Üljön le, érezze otthon magát! | 🏠 |
+Мо́жна не роззува́тися. | Nem muszáj levenni a cipőt. | phr | | Захо́дьте, мо́жна не роззува́тися. | Jöjjön be, nem muszáj levenni a cipőt. | 👞 | sokan mégis leveszik; kapsz papucsot
+Ось твоя́ кімна́та. | Itt a szobád. | phr | | Ма́рку, ось твоя́ кімна́та. | Márk, itt a szobád. | |
+Як у вас зати́шно! | Milyen otthonos itt maguknál! | phr | | Ой, як у вас зати́шно! | Jaj, milyen otthonos itt maguknál! | 🛋️ | biztos siker dicséretnek
+кімна́та | szoba | n.f | мн. кімна́ти | У цій кімна́ті ду́же те́пло. | Ebben a szobában nagyon meleg van. | |
+Скі́льки у вас кімна́т? | Hány szobájuk van? | phr | | А скі́льки у вас кімна́т? | És hány szobájuk van? | |
+дім | ház ; otthon | n.m | мн. доми́; род. до́му | Наш дім невели́кий. | A házunk nem nagy. | 🏡 | otthonról: з до́му
+двір | udvar | n.m | мн. двори́; род. двору́ | Соба́ка бі́гає по двору́. | A kutya az udvaron szaladgál. | | kint: на дворі́
+сад | gyümölcsöskert ; kert | n.m | мн. сади́; род. са́ду | У саду́ є я́блука. | A kertben van alma. | 🌳 |
+по́верх | emelet ; szint | n.m | мн. по́верхи | Це тре́тій по́верх. | Ez a harmadik szint. | | a földszint: пе́рший по́верх
+на дру́гому по́версі | az első emeleten ; a második szinten | phr | | Ва́нна на дру́гому по́версі. | A fürdőszoba az emeleten van. | | a дру́гий по́верх nálunk az első emelet
+две́рі | ajtó | n.pl | род. двере́й | Две́рі вже зачи́нені. | Az ajtó már be van csukva. | 🚪 | ukránul mindig többes szám
+вікно́ | ablak | n.n | мн. ві́кна | Відкри́й вікно́, мені́ жа́рко. | Nyisd ki az ablakot, melegem van. | 🪟 |
+бі́ля вікна́ | az ablak mellett ; az ablaknál | phr | | Мій стіл бі́ля вікна́. | Az asztalom az ablak mellett van. | |
+бі́ля | mellett ; közelében | prep | | Кіт спить бі́ля двере́й. | A macska az ajtó mellett alszik. | |
+бі́ля на́шого буди́нку | a házunk mellett | phr | | Зупи́нка бі́ля на́шого буди́нку. | A megálló a házunk mellett van. | |
+лі́жко | ágy | n.n | мн. лі́жка | Яке́ вели́ке лі́жко! | Milyen nagy ágy! | 🛏️ |
+ша́фа | szekrény | n.f | мн. ша́фи | Моя́ соро́чка в ша́фі. | Az ingem a szekrényben van. | |
+Рушники́ в ша́фі. | A törülközők a szekrényben vannak. | phr | | Ми́йся, рушники́ в ша́фі. | Mosakodj meg, törülköző a szekrényben. | |
+стіле́ць | szék | n.m | мн. стільці́; род. стільця́ | Тут ще оди́н стіле́ць. | Itt van még egy szék. | 🪑 |
+холоди́льник | hűtő | n.m | мн. холоди́льники | Молоко́ вже в холоди́льнику. | A tej már a hűtőben van. | |
+ва́нна | fürdőszoba ; kád | n.f | мн. ва́нни | Де у вас ва́нна? | Hol van maguknál a fürdőszoba? | 🛁 |
+туале́тний папі́р | vécépapír | phr | | Ви́бачте, де туале́тний папі́р? | Elnézést, hol a vécépapír? | 🧻 |
+ключ | kulcs | n.m | мн. ключі́; род. ключа́ | Ось ключ від кварти́ри. | Itt a lakáskulcs. | 🔑 |
+Де мої́ ключі́? | Hol vannak a kulcsaim? | phr | | Ой, де мої́ ключі́? | Jaj, hol vannak a kulcsaim? | |
+сві́тло | világítás ; villany ; fény | n.n | | У на́шій кімна́ті є сві́тло. | A szobánkban van villany. | 💡 | nincs áram: нема́є сві́тла
+Увімкни́ сві́тло, будь ла́ска. | Kapcsold fel a villanyt, kérlek! | phr | | Тут те́мно, увімкни́ сві́тло, будь ла́ска. | Itt sötét van, kapcsold fel a villanyt, kérlek! | |
+Ви́мкни телеві́зор. | Kapcsold ki a tévét! | phr | | Вже пі́зно, ви́мкни телеві́зор. | Már késő van, kapcsold ki a tévét! | 📺 |
+для | -nak, -nek ; számára | prep | | Ця кімна́та для госте́й. | Ez a vendégszoba. | |
+Це для вас. | Ez magának van. ; Ez az önöké. | phr | | Марі́є, це для вас. | Marija, ez a magáé. | 🎁 | ajándék átadásakor
+без | nélkül | prep | | Я не мо́жу без ка́ви. | Nem tudok kávé nélkül élni. | |
+без те́бе | nélküled | phr | | Мені́ ну́дно без те́бе. | Unatkozom nélküled. | 💔 |
+від | -tól, -től | prep | | Це лист від ба́би. | Ez egy levél a nagymamától. | |
+від ра́нку до ве́чора | reggeltől estig | phr | | Та́то працю́є від ра́нку до ве́чора. | Apa reggeltől estig dolgozik. | |
+недале́ко від це́нтру | nem messze a központtól | phr | | Ми живемо́ недале́ко від це́нтру. | A központtól nem messze lakunk. | |
+пі́сля | után | prep | | Пі́сля сніда́нку ми йдемо́ гуля́ти. | Reggeli után sétálni megyünk. | |
+пі́сля обі́ду | ebéd után ; délután | phr | | Пі́сля обі́ду дід спить. | Ebéd után nagypapa alszik. | |
+пі́сля робо́ти | munka után | phr | | Я прийду́ пі́сля робо́ти. | Munka után jövök. | |
+свій | saját ; a magáé | pron | своя́, своє́, свої́ | Богда́н ма́є свою́ кімна́ту. | Bohdannak saját szobája van. | | mindig az alanyra utal vissza
+Цю ха́ту будува́в дід. | Ezt a házat nagypapa építette. | phr | | Цю ха́ту будува́в дід Степа́н. | Ezt a házat Sztepan nagypapa építette. | 🔨 | ха́та: falusi ház
+
+## patterns
+Кіт спить бі́ля {вікна́}. = A macska {az ablak} mellett alszik. | лі́жка = az ágy ; ша́фи = a szekrény ; холоди́льника = a hűtő ; двере́й = az ajtó
+Я прийду́ пі́сля {робо́ти}. = {Munka} után jövök. | обі́ду = Ebéd ; уро́ку = Az óra ; футбо́лу = A foci ; конце́рту = A koncert
+Це для {Оле́ни}. = Ez {Olenának} van. | ма́ми = anyának ; та́та = apának ; Марі́йки = Marijkának ; ба́би = a nagymamának
+Я не мо́жу без {ка́ви}. = Nem tudok {kávé nélkül} élni. | те́бе = nélküled ; телефо́ну = telefon nélkül ; му́зики = zene nélkül ; ча́ю = tea nélkül
+Наш дім недале́ко від {це́нтру}. = A házunk nincs messze {a központtól}. | шко́ли = az iskolától ; вокза́лу = az állomástól ; рі́чки = a folyótól ; це́ркви = a templomtól
+
+## drills
+Мій стіл бі́ля {вікна́}. = Az asztalom az ablak mellett van. | вікно́ ; вікні́ | бі́ля után birtokos: -а
+Я прийду́ пі́сля {робо́ти}. = Munka után jövök. | робо́та ; робо́ту | пі́сля után -и
+Чай без {цу́кру}, будь ла́ска. = Teát cukor nélkül, kérem. | цу́кор ; цу́кром | без után birtokos
+Це подару́нок для {ма́ми}. = Ez ajándék anyának. | ма́ма ; ма́му | для után -и
+Ми живемо́ недале́ко від {це́нтру}. = A központtól nem messze lakunk. | центр ; це́нтрі | від után birtokos: -у
+Від {ра́нку} до ве́чора ми на горо́ді. = Reggeltől estig a veteményesben vagyunk. | ра́нок ; вра́нці | від után birtokos
+Я не мо́жу без {те́бе}. = Nem tudok nélküled élni. | ти ; тобі́ | без után: те́бе
+Васи́ль ма́є {свій} ключ. = Vaszilnak saját kulcsa van. | своя́ ; своє́ | ключ hímnemű
+
+## dialog | Házbemutató | Most alszol először Olena szüleinél. Marija körbevezet. | Dicsérd meg a házat, add át az ajándékot, és kérdezd meg, amire kíváncsi vagy. | f
+P: Захо́дь, Ма́рку! Почува́йся як удо́ма. = Gyere be, Márk! Érezd otthon magad!
+M: Köszönd meg, és mondd, milyen otthonos náluk! => Дя́кую, як у вас зати́шно! = Köszönöm, milyen otthonos itt maguknál! | зати́шно
+P: Дя́кую! А що це в те́бе? = Köszönöm! És az mi nálad?
+M: Mondd, hogy ez neki van! => Це для вас. = Ez a magáé. | для вас >> Ой, не тре́ба було́! = Jaj, nem kellett volna!
+P: Ході́мо. Ось твоя́ кімна́та, на дру́гому по́версі. = Gyere. Itt a szobád, az emeleten.
+M: Kérdezd meg, hány szobájuk van! => А скі́льки у вас кімна́т? = És hány szobájuk van? | кімна́т
+P: П’ять. Цю ха́ту будува́в дід. = Öt. Ezt a házat nagypapa építette.
+M: Mondd, hogy nagyon szép a ház! => Ду́же га́рний дім! = Nagyon szép ház! | га́рний >> Дя́кую! = Köszönöm!
+O: Kérdezd meg, hol a fürdőszoba! => А де у вас ва́нна? = És hol van a fürdőszoba? | ва́нна
+P: Ва́нна бі́ля твоє́ї кімна́ти, рушники́ в ша́фі. = A fürdőszoba a szobád mellett van, a törülközők a szekrényben.
+M: Kérd meg, hogy ismételje el lassabban! => Повторі́ть, будь ла́ска, пові́льніше. = Ismételje el lassabban, kérem! | повторі́ть ; пові́льніше
+P: Ва́нна — тут. Рушники́ — там, у ша́фі. = Fürdőszoba: itt. Törülközők: ott, a szekrényben.
+M: Mondd, hogy most már érted! => Тепе́р розумі́ю, дя́кую. = Most már értem, köszönöm. | розумі́ю >> Відпочива́й, пі́сля обі́ду поба́чиш сад. = Pihenj, ebéd után megnézed a kertet.
+
+## story | Hol a kulcs? | m
+Васи́ль шука́є ключі́. = Vaszil a kulcsait keresi.
+Він ди́виться в ша́фі й бі́ля лі́жка. = Megnézi a szekrényben és az ágy mellett.
+«Без ключі́в я не пої́ду!» — ка́же він. = „Kulcs nélkül nem megyek!” – mondja.
+Марі́я шука́є на ку́хні. = Marija a konyhában keresi.
+Марк шука́є у дворі́ й у саду́. = Márk az udvaron és a kertben keresi.
+Ключі́в ніде́ нема́є. = A kulcs sehol sincs.
+Ра́птом Марк відкрива́є холоди́льник. = Márk hirtelen kinyitja a hűtőt.
+Ключі́ лежа́ть бі́ля смета́ни. = A kulcs ott fekszik a tejföl mellett.
+Васи́ль до́вго ди́виться на них. = Vaszil sokáig nézi.
+«Це не я, це кіт!» — ка́же він. = „Ez nem én voltam, hanem a macska!” – mondja.
+q: Mit keres Vaszil? | a kulcsát | a telefonját | a pénzét
+q: Hol találják meg? | a hűtőben | a szekrényben | a kertben
+q: Kit okol Vaszil? | a macskát | Márkot | Mariját

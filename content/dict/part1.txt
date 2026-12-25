@@ -1,0 +1,2000 @@
+1	nem
+2	mi
+3	ti; ön, maga
+4	lenni
+5	mi; ami
+6	hogy
+7	ő (férfi); az
+8	tudni; ismerni
+9	ez (a)
+10	tudni (vmit megtenni), -hat/-het
+11	ez
+12	ők
+13	nesze!, tessék!
+14	nesze, itt van
+15	vmin, vmire
+16	az enyém, -m (saját)
+17	amott; ni, íme
+18	ez (az)
+19	nem; sem
+20	ő (nő); az
+21	gyűrni, összegyűrni
+22	tehát, hát; de
+23	így; úgy; annyira
+24	igen
+25	mondani, megmondani
+26	itt
+27	vkinek, vmi számára
+28	egy; egyedül
+29	vmiről, vkiről
+30	ilyen, olyan
+31	akarni
+32	gondolni; gondolkodni
+33	a tied, -d (saját)
+34	milyen; melyik; amelyik
+35	-
+36	vmihez, vhova; vmeddig
+37	dó (hang)
+38	saját (maga)
+39	ha
+40	még
+41	ember
+42	ki; aki
+43	vmin, vmi szerint; vmiért (menni)
+44	adni
+45	a tietek; az öné
+46	ő (semleges); az
+47	az (a)
+48	birtokolni, van vmije; kell
+49	akarni
+50	vmi mögött, túl; vmiért
+51	miféle (що за)
+52	mellette (szavazni)
+53	már
+54	megcsinálni
+55	jak
+56	egyszerűen; egyenesen
+57	egyenest vmibe, vmi felé
+58	csinálni, tenni
+59	látni
+60	a miénk, -nk (saját)
+61	gyí!; na!
+62	-
+63	nap
+64	akkor, hát
+65	hol ... hol; akkor
+66	na!, nos
+67	na, hát
+68	vmitől, vkitől
+69	beszélni; mondani
+70	minden
+71	egész, az összes
+72	idő
+73	egyre; mindig
+74	de még mennyire
+75	ugyan már!, na de!
+76	de
+77	íme; hát ez
+78	ahogy; mint; amikor
+79	hogyan; mint
+80	hát, hogyisne
+81	menni, jönni
+82	mondani
+83	adni, odaadni
+84	elmenni, elindulni
+85	anya, anyu
+86	ott (bizony)
+87	ott
+88	igazság
+89	megköszönni, köszönetet mondani
+90	már
+91	jól; rendben
+92	hogy (bárcsak)
+93	hogy, azért hogy
+94	egész, az összes
+95	most
+96	íme, itt van
+97	maga (ő maga); egyedül
+98	lobogni, lengeni
+99	vmin át; vmi miatt; vmennyi múlva
+100	vmi nélkül
+101	az
+102	barát
+103	élet
+104	akkor
+105	pedig, viszont
+106	hát, ugyan (nyomatékosító)
+107	alkalom, -szor/-szer
+108	kettő
+109	rendben, jól van
+110	lehet, szabad
+111	szeretni
+112	megtalálni
+113	év
+114	jó; jószívű
+115	kéz; kar
+116	fiú, srác
+117	őt; az ő ...-a (nőé)	її́
+118	őt; az ő ...-a (férfié)
+119	köteles; kell neki
+120	kérni
+121	szia; üdvözlet
+122	még ... is, sőt
+123	soha
+124	-na, -ne (feltételes)
+125	vajon; -e
+126	vagy; hogy ... -e
+127	vmiből, vhonnan; vmivel
+128	-
+129	nincs
+130	nagyon
+131	miért
+132	és; de
+133	hát, bizony
+134	érteni
+135	is, szintén
+136	segíteni
+137	hallani
+138	valami
+139	aztán, később
+140	hol
+141	ugyan már, dehogy
+142	megjönni, megérkezni
+143	-
+144	kell
+145	elvenni, megfogni
+146	megbocsátani
+147	vagy
+148	nagy
+149	isten
+150	visszatérni; megfordulni
+151	hely
+152	valaki
+153	nézni
+154	ide
+155	beszélni (egy kicsit), megbeszélni
+156	vmiből, vhonnan; vmivel
+157	valamiért, valahogy
+158	autó; gép
+159	dolgozni; működni
+160	vmihez (ütni), vminek
+161	jólét, boldogulás
+162	rendben, jól
+163	járni, menni
+164	szükséges, kell
+165	emu
+166	férfi; férj
+167	mindig
+168	fiútestvér
+169	ma
+170	hé!
+171	kedvesség; szívesség
+172	pontosan; biztosan
+173	gyerek
+174	ügy, dolog
+175	élni; lakni
+176	most, mindjárt
+177	szó
+178	semmi
+179	több; jobban, inkább
+180	vmi fölött
+181	apa
+182	várni
+183	tudni (képes lenni), bírni
+184	probléma, gond
+185	vissza, hátra
+186	új
+187	úr
+188	kicsit, egy kevés
+189	kell, szükséges
+190	más, másik
+191	megbocsátani
+192	valamilyen
+193	meglátni
+194	doktor, orvos
+195	hallgatni
+196	kötet
+197	nő; feleség
+198	senki
+199	apu, apa
+200	dolog, tárgy
+201	halál
+202	újra, megint
+203	elnök, vezető
+204	mert
+205	hiszen
+206	megérteni
+207	fia vkinek, fiú
+208	megkapni
+209	enni
+210	mindenki
+211	aztán, utána
+212	holnap
+213	ideje (vminek); évszak
+214	félni
+215	megtörténni
+216	állni
+217	maga (a), pont az; leg-	са́мий
+218	persze, hogyne
+219	gondolni egyet, átgondolni
+220	második
+221	jó
+222	kénytelen lenni, muszáj
+223	kimenni; kiszállni
+224	talán, lehet
+225	kicsi
+226	elfelejteni
+227	elvinni, elvenni
+228	első
+229	egyenesen
+230	föld
+231	megmutatni
+232	csodásan, remekül
+233	sir, uram
+234	csak
+235	csak (éppen)
+236	gondolni, találgatni
+237	-
+238	tetszeni
+239	hova
+240	természetesen; szokás szerint
+241	megnézni, ránézni
+242	otthagyni, hagyni
+243	bódé; kutyaház
+244	mikor
+245	amikor; ha
+246	menni (járművel), utazni
+247	megölni
+248	szép; jó
+249	készülni (vmire); összegyűlni
+250	figyelem
+251	világ
+252	csak
+253	csak
+254	de, csak; amint
+255	lány
+256	maradni
+257	tűnni, látszani
+258	kész
+259	miért, minek
+260	nagykövet
+261	ház; otthon
+262	pénz
+263	aludni
+264	megölni
+265	elkezdeni
+266	elég
+267	egész, az összes
+268	tartani, fogni
+269	elmenni (járművel), elutazni
+270	vmi fölött
+271	sok
+272	meghalni
+273	megvenni
+274	ha (volna)
+275	város
+276	erő
+277	igyekezni, próbálni
+278	egyszer
+279	ha már
+280	hasonló
+281	haza
+282	jóga
+283	szám; szoba (szállodában)
+284	elhozni
+285	válni vmivé; megállni
+286	megengedni
+287	élő, eleven
+288	király
+289	világosan; értem
+290	ördög
+291	szem
+292	láb
+293	munka
+294	nincs
+295	víz
+296	utolsó
+297	minek, miért
+298	menni
+299	óra; idő
+300	talán, valószínűleg
+301	éjszaka
+302	keresni
+303	épület, ház
+304	innen
+305	semmi
+306	visszatérni
+307	hamarosan
+308	izzadság
+309	erős, izmos
+310	sok, sokat
+311	rendben, normálisan
+312	minden egyes, mindegyik
+313	is, szintén
+314	mister, úr
+315	tartani vminek, vélni
+316	-
+317	hinni
+318	ajtó
+319	megtalálni; rátörni (érzés)
+320	előfordulni; lenni (néha)
+321	három
+322	-
+323	perc
+324	istenem!
+325	asszony, hölgy	па́ні
+326	kinézni (vhogyan); kikukucskálni
+327	vér
+328	téma
+329	iskola
+330	rend
+331	terv
+332	megpróbálni; megkóstolni
+333	feleség
+334	oda
+335	fenék, alj
+336	meghallgatni; szót fogadni
+337	vég
+338	jog
+339	megírni
+340	ezért; mert
+341	ezelőtt; ezért
+342	a mieink
+343	telefon
+344	elküldeni
+345	játszani
+346	egyik sem, semmilyen
+347	kedves; bármelyik
+348	régen, rég
+349	helyesen, jól
+350	egyáltalán; teljesen
+351	látvány, kinézet; fajta
+352	következő
+353	hívni
+354	haver, csávó	чува́к
+355	nagyobb
+356	kés
+357	pápa; apu
+358	lánytestvér; nővér (ápoló)
+359	robot
+360	hét (7 nap)
+361	fertőzés; dög (szitok)
+362	azért
+363	-
+364	mindenki; mind
+365	-
+366	vmi alatt, alá
+367	valóban, tényleg
+368	hét (7)
+369	előre
+370	persze, természetesen
+371	csak úgy (magának)
+372	-
+373	zajlani, történni
+374	anya
+375	ülni
+376	út
+377	igazi, valódi
+378	honnan
+379	átmenni, elhaladni; elmúlni
+380	kérdés
+381	biztos (vmiben), magabiztos
+382	elhinni
+383	otthon
+384	eleje, elülső rész
+385	meleg (férfi)
+386	egyetlen
+387	jobb
+388	drága
+389	várni (egy kicsit)
+390	esély
+391	könyv
+392	maradni
+393	remélni
+394	történet; történelem
+395	vagyis, tehát
+396	mint (-nál)
+397	egyáltalán; általában
+398	a jobb (dolog)
+399	eldönteni; megoldani
+400	-
+401	hé!
+402	vmi előtt
+403	megbocsátani
+404	érezni
+405	Úr (Isten)
+406	-
+407	odaadni, visszaadni
+408	segítség
+409	csodás, remek
+410	jobb (oldali); igaza van
+411	béke
+412	kimenni; kijönni
+413	kénytelen lenni (kellett)
+414	típus; alak (ember)
+415	venni, elvenni; fogni
+416	megtudni
+417	jaj!; ó!
+418	öreg, régi
+419	abbahagyni, megszűnni
+420	pár; gőz
+421	megérkezni (járművel)
+422	ok
+423	jaj!, ó!
+424	szoba
+425	szív
+426	mennyi, hány
+427	jelenteni
+428	majdnem
+429	rendőrség
+430	olvasni
+431	vmi után
+432	utána, később
+433	játék
+434	valójában
+435	csapat; parancs
+436	írni
+437	megtörténni, adódni
+438	örül, boldog (vminek)
+439	gyorsan
+440	mennyit, mennyi
+441	visszaadni; elfordítani
+442	a többiek, mások
+443	szmog
+444	jobban; inkább
+445	pillanat
+446	elmesélni
+447	levezetni; kikísérni; eltölteni
+448	gondolat; vélemény
+449	legjobb
+450	együtt
+451	megkérni
+452	erősen, nagyon
+453	fegyver
+454	másodperc
+455	álom; alvás
+456	jelenteni (vmit)
+457	megengedni
+458	tényleg?, csakugyan
+459	valóban, tényleg
+460	halló!
+461	egyelőre, addig
+462	amíg
+463	vmi között
+464	venni, elvenni
+465	ötlet
+466	rápillantani
+467	elveszíteni
+468	jönni, járni vhova
+469	semmilyen
+470	saját
+471	az övék, ...-uk
+472	ördög, fene
+473	hónap; hold
+474	háziasszony, gazdasszony
+475	üdvözölni; gratulálni
+476	némely, egyes
+477	megmenteni
+478	kicsi, kis
+479	vezetni
+480	talán bizony?; csak nem?
+481	hacsak nem
+482	orvos
+483	út, útvonal
+484	-
+485	eset
+486	rész
+487	megtudni; felismerni
+488	maradni
+489	ezer
+490	háború
+491	-
+492	csak hogy; csak legyen
+493	nevezni, hívni
+494	minden
+495	darab; izé, dolog
+496	túlságosan
+497	hadd, -jon/-jen
+498	odavezetni, elhozni
+499	kapitány
+500	inni
+501	bemenni, benézni (vkihez)
+502	visszatérni; fordulni
+503	sokáig
+504	néhány
+505	boldog; szerencsés
+506	isteni, Isten ...-a
+507	vmit illetően
+508	más (dolog)
+509	aha; ja
+510	aha!
+511	-
+512	este
+513	abbahagyni, megszüntetni
+514	vmi mellett
+515	főzni, készíteni
+516	kezdeni
+517	film
+518	elvinni, elvenni
+519	becsület; megtiszteltetés
+520	kóla
+521	-
+522	mindenki
+523	kifizetni
+524	azonnal, sürgősen
+525	-
+526	ketten, kettő
+527	tartani
+528	bármilyen, akármelyik
+529	rossz
+530	karó, cölöp
+531	amott, ni
+532	messze
+533	telefonálni; csengetni
+534	sor
+535	nép
+536	befejezni
+537	szúrni; aprítani (fát)
+538	test
+539	meghalni
+540	szex
+541	atya, apa
+542	kisfiú
+543	nehezen, nehéz
+544	megnevezni, nevet adni
+545	foglalkozni (vmivel)
+546	megváltoztatni; lecserélni
+547	könnyen, könnyű
+548	eldobni; elhagyni
+549	bemenni, beugrani (vkihez)
+550	oldal
+551	egész, ép
+552	felhívni (telefonon)
+553	mozogni
+554	meghallani
+555	ország
+556	négy
+557	folytatni
+558	futni, szaladni
+559	ígérni
+560	rosszul
+561	beszélgetni
+562	ó!, ah!
+563	kulcs; forrás (vízé)
+564	megvárni, várni egy kicsit
+565	leülni; beszállni
+566	bolt, üzlet
+567	-
+568	hajó
+569	viszontlátás; randi
+570	komolyan
+571	biztosan; valószínűleg
+572	bíróság
+573	kinyitni; felfedezni
+574	szeretni (szerelemmel)
+575	kutya
+576	vmi kedvéért, miatt
+577	cella; kamera
+578	lőni
+579	tíz
+580	bekerülni, eljutni
+581	otthon
+582	aggódni, izgulni
+583	spratt (kis hal)
+584	leülni; beszállni
+585	menőn; meredeken
+586	kár, veszteség	шко́да
+587	várni
+588	rendszer
+589	-
+590	utca
+591	sajnálat
+592	csendben, halkan
+593	fizetni
+594	kíséret
+595	tehát
+596	hát, szóval
+597	ügyvéd
+598	áldozat
+599	tag
+600	kedves
+601	asztal
+602	kérdezni
+603	megállni
+604	ellenőrizni, megnézni
+605	teli, teljes
+606	gyorsabban
+607	hang; szavazat
+608	sajnos, kár
+609	megmenteni
+610	elfogadni; fogadni; bevenni
+611	átadni
+612	kutya
+613	oldal; fél
+614	létezni
+615	díszkíséret
+616	valahogy
+617	remekül, nagyszerűen
+618	megállítani
+619	valami, egy s más
+620	biztonság
+621	vacsora
+622	millió
+623	gyűlölni
+624	hír, újság
+625	letenni, odaállítani
+626	megjelenni
+627	elnök
+628	veteményeskert	горо́д
+629	végre
+630	eladni
+631	egyre; mindig
+632	megkérdezni
+633	vminél; vki jelenlétében
+634	fa
+635	katona
+636	elmenekülni, megszökni
+637	elküldeni (ide)
+638	feküdni
+639	nagyszerűen; jó erősen
+640	túlságosan
+641	ölni
+642	ügynök
+643	kívánni
+644	gyönyörű, nagyszerű
+645	kapaszkodni; tartani magát
+646	hé!, hahó!
+647	lakás
+648	árfolyam; tanfolyam
+649	arc
+650	teljesen, abszolút
+651	felkelni, felállni
+652	kissé, valamelyest
+653	megtetszeni
+654	pont, éppen
+655	éppen, pontosan
+656	rápillantani
+657	tovább
+658	visszaadni, visszahozni
+659	jó barát, haver
+660	gyakran
+661	törvény
+662	elmesélni
+663	használni, felhasználni
+664	központ
+665	megkívánni, akarni kezdeni
+666	találkozás, találkozó
+667	sziget
+668	társaság; cég
+669	csoport
+670	ágy
+671	-
+672	válasz
+673	elhaladni, átmenni; elmúlni
+674	helyesen; hűen
+675	sör
+676	nyomozó; krimi
+677	jó (a rossz ellentéte); holmi
+678	elhagyni
+679	sajnos, kár
+680	jobbra
+681	étel, ennivaló
+682	mint; minél
+683	találkozni, viszontlátni egymást
+684	vmi ellen; vmivel szemben
+685	ellene
+686	fal
+687	szabad
+688	szépen; jól
+689	levél
+690	megsemmisíteni
+691	válni vmivé; odaállni
+692	odamenni; megfelelni (jó lesz)
+693	fél (vminek a fele)
+694	megnyugodni
+695	levenni; kivenni; filmezni
+696	zene; muzsikus (музи́ка)
+697	érdekesen, érdekes
+698	hát, tehát
+699	ezért, így hát
+700	tegnap
+701	mindkettő
+702	halott
+703	-
+704	erős
+705	ráküldeni, rázúdítani
+706	hadd, -jon/-jen
+707	hazudni
+708	ellenség
+709	találkozni
+710	hordani, viselni
+711	szabály
+712	kórház
+713	dicsőség; hírnév
+714	hívni (orvost); kiváltani
+715	választás
+716	gyilkosság
+717	fogalom
+718	idősebb
+719	szerelem; szeretet
+720	tanács
+721	mesélni
+722	klub
+723	állapot
+724	verekedni; harcolni; verni (szív)
+725	férfi
+726	hű!, ejha!
+727	letenni, lefektetni
+728	elég, eléggé
+729	kávé
+730	bolygó
+731	fő, legfontosabb
+732	kellemesen; örvendek
+733	elővenni; megszerezni
+734	barátnő
+735	küzdeni, harcolni
+736	tudni, érteni (vmihez)
+737	befogni a száját
+738	le, lefelé
+739	nincs kit (+ ige)
+740	mód
+741	hegy
+742	lista
+743	először, eleinte
+744	kezdet, eleje
+745	becsületesen; őszintén
+746	lélek
+747	osztály
+748	pasas, fickó
+749	bár; legalább
+750	bár, habár
+751	buli, összejövetel
+752	furcsa
+753	csendesedni
+754	hadsereg
+755	furcsán, furcsa
+756	meginni; inni (egy pohárral)
+757	piros, vörös
+758	dörzsölni; reszelni
+759	uralkodni, irányítani
+760	-
+761	nyugodtan
+762	elég!, elég volt
+763	ló
+764	elmagyarázni
+765	beszélgetés
+766	bácsi, nagybácsi
+767	válaszolni; megfelelni
+768	he?, mi?
+769	biztos; bizonyos
+770	-
+771	múlt, múltbeli
+772	segíteni
+773	viccelni
+774	hm
+775	helyzet
+776	további
+777	hölgy; dáma (kártya)
+778	tűz
+779	néha
+780	vmin kívül
+781	kitalálni
+782	vidáman
+783	aggódni; átélni
+784	hibás, vétkes; tartozik
+785	öltöny; kosztüm
+786	értelem
+787	elengedni
+788	dal
+789	hiba
+790	kislány
+791	rock (zene); végzet
+792	eltűnni
+793	szörnyű
+794	csak nem?, tényleg?
+795	igaz(a van); adóvevő
+796	megismerkedni
+797	nap (égitest)
+798	félelem
+799	nyom
+800	bab
+801	először
+802	tóga
+803	kiszabadítani; elbocsátani
+804	mégis, csak
+805	meghalni, odaveszni
+806	kábítószer
+807	szörnyen, félelmetes
+808	ha!
+809	fontos(, hogy)
+810	hang
+811	számla; (mérkőzés) állása
+812	a maradék; visszajáró
+813	forma; egyenruha; űrlap
+814	szálloda
+815	nyugat; rendezvény, intézkedés
+816	nyelv; beszéd
+817	nyugalom
+818	asszony, hölgy
+819	buta, hülye
+820	hangzani, szólni
+821	sírni
+822	parancs; utasítás
+823	az öreg
+824	ész
+825	név, keresztnév
+826	ajándékozni
+827	elmenni, eltakarodni; felmászni
+828	megkérdezni
+829	információ
+830	döntés; megoldás
+831	kiabálni
+832	óvatosan
+833	család
+834	vessző; kóma
+835	halott
+836	az új (dolog)
+837	ablak
+838	lord
+839	üzenet; közlemény
+840	csillag
+841	nyilvánvalóan
+842	sikerülni; folyamodni (vmihez)
+843	felkelni, felállni
+844	hosszú
+845	dollár
+846	hat
+847	ész, értelem
+848	percecske
+849	valahol (talán)
+850	valahol
+851	megváltozni
+852	találkozgatni; járni vkivel
+853	esküdözni
+854	fénykép, fotó
+855	hova tenni
+856	szokásos, átlagos
+857	ég, égbolt
+858	ujj
+859	valaha; egyszer majd
+860	kevés
+861	busz
+862	világegyetem
+863	lehetőség
+864	vécé, mosdó
+865	harmadik
+866	uh!, hú!
+867	szellem, lélek
+868	vkinek a lánya
+869	befejeződni, véget érni
+870	repülőgép
+871	mintha
+872	mintha
+873	jel, jelzés
+874	megbízni (vkiben)
+875	kapni
+876	elolvasni
+877	kényszeríteni, rávenni
+878	ajándék
+879	megnyerni, nyerni
+880	igazgató
+881	fájdalom
+882	fontos
+883	kijárat; megoldás
+884	szerelem
+885	születés
+886	sötét
+887	halom, rakás
+888	tiszta
+889	érdemes; kellene
+890	maradni
+891	győzni, legyőzni
+892	még mindig, mostanáig
+893	elnézést kérni
+894	későn
+895	tea
+896	emberi
+897	menekülni, szökni
+898	lépés
+899	énekelni
+900	reggel
+901	elmenni, félreállni
+902	mrs., asszony
+903	létrehozni
+904	cél
+905	ellopni
+906	szörnyű, ijesztő
+907	száz
+908	reggel
+909	érezni magát
+910	sors
+911	szerep
+912	hős
+913	ellenőrzés, kontroll
+914	közölni, értesíteni
+915	egyszerű
+916	jel
+917	tartozni (vkihez)
+918	valaha; majd egyszer
+919	lehetetlen
+920	állat
+921	bejegyzés; felvétel
+922	valami, bármi
+923	fehér
+924	cím (lakcím)
+925	bezárni
+926	műtét; művelet
+927	show, műsor
+928	második fogás; a második
+929	elengedni, átengedni; lekésni
+930	hiba, bűn (vkié)
+931	mező
+932	jó éjszakát
+933	elkezdődni
+934	ördög, fene
+935	eredmény
+936	különleges
+937	nemzetség; nem (nyelvtani)
+938	térkép; kártya
+939	vinni, cipelni
+940	jövevény, máshonnan jött
+941	sokkal
+942	hatalom
+943	érzés
+944	garas, fillér
+945	jelentés; jelentőség
+946	annyira
+947	remény
+948	kikísérni; tölteni (időt)
+949	állomány (dolgozók); állam (USA)
+950	szép
+951	fogadni; bevenni (gyógyszert)
+952	szabadság
+953	seb
+954	beleegyezik; egyetért
+955	étterem
+956	nevetni
+957	haj
+958	okos
+959	árulni, eladni
+960	ütni, verni
+961	találkozni; fogadni (vkit)
+962	nehéz
+963	időjárás
+964	őrmester
+965	mindketten
+966	lenni, található
+967	titok
+968	sebecske
+969	óra (tanóra); lecke
+970	dobálni
+971	miss, kisasszony
+972	például
+973	odamenni; illeni, megfelelni
+974	észrevenni
+975	válaszolni
+976	helytelenül, rosszul
+977	bár; legalább
+978	bár, habár
+979	sor (várakozók); műszak	черга́
+980	megbirkózni (vmivel)
+981	elképzelni
+982	megegyezni, megbeszélni
+983	derék fiú; ügyes!
+984	fény; villany
+985	szolgálat; munka
+986	először (életében)
+987	fog
+988	felemelni, felvenni
+989	tenni, állítani
+990	meghívni
+991	nekilátni (vminek)
+992	hagyni, otthagyni
+993	bemutatni
+994	templom
+995	elküldeni, feladni
+996	kapaszkodni; tartani magát
+997	mennyire
+998	vezetni (kézen; autót)
+999	vkinek a lánya
+1000	ebéd
+1001	ölni, gyilkolni
+1002	fájni
+1003	viccesen, vicces
+1004	látszik, látható
+1005	-
+1006	professzor
+1007	rang; mód
+1008	fordítás
+1009	konyha
+1010	agy
+1011	évad, szezon
+1012	elképzelni, képzelni
+1013	tájszólás; beszédzaj
+1014	várni (egy kicsit)
+1015	levegő
+1016	vicc, tréfa
+1017	személy
+1018	bent, belül
+1019	tény
+1020	valaki, bárki
+1021	mindenféle, bármely
+1022	éjjel
+1023	repülni
+1024	múlt
+1025	megtanítani
+1026	legalábbis
+1027	hihetetlenül
+1028	hirtelen
+1029	seriff
+1030	harc, csata
+1031	állandóan
+1032	hé!
+1033	vár; zár (замо́к)
+1034	arany
+1035	mozgás; forgalom
+1036	főnök
+1037	nemrég
+1038	boldogság; szerencse
+1039	fiatal
+1040	folyó
+1041	leesni, elesni
+1042	fekete
+1043	pisztoly
+1044	beleegyezni, egyetérteni
+1045	hülye, ütődött	приду́рок
+1046	bár, söröző
+1047	elég lenni, futni (vmire)
+1048	teljesen
+1049	orr
+1050	feladat
+1051	várni (стрива́й: várj!)
+1052	határ
+1053	meglepetés
+1054	annyi
+1055	vmi kedvéért
+1056	eljutni; jutni (vkinek)
+1057	kép, festmény
+1058	jövő
+1059	hatni; cselekedni
+1060	első fogás (leves)
+1061	külső, kinézet
+1062	felhasználni, kihasználni
+1063	szerencséje lenni, sikerülni
+1064	engedni
+1065	tenger
+1066	bor
+1067	tojás
+1068	legnagyobb
+1069	egész jól
+1070	bolond, hülye
+1071	irat, dokumentum
+1072	szent
+1073	ütés; csapás; szélütés
+1074	bebizonyítani; elvezetni vmeddig
+1075	bizonyíték
+1076	felajánlani, javasolni
+1077	idióta
+1078	kényszeríteni, rávenni
+1079	megérezni
+1080	először, eleinte
+1081	atyai, szülői
+1082	hatalmas
+1083	akna, csapóajtó
+1084	felébredni
+1085	eltakarítani, elpakolni
+1086	kedve van, szeretne
+1087	tábornok
+1088	egészséges; jó nagy
+1089	kell, illik
+1090	védeni
+1091	egykori, volt
+1092	partner, társ
+1093	aggódni, törődni
+1094	adott, ez a
+1095	kidobni
+1096	lélegezni
+1097	különösen
+1098	hívják (vhogy), nevezik
+1099	táncolni
+1100	-
+1101	bázis, alap
+1102	szuper
+1103	nagymama, nagyi
+1104	esküvő, lakodalom
+1105	szörnyszülött; gazember
+1106	fújni egyet, meglebbenni
+1107	vmi helyett	замі́сть
+1108	bűncselekmény, bűntett
+1109	könyv
+1110	mintha
+1111	mintha, olyan mintha
+1112	fiacskám, fiúcska
+1113	hárman, három
+1114	elengedni; beengedni
+1115	apuci, apu
+1116	néhány, egypár
+1117	onnan
+1118	madam, asszonyság
+1119	színpad; jelenet
+1120	kapu
+1121	szörnyen
+1122	sietni
+1123	száz (darab); egy százas
+1124	polgármester
+1125	éhes
+1126	megházasodni, férjhez menni
+1127	igyekezni, megpróbálni
+1128	elhozni (járművel)
+1129	kád, dézsa
+1130	tisztán
+1131	kiválasztani
+1132	-
+1133	tabletta
+1134	part
+1135	hasonló
+1136	irányítani; vezetni (járművet)
+1137	korábban, régebben
+1138	vmi előtt (időben)
+1139	újság
+1140	ér (véna); ín	жи́ла
+1141	sehova
+1142	-
+1143	kép, alak
+1144	komoly
+1145	sárkány
+1146	járni, utazni (járművel)
+1147	ajánlani, javasolni
+1148	túlélni
+1149	érzet, érzés
+1150	meredek; menő
+1151	hajtani, kergetni
+1152	átélni; túlélni
+1153	foglalt; elfoglalt
+1154	képes (vmire)
+1155	ár
+1156	megadni magát; tűnni
+1157	aláírni
+1158	érdekes
+1159	nem (biológiai)
+1160	kard
+1161	herceg
+1162	érthető, persze
+1163	melyik, hányadik
+1164	megállapodás, egyezség
+1165	főzni; készíteni
+1166	védelem
+1167	csónak
+1168	este
+1169	kész
+1170	ellazulni
+1171	főnök
+1172	elvtárs; cimbora
+1173	bank; befőttesüveg
+1174	javaslat, ajánlat
+1175	vendég
+1176	annyit, annyira
+1177	lemenni; felmenni
+1178	kevésbé, kevesebb
+1179	megtanulni
+1180	ismert, híres
+1181	megbirkózni, elboldogulni
+1182	öröm
+1183	titok
+1184	zuhany
+1185	átkozott
+1186	kerülni vhova, találni magát
+1187	másképp
+1188	gáz
+1189	elintézni; megfelelni (vkinek)
+1190	szükség lesz rá, jól jön
+1191	tanulni
+1192	végül is, végül
+1193	szolgálni
+1194	különböző
+1195	akarat; szabadság
+1196	osztály, részleg
+1197	mutatni
+1198	orosz (ember)
+1199	magas
+1200	-
+1201	norma, szabályos érték
+1202	-
+1203	összegyűlni; készülni
+1204	lady, úrhölgy
+1205	projekt, terv	проє́кт
+1206	nehezen, nehéz
+1207	kifelé!, takarodj!
+1208	egészen, bizony
+1209	el, messzire; teljesen
+1210	autó
+1211	könyörögni
+1212	elvinni (járművel)
+1213	valaki, némelyek
+1214	megvédeni
+1215	kerülni (vmennyibe)
+1216	ismeretes, tudott
+1217	fül
+1218	eső
+1219	gondoskodni
+1220	őrség
+1221	hazugság
+1222	őrnagy
+1223	megparancsolni
+1224	program; műsor
+1225	siker
+1226	őrült, bolond
+1227	vonal
+1228	további
+1229	hogyne, persze
+1230	-
+1231	csata
+1232	haldokolni, meghalni
+1233	vágy, kívánság
+1234	energia
+1235	elfoglalni
+1236	doboz
+1237	megpróbálni; megkóstolni
+1238	levenni; filmezni; kivenni
+1239	változás; műszak
+1240	megszületni
+1241	-
+1242	jövőbeli, leendő
+1243	don (cím)
+1244	álom, ábránd
+1245	veszélyes
+1246	elvinni (járművel); szerencséje lenni
+1247	viselkedni; bánni (vkivel)
+1248	út
+1249	nap (24 óra); korszak
+1250	-
+1251	zóna, övezet
+1252	kupola
+1253	imádkozni
+1254	szellem, kísértet
+1255	kerület, járás
+1256	különbség
+1257	teszt
+1258	korán
+1259	robbanás
+1260	vad
+1261	összegyűjteni, összeszedni
+1262	butaság, hülyeség
+1263	a gonosz, rossz
+1264	gyorsabb
+1265	megütni
+1266	visszaemlékezni; megemlíteni
+1267	kinek a ...-a
+1268	odaadni, benyújtani; feltálalni
+1269	tolakodni; cipelni
+1270	kiengedni; kiadni
+1271	szomorkodni; hiányolni
+1272	hidegen, hideg van
+1273	elmúlni; elhaladni mellette
+1274	sehogy
+1275	esemény
+1276	üzlet, biznisz
+1277	nyolc
+1278	klassz, menő
+1279	próbálni; kóstolni
+1280	cső; telefonkagyló; pipa
+1281	szívesen; kegyesen
+1282	békén hagyni, abbahagyni
+1283	győzelem
+1284	barátnő
+1285	magától
+1286	elégetni
+1287	vmin át, keresztül
+1288	eljárni, cselekedni
+1289	királynő
+1290	néha
+1291	gyeplő, póráz
+1292	katonai; katona
+1293	húsz
+1294	engedély
+1295	öröm, élvezet
+1296	rögtön, azonnal
+1297	átmenni
+1298	-
+1299	kedvenc
+1300	részvétel
+1301	megtámadni
+1302	szappan
+1303	egek, mennyek
+1304	kő
+1305	venni, vásárolni
+1306	segíteni
+1307	-
+1308	veszíteni
+1309	igyekezni
+1310	kapcsolat, viszony
+1311	kikapcsolni, lekapcsolni
+1312	vminek köszönhetően
+1313	párt; játszma; szállítmány
+1314	száj
+1315	felírni; felvenni (hangot)
+1316	megérdemelni
+1317	őrség, biztonsági szolgálat
+1318	várni, számítani (vmire)
+1319	esni, zuhanni
+1320	elismerni
+1321	kérdés
+1322	mivel
+1323	írás
+1324	képviselni; bemutatni
+1325	tiszt
+1326	mozogni, mozdulni
+1327	kötelezően; kell
+1328	tévedni
+1329	amerikai
+1330	a többség
+1331	megismételni
+1332	hiszen
+1333	hiszen, mert
+1334	szín
+1335	szörny
+1336	az utolsó (dolog)
+1337	helyzet, állás; álláspont
+1338	tisztelt
+1339	tűz!
+1340	feltétel
+1341	közel
+1342	vmihez közel
+1343	vidám
+1344	gyűrű
+1345	ügyész
+1346	szülők
+1347	követelni
+1348	telefonálni, felhívni
+1349	gyűjteni; szedni
+1350	jegy
+1351	papír
+1352	kölyök, srác
+1353	cselekvés; felvonás
+1354	utazás
+1355	kerülni vhova; eltalálni
+1356	megérkezni
+1357	támadás
+1358	lyuk
+1359	választani, megválasztani
+1360	tervezni
+1361	köszönöm, köszi
+1362	köszönet
+1363	köszönhetően; köszi
+1364	elmélet
+1365	általában, rendszerint
+1366	valótlanság, nem igaz
+1367	tisztázni, eligazodni
+1368	regény; románc
+1369	épp az imént, most
+1370	épp csak
+1371	alighogy, amint
+1372	falu
+1373	megtörténni, lezajlani
+1374	hm
+1375	térd
+1376	rémkép, lidérc
+1377	leginkább, legjobban
+1378	ismételni
+1379	leülni; beszállni
+1380	aha, ühüm
+1381	elaludni
+1382	szint
+1383	dátum
+1384	lemondani (vmiről), visszautasítani
+1385	hátsó rész; fenék
+1386	iroda
+1387	ezredes
+1388	vétek, hiba
+1389	eljutni, odaérni
+1390	gyógyszer
+1391	emberiség
+1392	égni
+1393	hozzáférés, bejutás
+1394	-
+1395	örökre
+1396	név, elnevezés
+1397	sivatag
+1398	működésbe lépni, beválni
+1399	táska; szatyor
+1400	tévé
+1401	lelőni
+1402	tej
+1403	leengedni
+1404	-
+1405	erdő
+1406	messzeség, távol
+1407	tulajdonképpen
+1408	csak
+1409	csak
+1410	támadás; roham
+1411	hihetetlen
+1412	tanú
+1413	pita
+1414	pópa, pap
+1415	főnök
+1416	küzdelem, harc
+1417	szél
+1418	eljutni
+1419	kiáltás, ordítás
+1420	természet
+1421	gonosz; mérges
+1422	bomba
+1423	koszos, piszkos
+1424	bocsánatkérés, bocsánat
+1425	eltörni; feltörni
+1426	-
+1427	folyócska, folyó
+1428	-
+1429	fedélzet
+1430	maradni
+1431	tanár, tanító
+1432	bélyeg; márka
+1433	megígérni
+1434	házasság
+1435	hát
+1436	mosni (ruhát)
+1437	elkapni
+1438	személyesen
+1439	szerencséje lenni
+1440	még ... is; egészen
+1441	úgyhogy még; amíg csak
+1442	bíró
+1443	kinyitni (ajtót)
+1444	tető
+1445	minta
+1446	boglya; hatvan darab	копа́
+1447	normális, rendes
+1448	vmin kívül
+1449	csapda
+1450	öltözködni; eltakarodni
+1451	leültetni; elültetni
+1452	dönteni; megoldani
+1453	átok
+1454	menet; lépés (játékban)
+1455	talált gyerek, lelenc
+1456	hálás
+1457	-
+1458	rák
+1459	gól
+1460	kisbaba, csöppség
+1461	változat, lehetőség
+1462	mozi; film
+1463	országhatár
+1464	laboratórium
+1465	mák
+1466	strand
+1467	elkészíteni, megfőzni
+1468	biztos, magabiztos
+1469	közös
+1470	érdekelni
+1471	bevezetni; beindítani
+1472	pillantás; nézet
+1473	szolgáltatás; szívesség
+1474	gyorsan
+1475	csoda
+1476	bőr
+1477	forró, meleg
+1478	végrehajtani, teljesíteni
+1479	lövés
+1480	sisakrostély
+1481	unatkozni; hiányolni
+1482	hit
+1483	tudomány
+1484	nulla
+1485	óvatos
+1486	hercegnő
+1487	menteni
+1488	tompa; buta
+1489	büntetés
+1490	nyitott
+1491	feltenni (kérdést); feladni
+1492	helyes, jó
+1493	megjelenni
+1494	trikó, atléta
+1495	hang, hangnem; tonna
+1496	eltűnni; odaveszni
+1497	klasszul
+1498	minek, miért
+1499	ábrándozni, álmodozni
+1500	kor, életkor; évszázad
+1501	veszélyes; veszélyesen
+1502	éjszakai
+1503	bemenni, belépni
+1504	szerencse; siker
+1505	hurrá
+1506	naponta, mindennap
+1507	-
+1508	-
+1509	haldokolni, meghalni
+1510	függni (vmitől)
+1511	szent
+1512	figyelni, megfigyelni
+1513	hozzányúlni; piszkálni
+1514	-
+1515	munkaruha
+1516	kis, nem nagy
+1517	-
+1518	elbújni, rejtőzni
+1519	gyilkos
+1520	veszély
+1521	század (katonai)
+1522	hozni
+1523	kétség
+1524	hullám
+1525	vendég (nő)
+1526	kormányzó
+1527	hozzáadni, hozzátenni
+1528	felidézni; emlegetni
+1529	kellemes
+1530	vezetéknév
+1531	vonatkozni (vmire), érinteni
+1532	-
+1533	hadsereg, sereg
+1534	elfelejteni
+1535	könnyű
+1536	méter
+1537	vőlegény; ifjú férj
+1538	odahívni
+1539	keresés
+1540	kán
+1541	észak; éjfél
+1542	felség; nagyság
+1543	visszatérés; visszaadás
+1544	törekedni, vágyni
+1545	karácsony
+1546	lényeg
+1547	összesen; mindössze	всього́
+1548	beengedni; leejteni
+1549	bűn (vallási)
+1550	megtudni, tudakozódni
+1551	rémület, borzalom
+1552	körös-körül
+1553	vmi körül
+1554	padló
+1555	figyelni, ügyelni (vmire)
+1556	tábor
+1557	ruha, ruházat
+1558	végrehajtani, teljesíteni
+1559	túl sok
+1560	lény
+1561	-
+1562	tanács
+1563	tanár, tanító
+1564	úr, uralkodó
+1565	utoljára
+1566	hadnagy
+1567	mosni
+1568	kormány
+1569	váll
+1570	tánc
+1571	egy kicsit
+1572	járás (járásmód)
+1573	menedzser
+1574	eljönni, beköszönteni
+1575	oké
+1576	oké!
+1577	hal
+1578	zavarni; aggasztani
+1579	betegség
+1580	testtartás, póz
+1581	elvezetni, elkísérni
+1582	százalék
+1583	biztosan; valószínűleg
+1584	megcsókolni
+1585	világosan, világos van
+1586	nadrág
+1587	valahova
+1588	fű
+1589	elegendő, futja
+1590	forrás
+1591	kezdődni
+1592	kihúzni, elővenni
+1593	ismerős
+1594	kelet; (nap)kelte
+1595	hozzálátni
+1596	büszke lenni
+1597	-
+1598	forgatókönyv
+1599	hiány; selejt
+1600	mennyiség
+1601	tisztelet
+1602	távolabb
+1603	cigaretta
+1604	csend
+1605	raktár; összetétel; szótag
+1606	fölfelé
+1607	befelé
+1608	ellenőrizni, felügyelni
+1609	sír (temetőben)
+1610	megbeszélni
+1611	söpredék, gazember
+1612	árnyék
+1613	személyes
+1614	ügyfél
+1615	kijutni
+1616	udvar
+1617	szerző
+1618	adósság
+1619	rögtön, azonnal
+1620	megérdemelni
+1621	támogatás
+1622	gödör
+1623	befőttesüveg; konzervdoboz
+1624	kert
+1625	érő (vmennyit), méltó
+1626	nyitni; felfedezni
+1627	kapcsolat
+1628	hallgatni (csendben)
+1629	ártatlan
+1630	lopni
+1631	szükség
+1632	toll (író); fogantyú
+1633	bűbájos, varázslatos
+1634	sem
+1635	sem
+1636	elfáradni
+1637	bejárat
+1638	vizsgálat; kutatás
+1639	rövid
+1640	támogatni
+1641	szelíd, félénk
+1642	csoda
+1643	-
+1644	nagyapó, nagypapa
+1645	megrendelni
+1646	szüksége van (vmire), igényelni
+1647	trón
+1648	font
+1649	kandúr, macska
+1650	autó
+1651	-
+1652	-
+1653	óceán
+1654	folytatni; meghosszabbítani
+1655	okozni
+1656	gyermek
+1657	közeledni
+1658	íz; ízlés
+1659	kételkedni
+1660	beteg
+1661	bebizonyítani
+1662	befejezni
+1663	modell
+1664	megbocsátani
+1665	gyenge
+1666	parancsnok
+1667	felakasztani
+1668	szám; dátum (hányadika)
+1669	pont; hely
+1670	negyedik
+1671	rosszabb
+1672	torok
+1673	-
+1674	reálisan; tényleg
+1675	méret
+1676	fekete (ember)
+1677	érzékeny, figyelmes
+1678	gin; dzsinn
+1679	kényszeríteni
+1680	szerződés
+1681	tó
+1682	nehéz, bonyolult
+1683	tanulni
+1684	elfoglalni; lelkesíteni
+1685	készülni
+1686	megállapodni
+1687	elárulni; megcsalni
+1688	királyi
+1689	rendkívül
+1690	hívni
+1691	megtiltani
+1692	kitalálni (eltalálni)
+1693	kibírni
+1694	ajándék; tehetség
+1695	jó napot
+1696	szag, illat
+1697	beteg, páciens
+1698	zaj
+1699	kiderülni
+1700	felelősség
+1701	zavarni, akadályozni
+1702	megint, újra
+1703	kolléga
+1704	nős; férjezett
+1705	becsületes, őszinte
+1706	kód
+1707	hűha!, váó!
+1708	felfedezni, kimutatni
+1709	galaxis
+1710	lemez; korong
+1711	bűnöző
+1712	előző; előzetes
+1713	felidézni; emlékeztetni
+1714	átkozott
+1715	valós, reális
+1716	zöld
+1717	-
+1718	veszteség
+1719	gyerekecske
+1720	keresni (pénzt)
+1721	koncert
+1722	önteni; ömleni
+1723	elveszíteni (játékot)
+1724	sorozat; rész (epizód)
+1725	kenyér
+1726	tartani (ideig)
+1727	szóbeszéd, pletyka	чу́тка
+1728	megőrizni; elmenteni
+1729	maszk
+1730	hálózat
+1731	kedvesen
+1732	művészet
+1733	vonat
+1734	leves
+1735	színház
+1736	fénykép
+1737	pihenni (egyet)
+1738	józan ész; értelem
+1739	elérni
+1740	bácsi
+1741	tagadni; ellenkezni
+1742	átköltözni; elgázolni
+1743	dél (irány, napszak)
+1744	palack, üveg
+1745	csatlakozni
+1746	rádió
+1747	felnőni; megnőni
+1748	megjelenni
+1749	bemenni, belépni
+1750	alkalom
+1751	pokol
+1752	járat
+1753	láda; fiók
+1754	vinni (járművel)
+1755	trágyázni
+1756	elutazni, kihajtani
+1757	tulajdonos
+1758	harcos
+1759	mérgelődni, haragudni
+1760	rendkívüli
+1761	ajándékozni
+1762	magányos
+1763	gyors; mentő-
+1764	kegyelem; kegy
+1765	jövevény, idegen
+1766	mindenhol
+1767	szúrni magát; hasadni
+1768	elrepülni
+1769	próbálkozás, kísérlet
+1770	nőni
+1771	az öregasszony
+1772	farkas
+1773	meghívni
+1774	megszabadulni (vmitől)
+1775	disznó
+1776	vmi között, közepén
+1777	kihúzni, elővenni
+1778	tapasztalat
+1779	hazudni
+1780	még
+1781	csatorna
+1782	hamarosan
+1783	temetés
+1784	körülbelül
+1785	szikla
+1786	ház, házikó
+1787	csengő; telefonhívás
+1788	motor
+1789	vezető
+1790	eladás
+1791	véget érni
+1792	idegen; másé
+1793	nyelv
+1794	játék (játékszer)
+1795	anyuka, anyuci
+1796	termék; élelmiszer
+1797	friss
+1798	nevetés
+1799	előfordulni, megesni
+1800	fojtogatni
+1801	fiatalabb
+1802	sétálni; játszani (kint)
+1803	-
+1804	világűr
+1805	elbúcsúzni
+1806	rendező
+1807	mérföld
+1808	híd
+1809	véletlenül
+1810	visszaadni, odaadni
+1811	üdvözlet; gratuláció
+1812	tanulni; tanítani
+1813	óra (szerkezet)
+1814	részlet; alkatrész
+1815	találni
+1816	megállni
+1817	internet
+1818	küldetés
+1819	felfelé
+1820	egész jó
+1821	lemenni, leereszkedni
+1822	-
+1823	-
+1824	bekapcsolni
+1825	videó
+1826	érthető
+1827	virágok
+1828	aludni (egy kicsit)
+1829	bonyolult, nehéz
+1830	arany-, aranyból való
+1831	-
+1832	időben odaérni, elkészülni
+1833	később
+1834	vminél később
+1835	lány, csaj
+1836	donna
+1837	milliárd
+1838	társ (munkában)
+1839	elszakítani
+1840	elkezdeni
+1841	furgon
+1842	-
+1843	megütni
+1844	összerakni, összehajtani
+1845	öcsike, tesó
+1846	megbolondulni
+1847	jelentősen, jóval
+1848	birodalom
+1849	színész
+1850	óvni, vigyázni (vmire)
+1851	elkövetni; cselekedni
+1852	kétszer
+1853	foglalkozás; tanóra
+1854	űr-, kozmikus
+1855	repülni, repkedni
+1856	vaj
+1857	körülmény
+1858	bolond, őrült
+1859	sajt; túró
+1860	titkos
+1861	egyetem
+1862	eltakarítani; felöltöztetni
+1863	tacskó; díjszabás
+1864	butaság
+1865	megszokni
+1866	-
+1867	hideg
+1868	öregasszony; nagyi
+1869	éhség
+1870	eljátszani
+1871	nyúl (házi)
+1872	nem könnyen
+1873	zacskó; csomag
+1874	késedelmi díj
+1875	tisztelni
+1876	lengyel
+1877	reggeli
+1878	alkotni, létrehozni
+1879	felismerni
+1880	-
+1881	kanapé, dívány
+1882	letartóztatni; feltartani
+1883	mászni
+1884	vasárnap
+1885	figyelmeztetni
+1886	terület
+1887	gazda, házigazda
+1888	bal
+1889	terem
+1890	bál; pont (pontszám)
+1891	elkergetni, kidobni
+1892	mocorogni
+1893	garázs
+1894	gyerekkor
+1895	folyóirat, magazin; napló
+1896	marsall
+1897	oké
+1898	oké, rendben
+1899	északi
+1900	teljesen
+1901	szexuális; szexi
+1902	stílus
+1903	néni, nagynéni
+1904	farm
+1905	amerikai (ember)
+1906	miniszter
+1907	alkohol
+1908	nagyapa
+1909	eszköz; szer
+1910	ismerős
+1911	meggyőzni
+1912	elkészíteni, megfőzni
+1913	közepes; átlagos
+1914	mindenhol
+1915	őrült
+1916	park
+1917	-
+1918	kabátszárny, ruha alja
+1919	kalap
+1920	arc
+1921	majom
+1922	maja (ember)
+1923	emlékeztetni
+1924	meggondolni magát
+1925	-
+1926	-
+1927	bádog; tepsi
+1928	belső
+1929	kénytelen
+1930	Mars
+1931	anyag
+1932	ellenőrizni
+1933	homok
+1934	teli, rengeteg
+1935	álmodni
+1936	értékelni, becsülni
+1937	holttest
+1938	fogni, elkapni
+1939	fölfelé
+1940	kijavítani
+1941	elveszíteni
+1942	jelentés, beszámoló
+1943	szervusz, üdv
+1944	valószínűleg
+1945	haszon	ко́ристь
+1946	leírni
+1947	tévedni (egyet)
+1948	fürdőkád; fürdőszoba
+1949	lent
+1950	vmi alján
+1951	rosszabbul
+1952	kézbesíteni, elszállítani
+1953	enni (egy kicsit), megenni
+1954	nyak
+1955	gyár
+1956	fedél (dobozon)
+1957	angyal
+1958	anyag; szövet
+1959	íme, ez itt
+1960	ez itt
+1961	státusz
+1962	tehetség
+1963	részecske, kis rész
+1964	sebesség
+1965	-
+1966	futkározni, szaladgálni
+1967	épület
+1968	ideális, tökéletes
+1969	főiskola
+1970	tengeri
+1971	légy
+1972	nyújtani, adni
+1973	német (ember)
+1974	dolgozó, alkalmazott
+1975	munka
+1976	állomás
+1977	mester; szerelő
+1978	ellopni; elrabolni
+1979	a lényeg
+1980	kénytelen lenni
+1981	megfelelően, szerint
+1982	leadni; letenni (vizsgát)
+1983	złoty
+1984	néha
+1985	zseb
+1986	folyosó
+1987	kihasználni, igénybe venni
+1988	társadalom
+1989	nyomás; vérnyomás
+1990	sikerülni
+1991	sajnálni; megbánni
+1992	matt (sakk)
+1993	a jó (dolog)
+1994	birtokolni; uralni, tudni
+1995	mell, mellkas
+1996	szerelmes lenni, beleszeretni
+1997	kívülről, külsőre
+1998	tenni, lefektetni
+1999	a régi (dolog)
+2000	hőmérséklet; láz

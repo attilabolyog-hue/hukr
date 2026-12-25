@@ -1,0 +1,109 @@
+# u42 | Főzzünk együtt! | A2 | 21
+goal: Követed a receptet a konyhában, visszakérdezel, és te is adsz egyszerű utasításokat.
+
+## grammar
+title: Egy lépés, egy befejezett felszólítás
+rule: Az egyszeri, végigvitt lépéshez befejezett igét használsz felszólításban: нарі́ж (vágd fel), дода́й (tedd hozzá), переміша́й (keverd össze). Többeknek vagy magázva a végződés -те vagy -іть: дода́йте, посолі́ть. A folyamatos alak tartós tevékenységet jelöl: вари́ ще (főzd még).
+table: ige | egynek | magázva, többeknek
+row: нарі́зати | нарі́ж | нарі́жте
+row: дода́ти | дода́й | дода́йте
+row: переміша́ти | переміша́й | переміша́йте
+row: посоли́ти | посоли́ | посолі́ть
+row: посма́жити | посма́ж | посма́жте
+ex: Нарі́ж цибу́лю. = Vágd fel a hagymát.
+ex: Дода́йте тро́хи со́лі. = Tegyen hozzá egy kis sót.
+ex: Вари́ ще де́сять хвили́н. = Főzd még tíz percig.
+trap: Egy egyszeri lépésre ne mondd, hogy додава́й: a recept lépése дода́й.
+
+## items
+Дава́й зва́римо борщ! | Főzzünk borscsot! | phr | | Сього́дні неді́ля. Дава́й зва́римо борщ! | Ma vasárnap van. Főzzünk borscsot! | 🍲 | tegeződve; magázva: дава́йте
+Що нам потрі́бно? | Mi kell hozzá? ; Mire van szükségünk? | phr | | До́бре, а що нам потрі́бно? | Jó, és mi kell hozzá? | 📝 |
+вари́ти | főzni (vízben) | v | я варю́, ти ва́риш, вони́ ва́рять; док. звари́ти | Ба́ба Га́нна ва́рить борщ щонеді́лі. | Hanna nagymama minden vasárnap borscsot főz. | 🥘 |
+Споча́тку нарі́ж цибу́лю. | Először vágd fel a hagymát. | phr | | Споча́тку нарі́ж цибу́лю, а по́тім мо́ркву. | Először a hagymát vágd fel, aztán a répát. | 🧅 |
+рі́зати | vágni ; szeletelni | v | я рі́жу, ти рі́жеш, вони́ рі́жуть; док. нарі́зати | Та́то рі́же хліб і са́ло. | Apa kenyeret és szalonnát szel. | 🔪 |
+Почи́сть карто́плю, будь ла́ска. | Pucold meg a krumplit, légy szíves. | phr | | Богда́не, почи́сть карто́плю, будь ла́ска. | Bohdan, pucold meg a krumplit, légy szíves. | 🥔 |
+буря́к | cékla | n.m | мн. буряки́, род. буряка́ | Для борщу́ потрі́бен буря́к. | A borscshoz cékla kell. | | ettől piros a borscs
+додава́ти | hozzáadni | v | я додаю́, ти додає́ш, вони́ додаю́ть; док. дода́ти | Я за́вжди додаю́ в борщ квасо́лю. | Mindig teszek babot a borscsba. | ➕ |
+Дода́й тро́хи со́лі. | Tegyél hozzá egy kis sót. | phr | | Борщ не соло́ний. Дода́й тро́хи со́лі. | A borscs nem sós. Tegyél hozzá egy kis sót. | 🧂 |
+соли́ти | sózni | v | я солю́, ти со́лиш, вони́ со́лять; док. посоли́ти | Ма́ма со́лить суп наприкінці́. | Anya a végén sózza a levest. | |
+олі́я | (étkezési) olaj | n.f | | Олі́я стої́ть бі́ля плити́. | Az olaj a tűzhely mellett áll. | |
+Дода́йте ло́жку олі́ї. | Tegyen hozzá egy kanál olajat. | phr | | Тепе́р дода́йте ло́жку олі́ї. | Most tegyen hozzá egy kanál olajat. | 🥄 | magázva vagy többeknek
+міша́ти | keverni ; kavarni | v | я міша́ю, ти міша́єш, вони́ міша́ють; док. переміша́ти | Не забува́й міша́ти ка́шу. | Ne felejtsd el kavargatni a kását. | |
+Переміша́й усе́ до́бре. | Keverj jól össze mindent. | phr | | Дода́й смета́ну і переміша́й усе́ до́бре. | Add hozzá a tejfölt, és keverj jól össze mindent. | |
+сма́жити | sütni (serpenyőben) ; pirítani | v | я сма́жу, ти сма́жиш, вони́ сма́жать; док. посма́жити | Васи́ль сма́жить я́йця на сніда́нок. | Vaszil tojást süt reggelire. | 🍳 |
+Посма́ж мо́ркву. | Pirítsd meg a répát. | phr | | Посма́ж мо́ркву на олі́ї. | Pirítsd meg a répát olajon. | 🥕 |
+сковорі́дка | serpenyő | n.f | мн. сковорі́дки | Ця сковорі́дка ще гаря́ча. | Ez a serpenyő még forró. | 🍳 |
+кастру́ля | lábas ; fazék | n.f | мн. кастру́лі | Вели́ка кастру́ля стої́ть на плиті́. | A nagy fazék a tűzhelyen áll. | |
+на мало́му вогні́ | kis lángon | phr | | Борщ вари́ на мало́му вогні́. | Kis lángon főzd a borscsot. | 🔥 | szó szerint: „kis tűzön”
+Вода́ вже закипі́ла. | Már forr a víz. | phr | | Диви́сь, вода́ вже закипі́ла. | Nézd, már forr a víz. | ♨️ |
+Накри́й кри́шкою. | Fedd le. | phr | | Накри́й кри́шкою і почека́й. | Fedd le, és várj. | |
+Вари́ ще де́сять хвили́н. | Főzd még tíz percig. | phr | | Карто́пля ще тверда́. Вари́ ще де́сять хвили́н. | A krumpli még kemény. Főzd még tíz percig. | ⏲️ |
+часни́к | fokhagyma | n.m | род. часнику́ | Наприкінці́ дода́й тро́хи часнику́. | A végén tegyél hozzá egy kis fokhagymát. | 🧄 |
+пе́рець | bors ; paprika | n.m | род. пе́рцю, мн. пе́рці | Дай мені́ сіль і пе́рець. | Add ide a sót és a borsot. | 🌶️ |
+куштува́ти | kóstolni | v | я кушту́ю, ти кушту́єш, вони́ кушту́ють; док. скуштува́ти | Марі́йка пе́рша кушту́є борщ. | Elsőnek Marijka kóstolja meg a borscsot. | 👅 |
+Скушту́й, чи вже гото́во. | Kóstold meg, kész van-e már. | phr | | Ма́рку, скушту́й, чи вже гото́во. | Márk, kóstold meg, kész van-e már. | 😋 |
+Чого́сь не вистача́є. | Valami hiányzik belőle. | phr | | До́бре, але́ чого́сь не вистача́є. | Jó, de valami hiányzik belőle. | 🤔 |
+бо́рошно | liszt | n.n | | У нас нема́є бо́рошна. | Nincs lisztünk. | |
+цу́кор | cukor | n.m | род. цу́кру | Цу́кор у бі́лій ба́нці. | A cukor a fehér üvegben van. | | ügyelj: цу́кор, de цу́кру
+дві скля́нки бо́рошна | két pohár liszt | phr | | Для ті́ста тре́ба дві скля́нки бо́рошна. | A tésztához két pohár liszt kell. | |
+столо́ва ло́жка | evőkanál | phr | | Потрі́бна одна́ столо́ва ло́жка цу́кру. | Egy evőkanál cukor kell. | 🥄 |
+ті́сто | tészta (nyers, gyúrt) | n.n | | Ма́ма ро́бить ті́сто на пироги́. | Anya tésztát gyúr a pirogokhoz. | | a kifőtt tészta: макаро́ни
+ми́ска | tál | n.f | мн. ми́ски | Ті́сто поклади́ у вели́ку ми́ску. | Tedd a tésztát egy nagy tálba. | 🥣 |
+шмато́к | darab ; szelet | n.m | род. шматка́, мн. шматки́ | Дай мені́ шмато́к пирога́. | Adj egy szelet pitét. | 🍰 |
+пекти́ | sütni (sütőben) | v | я печу́, ти пече́ш, вони́ печу́ть; док. спекти́ | Яри́на пече́ я́блучний пирі́г. | Jarina almás pitét süt. | 🥧 |
+духо́вка | sütő | n.f | | Духо́вка вже гаря́ча. | A sütő már forró. | |
+Поста́в у духо́вку. | Tedd be a sütőbe. | phr | | Візьми́ пирі́г і поста́в у духо́вку. | Fogd a pitét, és tedd be a sütőbe. | |
+Ви́мкни плиту́. | Kapcsold ki a tűzhelyet. | phr | | Все гото́во, ви́мкни плиту́. | Minden kész, kapcsold ki a tűzhelyet. | |
+за ба́биним реце́птом | a nagyi receptje szerint | phr | | Сього́дні борщ за ба́биним реце́птом. | Ma a nagyi receptje szerint készül a borscs. | 👵 |
+Навчи́ мене́ готува́ти борщ! | Taníts meg borscsot főzni! | phr | | Оле́но, навчи́ мене́ готува́ти борщ! | Olena, taníts meg borscsot főzni! | 👨‍🍳 |
+Все гото́во, до сто́лу! | Minden kész, asztalhoz! | phr | | Марі́йко, Миха́йлику! Все гото́во, до сто́лу! | Marijka, Mihajlik! Minden kész, asztalhoz! | 🍽️ |
+
+## patterns
+Нарі́ж {цибу́лю}. = Vágd fel {a hagymát}. | мо́ркву = a répát ; карто́плю = a krumplit ; буря́к = a céklát ; хліб = a kenyeret ; ковбасу́ = a kolbászt
+Дода́й тро́хи {со́лі}. = Tegyél hozzá egy kis {sót}. | цу́кру = cukrot ; пе́рцю = borsot ; часнику́ = fokhagymát ; бо́рошна = lisztet ; води́ = vizet
+Дода́йте ло́жку {олі́ї}. = Tegyen hozzá egy kanál {olajat}. | смета́ни = tejfölt ; цу́кру = cukrot ; ме́ду = mézet ; ма́сла = vajat
+Посма́ж {мо́ркву}. = Pirítsd meg {a répát}. | цибу́лю = a hagymát ; м’я́со = a húst ; гриби́ = a gombát ; ковбасу́ = a kolbászt
+Скушту́й {борщ}. = Kóstold meg {a borscsot}. | суп = a levest ; сала́т = a salátát ; пирі́г = a pitét ; ка́шу = a kását
+
+## drills
+{Нарі́ж} цибу́лю. = Vágd fel a hagymát. | Рі́зати ; Нарі́жу | egy lépés: befejezett felszólítás
+{Дода́й} тро́хи со́лі. = Tegyél hozzá egy kis sót. | Додава́ти ; Дода́м | tegező felszólítás: дода́й
+Па́ні Ната́лко, {дода́йте} ло́жку олі́ї. = Natalka asszony, tegyen hozzá egy kanál olajat. | дода́й ; дода́ти | magázva -те
+{Переміша́й} усе́ до́бре. = Keverj jól össze mindent. | Міша́ти ; Переміша́ю | végig összekeverni: переміша́й
+{Посма́ж} мо́ркву. = Pirítsd meg a répát. | Сма́жить ; Посма́жу | neked szól: посма́ж
+Ді́ти, {поми́йте} ру́ки. = Gyerekek, mossatok kezet. | поми́й ; ми́ти | többeknek: -те
+{Вари́} ще де́сять хвили́н. = Főzd még tíz percig. | Вари́ти ; Варю́ | folytasd még: folyamatos felszólítás
+Будь ла́ска, {накри́й} кри́шкою. = Légy szíves, fedd le. | накри́ти ; накри́ю | felszólítás: накри́й
+
+## dialog | Borscs Marijával | Marija konyhájában álltok, ő tanít borscsot főzni. | Kérdezz vissza, ha kell, és csináld, amit mond! | f
+P: Ну що, Ма́рку, дава́й зва́римо борщ! = Na, Márk, főzzünk borscsot!
+M: Örülj neki, és kérd meg, hogy tanítson meg! => Чудо́во! Навчі́ть мене́ готува́ти борщ! = Remek! Tanítson meg borscsot főzni! | навчі́ть ; борщ
+P: До́бре. Споча́тку почи́сть карто́плю і буря́к. = Jó. Először pucold meg a krumplit és a céklát.
+M: Nem értetted elsőre. Kérd, hogy mondja még egyszer! => Ви́бачте, ще раз, будь ла́ска. = Bocsánat, még egyszer, legyen szíves. | раз >> Почи́сть карто́плю і буря́к. = Pucold meg a krumplit és a céklát.
+O: Kérdezz vissza: a krumplit és a céklát? => Карто́плю і буря́к? = A krumplit és a céklát? | карто́плю ; буря́к >> Так, пра́вильно. = Igen, úgy van.
+P: А тепе́р нарі́ж цибу́лю і посма́ж її́. = Most pedig vágd fel a hagymát, és pirítsd meg.
+M: Kérdezd meg, hol a serpenyő! => Де сковорі́дка? = Hol a serpenyő? | сковорі́дка >> Ось вона́, бі́ля плити́. = Itt van, a tűzhely mellett.
+P: Вода́ вже закипі́ла. Тепе́р усе́ клади́ в кастру́лю. = Már forr a víz. Most tegyél mindent a fazékba.
+M: Kérdezd meg, kell-e sót tenni bele! => Дода́ти тро́хи со́лі? = Tegyek hozzá egy kis sót? | со́лі
+P: Так. Накри́й кри́шкою і вари́ на мало́му вогні́. = Igen. Fedd le, és főzd kis lángon.
+M: Kérdezd meg, meddig főzzed! => Скі́льки хвили́н вари́ти? = Hány percig főzzem? | хвили́н
+P: Два́дцять хвили́н. А тепе́р скушту́й. = Húsz percig. Most pedig kóstold meg.
+M: Nagyon ízlik. Dicsérd meg! => Ду́же сма́чно! = Nagyon finom! | сма́чно
+O: Valami hiányzik belőle. Mondd meg óvatosan! => Сма́чно, але́ чого́сь не вистача́є. = Finom, de valami hiányzik belőle. | вистача́є >> Ах, часни́к! = Jaj, a fokhagyma!
+P: Молоде́ць! Все гото́во, клич усі́х до сто́лу. = Ügyes vagy! Minden kész, hívj mindenkit asztalhoz.
+
+## story | Márk borscsa | f
+Сього́дні Марк ва́рить борщ сам. = Ma Márk egyedül főz borscsot.
+Ба́ба Га́нна сиди́ть бі́ля вікна́ і ди́виться. = Hanna nagymama az ablaknál ül, és figyel.
+«Споча́тку нарі́ж цибу́лю», — ка́же вона́. = „Először vágd fel a hagymát”, mondja.
+Марк рі́же цибу́лю і пла́че. = Márk vágja a hagymát, és sír.
+По́тім він додає́ буря́к, карто́плю і сіль. = Aztán hozzáadja a céklát, a krumplit és a sót.
+Телефо́н дзво́нить, і Марк забува́є, що вже посоли́в. = Csörög a telefon, és Márk elfelejti, hogy már megsózta.
+Тому́ він со́лить борщ ще раз. = Ezért még egyszer megsózza a borscsot.
+Дід Степа́н кушту́є і п’є бага́то води́. = Sztepan nagypapa megkóstolja, és sok vizet iszik.
+«Хло́пче, ти, мабу́ть, ду́же закоха́вся!» = „Fiam, te biztosan nagyon szerelmes vagy!”
+У цьо́му селі́ так ка́жуть, коли́ борщ соло́ний. = Ebben a faluban ezt mondják, ha sós a borscs.
+Оле́на сміє́ться, а Марк черво́ний, як буря́к. = Olena nevet, Márk pedig vörös, mint a cékla.
+q: Miért lett nagyon sós a borscs? | Márk kétszer sózta meg | a nagymama is megsózta | Olena tett bele sót
+q: Ki kóstolta meg a borscsot? | Sztepan nagypapa | Vaszil | Marijka
+q: Mit mondanak a faluban a sós borscsra? | hogy a szakács szerelmes | hogy a szakács fáradt | hogy vendég jön

@@ -1,0 +1,108 @@
+# u43 | Munka és pénz | A2 | 22
+goal: Beszélsz a munkádról, a terveidről, és tapintatosan a pénzről is.
+
+## grammar
+title: „Aki, ami, amelyik”: яки́й és що
+rule: A яки́й a főnévhez igazodik nemben és számban: коле́га, яки́й; робо́та, яка́; лю́ди, які́. Az esetét a mellékmondatban betöltött szerepe adja: дру́зі, яки́м я ві́рю (akikben megbízom). A все és a те után що áll: все, що тре́ба.
+table: főnév | vonatkozó névmás
+row: коле́га (він) | яки́й
+row: робо́та (вона́) | яка́
+row: мі́сто (воно́) | яке́
+row: лю́ди (вони́) | які́
+row: все, те | що
+ex: Це коле́га, яки́й мені́ допомага́є. = Ő az a kolléga, aki segít nekem.
+ex: Я ма́ю робо́ту, яка́ мені́ подо́бається. = Olyan munkám van, ami tetszik.
+ex: Роби́, що хо́чеш. = Csinálj, amit akarsz.
+trap: A magyar „aki” nem mindig яки́й: nőre яка́, többekre які́.
+
+## items
+Як там робо́та? | Mi újság a munkában? | phr | | Приві́т, Ма́рку! Як там робо́та? | Szia, Márk! Mi újság a munkában? | 💼 |
+Спра́ви йдуть до́бре. | Jól mennek a dolgok. | phr | | Дя́кую, спра́ви йдуть до́бре. | Köszönöm, jól mennek a dolgok. | 👍 |
+У ме́не бага́то робо́ти. | Sok a munkám. | phr | | Сього́дні в ме́не бага́то робо́ти. | Ma sok a munkám. | |
+фі́рма | cég | n.f | мн. фі́рми | Фі́рма, в які́й я працю́ю, мале́нька. | A cég, ahol dolgozom, kicsi. | 🏢 |
+о́фіс | iroda | n.m | мн. о́фіси | Наш о́фіс бі́ля вокза́лу. | Az irodánk az állomás mellett van. | |
+коле́га | kolléga ; munkatárs | n.m | мн. коле́ги | Мій коле́га гово́рить украї́нською. | A kollégám beszél ukránul. | | nőre is: моя́ коле́га
+нача́льник | főnök | n.m | мн. нача́льники | Мій нача́льник за́вжди поспіша́є. | A főnököm mindig siet. | |
+кліє́нт | ügyfél | n.m | мн. кліє́нти | Кліє́нт чека́є на ме́не в о́фісі. | Az ügyfél az irodában vár rám. | |
+рекла́ма | reklám ; hirdetés | n.f | | Я роблю́ рекла́му для магази́нів. | Üzleteknek csinálok reklámot. | 📢 |
+проє́кт | projekt ; terv | n.m | мн. проє́кти | Наш нови́й проє́кт ду́же ціка́вий. | Az új projektünk nagyon érdekes. | |
+завда́ння | feladat | n.n | мн. завда́ння | Нача́льник дав мені́ нове́ завда́ння. | A főnök új feladatot adott. | |
+нара́да | értekezlet ; megbeszélés | n.f | мн. нара́ди | О деся́тій у ме́не нара́да. | Tízkor értekezletem van. | |
+лю́ди, які́ зі мно́ю працю́ють | azok az emberek, akik velem dolgoznak | phr | | Це лю́ди, які́ зі мно́ю працю́ють. | Ők azok, akik velem dolgoznak. | |
+робо́та, яка́ мені́ подо́бається | olyan munka, ami tetszik | phr | | У ме́не є робо́та, яка́ мені́ подо́бається. | Olyan munkám van, ami tetszik. | |
+дру́зі, яки́м я ві́рю | barátok, akikben megbízom | phr | | У ме́не є дру́зі, яки́м я ві́рю. | Vannak barátaim, akikben megbízom. | |
+все, що тре́ба | minden, ami kell | phr | | У нас є все, що тре́ба. | Megvan mindenünk, ami kell. | ✅ |
+Роби́, що хо́чеш. | Csinálj, amit akarsz. | phr | | Мені́ все одно́. Роби́, що хо́чеш. | Nekem mindegy. Csinálj, amit akarsz. | 🤷 |
+Я працю́ю на се́бе. | Magamnak dolgozom. ; Vállalkozó vagyok. | phr | | Я не ма́ю нача́льника, я працю́ю на се́бе. | Nincs főnököm, magamnak dolgozom. | |
+до́свід | tapasztalat | n.m | род. до́свіду | У Богда́на вели́кий до́свід. | Bohdannak nagy a tapasztalata. | |
+заво́д | gyár ; üzem | n.m | мн. заво́ди | Іва́н працюва́в на заво́ді. | Ivan gyárban dolgozott. | 🏭 |
+Він шука́є робо́ту. | Munkát keres. (férfi) | phr | | Мій брат тепе́р вдо́ма. Він шука́є робо́ту. | A bátyám most otthon van. Munkát keres. | 🔎 |
+Вона́ зміни́ла робо́ту. | Munkahelyet váltott. (nő) | phr | | Яри́на тепе́р щасли́ва. Вона́ зміни́ла робо́ту. | Jarina most boldog. Munkahelyet váltott. | |
+звільня́тися | felmondani ; otthagyni a munkahelyet | v | я звільня́юся, ти звільня́єшся, вони́ звільня́ються; док. звільни́тися | Наш коле́га звільня́ється з фі́рми. | A kollégánk felmond a cégnél. | |
+по́вний робо́чий день | teljes munkaidő | phr | | Вона́ працю́є по́вний робо́чий день. | Teljes munkaidőben dolgozik. | 🕗 |
+Він у відря́дженні. | Kiküldetésen van. | phr | | Та́та нема́є вдо́ма. Він у відря́дженні. | Apa nincs itthon. Kiküldetésen van. | 🧳 |
+спра́ва | ügy ; dolog ; vállalkozás | n.f | мн. спра́ви | У ме́не є одна́ спра́ва в мі́сті. | Van egy elintéznivalóm a városban. | |
+Я хо́чу відкри́ти свою́ спра́ву. | Saját vállalkozást akarok indítani. | phr | | Коли́сь я хо́чу відкри́ти свою́ спра́ву. | Egyszer saját vállalkozást akarok indítani. | 🚀 |
+Що ти плану́єш да́лі? | Mit tervezel ezután? | phr | | Ти звільни́вся? Що ти плану́єш да́лі? | Felmondtál? Mit tervezel ezután? | 🗓️ |
+зарпла́та | fizetés ; bér | n.f | мн. зарпла́ти | Зарпла́та бу́де в п’я́тницю. | Pénteken lesz fizetés. | 💵 |
+заробля́ти | keresni (pénzt) | v | я заробля́ю, ти заробля́єш, вони́ заробля́ють; док. зароби́ти | Водії́ тепе́р непога́но заробля́ють. | A sofőrök most nem keresnek rosszul. | |
+витрача́ти | költeni ; elkölteni | v | я витрача́ю, ти витрача́єш, вони́ витрача́ють; док. ви́тратити | Я бага́то витрача́ю на ка́ву. | Sokat költök kávéra. | 🛍️ |
+якщо́ не секре́т | ha nem titok | phr | | А ким ви працю́єте, якщо́ не секре́т? | És mivel foglalkozik, ha nem titok? | 🤫 | tapintatos kérdezéshez
+Скі́льки тут заробля́ють? | Mennyit lehet itt keresni? | phr | | Скі́льки тут заробля́ють, якщо́ не секре́т? | Mennyit keresnek itt, ha nem titok? | |
+На життя́ вистача́є. | Megélni elég. | phr | | Не бага́то, але́ на життя́ вистача́є. | Nem sok, de megélni elég. | |
+Все ду́же подоро́жчало. | Minden nagyon megdrágult. | phr | | Ви ба́чили ці́ни? Все ду́же подоро́жчало. | Látta az árakat? Minden nagyon megdrágult. | 📈 |
+бага́тий | gazdag | adj | бага́та, бага́те, бага́ті | Наш сусі́д не бага́тий, але́ до́брий. | A szomszédunk nem gazdag, de jószívű. | 💰 |
+бі́дний | szegény | adj | бі́дна, бі́дне, бі́дні | Бі́дний кіт чека́є під доще́м. | Szegény macska az esőben vár. | | sajnálkozásra is mondják
+борг | tartozás ; adósság | n.m | мн. борги́, род. бо́ргу | Це мій борг, ось гро́ші. | Ez a tartozásom, itt a pénz. | |
+позича́ти | kölcsönadni ; kölcsönkérni | v | я позича́ю, ти позича́єш, вони́ позича́ють; док. пози́чити | Васи́ль не лю́бить позича́ти гро́ші. | Vaszil nem szeret pénzt kölcsönadni. | 🤝 | у ко́го: kér; кому́: ad
+Я тобі́ ви́нен сто гри́вень. | Tartozom neked száz hrivnyával. | phr | | Богда́не, я тобі́ ви́нен сто гри́вень. | Bohdan, tartozom neked száz hrivnyával. | | nő: ви́нна
+Гро́ші не головне́. | Nem a pénz a legfontosabb. | phr | | Здоро́в’я важли́віше. Гро́ші не головне́. | Az egészség fontosabb. Nem a pénz a lényeg. | ❤️ |
+
+## patterns
+Це коле́га, яки́й {мені́ допомага́є}. = Ő az a kolléga, aki {segít nekem}. | ду́же до́бре готу́є = nagyon jól főz ; жарту́є весь день = egész nap viccel ; живе́ в Мука́чеві = Munkácson lakik ; гово́рить по-уго́рськи = beszél magyarul
+У ме́не є робо́та, яка́ {мені́ подо́бається}. = Olyan munkám van, {ami tetszik}. | почина́ється ра́но = ami korán kezdődik ; закі́нчується пі́зно = ami későn ér véget ; дає́ мені́ до́свід = ami tapasztalatot ad
+Я зна́ю люде́й, які́ {працю́ють на се́бе}. = Ismerek embereket, akik {maguknak dolgoznak}. | ма́ло заробля́ють = keveset keresnek ; шука́ють робо́ту = munkát keresnek ; живу́ть за кордо́ном = külföldön élnek ; не лю́блять свою́ робо́ту = nem szeretik a munkájukat
+Я {працю́ю}, і на життя́ вистача́є. = {Dolgozom}, és megélni elég. | заробля́ю сам = Magam keresem a pénzt ; ма́ло витрача́ю = Keveset költök ; не позича́ю = Nem kérek kölcsön
+Я хо́чу {відкри́ти свою́ спра́ву}. = Szeretnék {saját vállalkozást indítani}. | зміни́ти робо́ту = munkahelyet váltani ; бі́льше заробля́ти = többet keresni ; ме́нше витрача́ти = kevesebbet költeni ; звільни́тися = felmondani
+
+## drills
+Це мій коле́га, {яки́й} мені́ допомага́є. = Ő az a kollégám, aki segít nekem. | яка́ ; які́ | мій коле́га hímnemű: яки́й
+У ме́не є робо́та, {яка́} мені́ подо́бається. = Olyan munkám van, ami tetszik. | яки́й ; яке́ | робо́та nőnemű: яка́
+Це лю́ди, {які́} тут працю́ють. = Ők azok az emberek, akik itt dolgoznak. | яки́й ; яка́ | többes szám: які́
+У ме́не є дру́зі, {яки́м} я ві́рю. = Vannak barátaim, akikben megbízom. | які́ ; яки́х | ві́рити + részes eset: яки́м
+Роби́, {що} хо́чеш. = Csinálj, amit akarsz. | яки́й ; хто | dologra, főnév nélkül: що
+Я дам тобі́ все, {що} тре́ба. = Megadok neked mindent, ami kell. | яке́ ; яки́й | все után що
+Це мі́сто, {яке́} я ду́же люблю́. = Ez az a város, amit nagyon szeretek. | яки́й ; яка́ | мі́сто semleges: яке́
+Фі́рма, {в які́й} я працю́ю, мале́нька. = A cég, ahol dolgozom, kicsi. | в яку́ ; в яки́х | hol?: в які́й; hová?: в яку́
+
+## dialog | Vaszil a munkádról kérdez | Vacsora után Vaszil bácsival a teraszon ültök. | Mesélj a munkádról, és kérdezd az övéről! | m
+P: Ну, Ма́рку, як там робо́та? = Na, Márk, mi újság a munkában?
+M: Mondd, hogy jól megy, de sok a munkád! => До́бре, але́ в ме́не бага́то робо́ти. = Jól, de sok a munkám. | робо́ти
+P: А ким ти працю́єш, якщо́ не секре́т? = És mivel foglalkozol, ha nem titok?
+M: Mondd, hogy reklámot csinálsz egy cégnél! => Я роблю́ рекла́му в одні́й фі́рмі. = Reklámot csinálok egy cégnél. | рекла́му ; фі́рмі
+O: Mondd, hogy magadnak dolgozol! => Я працю́ю на се́бе, роблю́ рекла́му. = Magamnak dolgozom, reklámokat csinálok. | се́бе
+P: А гро́ші до́брі пла́тять? = És jól fizetnek?
+M: Nem akarsz számot mondani. Mondd, hogy megélni elég! => На життя́ вистача́є. = Megélni elég. | вистача́є >> Ну й до́бре. = Akkor jól van.
+P: Я три́дцять ро́ків за кермо́м, а гро́шей все ма́ло. = Harminc éve ülök a volán mögött, és a pénz mindig kevés.
+M: Kérdezd meg, szereti-e a munkáját! => А ви лю́бите свою́ робо́ту? = És szereti a munkáját? | лю́бите ; робо́ту
+P: Люблю́. Це робо́та, яка́ мені́ подо́бається. А ти що плану́єш да́лі? = Szeretem. Olyan munka, ami tetszik. És te mit tervezel?
+M: Mondd, hogy egyszer saját vállalkozást akarsz! => Коли́сь я хо́чу відкри́ти свою́ спра́ву. = Egyszer saját vállalkozást akarok indítani. | спра́ву
+O: Mondd, hogy szeretnél itt, Kárpátalján dolgozni! => Я хо́чу працюва́ти тут, на Закарпа́тті. = Itt, Kárpátalján szeretnék dolgozni. | тут ; закарпа́тті
+P: Молоде́ць. Гро́ші не головне́, головне́ — Оле́ну не обража́ти. = Derék. Nem a pénz a lényeg, hanem hogy Olenát ne bántsd meg.
+M: Ígérd meg nevetve, hogy nem fogod! => Обіця́ю, не бу́ду! = Megígérem, nem fogom! | обіця́ю
+
+## story | Vaszil tartozása | m
+Васи́ль пози́чив у Іва́на ти́сячу гри́вень. = Vaszil kölcsönkért Ivantól ezer hrivnyát.
+Це було́ ще взи́мку. = Ez még télen volt.
+Тепе́р лі́то, а борг все ще є. = Most nyár van, a tartozás meg még mindig megvan.
+Сього́дні Васи́ль отри́мав зарпла́ту. = Vaszil ma megkapta a fizetését.
+Він іде́ до сусі́да, яки́й живе́ навпро́ти. = Elmegy a szomszédhoz, aki szemben lakik.
+«Іва́не, ось твої́ гро́ші!» = „Ivan, itt a pénzed!”
+Іва́н ду́же здиво́ваний. = Ivan nagyon meglepődik.
+«Які́ гро́ші? Це я тобі́ ви́нен!» = „Milyen pénz? Én tartozom neked!”
+Виявля́ється, Іва́н пози́чив у Василя́ ко́су і злама́в її́. = Kiderül, hogy Ivan kölcsönkérte Vaszil kaszáját, és eltörte.
+Вони́ до́вго смію́ться і п’ють ка́ву. = Sokat nevetnek, és kávéznak.
+А гро́ші лежа́ть на столі́, і ніхто́ їх не бере́. = A pénz pedig az asztalon hever, és senki nem veszi el.
+q: Ki adott kölcsön pénzt télen? | Ivan | Vaszil | Márk
+q: Mit tört el Ivan? | Vaszil kaszáját | Vaszil telefonját | egy széket
+q: Mi lett a pénzzel a végén? | az asztalon maradt | Vaszil elköltötte | Olena elvette

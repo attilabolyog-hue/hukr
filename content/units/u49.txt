@@ -1,0 +1,103 @@
+# u49 | Nehéz témák tapintattal | B1 | 25
+goal: Megérted a híreket és a riasztást, és tapintatosan beszélsz a háborúról.
+
+## grammar
+title: A -но / -то alak
+rule: Ha az eredmény számít, nem az, hogy ki tette, -но vagy -то végű alakot használsz. Nem változik se nem, se szám szerint, és a tárgy tárgyesetben marad: Доро́гу закри́то. Сві́тло ви́мкнено.
+table: ige | eredmény
+row: закри́ти | закри́то
+row: ви́мкнути | ви́мкнено
+row: зроби́ти | зро́блено
+row: пошко́дити | пошко́джено
+ex: Магази́н уже́ зачи́нено. = A bolt már be van zárva.
+ex: Усі́ квитки́ про́дано. = Minden jegy elkelt.
+trap: A tárgy nem lesz alanyeset: nem „Доро́га закри́то”, hanem Доро́гу закри́то.
+
+## items
+нови́ни | hírek | n.pl | род. нови́н | Ти сього́дні чув нови́ни? | Hallottad ma a híreket? | 📰 |
+триво́га | riadó ; aggodalom | n.f | мн. триво́ги | Уночі́ зно́ву була́ триво́га. | Éjjel megint riadó volt. | 🚨 |
+пові́тряна триво́га | légiriadó | phr | | Ува́га, пові́тряна триво́га! | Figyelem, légiriadó! | 🚨 | telefonos alkalmazás is jelzi
+Усі́ в укриття́! | Mindenki az óvóhelyre! | phr | | Триво́га! Усі́ в укриття́! | Riadó! Mindenki az óvóhelyre! | |
+укриття́ | óvóhely ; fedezék | n.n | мн. укриття́ | У шко́лі є до́бре укриття́. | Az iskolában jó óvóhely van. | 🛡️ |
+Де найбли́жче укриття́? | Hol a legközelebbi óvóhely? | phr | | Ви́бачте, де найбли́жче укриття́? | Elnézést, hol a legközelebbi óvóhely? | ❓ |
+Відбі́й триво́ги. | Vége a riadónak. ; A riadót lefújták. | phr | | Мо́жна вихо́дити, відбі́й триво́ги. | Ki lehet menni, vége a riadónak. | ✅ |
+коменда́нтська годи́на | kijárási tilalom | phr | | Шви́дше, ско́ро коменда́нтська годи́на. | Siess, mindjárt kezdődik a kijárási tilalom. | 🕛 | éjszakai tilalom; az ideje megyénként változik
+Доро́гу закри́то. | Az utat lezárták. | phr | | Ми не прої́демо, доро́гу закри́то. | Nem jutunk át, az utat lezárták. | 🚧 |
+Сві́тло ви́мкнено. | Lekapcsolták az áramot. ; Nincs áram. | phr | | Зно́ву те́мно, сві́тло ви́мкнено. | Megint sötét van, lekapcsolták az áramot. | 🕯️ | сві́тло: fény és áram is
+Усе́ вже зро́блено. | Már minden kész. | phr | | Не хвилю́йтеся, усе́ вже зро́блено. | Ne aggódjon, már minden kész. | |
+Буди́нок пошко́джено. | A ház megrongálódott. | phr | | Нічо́го страшно́го, але́ буди́нок пошко́джено. | Nagyobb baj nincs, de a ház megrongálódott. | 🏚️ |
+безпе́чний | biztonságos | adj | безпе́чна, безпе́чне, безпе́чні | Тут безпе́чне мі́сце. | Ez itt biztonságos hely. | |
+небезпе́чний | veszélyes | adj | небезпе́чна, небезпе́чне, небезпе́чні | Уночі́ ї́хати небезпе́чно. | Éjjel veszélyes utazni. | ⚠️ |
+Ва́ші рі́дні в безпе́ці? | Biztonságban vannak a hozzátartozói? | phr | | Я чув нови́ни. Ва́ші рі́дні в безпе́ці? | Hallottam a híreket. Biztonságban vannak a hozzátartozói? | |
+Хтось із ва́ших на фро́нті? | Van valakije a fronton? | phr | | Мо́жна запита́ти: хтось із ва́ших на фро́нті? | Megkérdezhetem: van valakije a fronton? | | csak bizalmas beszélgetésben kérdezd
+фронт | front | n.m | | Її́ брат тепе́р на фро́нті. | A bátyja most a fronton van. | |
+солда́т | katona | n.m | мн. солда́ти | Мій друг тепе́р солда́т. | A barátom most katona. | 🪖 |
+військо́вий | katonai ; katona (főnévként) | adj | військо́ва, військо́ве, військо́ві | У по́їзді ї́хали військо́ві. | A vonaton katonák utaztak. | |
+волонте́р | önkéntes | n.m | мн. волонте́ри | Богда́н допомага́є як волонте́р. | Bohdan önkéntesként segít. | 🤝 |
+Я не зна́ю, що сказа́ти. | Nem is tudom, mit mondjak. | phr | | Ой, я не зна́ю, що сказа́ти. | Jaj, nem is tudom, mit mondjak. | |
+Мені́ ду́же при́кро. | Nagyon sajnálom. | phr | | Мені́ ду́же при́кро це чу́ти. | Nagyon sajnálom, hogy ezt hallom. | 😔 | halálesetnél inkább: Співчува́ю вам.
+Чим я мо́жу допомогти́? | Miben segíthetek? | phr | | Скажі́ть, чим я мо́жу допомогти́? | Mondja, miben segíthetek? | 🤲 |
+Мо́жемо про це не говори́ти. | Nem muszáj erről beszélnünk. | phr | | Якщо́ вам ва́жко, мо́жемо про це не говори́ти. | Ha nehéz önnek, nem muszáj erről beszélnünk. | |
+Дава́йте про щось і́нше. | Beszéljünk másról. | phr | | До́сить про нови́ни, дава́йте про щось і́нше. | Elég a hírekből, beszéljünk másról. | 🔄 |
+війна́ | háború | n.f | мн. ві́йни | Че́рез війну́ він не мо́же приї́хати. | A háború miatt nem tud eljönni. | |
+мир | béke | n.m | | Усі́ хо́чуть ми́ру. | Mindenki békét akar. | 🕊️ |
+Дай Бог ми́ру! | Adjon Isten békét! | phr | | З Нови́м ро́ком, і дай Бог ми́ру! | Boldog új évet, és adjon Isten békét! | 🙏 | gyakori jókívánság az asztalnál
+во́рог | ellenség | n.m | мн. вороги́ | Во́рог зно́ву стріля́в уночі́. | Az ellenség éjjel megint lőtt. | |
+збро́я | fegyver | n.f | | Дід не лю́бить збро́ю. | Nagypapa nem szereti a fegyvert. | |
+раке́та | rakéta | n.f | мн. раке́ти | У нови́нах сказа́ли, що лети́ть раке́та. | A hírekben azt mondták, rakéta közeledik. | 🚀 |
+ви́бух | robbanás | n.m | мн. ви́бухи | Уночі́ ми чу́ли ви́бух. | Éjjel robbanást hallottunk. | 💥 |
+захища́ти | védeni ; megvédeni | v | я захища́ю, ти захища́єш, вони́ захища́ють; док. захисти́ти | Вони́ захища́ють свою́ зе́млю. | A földjüket védik. | 🛡️ |
+ги́нути | elesni ; meghalni (erőszakos halállal) | v | я ги́ну, ти ги́неш, вони́ ги́нуть; док. заги́нути | Його́ друг заги́нув на фро́нті. | A barátja elesett a fronton. | 🕯️ | háborúban, balesetben; betegségnél: поме́р
+свобо́да | szabadság | n.f | | Для них свобо́да ду́же важли́ва. | Nekik nagyon fontos a szabadság. | |
+держа́ва | állam | n.f | мн. держа́ви | Держа́ва допомага́є цим роди́нам. | Az állam segíti ezeket a családokat. | 🏛️ |
+перемо́га | győzelem | n.f | мн. перемо́ги | Ми чека́ємо на перемо́гу й мир. | A győzelmet és a békét várjuk. | |
+Сла́ва Украї́ні! | Dicsőség Ukrajnának! | phr | | Солда́т сказа́в: «Сла́ва Украї́ні!» | A katona azt mondta: „Dicsőség Ukrajnának!” | 🇺🇦 | köszöntés is; válasz: Геро́ям сла́ва!
+Геро́ям сла́ва! | Dicsőség a hősöknek! | phr | | Сла́ва Украї́ні! – Геро́ям сла́ва! | Dicsőség Ukrajnának! – Dicsőség a hősöknek! | | a Сла́ва Украї́ні! válasza
+хвили́на мовча́ння | egyperces néma csend | phr | | О дев’я́тій хвили́на мовча́ння. | Kilenckor egyperces néma csend van. | 🕯️ | minden reggel 9-kor; állj meg te is
+Бережі́ть себе́! | Vigyázzon magára! ; Vigyázzatok magatokra! | phr | | До поба́чення, бережі́ть себе́! | Viszontlátásra, vigyázzanak magukra! | ❤️ |
+
+## patterns
+{Доро́гу} закри́то. = {Az utat} lezárták. | Міст = A hidat ; Шко́лу = Az iskolát ; Магази́н = A boltot ; Кордо́н = A határt
+{Сві́тло} ви́мкнено. = {Az áramot} lekapcsolták. | Во́ду = A vizet ; Газ = A gázt ; Інтерне́т = Az internetet ; Ла́мпу = A lámpát
+Усе́ вже {зро́блено}. = Már minden {kész}. | ку́плено = meg van véve ; з’ї́дено = elfogyott ; ска́зано = el van mondva ; забу́то = el van felejtve
+Де найбли́жче {укриття́}? = Hol a legközelebbi {óvóhely}? | відді́лення по́шти = postahivatal ; мі́сце для маши́ни = parkolóhely ; кафе́ = kávézó ; село́ = falu
+Мо́жемо про {це} не говори́ти. = Nem muszáj {erről} beszélnünk. | війну́ = a háborúról ; нови́ни = a hírekről ; робо́ту = a munkáról ; полі́тику = a politikáról
+
+## drills
+Доро́гу {закри́то}. = Az utat lezárták. | закри́тий ; закри́ла | -но/-то alak nem változik
+{Доро́гу} закри́то. = Az utat lezárták. | Доро́га ; Доро́зі | a tárgy tárgyesetben marad
+Сві́тло {ви́мкнено}. = Lekapcsolták az áramot. | ви́мкнений ; ви́мкнув | eredmény: -но végű alak
+Усе́ вже {зро́блено}. = Már minden kész. | зро́блений ; зроби́ти | eredmény: зро́блено
+Буди́нок {пошко́джено}. = A ház megrongálódott. | пошко́джена ; пошко́дити | a -но alak a mondat állítmánya
+Ва́ші рі́дні в {безпе́ці}? = Biztonságban vannak a hozzátartozói? | безпе́ка ; безпе́ку | в + hol: -ці
+Хтось із ва́ших на {фро́нті}? = Van valakije a fronton? | фронт ; фро́нту | на + hol: -і
+Чим я мо́жу {допомогти́}? = Miben segíthetek? | допоможу́ ; допомага́в | мо́жу után főnévi igenév
+
+## dialog | Beszélgetés Iván bácsival | Iván, a szomszéd a kapuban áll, és láthatóan nyomja valami. | Hallgasd meg tapintatosan! | m
+P: До́брий день, Ма́рку. Ти чув нови́ни? = Jó napot, Márk. Hallottad a híreket?
+M: Mondd, hogy igen, és kérdezd meg, biztonságban vannak-e a hozzátartozói! => Так, чув. Ва́ші рі́дні в безпе́ці? = Igen, hallottam. Biztonságban vannak a hozzátartozói? | рі́дні ; безпе́ці
+P: Дя́кувати Бо́гу, так. Ті́льки в сестри́ ви́било вікно́. = Hála Istennek, igen. Csak a nővéremnél betört egy ablak.
+M: Mondd, hogy nagyon sajnálod! => Мені́ ду́же при́кро. = Nagyon sajnálom. | при́кро
+P: А мій син на фро́нті. Три дні не дзво́нить. = A fiam meg a fronton van. Három napja nem telefonál.
+M: Mondd, hogy nem tudod, mit mondj! => Я не зна́ю, що сказа́ти. = Nem tudom, mit mondjak. | зна́ю ; сказа́ти >> Та нічо́го не тре́ба каза́ти. = Nem is kell mondani semmit.
+O: Kérdezd meg, miben segíthetsz! => Чим я мо́жу допомогти́? = Miben segíthetek? | допомогти́ >> Та нічи́м. До́бре, що спита́в. = Semmiben. Jó, hogy megkérdezted.
+P: Ти все одно́ посто́яв зі мно́ю, і вже ле́гше. = Azért itt álltál velem egy kicsit, és már könnyebb.
+M: Látod, hogy nehéz neki. Mondd, hogy nem muszáj erről beszélni! => Мо́жемо про це не говори́ти. = Nem muszáj erről beszélnünk. | говори́ти
+P: Твоя́ пра́вда. Зайди́ на чай. = Igazad van. Gyere be egy teára.
+M: Fogadd el szívesen, és javasold, hogy beszéljetek másról! => З ра́дістю. Дава́йте про щось і́нше. = Örömmel. Beszéljünk másról. | і́нше
+P: До́бре. Розкажи́, як там у вас в Уго́рщині. = Jó. Meséld el, hogy mennek a dolgok nálatok Magyarországon.
+
+## story | Vacsora az óvóhelyen | f
+Уве́сь ве́чір Марі́я готува́ла борщ. = Marija egész este borscsot főzött.
+Ті́льки всі сі́ли за стіл, почала́ся триво́га. = Alig ült le mindenki az asztalhoz, megszólalt a riadó.
+«Усі́ в укриття́!» — сказа́ла Яри́на. = „Mindenki le az óvóhelyre!” – mondta Jarina.
+Марі́йка забра́ла кота́, а Миха́йлик — ла́мпу. = Marijka a macskát vitte, Mihajlik a lámpát.
+Дід Степа́н ішо́в оста́нній і ду́же пові́льно. = Sztepan nagypapa jött utolsónak, nagyon lassan.
+У рука́х у ньо́го була́ вели́ка кастру́ля. = Egy nagy fazék volt a kezében.
+«Сві́тло ви́мкнено, але́ борщ урято́вано», — сказа́в він. = „Áram nincs, de a borscs meg van mentve” – mondta.
+Усі́ засмія́лися, на́віть Марі́я. = Mindenki elnevette magát, még Marija is.
+Че́рез годи́ну дали́ відбі́й. = Egy óra múlva lefújták a riadót.
+Але́ кастру́ля вже була́ поро́жня. = De a fazék addigra üres volt.
+q: Mi szakította félbe a vacsorát? | légiriadó | vendég érkezett | elfogyott a borscs
+q: Mit vitt le a nagypapa? | a fazék borscsot | a macskát | a lámpát
+q: Milyen volt a fazék a végén? | üres | tele | törött

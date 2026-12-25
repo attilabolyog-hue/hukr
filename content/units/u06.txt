@@ -1,0 +1,112 @@
+# u06 | Beszélsz ukránul? | A1 | 3
+goal: Elmondod, milyen nyelven beszélsz, mennyit értesz, és megkéred a másikat, hogy javítson ki.
+
+## grammar
+title: Jelen idő: говорю́, гово́риш
+rule: A говори́ти-féle igék végződésében и van: ти гово́риш, він гово́рить, ви гово́рите. Kivétel az „én” és az „ők” alak: я говорю́, вони́ гово́рять. Az „én” alak vége -ю vagy -у, és sokszor ez a hangsúlyos. Tagadáskor a не közvetlenül az ige elé kerül: я не говорю́.
+table: magyarul | ukránul
+row: beszélek | я говорю́
+row: beszélsz | ти гово́риш
+row: beszél | вона́ гово́рить
+row: beszélünk | ми гово́римо
+row: beszéltek, ön beszél | ви гово́рите
+row: beszélnek | вони́ гово́рять
+ex: Ти ду́же шви́дко гово́риш. = Nagyon gyorsan beszélsz.
+ex: Яри́на вчить уго́рську. = Jarina magyarul tanul.
+ex: Ми не ба́чимо, що це. = Nem látjuk, mi ez.
+trap: Az ige előtti „nem” mindig не, a ні csak önálló válasz: Ні, я не говорю́ англі́йською.
+
+## items
+говори́ти | beszélni ; mondani | v | я говорю́, ти гово́риш, вони́ гово́рять; док. сказа́ти | Васи́ль гово́рить ду́же пові́льно. | Vaszil nagyon lassan beszél. | 🗣️ |
+Я тро́хи говорю́ украї́нською. | Egy kicsit beszélek ukránul. | phr | | Я Марк, я тро́хи говорю́ украї́нською. | Márk vagyok, egy kicsit beszélek ukránul. | 🇺🇦 | a nyelv itt -ою véget kap: украї́нською, уго́рською
+мо́ва | nyelv | n.f | мн. мо́ви | Моя́ рі́дна мо́ва – уго́рська. | Magyar az anyanyelvem. | | amit beszélünk; ami a szádban van, az язи́к
+Яко́ю мо́вою ви гово́рите? | Milyen nyelven beszél? ; Milyen nyelven beszéltek? | phr | | Яко́ю мо́вою ви гово́рите вдо́ма? | Milyen nyelven beszélnek otthon? | |
+украї́нський | ukrán (dologra) | adj | украї́нська, украї́нське, украї́нські | Це украї́нське сло́во чи уго́рське? | Ez ukrán szó vagy magyar? | |
+уго́рський | magyar (dologra) | adj | уго́рська, уго́рське, уго́рські | Це вам – уго́рське вино́! | Ez az önöké, magyar bor! | 🇭🇺 | emberre nem ez, hanem уго́рець
+Ви гово́рите уго́рською? | Beszél magyarul? ; Beszéltek magyarul? | phr | | До́брий день! Ви гово́рите уго́рською? | Jó napot! Beszél magyarul? | | Kárpátalján sokan igennel felelnek
+Вона́ не гово́рить уго́рською. | Ő nem beszél magyarul. (nő) ; Nem beszél magyarul. | phr | | Це Ната́лка, вона́ не гово́рить уго́рською. | Ő Natalka, nem beszél magyarul. | |
+Ти гово́риш англі́йською? | Beszélsz angolul? | phr | | Богда́не, ти гово́риш англі́йською? | Bohdan, beszélsz angolul? | 🇬🇧 |
+тако́ж | szintén ; is | adv | | Яри́на тако́ж гово́рить англі́йською. | Jarina szintén beszél angolul. | | ugyanaz, mint a теж, kicsit választékosabb
+вчи́ти | tanulni (valamit) ; tanítani | v | я вчу, ти вчиш, вони́ вчать; док. ви́вчити | Оле́на вчить уго́рські слова́. | Olena magyar szavakat tanul. | 📚 | tárgy nélkül вчи́тися: Я вчу́ся.
+Я вчу украї́нську. | Ukránul tanulok. | phr | | Я вчу украї́нську, це ду́же га́рна мо́ва. | Ukránul tanulok, nagyon szép nyelv. | | tanulni украї́нську, de beszélni украї́нською
+щодня́ | mindennap ; minden nap ; naponta | adv | | Ми щодня́ гово́римо украї́нською. | Mindennap beszélünk ukránul. | 📆 |
+Я щодня́ вчу́ся. | Mindennap tanulok. | phr | | Я щодня́ вчу́ся, але́ ті́льки тро́хи. | Mindennap tanulok, de csak egy kicsit. | |
+ми | mi (én és a többiek) | pron | | Ми з Уго́рщини, а ви? | Mi Magyarországról jöttünk, és ti? | |
+ра́зом | együtt | adv | | Ми вчимо́ украї́нську ра́зом. | Együtt tanulunk ukránul. | |
+Ми вчимо́ нові́ слова́. | Új szavakat tanulunk. | phr | | За́раз ми вчимо́ нові́ слова́. | Most új szavakat tanulunk. | |
+уро́к | tanóra ; lecke ; óra | n.m | мн. уро́ки | Уро́к за́раз чи за́втра? | Most van az óra, vagy holnap? | 📖 | csak tanóra; az idő órája годи́на
+розумі́ти | érteni ; megérteni | v | я розумі́ю, ти розумі́єш, вони́ розумі́ють; док. зрозумі́ти | Ба́ба Га́нна все розумі́є. | Hanna nagymama mindent ért. | 💡 |
+але́ | de | conj | | Я розумі́ю, але́ не все. | Értem, de nem mindent. | |
+Я не все розумі́ю. | Nem értek mindent. | phr | | Говорі́ть пові́льніше, я не все розумі́ю. | Beszéljen lassabban, nem értek mindent. | |
+Ви мене́ розумі́єте? | Ért engem? ; Értetek engem? | phr | | Я пра́вильно говорю́? Ви мене́ розумі́єте? | Jól mondom? Ért engem? | |
+Ти мене́ розумі́єш? | Értesz engem? | phr | | Марі́йко, ти мене́ розумі́єш? | Marijka, értesz engem? | |
+ага́ | aha ; értem | intj | | Ага́, тепе́р розумі́ю! | Aha, most már értem! | | mint a magyar „aha”, csak a vége hangsúlyos
+Ви гово́рите ду́же шви́дко. | Nagyon gyorsan beszél. (ön) ; Nagyon gyorsan beszéltek. | phr | | Перепро́шую, ви гово́рите ду́же шви́дко. | Elnézést, nagyon gyorsan beszél. | | utána kérd: Пові́льніше, будь ла́ска.
+пога́но | rosszul ; rossz | adv | | Мій телефо́н пога́но працю́є. | Rosszul működik a telefonom. | 👎 |
+Я ще пога́но говорю́. | Még rosszul beszélek. | phr | | Ви́бачте, я ще пога́но говорю́. | Elnézést, még rosszul beszélek. | | erre szinte mindig megdicsérnek
+Ви до́бре гово́рите! | Jól beszél! (ön) ; Jól beszéltek! | phr | | Ви до́бре гово́рите! Ви украї́нець? | Jól beszél! Ön ukrán? | 👏 |
+ва́жко | nehéz (csinálni) ; nehezen | adv | | Ва́жко вчи́ти украї́нську? | Nehéz ukránul tanulni? | |
+Це не ва́жко. | Nem nehéz. ; Ez nem nehéz. | phr | | Повторі́ть ще раз, це не ва́жко. | Ismételje el még egyszer, nem nehéz! | |
+ле́гко | könnyű (csinálni) ; könnyen | adv | | Це ле́гко, ми все розумі́ємо. | Ez könnyű, mindent értünk. | 🪶 | ejtsd így: „lehko”
+Це пра́вильно? | Ez így helyes? ; Így jó? | phr | | «Я вчу украї́нську». Це пра́вильно? | „Ukránul tanulok.” Ez így helyes? | |
+поми́лка | hiba ; tévedés | n.f | мн. помилки́ | Нічо́го страшно́го, це мале́нька поми́лка. | Semmi baj, ez csak egy kis hiba. | |
+Виправля́йте мене́, будь ла́ска. | Javítson ki, kérem! ; Javítsatok ki, légyszi! | phr | | Я ще вчу́ся, виправля́йте мене́, будь ла́ска. | Még tanulok, javítson ki, kérem! | | tegezve: Виправля́й мене́
+ба́чити | látni | v | я ба́чу, ти ба́чиш, вони́ ба́чать; док. поба́чити | Дід Степа́н пога́но ба́чить. | Sztepan nagypapa rosszul lát. | 👀 |
+Як це пи́шеться? | Hogy kell ezt írni? ; Hogy írják ezt? | phr | | Га́рне сло́во! Як це пи́шеться? | Szép szó! Hogy kell írni? | ✍️ |
+ду́мати | gondolni ; gondolkodni | v | я ду́маю, ти ду́маєш, вони́ ду́мають; док. поду́мати | Що ти ду́маєш, Оле́но? | Mit gondolsz, Olena? | 🤔 |
+Я так ду́маю. | Azt hiszem, igen. ; Így gondolom. | phr | | Він удо́ма? – Я так ду́маю. | Otthon van? – Azt hiszem, igen. | |
+пам’ята́ти | emlékezni | v | я пам’ята́ю, ти пам’ята́єш, вони́ пам’ята́ють | Ви мене́ пам’ята́єте? Я Марк. | Emlékszik rám? Márk vagyok. | 🧠 | a „rám” itt egyszerűen мене́
+Я не пам’ята́ю. | Nem emlékszem. | phr | | Як його́ зва́ти? Я не пам’ята́ю. | Hogy is hívják? Nem emlékszem. | 🤷 |
+Я забу́в це сло́во. | Elfelejtettem ezt a szót. | phr | | Одну́ хвили́нку, я забу́в це сло́во. | Egy perc, elfelejtettem ezt a szót. | | férfi mondja így; nő: забу́ла
+
+## patterns
+{Я говорю́} украї́нською. = {Beszélek} ukránul. | Ти гово́риш = Beszélsz ; Ми гово́римо = Beszélünk ; Ви гово́рите = Beszéltek ; Вони́ гово́рять = Beszélnek
+Я говорю́ {шви́дко}? = {Gyorsan} beszélek? | пові́льно = Lassan ; до́бре = Jól ; пра́вильно = Helyesen ; пога́но = Rosszul
+Я не {розумі́ю}. = Nem {értem}. | зна́ю = tudom ; ба́чу = látom ; пам’ята́ю = emlékszem ; працю́ю = dolgozom
+Що ви {ро́бите}? = Mit {csinál}? | ба́чите = lát ; гово́рите = mond ; вчите́ = tanul ; ду́маєте = gondol
+Вона́ не гово́рить {уго́рською}. = Ő nem beszél {magyarul}. | англі́йською = angolul ; украї́нською = ukránul ; німе́цькою = németül ; слова́цькою = szlovákul
+Мої́ батьки́ не {гово́рять украї́нською}. = A szüleim nem {beszélnek ukránul}. | гово́рять шви́дко = beszélnek gyorsan ; живу́ть в Украї́ні = élnek Ukrajnában ; працю́ють ра́зом = dolgoznak együtt ; ду́мають так = gondolják így
+
+## drills
+Ти {гово́риш} англі́йською? = Beszélsz angolul? | гово́рить ; гово́рите | ти mellett -иш a végződés
+Я тро́хи {говорю́} украї́нською. = Egy kicsit beszélek ukránul. | гово́рить ; гово́риш | „én”: -ю, a végén hangsúlyos
+Марі́йка до́бре {ба́чить}. = Marijka jól lát. | ба́чиш ; ба́чать | „ő”: -ить
+Ми {вчимо́} нові́ слова́. = Új szavakat tanulunk. | вчать ; вчите́ | „mi”: -имо
+Вони́ {гово́рять} ду́же шви́дко. = Nagyon gyorsan beszélnek. | гово́рить ; гово́римо | „ők”: -ять
+Я {не} пам’ята́ю, як його́ зва́ти. = Nem emlékszem, hogy hívják. | ні ; нема́є | ige előtt mindig не
+Що ви {ба́чите} на фо́то? = Mit lát a fotón? | ба́чить ; ба́чиш | önözve is -ите
+Я щодня́ {вчу} украї́нську. = Mindennap tanulok ukránul. | вчить ; вчиш | „én”: -у
+
+## dialog | A szomszéd a kerítésnél | Olena szüleinél vagy, és átszól hozzád a másik szomszéd, Mihajlo bácsi. | Meséld el neki, hogyan tanulsz ukránul, és szólj, ha nem értesz valamit! | m
+P: До́брий день! Ви гово́рите украї́нською? = Jó napot! Beszél ukránul?
+M: Köszönj vissza, és mondd, hogy egy kicsit! => До́брий день! Так, я тро́хи говорю́. = Jó napot! Igen, egy kicsit beszélek. | тро́хи >> О, ду́же до́бре! = Ó, nagyon jó!
+O: Köszönj vissza, és mondd, hogy igen, de még rosszul! => До́брий день! Так, але́ ще пога́но. = Jó napot! Igen, de még rosszul. | пога́но >> Нічо́го страшно́го! = Semmi baj!
+P: Я Миха́йло, сусі́д. А ви зві́дки? = Mihajlo vagyok, a szomszéd. És ön honnan jött?
+M: Mutatkozz be, és mondd meg, honnan jöttél! => Мене́ зва́ти Марк, я з Уго́рщини. = Márknak hívnak, Magyarországról jöttem. | марк ; уго́рщини
+P: Ага́, то це про вас Васи́ль усі́м розповіда́є! = Aha, szóval önről mesél Vaszil mindenkinek!
+M: Ezt nem értetted. Kérd meg, hogy beszéljen lassabban! => Ви́бачте, я не розумі́ю. Говорі́ть пові́льніше, будь ла́ска. = Elnézést, nem értem. Beszéljen lassabban, kérem! | пові́льніше
+O: Szólj neki, hogy nagyon gyorsan beszél! => Ви́бачте, ви гово́рите ду́же шви́дко. = Elnézést, nagyon gyorsan beszél. | шви́дко
+P: До́бре, пові́льно. Васи́ль ка́же, що ви вчите́ украї́нську. = Jó, akkor lassan. Vaszil azt mondja, hogy ön ukránul tanul.
+M: Mondd, hogy így van, mindennap tanulsz! => Так, я щодня́ вчу́ся. = Igen, mindennap tanulok. | щодня́ >> Молоде́ць! = Ügyes!
+P: А це ва́жко? = És nehéz?
+M: Mondd, hogy nem nehéz! => Ні, це не ва́жко. = Nem, nem nehéz. | не ; ва́жко
+O: Mondd, hogy nehéz, de nagyon szép nyelv! => Так, ва́жко, але́ це ду́же га́рна мо́ва. = Igen, nehéz, de nagyon szép nyelv. | ва́жко ; га́рна
+P: Я тако́ж тро́хи говорю́ уго́рською: «Йо на́пот!» Це пра́вильно? = Én is beszélek egy kicsit magyarul: „Jó napot!” Ez így helyes?
+M: Dicsérd meg: helyes, és jól beszél! => Так, пра́вильно! Ви до́бре гово́рите! = Igen, helyes! Jól beszél! | пра́вильно ; до́бре
+P: Дя́кую! Тепе́р ми вчимо́ ра́зом: ви – украї́нську, а я – уго́рську. = Köszönöm! Akkor most együtt tanulunk: ön ukránul, én meg magyarul.
+M: Örülsz neki. Kérd meg, hogy javítson ki! => До́бре! Виправля́йте мене́, будь ла́ска. = Jó! Javítson ki, kérem! | виправля́йте >> А ви – мене́! До поба́чення, Ма́рку! = Ön meg engem! Viszontlátásra, Márk!
+
+## story | Macska vagy bálna? | f
+Марі́йка ще мале́нька, але́ вона́ вже вчи́телька Ма́рка. = Marijka még kicsi, de már ő tanítja Márkot.
+Вони́ вчать нові́ слова́ ра́зом. = Együtt új szavakat tanulnak.
+На фо́то – кіт. = A fotón egy macska van.
+«Що це, Ма́рку?» – «Це кит!» = „Mi ez, Márk?” – „Ez egy bálna!”
+«Ні, це поми́лка! Кит вели́кий, а кіт мале́нький.» = „Nem, ez hiba! A bálna nagy, a macska meg kicsi.”
+«Ага́, розумі́ю. Це кіт!» = „Aha, értem. Ez egy macska!”
+«Пра́вильно! А як це уго́рською?» = „Helyes! És hogy van ez magyarul?”
+«Уго́рською це ма́чка.» = „Magyarul ez macska.”
+Ось ба́ба Га́нна. Вона́ ду́же ра́да. = Itt van Hanna nagymama is. Nagyon örül.
+«Ой, то я говорю́ уго́рською! У нас кіт – теж ма́чка!» = „Jaj, akkor én tudok magyarul! Nálunk is macska a macska!”
+q: Mi van a fotón? | egy macska | egy bálna | egy kutya
+q: Mit mond Márk a macska helyett? | azt, hogy bálna | azt, hogy kutya | azt, hogy kicsi
+q: Miért örül Hanna nagymama? | mert ő is macskának mondja | mert kapott egy macskát | mert Márk elment

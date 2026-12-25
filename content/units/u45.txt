@@ -1,0 +1,106 @@
+# u45 | Vélemény és vita | B1 | 23
+goal: Elmondod a véleményed, kedvesen egyetértesz vagy vitatkozol, és megindokolod.
+
+## grammar
+title: „Hogy”: що vagy щоб?
+rule: Що tényt vagy véleményt vezet be: Я ду́маю, що він вдо́ма. Щоб kívánságot vagy kérést: Я хо́чу, щоб ти прийшо́в. Ha a mellékmondatban más a cselekvő, a щоб után múlt idejű alak áll, pedig nem a múltról szól; az alak a cselekvő neméhez igazodik: щоб вона́ прийшла́.
+table: a főmondat | kötőszó és folytatás
+row: Я ду́маю, | що він при́йде.
+row: Я зна́ю, | що вона́ вдо́ма.
+row: Я хо́чу, | щоб він прийшо́в.
+row: Скажи́ їй, | щоб подзвони́ла.
+ex: Я хо́чу, щоб ти прийшо́в. = Szeretném, ha eljönnél.
+ex: Скажи́ йому́, щоб подзвони́в. = Mondd meg neki, hogy telefonáljon.
+ex: Я зна́ю, що ти прийшо́в. = Tudom, hogy eljöttél.
+trap: A magyar „Azt akarom, hogy gyere” nem Я хо́чу, що ти при́йдеш, hanem Я хо́чу, щоб ти прийшо́в.
+
+## items
+Що ти про це ду́маєш? | Mit gondolsz erről? | phr | | Нова́ ха́та бі́ля лі́су. Що ти про це ду́маєш? | Új ház az erdő mellett. Mit gondolsz róla? | 🤔 |
+Я ду́маю, що так кра́ще. | Szerintem így jobb. | phr | | Пої́демо вра́нці. Я ду́маю, що так кра́ще. | Menjünk reggel. Szerintem így jobb. | |
+на мою́ ду́мку | véleményem szerint | phr | | На мою́ ду́мку, борщ тут найсмачні́ший. | Véleményem szerint itt a legfinomabb a borscs. | |
+Як на ме́не, до́бре. | Nekem jó. ; Szerintem rendben. | phr | | Ка́ва в саду́? Як на ме́не, до́бре. | Kávé a kertben? Szerintem jó. | 👌 |
+Ти ма́єш ра́цію. | Igazad van. | phr | | Так, ти ма́єш ра́цію, уже́ пі́зно. | Igen, igazad van, már késő. | ✅ |
+Я абсолю́тно зго́ден. | Teljesen egyetértek. | phr | | Ви ка́жете пра́вду, я абсолю́тно зго́ден. | Igazat mond, teljesen egyetértek. | 🤝 | nő: зго́дна
+Я не зо́всім зго́ден. | Nem egészen értek egyet. | phr | | Ви́бачте, але́ я не зо́всім зго́ден. | Bocsánat, de nem egészen értek egyet. | | udvarias ellentmondás
+Мо́же, й так. | Lehet, hogy így van. | phr | | Мо́же, й так, але́ я не впе́внений. | Lehet, hogy így van, de nem vagyok biztos. | |
+зго́ден | egyetértő | adj | зго́дна, зго́дне, зго́дні | Ти зго́ден зі мно́ю? | Egyetértesz velem? | |
+Я впе́внений, що він при́йде. | Biztos vagyok benne, hogy el fog jönni. | phr | | Не хвилю́йся, я впе́внений, що він при́йде. | Ne aggódj, biztos vagyok benne, hogy eljön. | |
+впе́внений | biztos (valamiben) ; magabiztos | adj | впе́внена, впе́внене, впе́внені | Ти впе́внений, що це тут? | Biztos vagy benne, hogy itt van? | |
+Я хо́чу, щоб ти прийшо́в. | Szeretném, ha eljönnél. | phr | | У ме́не день наро́дження. Я хо́чу, щоб ти прийшо́в. | Születésnapom van. Szeretném, ha eljönnél. | 🎂 | nőnek: щоб ти прийшла́
+щоб | hogy (felszólítás, cél) | conj | | Ма́ма про́сить, щоб я купи́в хліб. | Anya azt kéri, hogy vegyek kenyeret. | |
+Скажи́ йому́, щоб подзвони́в. | Mondd meg neki, hogy telefonáljon. | phr | | Богда́на нема́є? Скажи́ йому́, щоб подзвони́в. | Bohdan nincs itt? Mondd meg, hogy telefonáljon. | 📞 |
+А головне́, щоб усі́ були́ здоро́ві. | A lényeg, hogy mindenki egészséges legyen. | phr | | Гро́ші — не все. А головне́, щоб усі́ були́ здоро́ві. | A pénz nem minden. A lényeg, hogy mindenki egészséges legyen. | 🙏 |
+з одного́ бо́ку | egyrészt | phr | | З одного́ бо́ку, у мі́сті є робо́та. | Egyrészt a városban van munka. | |
+з і́ншого бо́ку | másrészt | phr | | З і́ншого бо́ку, у селі́ ти́хо. | Másrészt falun csend van. | |
+крім то́го | ezen kívül ; ráadásul | phr | | Це до́рого, а крім то́го, дале́ко. | Ez drága, ráadásul messze is van. | |
+проте́ | viszont ; azonban | conj | | Ха́та стара́, проте́ те́пла. | A ház régi, viszont meleg. | |
+то́бто | vagyis ; azaz | conj | | Я прийду́ о п’я́тій, то́бто за годи́ну. | Ötkor jövök, vagyis egy óra múlva. | |
+прина́ймні | legalább ; legalábbis | part | | Прина́ймні сього́дні нема́є дощу́. | Ma legalább nem esik. | |
+навпаки́ | éppen ellenkezőleg ; fordítva | adv | | Мені́ не ну́дно, навпаки́, ду́же ціка́во! | Nem unatkozom, éppen ellenkezőleg, nagyon érdekes! | 🔄 |
+наспра́вді | valójában | adv | | Наспра́вді я не люблю́ ри́бу. | Valójában nem szeretem a halat. | |
+ді́йсно | valóban ; tényleg | adv | | Цей пирі́г ді́йсно смачни́й. | Ez a pite tényleg finom. | |
+хіба́ | hát, talán (kétkedő kérdésben) | part | | Хіба́ ти не зна́єш? | Hát te nem tudod? | | meglepett, kétkedő kérdés
+невже́ | tényleg? ; csak nem? | part | | Невже́ вже дев’я́та годи́на? | Csak nem kilenc óra van már? | 😮 |
+пра́вда | igazság ; igaz | n.f | | Це пра́вда, я сам ба́чив. | Ez igaz, magam láttam. | | kérdésben: „ugye?”
+ду́мка | vélemény ; gondolat | n.f | мн. думки́ | Мені́ ціка́ва твоя́ ду́мка. | Érdekel a véleményed. | 💭 |
+У ко́жного своя́ ду́мка. | Mindenkinek megvan a saját véleménye. | phr | | Не спереча́йтеся, у ко́жного своя́ ду́мка. | Ne vitatkozzatok, mindenkinek megvan a véleménye. | |
+причи́на | ok | n.f | мн. причи́ни | Яка́ причи́на? Чому́ ти не йдеш? | Mi az oka? Miért nem jössz? | |
+рі́шення | döntés ; megoldás | n.n | мн. рі́шення | Це важли́ве рі́шення для роди́ни. | Ez fontos döntés a családnak. | |
+про́ти | ellen ; ellenez | prep | + род. | Ма́ма не про́ти соба́ки. | Anya nem ellenzi a kutyát. | | „за”: mellette; „про́ти”: ellene
+вважа́ти | tartani (valaminek) ; úgy vélni | v | я вважа́ю, ти вважа́єш, вони́ вважа́ють | Я вважа́ю, що це пра́вильно. | Úgy vélem, ez így helyes. | |
+гада́ти | gondolni ; sejteni | v | я гада́ю, ти гада́єш, вони́ гада́ють | Я гада́ю, вони́ вже вдо́ма. | Gondolom, már otthon vannak. | |
+ві́рити | hinni ; elhinni | v | я ві́рю, ти ві́риш, вони́ ві́рять; док. пові́рити | Дід не ві́рить прогно́зу пого́ди. | A nagypapa nem hisz az időjárás-jelentésnek. | |
+сумніва́тися | kételkedni | v | я сумніва́юся, ти сумніва́єшся, вони́ сумніва́ються | Я сумніва́юся, що він при́йде. | Kétlem, hogy eljön. | |
+Це не ма́є се́нсу. | Ennek nincs értelme. | phr | | Чека́ти ще годи́ну? Це не ма́є се́нсу. | Még egy órát várni? Ennek nincs értelme. | |
+Не кажи́ дурни́ць! | Ne beszélj butaságokat! | phr | | Ти стари́й? Не кажи́ дурни́ць! | Te öreg? Ne beszélj butaságokat! | 🙄 | csak közeli emberrel
+Ти жарту́єш? | Viccelsz? | phr | | О п’я́тій ра́нку? Ти жарту́єш? | Reggel ötkor? Viccelsz? | 😅 |
+Дава́й не бу́демо спереча́тися. | Ne vitatkozzunk. | phr | | Мо́же, й так. Дава́й не бу́демо спереча́тися. | Lehet. Ne vitatkozzunk. | 🕊️ |
+Хто його́ зна́є. | Ki tudja. | phr | | Чи бу́де дощ? Хто його́ зна́є. | Esni fog? Ki tudja. | 🤷 |
+
+## patterns
+Я хо́чу, щоб ти {прийшо́в}. = Szeretném, ha {eljönnél}. | подзвони́в = telefonálnál ; мені́ допомі́г = segítenél nekem ; відпочи́в = pihennél ; не спізни́вся = nem késnél el
+Я ду́маю, що {так кра́ще}. = Szerintem {így jobb}. | вже пі́зно = már késő ; він ма́є ра́цію = igaza van ; за́втра бу́де те́пло = holnap meleg lesz ; це не пра́вда = ez nem igaz
+Скажи́ йому́, щоб {подзвони́в}. = Mondd meg neki, hogy {telefonáljon}. | прийшо́в = jöjjön el ; купи́в хліб = vegyen kenyeret ; не чека́в = ne várjon ; зачини́в две́рі = csukja be az ajtót
+На мою́ ду́мку, {це до́бре}. = Szerintem {ez jó}. | це на́дто до́рого = ez túl drága ; тре́ба почека́ти = várni kell ; вона́ ма́є ра́цію = neki van igaza
+А головне́, щоб {усі́ були́ здоро́ві}. = A lényeg, hogy {mindenki egészséges legyen}. | ти був щасли́вий = boldog legyél ; не було́ дощу́ = ne essen ; вона́ прийшла́ = ő eljöjjön
+
+## drills
+Я хо́чу, {щоб} ти прийшо́в. = Szeretném, ha eljönnél. | що ; чи | kívánság: щоб
+Я зна́ю, {що} він вдо́ма. = Tudom, hogy otthon van. | щоб ; чи | tény: що
+Я хо́чу, щоб ти {прийшо́в}. = Azt akarom, hogy gyere. (férfinak) | при́йдеш ; прийти́ | щоб után múlt idejű alak
+Скажи́ Оле́ні, щоб {подзвони́ла}. = Mondd meg Olenának, hogy telefonáljon. | подзвони́в ; подзво́нить | Olena nő: -ла
+А головне́, щоб усі́ {були́} здоро́ві. = A lényeg, hogy mindenki egészséges legyen. | бу́дуть ; є | щоб + múlt idő
+Я ду́маю, {що} так кра́ще. = Szerintem így jobb. | щоб ; як | vélemény: що
+Ма́ма про́сить, щоб я {купи́в} хліб. = Anya kéri, hogy vegyek kenyeret. | куплю́ ; купи́ти | щоб я + -в
+Я сумніва́юся, {що} це пра́вда. = Kétlem, hogy ez igaz. | щоб ; як | nem kívánság, hanem vélemény: що
+
+## dialog | Falu vagy város? | A vasárnapi ebédnél Bohdan vitát nyit: hol jobb élni. | Mondd el a véleményed, és maradjatok jóban! | m
+P: Ма́рку, скажи́: у селі́ жи́ти кра́ще, ніж у мі́сті? = Márk, mondd: falun jobb élni, mint városban?
+M: Mondd, hogy szerinted falun jobb, mert csendes! => Я ду́маю, що в селі́ кра́ще, бо ти́хо. = Szerintem falun jobb, mert csendes. | селі́ ; ти́хо
+O: Mondd, hogy szerinted falun jobb, mert ott a család! => На мою́ ду́мку, у селі́ кра́ще, бо там роди́на. = Szerintem falun jobb, mert ott a család. | селі́ ; роди́на
+P: Невже́? А інтерне́т, а магази́ни, а робо́та? = Tényleg? És az internet, a boltok, a munka?
+M: Mondd, hogy egyrészt igaza van! => З одного́ бо́ку, ти ма́єш ра́цію. = Egyrészt igazad van. | ра́цію
+P: Ага́! Зна́чить, ти зі мно́ю зго́ден. = Aha! Akkor egyetértesz velem.
+M: Mondd, hogy nem egészen! => Ні, я не зо́всім зго́ден. = Nem, nem egészen értek egyet. | зо́всім ; зго́ден
+P: Чому́? Яка́ причи́на? = Miért? Mi az oka?
+M: Mondd, hogy másrészt falun friss a levegő! => З і́ншого бо́ку, у селі́ сві́же пові́тря. = Másrészt falun friss a levegő. | пові́тря
+P: Пові́тря, пові́тря… Пові́трям си́тий не бу́деш. = Levegő, levegő… Levegővel nem laksz jól.
+M: Javasold, hogy ne vitatkozzatok! => Дава́й не бу́демо спереча́тися. = Ne vitatkozzunk. | спереча́тися
+P: Гара́зд. Але́ я хо́чу, щоб ти спро́бував пожи́ти в мі́сті. = Rendben. De szeretném, ha kipróbálnád a városi életet.
+M: Mondd, hogy te pedig azt szeretnéd, hogy eljöjjön hozzátok falura! => А я хо́чу, щоб ти приї́хав до нас у село́. = Én meg azt szeretném, hogy gyere el hozzánk falura. | приї́хав ; село́
+
+## story | Ki volt a tettes? | m
+За обі́дом Васи́ль і дід Степа́н спереча́ються. = Ebédnél Vaszil és Sztepan nagypapa vitatkozik.
+Хтось з’їв оста́нній шмато́к пирога́. = Valaki megette az utolsó szelet pitét.
+Васи́ль ду́має, що це Богда́н. = Vaszil azt hiszi, Bohdan volt.
+Дід вважа́є, що це кіт. = A nagypapa szerint a macska.
+Богда́н ка́же: «Я впе́внений, що це не я!» = Bohdan azt mondja: „Biztos, hogy nem én voltam!”
+Ма́ма хо́че, щоб усі́ замо́вкли. = Anya azt akarja, hogy mindenki hallgasson el.
+Марк мовчи́ть і п’є чай. = Márk hallgat, és teázik.
+Ра́птом Марі́йка пита́є: «Ма́рку, а що це в те́бе на соро́чці?» = Marijka egyszer csak megkérdezi: „Márk, mi az ott az ingeden?”
+Це шмато́чок я́блука з пирога́. = Egy almadarabka a pitéből.
+Усі́ смію́ться, а Марк червоні́є. = Mindenki nevet, Márk pedig elpirul.
+«Наспра́вді я ду́мав, що це для го́стя», — ка́же він. = „Valójában azt hittem, a vendégnek hagyták”, mondja.
+q: Min vitatkoztak? | ki ette meg a pitét | hol jobb élni | ki mosogasson
+q: Ki ette meg az utolsó szeletet? | Márk | Bohdan | a macska
+q: Mi buktatta le? | egy almadarabka az ingén | a macska | Vaszil látta

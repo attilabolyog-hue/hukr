@@ -1,0 +1,114 @@
+# 1 | Amit már ismersz | Ugyanúgy néz ki, és majdnem ugyanúgy szól, mint nálunk.
+letter: А а | á, mint a „lát” szóban, csak rövidebben | Nem olyan, mint az a az „alma” elején. Nyisd nagyra a szád, és ne kerekítsd az ajkad. | ма́ма = anya | так = igen | там = ott
+letter: О о | o, mint a „bor” szóban | Ejtsd kicsit nyitottabban, mint a magyar o-t. Hangsúly nélkül is o marad, sosem lesz belőle á. | о́ко = szem | та́то = apa | кака́о = kakaó
+letter: К к | k, mint a „kép” szóban | Pont olyan, mint a magyar k, ezzel nincs dolgod. | мак = mák | кака́о = kakaó | ко́ма = vessző (írásjel)
+letter: М м | m, mint a „ma” szóban | A kis м is szögletes: ugyanolyan, mint a nagy, csak kisebb. | ма́ма = anya | мета́ = cél | тома́т = paradicsom
+letter: Т т | t, mint a „tó” szóban | Dőlt betűvel és kézírásban a kis т úgy néz ki, mint a latin m. Ne zavarjon meg. | та́то = apa | там = ott | а́том = atom
+letter: Е е | e, mint az „ember” szóban | Nyílt e, sosem é. J sincs előtte, a „je” külön betűt kap. | те́ма = téma | коме́та = üstökös | маке́т = makett
+read: ма́ма = anya
+read: та́то = apa
+read: так = igen
+read: там = ott
+read: о́ко = szem
+read: мак = mák
+read: кака́о = kakaó
+read: те́ма = téma
+read: а́том = atom
+read: мета́ = cél
+read: тома́т = paradicsom
+read: коме́та = üstökös
+# 2 | Álruhás betűk | Latin betűnek látszanak, de más a hangjuk. Csak az І az, aminek látszik.
+letter: В в | v, lazán, inkább a két ajkaddal | B-nek látszik, de v. Mássalhangzó előtt és szó végén rövid u-nak hallod: az авто́ eleje „áu”. | ка́ва = kávé | вона́ = ő (nő) | авто́ = autó
+letter: Н н | n, mint a „nap” szóban | H-nak látszik, de n. A kis н is ugyanilyen alakú. | ні = nem | він = ő (férfi) | кіно́ = mozi
+letter: Р р | pergetett r, mint a „répa” szóban | P-nek látszik, de r. A magyar r tökéletes hozzá. | рука́ = kéz | ра́нок = reggel | метро́ = metró
+letter: С с | sz, mint a „szép” szóban | C-nek látszik, de sz. A magyar s hangnak külön betűje lesz a 4. csoportban. | сік = gyümölcslé | сто = száz | сестра́ = lánytestvér
+letter: У у | u, mint a „tud” szóban | Y-nak látszik, de u. Sosem i és sosem ü. | уро́к = tanóra | курс = tanfolyam | ву́хо = fül
+letter: Х х | erős h, mint a „pech” végén | X-nek látszik, de h. Mondd ki, hogy „pech”, és tartsd ki a végét: ez az a hang. | хто = ki | хма́ра = felhő | ву́хо = fül
+letter: І і | i, mint a „kis” szóban | Igazi magyar i. Az előtte álló hangot lágyítja: a ні majdnem „nyi”. | кіт = macska | ніс = orr | мі́сто = város
+read: кіт = macska
+read: рука́ = kéz
+read: ву́хо = fül
+read: ка́ва = kávé
+read: торт = torta
+read: мо́ре = tenger
+read: вікно́ = ablak
+read: теа́тр = színház
+read: кімна́та = szoba
+read: смета́на = tejföl
+read: рестора́н = étterem
+read: раху́нок = számla
+# 3 | Új formák, ismerős hangok | Az alakjuk új, a hangjuk megvan a magyarban is. A Г-re figyelj, az nem g, hanem h.
+letter: Б б | b, mint a „bab” szóban | A kis б egy hatosra hasonlít. Szó végén is b marad, mint a „láb” végén. | ба́ба = nagymama | банк = bank | зуб = fog
+letter: Д д | d, mint a „de” szóban | Olyan, mint egy házikó két lábon. A дім szó éppen házat jelent. | дім = ház | дід = nagypapa | де = hol
+letter: З з | z, mint a „zene” szóban | Hármasnak látszik, de z. Szó végén is z marad, ne legyen belőle sz. | за́втра = holnap | газ = gáz | зе́бра = zebra
+letter: Л л | l, mint a „láb” szóban | Az а, о és у előtt kicsit vastagabb, mint a magyar l. A magyar l-lel is megértenek. | лі́то = nyár | ліс = erdő | стіл = asztal
+letter: П п | p, mint a „pap” szóban | Olyan, mint egy kapu. A matekból ismert görög pi rokona. | пан = úr | суп = leves | па́спорт = útlevél
+letter: Ф ф | f, mint a „fa” szóban | Főleg nemzetközi szavakban találkozol vele, ezeket könnyű kitalálni. | фо́то = fénykép | кафе́ = kávézó | телефо́н = telefon
+letter: Г г | zöngés h, mint a „tehát” közepén | Nem g! Mondd ki, hogy „aha”, és tedd a kezed a torkodra: a h közben is rezeg. | гора́ = hegy | пого́да = időjárás | друг = barát
+read: хліб = kenyér
+read: брат = fiútestvér
+read: сніг = hó
+read: вода́ = víz
+read: до́бре = jól, rendben
+read: обі́д = ebéd
+read: лі́кар = orvos
+read: молоко́ = tej
+read: голова́ = fej
+read: робо́та = munka
+read: соба́ка = kutya
+read: авто́бус = busz
+# 4 | Susogók és egy új hang | A zs, s, cs, c és j hangot jól ismered, csak a betűjük új. Az И viszont nincs meg a magyarban.
+letter: И и | nincs magyar párja, az i és az e között van | Mondj egy i-t, lazítsd el a nyelved, és engedd kicsit lejjebb, az e felé. Ha magyar i-t mondasz, más szó lehet belőle. | ти = te | син = valaki fia | ри́ба = hal
+letter: Й й | j, mint a „jó” szóban | Olyan, mint az и, csak kalap van rajta. Gyakran a szó végén áll. | чай = tea | мій = enyém | йо́гурт = joghurt
+letter: Ж ж | zs, mint a „zseb” szóban | Bogárra hasonlít, és úgy is zsong. Szó végén is zs marad. | ніж = kés | жи́ти = élni, lakni | журна́л = folyóirat
+letter: Ш ш | s, mint a „só” szóban | Három ág egy talpon. Vigyázz, a magyar s hang ez, nem az с. | шко́ла = iskola | душ = zuhany | шокола́д = csokoládé
+letter: Ч ч | cs, mint a „csak” szóban | Négyesre hasonlít, és a négy ukránul чоти́ри. Pont ezzel a betűvel kezdődik. | час = idő | ніч = éjszaka | чолові́к = férfi, férj
+letter: Ц ц | c, mint a „cica” szóban | Kis farka van jobb oldalt lent. Mindig c, sosem k és sosem cs. | це = ez | центр = központ | ціна́ = ár
+read: приві́т = szia
+read: вино́ = bor
+read: жі́нка = nő
+read: цу́кор = cukor
+read: ча́шка = csésze
+read: ве́чір = este
+read: дити́на = gyerek
+read: маши́на = autó
+read: магази́н = bolt
+read: чо́рний = fekete
+read: трамва́й = villamos
+read: ціка́во = érdekes
+# 5 | Egy betű, két hang | Szó elején és magánhangzó után j-vel indulnak. Mássalhangzó után az előző hangot lágyítják, csak a Ї marad mindig „ji”.
+letter: Я я | já, röviden | Mássalhangzó után lágyít: a дя majdnem „gyá”. Egymagában is szó, azt jelenti: én. | я = én | я́блуко = alma | земля́ = föld
+letter: Ю ю | ju, mint a „juhar” elején | Mássalhangzó után nem mondasz külön j-t, csak lágyan ejted az előző hangot, és jön az u. | лю́ди = emberek | ю́шка = halleves | меню́ = étlap
+letter: Є є | je, mint a „jel” szóban | Egymagában is szó, azt jelenti: van. Ne keverd a sima е betűvel, abban nincs j. | є = van | ма́є = van neki | Євро́па = Európa
+letter: Ї ї | ji, mint a „jiddis” elején | Két pont, két hang: j és i. Mindig így ejtsd, sosem sima i. | ї́жа = étel | Ки́їв = Kijev | мої́ = enyéim
+read: ключ = kulcs
+read: яйце́ = tojás
+read: дя́кую = köszönöm
+read: люблю́ = szeretem
+read: зна́є = tudja
+read: є́вро = euró
+read: ї́сти = enni
+read: по́їзд = vonat
+read: ку́хня = konyha
+read: ву́лиця = utca
+read: неді́ля = vasárnap
+read: Украї́на = Ukrajna
+# 6 | A ritkák és a lágyságjel | Hat apróság a végére, és megvan az egész ábécé.
+letter: Ґ ґ | g, mint a „gomb” szóban | A Г kapott egy kis szarvat, és g lett belőle. Ritka betű, kevés szóban van. | ґу́дзик = gomb | ґрунт = talaj | а́ґрус = egres
+letter: Щ щ | s és cs egymás után, mint a „borscs” végén | A Ш kapott egy farkat. Két hang egy betűben, ne nyeld el a cs-t. | що = mi, mit | ще = még | борщ = borscs
+letter: Ь ь | nincs hangja, az előtte álló hangot lágyítja | Az нь olyan, mint a magyar ny, a ть, mint a ty, a дь, mint a gy. A день majdnem „deny”. | день = nap | сіль = só | ба́тько = apa
+letter: ’ | nincs hangja, utána külön j szól | Nem lágyít, hanem elválaszt: a п’ять eleje „pjá”, a сім’я́ vége „mjá”. | п’ять = öt | сім’я́ = család | м’я́со = hús
+letter: Дз дз | dz, mint a „madzag” szóban | Két betű, de egyetlen hang. Ne vágd szét d-re és z-re. | дзе́ркало = tükör | дзвіно́к = csengő | ґу́дзик = gomb
+letter: Дж дж | dzs, mint a „dzsem” szóban | Ez is egyetlen hang. Igékben gyakori: a ходжу́ azt jelenti, hogy járok. | джем = dzsem | джи́нси = farmernadrág | бджола́ = méh
+read: дощ = eső
+read: дзвін = harang
+read: о́сінь = ősz
+read: ґа́нок = tornác
+read: готе́ль = szálloda
+read: ходжу́ = járok
+read: сього́дні = ma
+read: де́в’ять = kilenc
+read: ща́стя = boldogság
+read: пло́ща = tér (a városban)
+read: здоро́в’я = egészség
+read: комп’ю́тер = számítógép

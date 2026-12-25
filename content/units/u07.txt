@@ -1,0 +1,110 @@
+# u07 | Terített asztal | A1 | 4
+goal: Kérsz enni és inni, elkéred a sót, és megmondod, mit nem eszel.
+
+## grammar
+title: Tárgyeset: ка́ва, de п’ю ка́ву
+rule: Amit eszel, iszol vagy kérsz, az tárgyesetbe kerül. A nőnemű szavak végén az -а helyére -у, az -я helyére -ю lép: п’ю ка́ву, їм карто́плю. A hímnemű tárgyak és a semlegesnemű szavak nem változnak: їм хліб, п’ю молоко́.
+table: alapalak | tárgyeset
+row: ка́ва | ка́ву
+row: вода́ | во́ду
+row: карто́пля | карто́плю
+row: хліб | хліб
+row: молоко́ | молоко́
+ex: Я їм хліб і ковбасу́. = Kenyeret eszem kolbásszal.
+ex: Ти п’єш во́ду чи чай? = Vizet iszol vagy teát?
+ex: Ба́ба Га́нна лю́бить смета́ну. = Hanna nagymama szereti a tejfölt.
+trap: Ne hagyd alapalakban, amit kérsz: nem Мо́жна вода́?, hanem Мо́жна во́ду?
+
+## items
+ї́сти | enni | v | я їм, ти їси́, вони́ їдя́ть; док. з’ї́сти | Миха́йлик їсть ті́льки хліб. | Mihajlik csak kenyeret eszik. | 🍽️ |
+Ти хо́чеш ї́сти? | Éhes vagy? ; Kérsz enni? | phr | | Ма́рку, ти хо́чеш ї́сти? | Márk, éhes vagy? | | szó szerint: „akarsz enni?”
+пи́ти | inni | v | я п’ю, ти п’єш, вони́ п’ють; док. ви́пити | Васи́ль п’є ті́льки во́ду. | Vaszil csak vizet iszik. | 🥤 |
+Я хо́чу пи́ти. | Szomjas vagyok. ; Innék valamit. | phr | | Ма́мо, я хо́чу пи́ти! | Anya, szomjas vagyok! | |
+хоті́ти | akarni ; kérni | v | я хо́чу, ти хо́чеш, вони́ хо́чуть | Ми хо́чемо ка́ву, а ви? | Mi kávét kérünk, és ti? | |
+Що ти бу́деш? | Mit kérsz? | phr | | Оле́но, що ти бу́деш? Суп? | Olena, mit kérsz? Levest? | | ételre, italra; szó szerint: „mit leszel?”
+Я бу́ду ка́ву. | Kávét kérek. | phr | | Дя́кую, я бу́ду ка́ву. | Köszönöm, kávét kérek. | | így felelsz arra, hogy Що ти бу́деш?
+Чай чи ка́ву? | Teát vagy kávét? | phr | | Про́шу, сіда́йте! Чай чи ка́ву? | Tessék, üljön le! Teát vagy kávét? | |
+або́ | vagy (kijelentésben) | conj | | Сіда́йте тут або́ там. | Üljön ide vagy oda. | | választó kérdésben inkább чи
+Мо́жна во́ду? | Kérhetek vizet? ; Kaphatok egy kis vizet? | phr | | Ви́бачте, мо́жна во́ду? | Elnézést, kérhetek vizet? | 🚰 |
+Про́шу до сто́лу! | Tessék asztalhoz ülni! ; Gyertek enni! | phr | | До́брий ве́чір! Про́шу до сто́лу! | Jó estét! Tessék asztalhoz ülni! | | így hívnak enni
+про́шу | tessék ; kérem | intj | | Про́шу, це ваш чай. | Tessék, itt a teája. | | Nyugat-Ukrajnában a будь ла́ска helyett is mondják
+стіл | asztal | n.m | мн. столи́, род. стола́ | Наш стіл вели́кий, сіда́йте! | Nagy az asztalunk, üljenek csak le! | |
+Сіда́йте, будь ла́ска! | Üljön le, kérem! ; Foglaljon helyet! | phr | | Па́ні Ната́лко, сіда́йте, будь ла́ска! | Natalka, üljön le, kérem! | 🪑 | tegezve: Сіда́й
+Все вже на столі́. | Már minden az asztalon van. | phr | | Ма́рку, Оле́но! Все вже на столі́. | Márk, Olena! Már minden az asztalon van. | |
+смачно́го | jó étvágyat | intj | | Ось ваш борщ. Смачно́го! | Itt a borscsa. Jó étvágyat! | 😋 |
+хліб | kenyér | n.m | | Мо́жна хліб, будь ла́ска? | Kérhetek kenyeret? | 🍞 |
+ма́сло | vaj | n.n | | Ма́сло вже на столі́? | Az asztalon van már a vaj? | 🧈 | csak vaj; az olaj ukránul олі́я
+Бері́ть, будь ла́ска! | Vegyen, kérem! ; Vegyetek csak! | phr | | Ось хліб і ма́сло, бері́ть, будь ла́ска! | Itt a kenyér meg a vaj, vegyen, kérem! | |
+борщ | borscs ; céklaleves | n.m | мн. борщі́ | Борщ – це не суп, це борщ! | A borscs nem leves, hanem borscs! | |
+смета́на | tejföl | n.f | | Ма́рку, смета́ну бу́деш? | Márk, kérsz tejfölt? | |
+Це борщ зі смета́ною. | Ez tejfölös borscs. | phr | | Про́шу, це борщ зі смета́ною. | Tessék, ez tejfölös borscs. | | szó szerint: „borscs tejföllel”
+суп | leves | n.m | мн. супи́ | Марі́йко, ти хо́чеш суп? | Marijka, kérsz levest? | 🥣 |
+сіль | só | n.f | род. со́лі | Де сіль? Суп без со́лі! | Hol a só? Sótlan a leves! | 🧂 | nőnemű, tárgyesetben is сіль
+Переда́й сіль, будь ла́ска. | Add ide a sót, légy szíves! | phr | | Богда́не, переда́й сіль, будь ла́ска. | Bohdan, add ide a sót, légy szíves! | | önözve: Переда́йте
+Ще тро́хи, будь ла́ска. | Még egy kicsit kérek. | phr | | Ду́же до́брий борщ! Ще тро́хи, будь ла́ска. | Nagyon jó ez a borscs! Még egy kicsit kérek. | |
+м’я́со | hús | n.n | | М’я́со вже є, а де хліб? | Hús már van, de hol a kenyér? | 🥩 |
+Я не їм м’я́са. | Nem eszem húst. | phr | | Дя́кую, але́ я не їм м’я́са. | Köszönöm, de nem eszem húst. | | tagadásnál м’я́со helyett м’я́са
+карто́пля | krumpli ; burgonya | n.f | | Вам карто́плю чи суп? | Krumplit kér, vagy levest? | 🥔 | Kárpátalján így is hallod: кру́мплі
+Я люблю́ карто́плю. | Szeretem a krumplit. | phr | | Я люблю́ карто́плю і м’я́со. | Szeretem a krumplit meg a húst. | |
+ковбаса́ | kolbász ; felvágott | n.f | мн. ковба́си | Діду́сь їсть ковбасу́ і хліб. | Nagypapa kolbászt eszik kenyérrel. | | a magyar „kolbász” rokona
+яйце́ | tojás | n.n | мн. я́йця | Ти бу́деш яйце́ чи ковбасу́? | Tojást kérsz vagy kolbászt? | 🥚 |
+ї́жа | étel ; ennivaló | n.f | | Ї́жа тут, а вода́ там. | Itt az étel, ott meg a víz. | 🍲 |
+Що це за стра́ва? | Milyen étel ez? ; Mi ez az étel? | phr | | Па́ні Марі́є, що це за стра́ва? | Marija néni, milyen étel ez? | |
+Їж, будь ла́ска, їж! | Egyél csak, egyél! | phr | | Миха́йлику, їж, будь ла́ска, їж! | Mihajlik, egyél csak, egyél! | | a nagymamák kedvenc mondata
+сніда́нок | reggeli | n.m | мн. сніда́нки | До́брого ра́нку! Сніда́нок на столі́. | Jó reggelt! Az asztalon a reggeli. | 🍳 |
+молоко́ | tej | n.n | | Марі́йка щодня́ п’є молоко́. | Marijka mindennap tejet iszik. | 🥛 |
+Нали́ти вам ча́ю? | Öntsek önnek teát? ; Tölthetek egy teát? | phr | | Па́не Іва́не, нали́ти вам ча́ю? | Ivan bácsi, öntsek önnek teát? | 🫖 |
+З цу́кром чи без? | Cukorral vagy anélkül? | phr | | Ось ка́ва. З цу́кром чи без? | Itt a kávé. Cukorral vagy anélkül? | |
+Без цу́кру, будь ла́ска. | Cukor nélkül kérem. | phr | | З цу́кром? – Ні, без цу́кру, будь ла́ска. | Cukorral? – Nem, cukor nélkül kérem. | |
+Я п’ю чо́рну ка́ву. | Feketén iszom a kávét. | phr | | Без молока́, дя́кую. Я п’ю чо́рну ка́ву. | Tej nélkül, köszönöm. Feketén iszom a kávét. | ☕ |
+
+## patterns
+Мо́жна {во́ду}? = Kérhetek {vizet}? | ка́ву = kávét ; смета́ну = tejfölt ; карто́плю = krumplit ; хліб = kenyeret ; молоко́ = tejet
+Я бу́ду {борщ}. = {Borscsot} kérek. | ковбасу́ = Kolbászt ; карто́плю = Krumplit ; суп = Levest ; яйце́ = Tojást
+Переда́й {сіль}, будь ла́ска. = Add ide {a sót}, légy szíves! | хліб = a kenyeret ; смета́ну = a tejfölt ; ма́сло = a vajat ; во́ду = a vizet
+Вам {во́ду} чи сік? = {Vizet} kér, vagy gyümölcslevet? | ка́ву = Kávét ; чай = Teát ; молоко́ = Tejet ; вино́ = Bort
+Я люблю́ {карто́плю}. = Szeretem {a krumplit}. | борщ = a borscsot ; ка́ву = a kávét ; ковбасу́ = a kolbászt ; м’я́со = a húst
+{Я п’ю} чай без цу́кру. = Cukor nélkül {iszom} a teát. | Ти п’єш = iszod ; Оле́на п’є = issza Olena ; Ми п’ємо́ = isszuk ; Вони́ п’ють = isszák
+
+## drills
+Мо́жна {во́ду}, будь ла́ска? = Kérhetek vizet? | вода́ ; воді́ | tárgyeset: -а helyett -у
+Я п’ю {ка́ву} без молока́. = Tej nélkül iszom a kávét. | ка́ва ; ка́вою | tárgyeset: -а helyett -у
+Богда́н їсть {карто́плю}. = Bohdan krumplit eszik. | карто́пля ; карто́плею | tárgyeset: -я helyett -ю
+Марк їсть {хліб} і суп. = Márk levest eszik kenyérrel. | хлі́бу ; хлі́бом | hímnemű tárgy: nem változik
+Ти п’єш {молоко́}? = Iszol tejet? | молоку́ ; молоко́м | semlegesnemű: nem változik
+Васи́ль хо́че {ковбасу́}. = Vaszil kolbászt kér. | ковбаса́ ; ковбасо́ю | tárgyeset: -а helyett -у
+Ти ба́чиш {Оле́ну}? = Látod Olenát? | Оле́на ; Оле́ні | nőnemű névnél is -у
+Ма́рку, що ти {їси́}? = Márk, mit eszel? | їсть ; їм | „te”: їси́
+
+## dialog | Ebéd Marijánál | Olena anyukája, Marija tele asztallal vár. | Kérj enni és inni, kérd el a sót, és mondd meg, mit nem eszel! | f
+P: Про́шу до сто́лу! Сіда́йте, будь ла́ска! = Tessék asztalhoz ülni! Foglaljon helyet, kérem!
+M: Szomjas vagy. Köszönd meg, és kérj vizet! => Дя́кую! Мо́жна во́ду? = Köszönöm! Kérhetek vizet? | во́ду >> Так, ось вода́. = Igen, itt a víz.
+P: Що ви бу́дете: борщ чи суп? = Mit kér: borscsot vagy levest?
+M: Borscsot kérsz. => Я бу́ду борщ, будь ла́ска. = Borscsot kérek. | борщ >> Зі смета́ною, про́шу! = Tejföllel, tessék!
+O: Levest kérsz. => Я бу́ду суп, будь ла́ска. = Levest kérek. | суп >> До́бре, ось суп. = Rendben, itt a leves.
+P: А тепе́р м’я́со! Бері́ть, бері́ть! = És most a hús! Vegyen csak, vegyen!
+M: Mondd, hogy nem eszel húst, és kérj inkább krumplit! => Дя́кую, але́ я не їм м’я́са. Мо́жна карто́плю? = Köszönöm, de nem eszem húst. Kérhetek krumplit? | м’я́са ; карто́плю
+P: Не їсте́ м’я́са? Ой! А ковбасу́? = Nem eszik húst? Jaj! És kolbászt?
+M: Utasítsd vissza, és kérj helyette egy tojást! => Ні, дя́кую. Мо́жна яйце́? = Nem, köszönöm. Kérhetek egy tojást? | яйце́ >> Яйце́ – так! = Tojást, azt igen!
+P: Ось вам карто́пля і яйце́. Смачно́го! = Itt a krumpli meg a tojás. Jó étvágyat!
+M: Sótlan a krumpli. Kérd el a sót! => Дя́кую! Переда́йте сіль, будь ла́ска. = Köszönöm! Adja ide a sót, kérem! | сіль >> Про́шу! = Tessék!
+P: Нали́ти вам ча́ю? = Öntsek önnek teát?
+M: Kérsz, de cukor nélkül. => Так, без цу́кру, будь ла́ска. = Igen, cukor nélkül kérem. | без ; цу́кру
+O: Tea helyett kérj feketekávét! => Дя́кую, я бу́ду чо́рну ка́ву. = Köszönöm, feketekávét kérek. | ка́ву >> Одну́ хвили́нку! = Egy perc!
+P: А карто́плі ще тро́хи? = És krumplit még egy kicsit?
+M: Jöhet, kérj még egy kicsit! => Так, ще тро́хи, будь ла́ска. = Igen, még egy kicsit kérek. | тро́хи >> Ї́жте, ї́жте! = Egyen csak, egyen!
+
+## story | Ismerős szó | m
+Марк у го́стях. Він хо́че ї́сти. = Márk vendégségben van. Éhes.
+На столі́ хліб, ма́сло і ковбаса́. = Az asztalon kenyér, vaj és kolbász.
+А це що за стра́ва? = De ez itt milyen étel?
+«Це борщ?» – «Ні, не борщ». = „Ez borscs?” – „Nem, nem borscs.”
+«Суп?» – «Ні, не суп!» = „Leves?” – „Nem, nem leves!”
+«Це бо́грач!» – гово́рить Васи́ль. = „Ez bogrács!” – mondja Vaszil.
+«Бо́грач? Але́ це уго́рське сло́во!» = „Bogrács? De hiszen ez magyar szó!”
+«Сло́во уго́рське, а стра́ва на́ша!» = „A szó magyar, de az étel a miénk!”
+Марк їсть і ду́має: «М’я́со, карто́пля... Це гуля́ш!» = Márk eszik, és azt gondolja: „Hús, krumpli... Ez gulyás!”
+Але́ гово́рить ті́льки: «Ще тро́хи, будь ла́ска!» = De csak ennyit mond: „Még egy kicsit kérek!”
+q: Hogy hívják az ismeretlen ételt? | bogrács | borscs | kolbászleves
+q: Mit gondol magában Márk? | hogy ez gulyás | hogy ez borscs | hogy ez nem finom
+q: Mit mond ki végül hangosan? | hogy kér még egy kicsit | hogy ez gulyás | hogy nem eszik húst

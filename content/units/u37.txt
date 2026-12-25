@@ -1,0 +1,106 @@
+# u37 | Karácsony és újév | A2 | 19
+goal: Boldog ünnepet kívánsz, mesélsz a szentestéről, és megmondod a dátumot.
+
+## grammar
+title: віта́ти з + eszközhatározó eset
+rule: A jókívánságban a з után eszközhatározó eset áll: a hím- és semlegesnemű főnév -ом/-ем/-ям, a nőnemű -ою/-ею végződést kap, a melléknév -им/-ою. A віта́ю el is maradhat: З Різдво́м!
+table: alapalak | з + eset
+row: Різдво́ | з Різдво́м
+row: Нови́й рік | з Нови́м ро́ком
+row: свя́то | зі свя́том
+row: перемо́га | з перемо́гою
+ex: Віта́ю вас зі свя́том! = Boldog ünnepet kívánok!
+ex: З Нови́м ро́ком, ма́мо! = Boldog új évet, anya!
+trap: Magyarul „boldog karácsonyt” tárgyesetben van, ukránul viszont з Різдво́м, nem Різдво́.
+
+## items
+З Різдво́м! | Boldog karácsonyt! | phr | | З Різдво́м, ба́бо Га́нно! | Boldog karácsonyt, Hanna nagyi! | 🎄 | szó szerint: „karácsonnyal”
+Різдво́ | karácsony | n.n | род. Різдва́ | Ми святку́ємо Різдво́ в селі́. | Faluban ünnepeljük a karácsonyt. | 🎄 |
+Христо́с народи́вся! | Krisztus megszületett! | phr | | Христо́с народи́вся, ді́ду! | Krisztus megszületett, nagypapa! | | karácsonyi köszönés; a válasz: Сла́вимо Його́!
+Сла́вимо Його́! | Dicsőítjük őt! | phr | | Христо́с народи́вся! – Сла́вимо Його́! | Krisztus megszületett! – Dicsőítjük őt! | 🙏 | csak erre a köszönésre válasz
+свя́то | ünnep | n.n | мн. свята́ | Сього́дні вели́ке свя́то. | Ma nagy ünnep van. | 🎉 |
+Віта́ю вас зі свя́том! | Boldog ünnepet kívánok! | phr | | До́брий день! Віта́ю вас зі свя́том! | Jó napot! Boldog ünnepet kívánok! | 🎊 | szinte bármelyik ünnepre jó
+віта́ти | köszönteni ; gratulálni | v | я віта́ю, ти віта́єш, вони́ віта́ють; док. привіта́ти | Хо́чу привіта́ти ба́бу зі свя́том. | Szeretném felköszönteni a nagyit. | |
+святкува́ти | ünnepelni | v | я святку́ю, ти святку́єш, вони́ святку́ють; док. відсвяткува́ти | Ми святку́ємо всі ра́зом. | Mind együtt ünnepelünk. | 🥳 |
+Як ви святку́єте Різдво́? | Hogyan ünneplitek a karácsonyt? | phr | | Розкажі́ть, як ви святку́єте Різдво́? | Meséljétek el, hogy ünneplitek a karácsonyt! | | udvarias forma is: „hogyan ünnepli?”
+на Різдво́ | karácsonykor ; karácsonyra | phr | | Ми приї́демо на Різдво́. | Karácsonyra megjövünk. | |
+Свята́ вече́ря | szentesti vacsora | phr | | Свята́ вече́ря вже на столі́. | A szentesti vacsora már az asztalon van. | 🍽️ |
+двана́дцять страв | tizenkét fogás | phr | | На столі́ бу́де двана́дцять страв. | Tizenkét fogás lesz az asztalon. | | böjtös ételek, hús nélkül
+кутя́ | kutyja (mézes-mákos búza) | n.f | род. куті́ | Кутя́ ду́же соло́дка. | A kutyja nagyon édes. | 🥣 | az első fogás szenteste
+пампу́х | fánk ; pampuska | n.m | мн. пампу́хи, род. пампу́ха | Візьми́ ще оди́н пампу́х! | Vegyél még egy fánkot! | 🍩 |
+гриб | gomba | n.m | мн. гриби́, род. гриба́ | У борщі́ сього́дні є гриби́. | A borscsban ma gomba van. | 🍄 |
+Ось і пе́рша зі́рка! | Itt is az első csillag! | phr | | Диві́ться, ось і пе́рша зі́рка! | Nézzétek, itt is az első csillag! | 🌟 | ekkor kezdődik a vacsora
+зі́рка | csillag | n.f | мн. зірки́ | Марі́йка шука́є у вікні́ зі́рку. | Marijka az ablakból keresi a csillagot. | ⭐ |
+сві́чка | gyertya | n.f | мн. свічки́ | На столі́ гори́ть сві́чка. | Gyertya ég az asztalon. | 🕯️ |
+яли́нка | karácsonyfa ; fenyőfa | n.f | мн. яли́нки | У нас га́рна яли́нка. | Szép karácsonyfánk van. | 🎄 |
+Подару́нки під яли́нкою. | Az ajándékok a fa alatt vannak. | phr | | Ді́ти, подару́нки під яли́нкою! | Gyerekek, az ajándékok a fa alatt vannak! | 🎁 |
+Що тобі́ подарува́ли? | Mit kaptál ajándékba? | phr | | Миха́йлику, що тобі́ подарува́ли? | Mihajlik, mit kaptál ajándékba? | | szó szerint: „mit ajándékoztak neked?”
+Микола́й | Szent Miklós ; Mikulás | n.m | род. Микола́я | Микола́й прино́сить ді́тям подару́нки. | A Mikulás ajándékot hoz a gyerekeknek. | 🎅 |
+а́нгел | angyal | n.m | мн. а́нгели | На яли́нці виси́ть а́нгел. | Angyal lóg a karácsonyfán. | 👼 |
+Бог | Isten | n.m | род. Бо́га | Сла́ва Бо́гу, всі вдо́ма. | Hála Istennek, mindenki itthon van. | |
+святи́й | szent | adj | свята́, святе́, святі́ | Сього́дні Святи́й ве́чір. | Ma szenteste van. | 😇 |
+моли́тва | ima | n.f | мн. моли́тви | Спе́ршу моли́тва, а тоді́ вече́ря. | Először ima, aztán vacsora. | 🙏 |
+коля́дка | karácsonyi ének | n.f | мн. коля́дки | Ба́ба зна́є бага́то коля́док. | A nagyi sok karácsonyi éneket tud. | 🎶 |
+колядува́ти | karácsonyi énekkel házról házra járni ; kántálni | v | я коляду́ю, ти коляду́єш, вони́ коляду́ють; док. заколядува́ти | Ді́ти йдуть колядува́ти до сусі́дів. | A gyerekek a szomszédokhoz mennek kántálni. | |
+Заспіва́ймо коля́дку! | Énekeljünk el egy karácsonyi éneket! | phr | | Всі за стіл, заспіва́ймо коля́дку! | Mindenki asztalhoz, énekeljünk egyet! | 🎵 |
+Прийшли́ коля́дники! | Megjöttek a kántálók! | phr | | Відчини́ две́рі, прийшли́ коля́дники! | Nyiss ajtót, megjöttek a kántálók! | 🚪 |
+З Нови́м ро́ком! | Boldog új évet! | phr | | З Нови́м ро́ком, дороги́й сусі́де! | Boldog új évet, kedves szomszéd! | 🎆 |
+Щасли́вого Ново́го ро́ку! | Boldog új évet kívánok! (előre, búcsúzáskor) | phr | | До поба́чення і щасли́вого Ново́го ро́ку! | Viszlát, és boldog új évet! | 🥂 | elköszönéskor, még az ünnep előtt is
+на Нови́й рік | szilveszterkor ; újévkor | phr | | Що ви ро́бите на Нови́й рік? | Mit csináltok szilveszterkor? | |
+Яке́ сього́дні число́? | Hányadika van ma? | phr | | Ви́бачте, яке́ сього́дні число́? | Elnézést, hányadika van ma? | 📅 |
+число́ | dátum ; szám | n.n | мн. чи́сла | Напиші́ть тут число́. | Írja ide a dátumot! | |
+Яко́го числа́? | Hányadikán? | phr | | Яко́го числа́ ви приї́дете? | Hányadikán jöttök? | |
+гру́день | december | n.m | род. гру́дня | Гру́день цього́ ро́ку те́плий. | Idén meleg a december. | |
+два́дцять четве́ртого гру́дня | december huszonnegyedikén | phr | | Ми приї́демо два́дцять четве́ртого гру́дня. | December huszonnegyedikén jövünk. | | dátum „mikor?”-ra: birtokos eset
+два́дцять п’я́того гру́дня | december huszonötödikén | phr | | Два́дцять п’я́того гру́дня йдемо́ до це́ркви. | December huszonötödikén templomba megyünk. | ⛪ |
+сі́чень | január | n.m | род. сі́чня | Сі́чень у нас холо́дний. | Nálunk hideg a január. | ❄️ |
+пе́ршого сі́чня | január elsején | phr | | Пе́ршого сі́чня всі до́вго сплять. | Január elsején mindenki sokáig alszik. | 😴 |
+
+## patterns
+Віта́ю вас {зі свя́том}! = {Boldog ünnepet kívánok}! | з Різдво́м = Boldog karácsonyt kívánok ; з Нови́м ро́ком = Boldog új évet kívánok ; з перемо́гою = Gratulálok a győzelemhez ; з новосі́ллям = Gratulálok az új lakáshoz
+Ми приї́демо {два́дцять четве́ртого гру́дня}. = {December huszonnegyedikén} jövünk. | два́дцять п’я́того гру́дня = December huszonötödikén ; пе́ршого сі́чня = Január elsején ; на Різдво́ = Karácsonyra ; на Нови́й рік = Újévre
+Сього́дні {два́дцять четве́рте} гру́дня. = Ma december {huszonnegyedike} van. | два́дцять п’я́те = huszonötödike ; три́дцять пе́рше = harmincegyedike ; шо́сте = hatodika ; дев’ятна́дцяте = tizenkilencedike
+На столі́ {кутя́}. = Az asztalon {kutyja} van. | борщ = borscs ; ри́ба = hal ; сві́чка = gyertya ; компо́т = kompót
+Ді́ти чека́ють на {Микола́я}. = A gyerekek {a Mikulást} várják. | пе́ршу зі́рку = az első csillagot ; коля́дників = a kántálókat ; подару́нки = az ajándékokat ; вече́рю = a vacsorát
+
+## drills
+Віта́ю вас зі {свя́том}! = Boldog ünnepet kívánok! | свя́то ; свя́та | зі után eszközhatározó eset
+З {Різдво́м}, ма́мо! = Boldog karácsonyt, anya! | Різдво́ ; Різдва́ | з + -ом
+З Нови́м {ро́ком}! = Boldog új évet! | рік ; ро́ку | eszközhatározó: ро́ком
+З {Нови́м} ро́ком, ді́ду Степа́не! = Boldog új évet, Sztepan papa! | Нови́й ; Ново́го | a melléknév is egyezik: -им
+Сього́дні два́дцять {четве́рте} гру́дня. = Ma december huszonnegyedike van. | четве́ртого ; четве́ртий | „hányadika van”: semlegesnemű alak
+Ми приї́демо пе́ршого {сі́чня}. = Január elsején jövünk. | сі́чень ; сі́чні | dátumban a hónap birtokos esetben
+Два́дцять {п’я́того} гру́дня йдемо́ до це́ркви. = December huszonötödikén templomba megyünk. | п’я́те ; п’я́тий | „mikor?”: birtokos eset
+Що ви ро́бите на {Різдво́}? = Mit csináltok karácsonykor? | Різдво́м ; Різдву́ | на + tárgyeset ünnepnél
+
+## dialog | Szenteste a családnál | December huszonnegyedikén este megérkezel Olena szüleihez. Marija nyit ajtót. | Köszönj az ünnepi szokás szerint, és kérdezz a vacsoráról! | f
+P: Ма́рку, захо́дь! Христо́с народи́вся! = Márk, gyere be! Krisztus megszületett!
+M: Felelj a köszönésre, ahogy szokás! => Сла́вимо Його́! = Dicsőítjük őt! | сла́вимо
+P: Яки́й ти молоде́ць! Ось і пе́рша зі́рка. = De ügyes vagy! Itt is az első csillag.
+M: Kívánj boldog ünnepet! => Віта́ю вас зі свя́том! = Boldog ünnepet kívánok! | свя́том >> Дя́кую, і тебе́! = Köszönöm, neked is!
+P: Про́шу до сто́лу. Сього́дні в нас двана́дцять страв. = Gyere az asztalhoz! Ma tizenkét fogásunk van.
+M: Kérdezd meg, mi az első fogás! => А яка́ пе́рша стра́ва? = És mi az első fogás? | пе́рша
+O: Mondd, hogy nagyon finom illat van! => Як сма́чно па́хне! = De finom illat van! | па́хне
+P: Пе́рша стра́ва – кутя́. Ба́ба Га́нна вари́ла її́ з са́мого ра́нку. = Az első fogás a kutyja. Hanna nagyi kora reggel óta főzte.
+M: Nem értetted a végét. Kérd meg, hogy mondja el még egyszer! => Ще раз, будь ла́ска. = Még egyszer, kérem. | раз
+P: Кутя́. Ба́ба вари́ла її́ вра́нці. Про́буй! = Kutyja. A nagyi reggel főzte. Kóstold meg!
+M: Kóstoltad, és ízlik. Dicsérd meg! => Ду́же сма́чно! = Nagyon finom! | сма́чно >> Ба́ба бу́де ра́да. = A nagyi örülni fog.
+P: А як ви святку́єте Різдво́ в Уго́рщині? = És ti hogyan ünneplitek a karácsonyt Magyarországon?
+M: Mondd, hogy nálatok is együtt van a család, és van karácsonyfa! => У нас теж уся́ сім’я́ ра́зом і є яли́нка. = Nálunk is együtt van az egész család, és van karácsonyfa. | сім’я́ ; яли́нка
+O: Mondd, hogy nálatok halászlét esznek! => У нас на Різдво́ їдя́ть ри́бний суп. = Nálunk karácsonykor halászlevet esznek. | ри́бний ; суп
+P: Га́рно. А тепе́р заспіва́ймо коля́дку! = Szép. És most énekeljünk egy karácsonyi éneket!
+
+## story | A váratlan kántálók | f
+Сього́дні два́дцять четве́рте гру́дня. = Ma december huszonnegyedike van.
+Вся сім’я́ сиди́ть за столо́м. = Az egész család az asztalnál ül.
+Марі́йка пе́рша поба́чила зі́рку. = Marijka látta meg először a csillagot.
+Ра́птом хтось співа́є під вікно́м. = Hirtelen valaki énekelni kezd az ablak alatt.
+«Прийшли́ коля́дники!» – ка́же ба́ба Га́нна. = „Megjöttek a kántálók!” – mondja Hanna nagyi.
+Марк відчиня́є две́рі й ба́чить а́нгела. = Márk ajtót nyit, és egy angyalt lát.
+А́нгел вели́кий, з бородо́ю і в окуля́рах. = Az angyal nagy, szakállas és szemüveges.
+Це пан Іва́н, наш сусі́д! = Ivan bácsi az, a szomszédunk!
+«Христо́с народи́вся!» – гу́чно співа́є а́нгел. = „Krisztus megszületett!” – énekli hangosan az angyal.
+Марк так смія́вся, що забу́в відпові́сти. = Márk úgy nevetett, hogy elfelejtett válaszolni.
+q: Ki látta meg először a csillagot? | Marijka | Márk | Hanna nagymama
+q: Ki volt az angyal? | Ivan bácsi | Vaszil | Bohdan
+q: Mit felejtett el Márk? | felelni a köszönésre | ajtót nyitni | ajándékot venni

@@ -1,0 +1,110 @@
+# u05 | Honnan jöttél? | A1 | 3
+goal: Elmondod, honnan jöttél, hol laksz és mit dolgozol, és ugyanezt megkérdezed a másiktól.
+
+## grammar
+title: Jelen idő: я живу́, ти живе́ш
+rule: Az igék egyik nagy csoportja így megy: я -у/-ю, ти -еш/-єш, він és вона́ -е/-є, ми -емо/-ємо, ви -ете/-єте, вони́ -уть/-ють. Ilyen a жи́ти, a працюва́ти és a зна́ти. A névmást általában kimondod, nem úgy, mint magyarul.
+table: ki? | lakni | dolgozni
+row: я | живу́ | працю́ю
+row: ти | живе́ш | працю́єш
+row: він, вона́ | живе́ | працю́є
+row: ми | живемо́ | працю́ємо
+row: ви | живете́ | працю́єте
+row: вони́ | живу́ть | працю́ють
+ex: Я живу́ в Будапе́шті. = Budapesten lakom.
+ex: Де ви працю́єте? = Hol dolgozik?
+ex: Оле́на зна́є це мі́сто. = Olena ismeri ezt a várost.
+trap: Az „ön lakik” nem ви живе́, hanem ви живете́, mert a ви saját végződést kap.
+
+## items
+Зві́дки ви? | Honnan jött? ; Honnan való? | phr | | Зві́дки ви? Ви не з Украї́ни? | Honnan jött? Nem Ukrajnából? | |
+Зві́дки ти? | Honnan jöttél? ; Honnan való vagy? | phr | | Ти не місце́вий. Зві́дки ти? | Nem idevalósi vagy. Honnan jöttél? | |
+зві́дки | honnan | adv | | Зві́дки ти зна́єш Богда́на? | Honnan ismered Bohdant? | |
+Я з Будапе́шта. | Budapestről jöttem. ; Budapesti vagyok. | phr | | Зві́дки я? Я з Будапе́шта! | Hogy honnan jöttem? Budapestről! | |
+з | -ból, -ből ; -ról, -ről | prep | | Мій друг з Ки́єва. | A barátom kijevi. | | azt mondja meg, honnan
+Я уго́рець. | Magyar vagyok. | phr | | Я не украї́нець, я уго́рець. | Nem ukrán vagyok, hanem magyar. | 🇭🇺 | nő: уго́рка
+Вона́ украї́нка. | Ő ukrán. (nő) | phr | | Моя́ ді́вчина? Вона́ украї́нка. | A barátnőm? Ő ukrán. | 🇺🇦 | férfi: украї́нець
+Уго́рщина | Magyarország | n.f | род. Уго́рщини | Уго́рщина тут, а Украї́на там. | Magyarország itt van, Ukrajna meg ott. | |
+Украї́на | Ukrajna | n.f | род. Украї́ни | Украї́на ду́же вели́ка. | Ukrajna nagyon nagy. | |
+краї́на | ország | n.f | мн. краї́ни | Уго́рщина – мале́нька краї́на. | Magyarország kis ország. | 🗺️ |
+Закарпа́ття | Kárpátalja | n.n | род. Закарпа́ття | Ми живемо́ на Закарпа́тті. | Kárpátalján lakunk. | ⛰️ | itt на áll, nem в: на Закарпа́тті
+де | hol | adv | | Де моя́ ка́ва? | Hol a kávém? | |
+тут | itt | adv | | Ма́мо, ми тут! | Anya, itt vagyunk! | 📍 |
+там | ott | adv | | Хто там? – Це я! | Ki van ott? – Én vagyok az! | 👉 |
+Де ви живете́? | Hol lakik? ; Hol laknak? ; Hol laktok? | phr | | Па́ні Ната́лко, а де ви живете́? | Natalka néni, és ön hol lakik? | |
+Де ти живе́ш? | Hol laksz? | phr | | Я живу́ тут. А де ти живе́ш? | Én itt lakom. És te hol laksz? | |
+Я живу́ в Будапе́шті. | Budapesten lakom. ; Budapesten élek. | phr | | За́раз я живу́ в Будапе́шті. | Most Budapesten lakom. | |
+жи́ти | élni ; lakni | v | я живу́, ти живе́ш, вони́ живу́ть | Ба́ба Га́нна живе́ в селі́. | Hanna nagymama falun él. | 🏠 | „élni” és „lakni” egyszerre
+у/в | -ban, -ben ; -n, -on, -en (városnál) | prep | | Ми за́раз в У́жгороді. | Most Ungváron vagyunk. | | ugyanaz a szó, a könnyebb kiejtés dönt
+мі́сто | város | n.n | мн. міста́ | У́жгород – ду́же га́рне мі́сто. | Ungvár nagyon szép város. | 🏙️ |
+Я зна́ю це мі́сто. | Ismerem ezt a várost. | phr | | Мука́чево? Так, я зна́ю це мі́сто. | Munkács? Igen, ismerem ezt a várost. | |
+село́ | falu | n.n | мн. се́ла | Село́ мале́ньке, але́ ду́же га́рне. | A falu kicsi, de nagyon szép. | 🏡 |
+кварти́ра | lakás | n.f | мн. кварти́ри | Кварти́ра вели́ка? – Ні, мале́нька. | Nagy a lakás? – Nem, kicsi. | 🏢 |
+Ми живемо́ ра́зом. | Együtt lakunk. ; Együtt élünk. | phr | | Ми живемо́ ра́зом, у нас є кварти́ра. | Együtt lakunk, van egy lakásunk. | |
+працюва́ти | dolgozni | v | я працю́ю, ти працю́єш, вони́ працю́ють | Васи́ль за́раз працю́є. | Vaszil most dolgozik. | 💼 |
+за́раз | most (éppen most) ; jelenleg | adv | | Я за́раз не працю́ю. | Most nem dolgozom. | ⏱️ |
+Ким ви працю́єте? | Mivel foglalkozik? ; Mi a foglalkozása? | phr | | А ви, Яри́но? Ким ви працю́єте? | És ön, Jarina? Mivel foglalkozik? | | szó szerint: „kiként dolgozik?”
+Я працю́ю в ма́ркетингу. | A marketingben dolgozom. ; Marketinges vagyok. | phr | | Я не вчи́тель, я працю́ю в ма́ркетингу. | Nem tanár vagyok, a marketingben dolgozom. | 📈 |
+Де він працю́є? | Hol dolgozik? (férfi) | phr | | Це твій брат? Де він працю́є? | Ő az öcséd? Hol dolgozik? | |
+Вона́ працю́є в шко́лі. | Iskolában dolgozik. (nő) | phr | | Оле́на вчи́телька, вона́ працю́є в шко́лі. | Olena tanár, iskolában dolgozik. | 🏫 |
+робо́та | munka | n.f | мн. робо́ти | У ме́не га́рна робо́та. | Jó munkám van. | |
+роби́ти | csinálni | v | я роблю́, ти ро́биш, вони́ ро́блять; док. зроби́ти | Що вони́ там ро́блять? | Mit csinálnak ott? | |
+Що ти ро́биш? | Mit csinálsz? | phr | | Приві́т, Богда́не! Що ти ро́биш? | Szia, Bohdan! Mit csinálsz? | |
+зна́ти | tudni (valamit) ; ismerni | v | я зна́ю, ти зна́єш, вони́ зна́ють | Ви зна́єте, де Оле́на? | Tudja, hol van Olena? | 🧠 |
+вже | már | adv | | Ти вже зна́єш на́ше мі́сто? | Ismered már a városunkat? | |
+Я тут упе́рше. | Most vagyok itt először. | phr | | Га́рне мі́сто! Я тут упе́рше. | Szép város! Most vagyok itt először. | 🥇 |
+Я тут у го́стях. | Vendégségben vagyok itt. | phr | | Я тут у го́стях, у ба́би Га́нни. | Vendégségben vagyok itt, Hanna nagymamánál. | |
+Ви місце́вий? | Ön idevalósi? ; Ön helybeli? | phr | | Перепро́шую, ви місце́вий? | Elnézést, ön idevalósi? | | nőtől: Ви місце́ва?
+Ні, я не місце́вий. | Nem, nem vagyok idevalósi. | phr | | Ні, я не місце́вий, я тури́ст. | Nem, nem vagyok idevalósi, turista vagyok. | | ha az utcán útbaigazítást kérnek tőled
+Ви давно́ тут живете́? | Régóta lakik itt? | phr | | Га́рна кварти́ра! Ви давно́ тут живете́? | Szép lakás! Régóta lakik itt? | |
+Тут ду́же га́рно! | Itt nagyon szép! ; Nagyon szép itt! | phr | | Тут ду́же га́рно! Це ва́ше село́? | Nagyon szép itt! Ez az ön faluja? | 😍 |
+
+## patterns
+Я живу́ в {Будапе́шті}. = {Budapesten} lakom. | У́жгороді = Ungváron ; Уго́рщині = Magyarországon ; Украї́ні = Ukrajnában ; селі́ = Falun ; мі́сті = Városban
+{Я працю́ю} тут. = Itt {dolgozom}. | Ти працю́єш = dolgozol ; Вона́ працю́є = dolgozik ő (nő) ; Ми працю́ємо = dolgozunk ; Ви працю́єте = dolgozik ön ; Вони́ працю́ють = dolgoznak ők
+Де {ти живе́ш}? = Hol {laksz}? | ви живете́ = lakik ön ; твій брат живе́ = lakik a bátyád ; твої́ батьки́ живу́ть = laknak a szüleid ; ба́ба Га́нна живе́ = lakik Hanna nagymama
+{Я зна́ю} це мі́сто. = {Ismerem} ezt a várost. | Ти зна́єш = Ismered ; Ви зна́єте = Ön ismeri ; Ми зна́ємо = Ismerjük ; Вони́ зна́ють = Ők ismerik
+Мій друг з {Ки́єва}. = A barátom {kijevi}. | Будапе́шта = budapesti ; У́жгорода = ungvári ; Мука́чева = munkácsi ; Оде́си = odesszai
+Оле́на {працю́є в шко́лі}. = Olena {iskolában dolgozik}. | живе́ в мі́сті = városban lakik ; за́раз працю́є = most dolgozik ; зна́є Будапе́шт = ismeri Budapestet ; вже тут = már itt van
+
+## drills
+Я {живу́} в Будапе́шті. = Budapesten lakom. | живе́ ; жи́ти | я után: -у
+Де ти {живе́ш}? = Hol laksz? | живете́ ; живе́ | ти után: -еш
+Ви тут {працю́єте}? = Ön itt dolgozik? | працю́є ; працю́єш | ви után mindig -єте
+Оле́на {працю́є} в шко́лі. = Olena iskolában dolgozik. | працю́ю ; працю́ють | вона́ után: -є
+Мої́ батьки́ {живу́ть} в Уго́рщині. = A szüleim Magyarországon élnek. | живе́ ; живемо́ | вони́ után: -уть
+Ми {живемо́} ра́зом. = Együtt lakunk. | живете́ ; живу́ть | ми után: -емо
+Па́не Іва́не, ви {зна́єте} Яри́ну? = Ivan bácsi, ismeri Jarinát? | зна́є ; зна́єш | ви után: -єте
+{Зві́дки} ви? – З Уго́рщини. = Honnan jött? – Magyarországról. | Де ; Хто | honnan: зві́дки, hol: де
+
+## dialog | Egy pad Ungváron | Egy ungvári parkban ülsz. Egy idős néni leül melléd, és beszélgetni kezd. | Meséld el, honnan jöttél, és mit csinálsz itt! | f
+P: До́брий день! Ви місце́вий? = Jó napot! Ön idevalósi?
+M: Mondd, hogy nem, vendégségben vagy! => Ні, я тут у го́стях. = Nem, vendégségben vagyok itt. | го́стях
+O: Mondd, hogy nem, most vagy itt először! => Ні, я тут упе́рше. = Nem, most vagyok itt először. | упе́рше
+P: Ціка́во! А зві́дки ви? = Érdekes! És honnan jött?
+M: Mondd meg, milyen nemzetiségű vagy, és melyik városból jöttél! => Я уго́рець, я з Будапе́шта. = Magyar vagyok, Budapestről jöttem. | уго́рець ; будапе́шта
+P: О! І яки́м ві́тром до нас? = Ó! És mi szél hozta hozzánk?
+M: Nem értetted a kérdést. Szólj neki udvariasan! => Ви́бачте, я не розумі́ю. = Elnézést, nem értem. | не ; розумі́ю
+O: Kérd meg, hogy mondja még egyszer! => Ще раз, будь ла́ска. = Még egyszer, kérem. | раз
+P: Що ви ро́бите в У́жгороді? = Mit csinál Ungváron?
+M: Mondd, hogy itt él a barátnőd! => Тут живе́ моя́ ді́вчина. = Itt él a barátnőm. | живе́ ; ді́вчина
+P: Зрозумі́ло! А ким ви працю́єте? = Értem! És mivel foglalkozik?
+M: Mondd, hogy a marketingben dolgozol! => Я працю́ю в ма́ркетингу. = A marketingben dolgozom. | ма́ркетингу
+P: А ва́ша ді́вчина? = És a barátnője?
+M: Mondd, hogy Olena iskolában dolgozik! => Оле́на працю́є в шко́лі. = Olena iskolában dolgozik. | шко́лі >> Оле́на? Я її́ зна́ю, ми сусі́ди! = Olena? Ismerem, szomszédok vagyunk!
+O: Mondd meg a nevét, és hogy tanár! => Її́ зва́ти Оле́на, вона́ вчи́телька. = Olenának hívják, tanár. | оле́на ; вчи́телька >> Оле́на? Я її́ зна́ю, ми сусі́ди! = Olena? Ismerem, szomszédok vagyunk!
+
+## story | Két idegen a kávézóban | m
+Марк за́раз в У́жгороді. = Márk most Ungváron van.
+Він у кафе́, п’є ка́ву. = Egy kávézóban ül, kávézik.
+Там ще оди́н чолові́к. = Van ott még egy férfi.
+«До́брий день! Ви місце́вий?» – «Ні, я тут упе́рше.» = „Jó napot! Ön idevalósi?” – „Nem, most vagyok itt először.”
+«А зві́дки ви?» – «З Уго́рщини.» = „És honnan jött?” – „Magyarországról.”
+«О! А де ви живете́?» – «У Будапе́шті.» = „Ó! És hol lakik?” – „Budapesten.”
+«Я теж живу́ в Будапе́шті!» – ка́же Марк. = „Én is Budapesten lakom!” – mondja Márk.
+«То ви теж уго́рець?» – «Так!» = „Akkor ön is magyar?” – „Igen!”
+«А ми тут гово́римо украї́нською!» = „Mi meg itt ukránul beszélünk!”
+Тепе́р вони́ дру́зі. = Azóta barátok.
+q: Hol van most Márk? | Ungváron | Budapesten | Lvivben
+q: Honnan jött a másik férfi? | Magyarországról | Kijevből | Munkácsról
+q: Mi derül ki a végén? | mindketten magyarok | mindketten tanárok | a férfi Olena apukája

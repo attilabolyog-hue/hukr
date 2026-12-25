@@ -1,0 +1,106 @@
+# u18 | Mit csináltál tegnap? | A1 | 9
+goal: Elmeséled, mit csináltál tegnap és a hétvégén, és megkérdezed, mások mit csináltak.
+
+## grammar
+title: Múlt idő: számít, hogy férfi vagy nő
+rule: Múlt időben az ige nem személy, hanem nem és szám szerint változik. Férfi: -в (роби́в), nő: -ла (роби́ла), semleges: -ло, többes: -ли. A személyes névmás mondja meg, ki az. A „volt”: був, була́, було́, були́.
+table: ki | volt | csinált
+row: я (férfi), ти, він | був | роби́в
+row: я (nő), ти, вона́ | була́ | роби́ла
+row: воно́, це | було́ | роби́ло
+row: ми, ви, вони́ | були́ | роби́ли
+ex: Учо́ра я був удо́ма. = Tegnap otthon voltam.
+ex: Оле́на була́ на робо́ті. = Olena a munkahelyén volt.
+ex: Ми диви́лися фільм. = Filmet néztünk.
+trap: Magadról mindig férfialakot mondj (я був), Olenáról nőit (вона́ була́), a magyar ezt nem jelöli.
+
+## items
+учо́ра вве́чері | tegnap este | phr | | Учо́ра вве́чері я був удо́ма. | Tegnap este otthon voltam. | 🌆 |
+Що ти роби́в учо́ра? | Mit csináltál tegnap? | phr | | Ма́рку, що ти роби́в учо́ра? | Márk, mit csináltál tegnap? | | férfitól kérdezik; nőnek: роби́ла
+бу́ти | lenni | v | я був, вона́ була́, вони́ були́ | Я хо́чу бу́ти тут. | Itt akarok lenni. | | jelen időben kimarad, múltban kell
+вчо́ра | tegnap | adv | | Вчо́ра було́ хо́лодно. | Tegnap hideg volt. | ⬅️ | mássalhangzó után inkább учо́ра, a jelentés ugyanaz
+Де ти був? | Hol voltál? | phr | | Богда́не, де ти був? | Bohdan, hol voltál? | | nőnek: Де ти була́?
+Я був удо́ма. | Otthon voltam. | phr | | Уве́сь ве́чір я був удо́ма. | Egész este otthon voltam. | 🏠 |
+вдо́ма | otthon | adv | | Та́то вже вдо́ма. | Apa már otthon van. | 🏠 | „hazafelé” viszont: додо́му
+Де ви були́? | Hol voltak? ; Hol voltatok? | phr | | Ді́ти, де ви були́? | Gyerekek, hol voltatok? | |
+Вона́ була́ на робо́ті. | A munkahelyén volt. (nő) | phr | | Учо́ра вона́ була́ на робо́ті. | Tegnap dolgozni volt. | 💼 |
+Ми були́ в рестора́ні. | Étteremben voltunk. | phr | | У субо́ту ми були́ в рестора́ні. | Szombaton étteremben voltunk. | 🍽️ |
+позавчо́ра | tegnapelőtt | adv | | Позавчо́ра я був у Мука́чеві. | Tegnapelőtt Munkácson voltam. | | szó szerint: „tegnapon túl”, egybeírva
+мину́лий | múlt ; előző | adj | мину́ла, мину́ле, мину́лі | Мину́лий ти́ждень був важки́й. | A múlt hét nehéz volt. | | ellentéte: насту́пний (jövő, következő)
+мину́лого ти́жня | a múlt héten | phr | | Мину́лого ти́жня ми були́ в У́жгороді. | A múlt héten Ungváron voltunk. | 📅 |
+вихідні́ | hétvége ; szabadnapok | n.pl | род. вихідни́х | Вихідні́ були́ чудо́ві. | A hétvége csodás volt. | | „hétvége” csak többes számban; вихідни́й: egy szabadnap
+Як мину́ли вихідні́? | Hogy telt a hétvége? | phr | | Приві́т! Як мину́ли вихідні́? | Szia! Hogy telt a hétvége? | | hétfőn ezt kérdezik tőled
+Було́ ду́же ве́село. | Nagyon jó hangulat volt. ; Nagyon vidám volt. | phr | | На вихідни́х було́ ду́же ве́село. | A hétvégén nagyon jó volt a hangulat. | 🎉 |
+Я до́бре відпочи́в. | Jól kipihentem magam. | phr | | Дя́кую, я до́бре відпочи́в. | Köszönöm, jól kipihentem magam. | 😌 | nő: відпочи́ла
+чита́ти | olvasni | v | я чита́ю, ти чита́єш, вони́ чита́ють; док. прочита́ти | Ба́ба Га́нна лю́бить чита́ти. | Hanna nagymama szeret olvasni. | 📖 |
+кни́га | könyv | n.f | мн. кни́ги | Це була́ ду́же ціка́ва кни́га. | Nagyon érdekes könyv volt. | 📕 | hétköznap sokszor: кни́жка
+фільм | film | n.m | мн. фі́льми | Фільм був до́вгий. | A film hosszú volt. | 🎬 |
+Я диви́вся фільм. | Filmet néztem. | phr | | Учо́ра вве́чері я диви́вся фільм. | Tegnap este filmet néztem. | 📺 | nő: диви́лася
+гра́ти | játszani | v | я гра́ю, ти гра́єш, вони́ гра́ють; док. зігра́ти | Миха́йлик лю́бить гра́ти. | Mihajlik szeret játszani. | 🎮 |
+футбо́л | foci | n.m | род. футбо́лу | Та́то диви́вся футбо́л. | Apa focit nézett. | ⚽ |
+Ми гра́ли у футбо́л. | Fociztunk. | phr | | Вчо́ра ми гра́ли у футбо́л. | Tegnap fociztunk. | ⚽ | szó szerint: „fociba játszottunk”
+гуля́ти | sétálni ; kint lenni, mulatni | v | я гуля́ю, ти гуля́єш, вони́ гуля́ють; док. погуля́ти | Ми до́вго гуля́ли в мі́сті. | Sokáig sétáltunk a városban. | 🚶 |
+готува́ти | főzni ; készíteni | v | я готу́ю, ти готу́єш, вони́ готу́ють; док. приготува́ти | Ма́ма лю́бить готува́ти. | Anya szeret főzni. | 🍳 |
+Вона́ готува́ла вече́рю. | Vacsorát főzött. (nő) | phr | | Учо́ра вона́ готува́ла вече́рю. | Tegnap ő főzte a vacsorát. | 🍲 |
+до́вго | sokáig ; hosszan | adv | | Я до́вго чека́в на авто́бус. | Sokáig vártam a buszra. | ⏳ |
+Ми до́вго говори́ли. | Sokáig beszélgettünk. | phr | | Учо́ра вве́чері ми до́вго говори́ли. | Tegnap este sokáig beszélgettünk. | 💬 |
+прихо́дити | jönni ; megérkezni (gyalog) | v | я прихо́джу, ти прихо́диш, вони́ прихо́дять; док. прийти́ | Він лю́бить прихо́дити пі́зно. | Szeret későn jönni. | 🚶 | befejezett párja прийти́, múltban прийшо́в
+Я прийшо́в пі́зно. | Későn jöttem. ; Későn értem haza. | phr | | Ви́бачте, я прийшо́в пі́зно. | Bocsánat, későn jöttem. | 🕚 | nő: прийшла́
+Він уже́ пішо́в. | Ő már elment. | phr | | Богда́на нема́є, він уже́ пішо́в. | Bohdan nincs itt, már elment. | 👋 | nőről: Вона́ вже пішла́.
+каза́ти | mondani | v | я кажу́, ти ка́жеш, вони́ ка́жуть; док. сказа́ти | Тре́ба каза́ти «будь ла́ска». | Azt kell mondani: „legyen szíves”. | 🗣️ |
+Що він сказа́в? | Mit mondott? | phr | | Я не зрозумі́в. Що він сказа́в? | Nem értettem. Mit mondott? | ❓ |
+Я нічо́го не сказа́в. | Nem mondtam semmit. | phr | | Ні, я нічо́го не сказа́в. | Nem, nem mondtam semmit. | 🤐 | a tagadás dupla, mint a magyarban
+щось | valami | pron | | Я хо́чу щось сказа́ти. | Szeretnék mondani valamit. | |
+ніхто́ | senki | pron | | Учо́ра ніхто́ не готува́в. | Tegnap senki nem főzött. | | mellé не kell: ніхто́ не
+лише́ | csak | adv | | Я був там лише́ годи́ну. | Csak egy órát voltam ott. | | ugyanaz, mint a ті́льки
+писа́ти | írni | v | я пишу́, ти пи́шеш, вони́ пи́шуть; док. написа́ти | Я вчу́ся писа́ти украї́нською. | Tanulok ukránul írni. | ✍️ |
+Хто це зроби́в? | Ki csinálta ezt? | phr | | Ой, хто це зроби́в? | Jaj, ki csinálta ezt? | 🤨 | хто után hímnem: зроби́в
+Бо́же мій, спра́вді? | Istenem, tényleg? | phr | | Вона́ вже пішла́? Бо́же мій, спра́вді? | Már elment? Istenem, tényleg? | 😮 | nagymamák kedvenc meglepett felkiáltása
+
+## patterns
+Учо́ра я {був удо́ма}. = Tegnap {otthon voltam}. | був на робо́ті = dolgozni voltam ; гуля́в у мі́сті = a városban sétáltam ; диви́вся фільм = filmet néztem ; грав у футбо́л = fociztam
+Оле́на {була́ на робо́ті}. = Olena {dolgozni volt}. | готува́ла вече́рю = vacsorát főzött ; чита́ла кни́гу = könyvet olvasott ; пішла́ в магази́н = elment a boltba ; до́бре відпочи́ла = jól kipihente magát
+Ми {гра́ли у футбо́л}. = {Fociztunk}. | були́ в рестора́ні = Étteremben voltunk ; до́вго говори́ли = Sokáig beszélgettünk ; диви́лися фільм = Filmet néztünk ; пили́ ка́ву = Kávéztunk
+Де ти {був} учо́ра, Богда́не? = Hol {voltál} tegnap, Bohdan? | гуля́в = sétáltál ; обі́дав = ebédeltél ; вече́ряв = vacsoráztál ; працюва́в = dolgoztál
+Було́ ду́же {ве́село}. = Nagyon {jó hangulat volt}. | сма́чно = finom volt ; ціка́во = érdekes volt ; хо́лодно = hideg volt ; га́рно = szép volt
+
+## drills
+Учо́ра я {був} удо́ма. = Tegnap otthon voltam. | була́ ; були́ | férfiként magadról: був
+Оле́на {була́} в шко́лі. = Olena az iskolában volt. | був ; було́ | nőről: -ла
+Ми {були́} в кафе́. = Kávézóban voltunk. | був ; була́ | többes számban: були́
+Все {було́} ду́же сма́чно. = Minden nagyon finom volt. | був ; були́ | a все semleges: було́
+Ма́ма {готува́ла} вече́рю. = Anya vacsorát főzött. | готува́в ; готува́ли | ма́ма nő: -ла
+Та́то {диви́вся} футбо́л. = Apa focit nézett. | диви́лася ; диви́лися | та́то férfi, pedig -о a vége
+Марі́йко, що ти {роби́ла}? = Marijka, mit csináltál? | роби́в ; роби́ли | kislányhoz beszélsz: -ла
+Ді́ти {гра́ли} в саду́. = A gyerekek a kertben játszottak. | грав ; гра́ла | ді́ти többes: -ли
+
+## dialog | Hétfő reggel a konyhában | Marija kávét főz, és kíváncsi, hogy telt a hétvégéd. | Meséld el, mit csináltál! | f
+P: До́брого ра́нку, Ма́рку! Як мину́ли вихідні́? = Jó reggelt, Márk! Hogy telt a hétvége?
+M: Mondd, hogy nagyon jó volt, és köszönd meg! => Ду́же до́бре, дя́кую. = Nagyon jól, köszönöm. | до́бре
+P: А де ви були́ в субо́ту? = És hol voltatok szombaton?
+M: Mondd, hogy Ungváron voltatok. => Ми були́ в У́жгороді. = Ungváron voltunk. | були́ ; у́жгороді
+P: О, і що ви там роби́ли? = Ó, és mit csináltatok ott?
+M: Mondd, hogy sokáig sétáltatok. => Ми до́вго гуля́ли. = Sokáig sétáltunk. | гуля́ли >> Га́рно! = De jó!
+O: Mondd, hogy étteremben voltatok. => Ми були́ в рестора́ні. = Étteremben voltunk. | рестора́ні >> Га́рно! = De jó!
+P: А в неді́лю? Що ти роби́в? = És vasárnap? Te mit csináltál?
+M: Mondd, hogy fociztatok. => Ми гра́ли у футбо́л. = Fociztunk. | гра́ли ; футбо́л >> А хто ви́грав? Ну, неважли́во! = És ki nyert? Na, mindegy!
+O: Mondd, hogy otthon voltál és filmet néztél. => Я був удо́ма і диви́вся фільм. = Otthon voltam, és filmet néztem. | удо́ма ; фільм
+P: До ре́чі, хто з’їв уве́сь пирі́г? = Apropó, ki ette meg az egész pitét?
+M: Nem érted elsőre: kérd meg, hogy mondja még egyszer! => Ви́бачте, ще раз, будь ла́ска. = Bocsánat, még egyszer, kérem. | раз
+P: Пирі́г! Був пирі́г, і вже нема́є. = A pite! Volt pite, és már nincs.
+M: Vallj be mindent: te is ettél, de csak egy kicsit. => Я теж їв, але́ лише́ тро́хи. = Én is ettem, de csak egy kicsit. | їв ; тро́хи >> Тро́хи! Ну до́бре, на здоро́в’я. = Egy kicsit! Na jó, egészségedre.
+
+## story | Ki ette meg a pitét? | f
+Учо́ра Марі́я готува́ла вели́кий пирі́г. = Tegnap Marija egy nagy pitét sütött.
+Уве́чері вона́ пішла́ до сусі́да. = Este átment a szomszédhoz.
+Коли́ вона́ прийшла́, пирога́ вже не було́. = Mire hazaért, a pite már nem volt sehol.
+«Хто це зроби́в?» – спита́ла вона́. = „Ki csinálta ezt?” – kérdezte.
+Васи́ль сказа́в: «Я диви́вся футбо́л». = Vaszil azt mondta: „Focit néztem.”
+Богда́н сказа́в: «Я нічо́го не їв». = Bohdan azt mondta: „Én nem ettem semmit.”
+Марк лише́ пив чай. = Márk csak teázott.
+Ра́птом усі́ поба́чили соба́ку. = Hirtelen mindenki meglátta a kutyát.
+Він був під столо́м і спав. = Az asztal alatt feküdt és aludt.
+На но́сі в ньо́го була́ смета́на. = Tejföl volt az orrán.
+q: Mit csinált Vaszil a saját szavai szerint? | focit nézett | főzött | a szomszédnál volt
+q: Mit csinált Márk? | csak teázott | focizott | megette a pitét
+q: Ki volt a tettes? | a kutya | Bohdan | Vaszil

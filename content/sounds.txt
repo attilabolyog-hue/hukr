@@ -1,0 +1,211 @@
+# pair | и | і | Az і tiszta magyar i, és lágyítja az előtte álló hangot. Az и-hez lazítsd el a nyelved, és engedd kicsit lejjebb és hátrébb, az e felé. Az ajkad ne kerekedjen, ne legyen belőle ü.
+бик = bika | бік = oldal
+кит = bálna | кіт = macska
+лис = róka | ліс = erdő
+дим = füst | дім = ház
+рис = rizs | ріс = nőtt
+вид = kilátás | від = valamitől, valakitől
+ти = te | ті = azok
+си́ла = erő | сі́ла = leült (nő)
+кисть = kézfej | кість = csont
+столи́ = asztalok | столі́ = asztalon
+# pair | г | х | A г zöngés: tedd a kezed a torkodra, és mondd, hogy „aha”, a h közben is rezeg. A х zöngétlen és erősebb, hátul súrol, mint a „pech” végén. Szó végén is tarts köztük különbséget.
+голо́дний = éhes | холо́дний = hideg
+го́лод = éhség | хо́лод = hideg (főnév)
+гід = idegenvezető | хід = menet, lépés
+го́ри = hegyek | хо́ри = kórusok
+грип = influenza | хрип = hörgés
+гам = lárma | хам = bunkó
+Гліб = Hlib (férfinév) | хліб = kenyér
+міг = tudott, képes volt | міх = fújtató
+годи́ти = valaki kedvében járni | ходи́ти = járni
+сніг = hó | сміх = nevetés | near
+# pair | г | ґ | A г zöngés h, a levegő végig szabadon folyik. A ґ rendes magyar g: a nyelved hátul elzárja a levegő útját, aztán elengedi. A ґ ritka betű, ezért itt kevés a tökéletes pár.
+гра́ти = játszani | ґра́ти = rács
+гніт = elnyomás | ґніт = kanóc
+гре́чка = hajdina | ґре́чний = udvarias | near
+гуля́ти = sétálni | ґу́ля = púp (ütés után) | near
+га́вань = kikötő | ґа́ва = varjú | near
+Га́нна = Hanna (női név) | ґа́нок = tornác | near
+гру́ша = körte | ґрунт = talaj | near
+кни́га = könyv | дзи́ґа = búgócsiga | near
+гу́би = ajkak | ґу́дзик = gomb | near
+# pair | т | ть | A т sima magyar t. A ть-nél a nyelved hegye ugyanott marad, de a közepét emeld a j helyére. Közel áll a magyar ty-hez, csak előrébb szól. Ne mondj utána külön j-t.
+живі́т = has | живі́ть = éljetek!
+робі́т = munkák (birtokos eset) | робі́ть = csináljátok!
+тест = teszt | тесть = após (a feleség apja)
+п’ят = sarkak a lábon (birtokos eset) | п’ять = öt
+мит = vámok (birtokos eset) | мить = pillanat
+полі́т = repülés | полі́ть = gyomláljatok!
+паст = paszták, krémek (birtokos eset) | пасть = állat pofája
+пут = béklyók (birtokos eset) | путь = út (emelkedett szó)
+тук = kopp | тюк = bála
+міст = híd | гість = vendég | near
+# pair | н | нь | Az н sima magyar n. Az нь majdnem a magyar ny, mint a „lány” végén: a nyelved közepét emeld a j helyére. Ne mondj utána se j-t, se i-t.
+син = valaki fia | синь = kékség
+си́на = valaki fiát | си́ня = kék (nőnem)
+си́ну = fiam! (megszólítás) | си́ню = kéket (nőnem)
+стан = állapot | стань = állj oda!
+ран = sebek (birtokos eset) | рань = kora hajnal
+кін = tét (játékban) | кінь = ló
+лан = szántóföld | лань = dámszarvas
+ба́нка = befőttesüveg | ба́нька = kis fürdőház
+камі́н = kandalló | ка́мінь = kő | near
+ваго́н = vasúti kocsi | вого́нь = tűz | near
+# pair | л | ль | Az л kicsit vastagabb, mint a magyar l. Az ль lágy: a nyelved hegye a fogad mögött marad, a közepét emeld a j helyére. Ne legyen belőle j, mint a magyar ly-ből, az l végig szóljon.
+бі́ла = fehér (nőnem) | бі́ля = mellett
+сіл = falvak (birtokos eset) | сіль = só
+мол = móló | моль = moly
+ми́ла = kedves (nőnem) | ми́ля = mérföld
+сте́ла = emlékoszlop | сте́ля = mennyezet
+лук = íj | люк = csatornafedél
+лак = lakk | ляк = ijedtség
+га́лка = csóka | га́лька = kavics
+бу́лка = zsemle, cipó | бу́лька = buborék
+жал = fullánkok (birtokos eset) | жаль = sajnálat
+# pair | с | ш | Mindkét hang megvan a magyarban, itt a betűkre figyelj. Az с az sz, mint a „szép” elején. A ш az s, mint a „só” elején. Az с betűt sose olvasd c-nek.
+нас = minket | наш = a miénk
+вас = titeket, önt | ваш = a tiétek, az öné
+ка́са = pénztár | ка́ша = kása
+са́пка = kapa | ша́пка = sapka
+сум = szomorúság | шум = zaj
+ми́ска = tál | ми́шка = egérke
+си́ла = erő | ши́ла = varrt (nő)
+си́на = valaki fiát | ши́на = autógumi
+плюс = plusz | плюш = plüss
+лис = róka | лиш = csak
+# pair | ш | щ | A ш egyetlen hang, a magyar s. A щ kettő egymás után: s és cs, mint a „borscs” végén. Mondd lassan, hogy „s-cs”, aztán gyorsíts, de a cs maradjon meg.
+пишу́ = írok | пищу́ = cincogok, sipítok
+прошу́ = kérek | прощу́ = megbocsátok
+плюш = plüss | плющ = borostyán (növény)
+куш = nagy nyeremény | кущ = bokor
+машу́ = integetek | мащу́ = kenek, zsírozok
+душ = zuhany | дощ = eső | near
+ти́ша = csend | те́ща = anyós (a feleség anyja) | near
+шука́ти = keresni | щу́ка = csuka | near
+ші́стка = hatos | щі́тка = kefe | near
+шок = sokk | щока́ = arc (egyik fele) | near
+# pair | з | с | A з-nél rezeg a torkod, az с-nél nem. Szó végén könnyű dolgod van, gondolj a „méz” és a „mész” párra. A csapda к és т előtt jön: a ка́зка közepén is z szól, ne legyen belőle „kaszka”.
+ліз = mászott | ліс = erdő
+газ = gáz | гас = petróleum
+ваз = vázák (birtokos eset) | вас = titeket, önt
+баз = bázisok (birtokos eset) | бас = basszus
+паз = horony | пас = passz (fociban)
+зріз = metszet | зріс = megnövekedett
+ви́різ = kivágás (ruhán) | ви́ріс = megnőtt
+ка́зка = mese | ка́ска = sisak
+везти́ = vinni (járművel) | вести́ = vezetni, kísérni
+привезти́ = idehozni (járművel) | привести́ = idekísérni (gyalog)
+# pair | ж | дж | A ж magyar zs, mint a „zseb” elején, hosszan ki tudod tartani. A дж magyar dzs, mint a „dzsem” elején: d-szerű zárral indul, de egyetlen hang. Ne vágd szét d-re és zs-re.
+вожу́ = szállítok | воджу́ = vezetek (autót)
+кажу́ = mondom | каджу́ = tömjénnel füstölök
+ла́жу = mászkálok | ла́джу = rendbe hozok
+жоке́й = zsoké | джо́кер = dzsóker | near
+піжа́ма = pizsama | піджа́к = zakó | near
+жир = zsír | джин = gin | near
+жар = forróság, parázs | джаз = dzsessz | near
+са́жа = korom | саджа́ти = ültetni | near
+жме́ня = marék | джміль = dongó, poszméh | near
+жерло́ = vulkán kürtője | джерело́ = forrás | near
+# stresspair | Ugyanaz a leírt szó, de más a hangsúly, és más a jelentés. A hétköznapi szövegben ékezet sincs, a mondat segít.
+за́мок = vár | замо́к = zár, lakat
+пла́чу = sírok | плачу́ = fizetek
+бра́ти = venni, elvenni | брати́ = fiútestvérek
+ні́коли = nincs rá idő | ніко́ли = soha
+ні́де = nincs hol | ніде́ = sehol
+то́му = valamennyi idővel ezelőtt | тому́ = ezért
+доро́га = út | дорога́ = drága (nőnem)
+ма́ла = volt neki (nőnek) | мала́ = kicsi (nőnem)
+ви́на = borok | вина́ = hiba, bűn
+жи́ла = ér (a testben) | жила́ = élt, lakott (nő)
+гі́рка = csúszda, kis domb | гірка́ = keserű (nőnem)
+му́ка = kín | мука́ = liszt
+сі́м’я = mag, vetőmag | сім’я́ = család
+се́ла = falvak | села́ = a falué
+чу́дний = csodás | чудни́й = furcsa
+лу́па = nagyító | лупа́ = korpa (hajban)
+по́тяг = vonat | потя́г = vágy, vonzalom
+о́рган = szerv | орга́н = orgona (hangszer)
+со́рок = negyven | соро́к = szarkák (birtokos eset)
+о́бід = kerékabroncs | обі́д = ebéd
+# stresswords | Hallgasd meg a szót, és koppints a hosszabb, erősebb szótagra.
+вода́ = víz
+рука́ = kéz
+ву́лиця = utca
+молоко́ = tej
+голова́ = fej
+сестра́ = lánytestvér
+мі́сто = város
+дити́на = gyerek
+сім’я́ = család
+нога́ = láb
+чолові́к = férfi, férj
+ра́нок = reggel
+дружи́на = feleség
+бабу́ся = nagymama
+діду́сь = nagypapa
+хло́пець = fiú
+ковбаса́ = kolbász
+карто́пля = krumpli
+ді́вчина = lány
+цибу́ля = hagyma
+огіро́к = uborka
+моро́зиво = fagylalt
+я́блуко = alma
+сніда́нок = reggeli (étkezés)
+вече́ря = vacsora
+ве́чір = este
+вікно́ = ablak
+кімна́та = szoba
+кварти́ра = lakás
+холоди́льник = hűtőszekrény
+ба́тько = apa
+село́ = falu
+доро́га = út
+де́рево = fa
+маши́на = autó
+авто́бус = busz
+зупи́нка = megálló
+вокза́л = pályaudvar
+ри́нок = piac
+квито́к = jegy
+апте́ка = gyógyszertár
+ліка́рня = kórház
+лі́кар = orvos
+магази́н = bolt
+ціна́ = ár
+гро́ші = pénz
+раху́нок = számla
+робо́та = munka
+соба́ка = kutya
+ді́ти = gyerekek
+зима́ = tél
+весна́ = tavasz
+субо́та = szombat
+неді́ля = vasárnap
+за́втра = holnap
+сього́дні = ma
+годи́на = óra (60 perc)
+хвили́на = perc
+тепе́р = most
+шви́дко = gyorsan
+коли́ = mikor
+чому́ = miért
+ві́дповідь = válasz
+вона́ = ő (nő)
+мене́ = engem
+чоти́ри = négy
+по́друга = barátnő
+вели́кий = nagy
+нови́й = új
+хо́лодно = hideg van
+холо́дний = hideg (jelző)
+смачни́й = finom
+говори́ти = beszélni
+ду́мати = gondolni
+роби́ти = csinálni
+чита́ти = olvasni
+ї́хати = menni (járművel)
+купи́ти = megvenni
+чека́ти = várni
+допомогти́ = segíteni

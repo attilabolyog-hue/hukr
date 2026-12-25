@@ -1,0 +1,108 @@
+# u17 | Kávézóban, étteremben | A1 | 9
+goal: Asztalt kérsz, a saját ízlésed szerint rendelsz, és fizetsz.
+
+## grammar
+title: мо́жна, не мо́жна, тре́ба + főnévi igenév
+rule: A мо́жна (szabad, lehet), не мо́жна (tilos) és тре́ба (kell) után az ige szótári alakja jön, nem kell ragozni: мо́жна сі́сти. Hogy kinek, azt részes esettel teheted hozzá: мені́ тре́ба йти.
+table: magyarul | ukránul
+row: Leülhetek? | Мо́жна сі́сти?
+row: Itt nem szabad dohányozni. | Тут не мо́жна пали́ти.
+row: Várni kell. | Тре́ба зачека́ти.
+row: Mennem kell. | Мені́ тре́ба йти.
+ex: Мо́жна замо́вити? = Rendelhetek?
+ex: Тут не мо́жна пали́ти. = Itt tilos a dohányzás.
+ex: Тре́ба тро́хи зачека́ти. = Kicsit várni kell.
+trap: A мо́жна és a тре́ба nem változik személy szerint: nem „я мо́жна”, hanem мені́ мо́жна, vagy csak мо́жна.
+
+## items
+Сто́лик на двох, будь ла́ска. | Egy asztalt kérek két főre. | phr | | До́брий ве́чір! Сто́лик на двох, будь ла́ска. | Jó estét! Egy asztalt kérek két főre. | 🍽️ |
+сто́лик | asztal (étteremben) ; asztalka | n.m | мн. сто́лики | Наш сто́лик бі́ля вікна́. | A mi asztalunk az ablaknál van. | |
+Мо́жна меню́? | Kaphatnék étlapot? | phr | | Ви́бачте, мо́жна меню́? | Elnézést, kaphatnék étlapot? | |
+меню́ | étlap ; menü | n.n | не змі́нюється | У меню́ є борщ і ку́рка. | Az étlapon van borscs és csirke. | 📜 |
+Ви вже ви́брали? | Választottak már? | phr | | До́брий день! Ви вже ви́брали? | Jó napot! Választottak már? | |
+Що ви пора́дите? | Mit ajánl? | phr | | Я тут упе́рше. Що ви пора́дите? | Először vagyok itt. Mit ajánl? | 🤔 |
+Що бу́дете пи́ти? | Mit kérnek inni? | phr | | Так, а що бу́дете пи́ти? | Rendben, és mit kérnek inni? | 🥤 |
+Мені́, будь ла́ска, ка́ву. | Nekem egy kávét, kérem. | phr | | Мені́, будь ла́ска, ка́ву без цу́кру. | Nekem egy kávét kérek, cukor nélkül. | ☕ |
+ка́ва з молоко́м | tejeskávé | phr | | Одна́ ка́ва з молоко́м для Оле́ни. | Egy tejeskávé Olenának. | |
+чай з лимо́ном | citromos tea | phr | | Ді́дові чай з лимо́ном. | A nagypapának citromos teát. | 🍋 |
+лимо́н | citrom | n.m | мн. лимо́ни, род. лимо́на | Покладі́ть, будь ла́ска, тро́хи лимо́на. | Tegyen bele egy kis citromot, kérem. | |
+вода́ без га́зу | szénsavmentes víz | phr | | Пля́шку води́ без га́зу, будь ла́ска. – Ось вода́ без га́зу. | Egy üveg mentes vizet kérek. – Itt a mentes víz. | 💧 | szénsavas: з га́зом
+Без цибу́лі, будь ла́ска. | Hagyma nélkül, kérem. | phr | | Мені́ сала́т без цибу́лі, будь ла́ска. | Nekem salátát kérek hagyma nélkül. | 🧅 |
+мо́жна | szabad ; lehet | adv | | Тут мо́жна плати́ти ка́рткою? | Itt lehet kártyával fizetni? | |
+Мо́жна тут сі́сти? | Leülhetek ide? | phr | | Ви́бачте, мо́жна тут сі́сти? | Elnézést, leülhetek ide? | 🪑 |
+Тут не мо́жна пали́ти. | Itt tilos a dohányzás. | phr | | Па́не, тут не мо́жна пали́ти. | Uram, itt nem szabad dohányozni. | 🚭 |
+звича́йно | persze ; természetesen | adv | | Мо́жна сі́сти? – Звича́йно! | Leülhetek? – Persze! | |
+Тут чи з собо́ю? | Itt fogyasztja, vagy elvitelre? | phr | | Одна́ ка́ва. Тут чи з собо́ю? | Egy kávé. Itt issza meg, vagy elviszi? | 🥡 |
+Мо́жна ще одну́ ка́ву? | Kaphatnék még egy kávét? | phr | | Ду́же смачна́! Мо́жна ще одну́ ка́ву? | Nagyon finom! Kaphatnék még egyet? | |
+Це не моє́ замо́влення. | Nem ezt rendeltem. | phr | | Ви́бачте, це не моє́ замо́влення. | Elnézést, nem ezt rendeltem. | 🙅 | szó szerint: „ez nem az én rendelésem”
+замовля́ти | rendelni | v | я замовля́ю, ти замовля́єш, вони́ замовля́ють; док. замо́вити | Ми замовля́ємо борщ і вино́. | Borscsot és bort rendelünk. | 📝 |
+бра́ти | venni ; kérni (ételt) | v | я беру́, ти бере́ш, вони́ беру́ть; док. взя́ти | Я беру́ ку́рку з ри́сом. | A rizses csirkét kérem. | |
+ку́рка | csirke ; tyúk | n.f | мн. ку́ри | Ку́рка тут ду́же смачна́. | A csirke itt nagyon finom. | 🍗 |
+рис | rizs | n.m | род. ри́су | Мо́жна рис за́мість карто́плі? | Kérhetek rizst krumpli helyett? | 🍚 |
+вино́ | bor | n.n | мн. ви́на | Закарпа́тське вино́ ду́же до́бре. | A kárpátaljai bor nagyon jó. | 🍷 |
+ча́шка | csésze | n.f | мн. чашки́ | Ще одну́ ча́шку ча́ю, будь ла́ска. | Még egy csésze teát kérek. | |
+скля́нка | pohár | n.f | мн. склянки́ | Мо́жна скля́нку води́? | Kaphatnék egy pohár vizet? | 🥛 |
+тарі́лка | tányér | n.f | мн. тарілки́ | Тре́ба ще одну́ тарі́лку. | Kell még egy tányér. | |
+ло́жка | kanál | n.f | мн. ложки́ | У ме́не нема́є ло́жки. | Nincs kanalam. | 🥄 |
+виде́лка | villa | n.f | мн. виде́лки | Мо́жна чи́сту виде́лку? | Kaphatnék tiszta villát? | 🍴 |
+ніж | kés | n.m | мн. ножі́, род. ножа́ | Цей ніж не рі́же. | Ez a kés nem vág. | 🔪 |
+Тре́ба тро́хи зачека́ти. | Kicsit várni kell. | phr | | Борщ ще не гото́вий, тре́ба тро́хи зачека́ти. | A borscs még nincs kész, kicsit várni kell. | ⏳ |
+офіціа́нт | pincér | n.m | мн. офіціа́нти | Офіціа́нт ду́же приві́тний. | A pincér nagyon kedves. | 🤵 |
+кафе́ | kávézó | n.n | не змі́нюється | У це́нтрі є га́рне кафе́. | A központban van egy szép kávézó. | |
+рестора́н | étterem | n.m | мн. рестора́ни | Сього́дні вече́ряємо в рестора́ні. | Ma étteremben vacsorázunk. | |
+Раху́нок, будь ла́ска. | A számlát kérem. | phr | | Дя́кую, все було́ сма́чно. Раху́нок, будь ла́ска. | Köszönöm, minden finom volt. A számlát kérem. | 🧾 |
+раху́нок | számla | n.m | мн. раху́нки, род. раху́нку | Офіціа́нт несе́ раху́нок. | A pincér hozza a számlát. | |
+Ра́зом чи окре́мо? | Együtt vagy külön? | phr | | Ось раху́нок. Ра́зом чи окре́мо? | Itt a számla. Együtt vagy külön? | |
+Сього́дні я пригоща́ю! | Ma én fizetek! ; Ma a vendégem vagy! | phr | | Ні, ні, сього́дні я пригоща́ю! | Nem, nem, ma én fizetek! | 🎁 | ezért gyakran meg kell küzdeni
+Ре́шти не тре́ба. | A visszajáró a magáé. | phr | | Ось гро́ші, ре́шти не тре́ба. | Itt a pénz, nem kérek vissza. | 💵 |
+На все до́бре! | Minden jót! | phr | | Дя́кую за ве́чір, на все до́бре! | Köszönöm az estét, minden jót! | 👋 |
+
+## patterns
+Мо́жна {меню́}? = Kaphatnék {étlapot}? | раху́нок = számlát ; ло́жку = egy kanalat ; скля́нку води́ = egy pohár vizet ; ще хлі́ба = még kenyeret
+Мо́жна тут {сі́сти}? = Lehet itt {leülni}? | пали́ти = dohányozni ; заплати́ти = fizetni ; замо́вити = rendelni ; зачека́ти = várni
+Тре́ба {тро́хи зачека́ти}. = {Kicsit várni kell}. | замо́вити = Rendelni kell ; заплати́ти = Fizetni kell ; йти додо́му = Haza kell menni ; ви́брати вино́ = Bort kell választani
+Мені́, будь ла́ска, {ка́ву}. = Nekem {egy kávét} kérek. | чай з лимо́ном = egy citromos teát ; ку́рку з ри́сом = rizses csirkét ; скля́нку вина́ = egy pohár bort ; борщ = borscsot
+{Без цибу́лі}, будь ла́ска. = {Hagyma nélkül}, kérem. | Без цу́кру = Cukor nélkül ; Без молока́ = Tej nélkül ; Без лимо́на = Citrom nélkül ; Без хлі́ба = Kenyér nélkül
+
+## drills
+Мо́жна тут {сі́сти}? = Leülhetek ide? | сиджу́ ; сіда́ю | мо́жна után főnévi igenév
+Тут не мо́жна {пали́ти}. = Itt nem szabad dohányozni. | палю́ ; па́лять | не мо́жна + szótári alak
+Тре́ба {зачека́ти}. = Várni kell. | чека́ю ; чека́є | тре́ба + szótári alak
+{Мені́} тре́ба йти. = Mennem kell. | Я ; Мене́ | kinek kell: мені́
+Ка́ва з {молоко́м}. = Kávé tejjel. | молоко́ ; молока́ | з után: молоко́м
+Чай без {цу́кру}. = Tea cukor nélkül. | цу́кор ; цу́кром | без + birtokos eset
+Мені́, будь ла́ска, {ку́рку}. = Nekem csirkét kérek. | ку́рка ; ку́ркою | tárgyeset: -у
+{Мо́жна} меню́? = Kaphatnék étlapot? | Тре́ба ; Мо́жу | kérés: мо́жна
+
+## dialog | Vacsora Ungváron | Olenával étterembe mentek, ma te hívtad meg. A pincér odajön. | Kérj asztalt, rendelj kettőtöknek, és fizess. | m
+P: До́брий ве́чір! Ви замовля́ли сто́лик? = Jó estét! Foglaltak asztalt?
+M: Mondd, hogy nem, és kérj asztalt két főre! => Ні. Сто́лик на двох, будь ла́ска. = Nem. Egy asztalt kérek két főre. | на двох
+P: Про́шу, ось меню́. Що бу́дете пи́ти? = Tessék, itt az étlap. Mit kérnek inni?
+M: Magadnak mentes vizet, Olenának citromos teát. => Мені́ пля́шку води́ без га́зу, а Оле́ні чай з лимо́ном. = Nekem egy üveg mentes vizet, Olenának citromos teát. | без га́зу ; лимо́ном
+O: Kérj két pohár bort! => Дві скля́нки вина́, будь ла́ска. = Két pohár bort kérünk. | вина́
+P: Ви вже ви́брали? = Választottak már?
+M: Kérdezd meg, mit ajánl! => Що ви пора́дите? = Mit ajánl? | пора́дите
+P: Сього́дні ду́же смачна́ пече́ня по-дома́шньому. = Ma nagyon finom a házi sült.
+M: Nem tudod, mi az. Kérd meg, hogy ismételje el! => Повторі́ть, будь ла́ска. = Mondja még egyszer, kérem. | повторі́ть >> Це м’я́со з карто́плею. = Hús krumplival.
+P: То що берете́? = Akkor mit kérnek?
+M: Csirkét kérsz rizzsel, hagyma nélkül. => Ку́рку з ри́сом, без цибу́лі, будь ла́ска. = Rizses csirkét, hagyma nélkül, kérem. | ку́рку ; без цибу́лі >> До́бре. Тре́ба тро́хи зачека́ти. = Rendben. Kicsit várni kell.
+O: Mindketten borscsot kértek. => Два борщі́, будь ла́ска. = Két borscsot kérünk. | борщі́ >> До́бре. Тре́ба тро́хи зачека́ти. = Rendben. Kicsit várni kell.
+P: Ось раху́нок. Ра́зом чи окре́мо? = Itt a számla. Együtt vagy külön?
+M: Együtt: ma te hívod meg. => Ра́зом. Сього́дні я пригоща́ю! = Együtt. Ma én fizetek! | ра́зом
+P: П’ятсо́т гри́вень. = Ötszáz hrivnya.
+M: Add oda, a visszajáró maradhat. => Ось, будь ла́ска. Ре́шти не тре́ба. = Tessék. A visszajáró a magáé. | ре́шти
+
+## story | Ki fizet? | f
+Марк і Васи́ль обі́дають у рестора́ні. = Márk és Vaszil egy étteremben ebédelnek.
+Марк хо́че пригости́ти та́та Оле́ни. = Márk meg akarja hívni Olena apját.
+Він ти́хо йде до офіціа́нта. = Csendben odamegy a pincérhez.
+«Раху́нок, будь ла́ска. Сього́дні я пригоща́ю!» = „A számlát kérem. Ma én fizetek!”
+Офіціа́нт сміє́ться. = A pincér nevet.
+«Ваш та́то вже заплати́в». = „Az apja már fizetett.”
+«Коли́?!» = „Mikor?!”
+«Ще пе́ред обі́дом». = „Még ebéd előtt.”
+Васи́ль п’є ка́ву й усміха́ється. = Vaszil kávét iszik, és mosolyog.
+«Ма́рку, тре́ба встава́ти рані́ше!» = „Márk, korábban kell kelni!”
+q: Kit akart Márk meghívni? | Olena apját | a pincért | Olenát
+q: Ki fizetett? | Vaszil | Márk | Olena
+q: Mikor fizetett? | még ebéd előtt | a kávé után | másnap

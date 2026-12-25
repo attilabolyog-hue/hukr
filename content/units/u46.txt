@@ -1,0 +1,107 @@
+# u46 | Ha lenne időm… | B1 | 23
+goal: Álmokról beszélsz, tanácsot kérsz és adsz, és elmondod, mit tennél, ha…
+
+## grammar
+title: A feltételes mód: múlt idő + б / би
+rule: Az ukránban a feltételes mód a múlt idejű alak és a б (magánhangzó után) vagy би (mássalhangzó után): я б пої́хав, він би прийшо́в. A „ha” részben якби́ áll, szintén múlt idővel: Якби́ я мав час, я б пої́хав. Nőnél: якби́ вона́ ма́ла час, пої́хала б.
+table: kijelentő | feltételes
+row: я пої́хав | я б пої́хав
+row: вона́ пої́хала | вона́ б пої́хала
+row: він прийшо́в | він би прийшо́в
+row: ми прийшли́ | ми б прийшли́
+ex: Якби́ я мав час, я б пої́хав на мо́ре. = Ha lenne időm, elmennék a tengerhez.
+ex: Я б так не роби́в. = Én nem csinálnám így.
+ex: Ти б допомі́г мені́? = Segítenél nekem?
+trap: A якби́ után nem jön бу́ду vagy jelen idő: якби́ я мав, nem якби́ я ма́ю.
+
+## items
+якби́ я мав час | ha lenne időm | phr | | Якби́ я мав час, я б бі́льше чита́в. | Ha lenne időm, többet olvasnék. | ⏳ | nő: ма́ла
+якби́ я був бага́тий | ha gazdag lennék | phr | | Якби́ я був бага́тий, я б купи́в ха́ту. | Ha gazdag lennék, vennék egy házat. | 💰 |
+Я б пої́хав на мо́ре. | Elmennék a tengerhez. | phr | | Влі́тку я б пої́хав на мо́ре. | Nyáron elmennék a tengerhez. | 🌊 | nő: пої́хала б
+Що б ти зроби́в? | Mit tennél? | phr | | Ти ви́грав мільйо́н. Що б ти зроби́в? | Nyertél egy milliót. Mit tennél? | 🤔 | nőnek: зроби́ла
+Я б із задово́ленням. | Szívesen. ; Örömmel megtenném. | phr | | Ка́ву в саду́? Я б із задово́ленням. | Kávé a kertben? Szívesen. | 😊 |
+Якби́ я знав! | Ha tudtam volna! | phr | | Ти не їси́ м’я́са? Якби́ я знав! | Nem eszel húst? Ha tudtam volna! | 🤦 |
+якби́ не ти | ha te nem lennél | phr | | Якби́ не ти, я б не ви́вчив мо́ви. | Ha te nem lennél, nem tanultam volna meg a nyelvet. | |
+якби́ | ha (feltételes) | conj | | Якби́ ти прийшо́в, ми б гра́ли в ка́рти. | Ha eljönnél, kártyáznánk. | | valós feltételnél: якщо́
+Якщо́ бу́де час, приї́ду. | Ha lesz időm, eljövök. | phr | | Не обіця́ю, але́ якщо́ бу́де час, приї́ду. | Nem ígérem, de ha lesz időm, eljövök. | | valós lehetőség: якщо́, nem якби́
+Було́ б чудо́во! | Csodás lenne! | phr | | Свя́то ра́зом? Було́ б чудо́во! | Együtt ünnepelni? Csodás lenne! | 🤩 |
+на твоє́му мі́сці | a helyedben | phr | | На твоє́му мі́сці я б подзвони́в ма́мі. | A helyedben felhívnám anyát. | |
+Я б так не роби́в. | Én nem csinálnám így. | phr | | Обере́жно! Я б так не роби́в. | Óvatosan! Én nem csinálnám így. | ⚠️ |
+пора́да | tanács | n.f | мн. пора́ди | Мені́ потрі́бна твоя́ пора́да. | Szükségem van a tanácsodra. | |
+Що б ви мені́ пора́дили? | Mit tanácsolna nekem? | phr | | Я шука́ю подару́нок. Що б ви мені́ пора́дили? | Ajándékot keresek. Mit tanácsolna? | 🎁 |
+ра́дити | tanácsolni ; ajánlani | v | я ра́джу, ти ра́диш, вони́ ра́дять; док. пора́дити | Дід лю́бить ра́дити мо́лоді. | A nagypapa szeret tanácsot osztogatni a fiataloknak. | |
+Я ра́джу тобі́ відпочи́ти. | Azt tanácsolom, pihenj. | phr | | Ти ду́же бліди́й. Я ра́джу тобі́ відпочи́ти. | Nagyon sápadt vagy. Azt tanácsolom, pihenj. | 😌 |
+Тобі́ ва́рто поговори́ти з ним. | Érdemes lenne beszélned vele. | phr | | Він сумни́й. Тобі́ ва́рто поговори́ти з ним. | Szomorú. Jó lenne, ha beszélnél vele. | 💬 |
+Кра́ще б я мовча́в. | Jobb lett volna, ha hallgatok. | phr | | Ма́ма тепе́р се́рдиться. Кра́ще б я мовча́в. | Anya most haragszik. Jobb lett volna hallgatnom. | 🤐 |
+хоча́ | bár ; noha | conj | | Я йду, хоча́ ду́же вто́млений. | Megyek, bár nagyon fáradt vagyok. | |
+на́че | mintha ; akár | conj | | Тут ти́хо, на́че вночі́. | Olyan csend van, mintha éjjel lenne. | |
+іна́кше | másképp ; különben | adv | | Біжи́, іна́кше не всти́гнемо! | Szaladj, különben elkésünk! | |
+за́мість | helyett | prep | + род. | За́мість ка́ви я п’ю чай. | Kávé helyett teát iszom. | |
+неможли́во | lehetetlen | adv | | Тут неможли́во спа́ти! | Itt lehetetlen aludni! | 🚫 |
+Про що ти мрі́єш? | Miről álmodozol? | phr | | Оле́но, про що ти мрі́єш? | Olena, miről álmodozol? | 💭 |
+мрі́яти | álmodozni ; vágyni | v | я мрі́ю, ти мрі́єш, вони́ мрі́ють | Марі́йка лю́бить мрі́яти про коня́. | Marijka szeret egy lóról álmodozni. | |
+Я мрі́ю про вла́сний дім. | Saját házról álmodom. | phr | | Мені́ три́дцять два, і я мрі́ю про вла́сний дім. | Harminckét éves vagyok, és saját házról álmodom. | 🏡 |
+мрі́я | álom ; vágy | n.f | мн. мрі́ї | У ко́жної люди́ни є мрі́я. | Minden embernek van egy álma. | ✨ | éjszakai álom: сон
+вла́сний | saját | adj | вла́сна, вла́сне, вла́сні | Богда́н хо́че ма́ти вла́сний бі́знес. | Bohdan saját vállalkozást szeretne. | |
+спра́вжній | igazi | adj | спра́вжня, спра́вжнє, спра́вжні | Це спра́вжній борщ, як у ба́би! | Ez igazi borscs, mint a nagyinál! | |
+майбу́тнє | jövő | n.n | | Вони́ гово́рять про майбу́тнє. | A jövőről beszélnek. | 🔮 |
+мільйо́н | millió | n.m | мн. мільйо́ни | Я б не відмо́вився від мільйо́на. | Nem utasítanék vissza egy milliót. | |
+шанс | esély | n.m | мн. ша́нси | Дай мені́ ще оди́н шанс. | Adj még egy esélyt. | 🍀 |
+можли́вість | lehetőség | n.f | мн. можли́вості | Це га́рна можли́вість для те́бе. | Ez jó lehetőség neked. | |
+ви́бір | választás ; választék | n.m | мн. ви́бори | У нас нема́є ви́бору. | Nincs választásunk. | |
+змі́нювати | változtatni ; megváltoztatni | v | я змі́нюю, ти змі́нюєш, вони́ змі́нюють; док. зміни́ти | Я не хо́чу змі́нювати пла́ни. | Nem akarok változtatni a terveken. | |
+намага́тися | igyekezni ; törekedni | v | я намага́юся, ти намага́єшся, вони́ намага́ються | Я намага́юся говори́ти лиш украї́нською. | Igyekszem csak ukránul beszélni. | |
+про́бувати | próbálni ; kipróbálni | v | я про́бую, ти про́буєш, вони́ про́бують; док. спро́бувати | Не бі́йся про́бувати ще раз. | Ne félj újra próbálkozni. | |
+про всяк ви́падок | biztos, ami biztos ; minden eshetőségre | phr | | Візьми́ парасо́льку про всяк ви́падок. | Vigyél ernyőt, biztos, ami biztos. | ☂️ |
+у будь-яко́му ра́зі | mindenesetre ; akárhogy is | phr | | У будь-яко́му ра́зі я тобі́ подзвоню́. | Akárhogy is, felhívlak. | |
+Я б хоті́в жи́ти тут. | Szívesen élnék itt. | phr | | Тут так га́рно! Я б хоті́в жи́ти тут. | Olyan szép itt! Szívesen élnék itt. | 🏞️ | nő: хоті́ла б
+Я́кось воно́ бу́де. | Majd lesz valahogy. | phr | | Не хвилю́йся, я́кось воно́ бу́де. | Ne aggódj, majd lesz valahogy. | 🤷 |
+
+## patterns
+Якби́ я мав час, я б {пої́хав на мо́ре}. = Ha lenne időm, {elmennék a tengerhez}. | бі́льше спав = többet aludnék ; ви́вчив мо́ву = megtanulnám a nyelvet ; прийшо́в до вас = átmennék hozzátok ; допомі́г та́тові = segítenék apának
+Якби́ я був бага́тий, я б {купи́в дім}. = Ha gazdag lennék, {vennék egy házat}. | не працюва́в = nem dolgoznék ; ї́здив по сві́ту = bejárnám a világot ; допомі́г батька́м = segítenék a szüleimnek ; відкри́в кав’я́рню = nyitnék egy kávézót
+На твоє́му мі́сці я б {подзвони́в ма́мі}. = A helyedben {felhívnám anyát}. | відпочи́в = pihennék ; не позича́в гро́шей = nem adnék kölcsön pénzt ; пішо́в до лі́каря = elmennék orvoshoz ; поговори́в з ним = beszélnék vele
+Я мрі́ю про {вла́сний дім}. = {Saját házról} álmodom. | мо́ре = A tengerről ; нову́ маши́ну = Új autóról ; відпу́стку = Szabadságról ; вели́ку роди́ну = Nagy családról
+Тобі́ ва́рто {поговори́ти з ним}. = Érdemes lenne {beszélned vele}. | відпочи́ти = pihenned ; подзвони́ти ма́мі = felhívnod anyát ; спро́бувати ще раз = még egyszer megpróbálnod ; піти́ до лі́каря = orvoshoz menned
+
+## drills
+Якби́ я {мав} час, я б пої́хав. = Ha lenne időm, elmennék. | ма́ю ; ма́ти | якби́ után múlt idő
+Я {б} пої́хав на мо́ре. = Elmennék a tengerhez. | би ; бу́ду | magánhangzó után б
+Він {би} прийшо́в, але́ хво́рий. = Eljönne, de beteg. | б ; бу́де | mássalhangzó után би
+{Якби́} я знав! = Ha tudtam volna! | Якщо́ ; Коли́ | valótlan feltétel: якби́
+{Якщо́} бу́де час, приї́ду. = Ha lesz időm, eljövök. | Якби́ ; Хоча́ | valós feltétel: якщо́
+Якби́ Оле́на була́ тут, вона́ б {допомогла́}. = Ha Olena itt lenne, segítene. | допомі́г ; допомо́же | Olena nő: -ла
+Що б ти {зроби́в}? = Mit tennél? (férfinak) | зро́биш ; зроби́ти | б + múlt idejű alak
+Я б із задово́ленням {пої́хав}. = Szívesen elmennék. | пої́ду ; пої́хати | б + múlt idő
+
+## dialog | Ha nyernél a lottón | Este Vaszillal lottószelvényt néztek a konyhában. | Mondd el, mit tennél a pénzzel, és kérj tanácsot! | m
+P: Ма́рку, якби́ ти ви́грав мільйо́н, що б ти зроби́в? = Márk, ha nyernél egy milliót, mit csinálnál?
+M: Mondd, hogy vennél egy házat falun! => Я б купи́в ха́ту в селі́. = Vennék egy házat falun. | ха́ту ; селі́
+O: Mondd, hogy elmennél Olenával a tengerhez! => Я б пої́хав з Оле́ною на мо́ре. = Elmennék Olenával a tengerhez. | оле́ною ; мо́ре
+P: Га́рна ду́мка. А на́що тобі́ сті́льки гро́шей? Щоб дружи́на все ви́тратила? = Jó ötlet. De minek neked annyi pénz? Hogy a feleséged mind elköltse?
+M: Ez bonyolult volt. Kérd meg, hogy mondja még egyszer! => Ви́бачте, ще раз, будь ла́ска. = Bocsánat, még egyszer, legyen szíves. | раз >> Кажу́: щоб дружи́на все ви́тратила! = Azt mondom: hogy a feleséged mind elköltse!
+P: Ну а ще про що ти мрі́єш? = És még miről álmodozol?
+M: Mondd, hogy saját házról és nagy családról! => Я мрі́ю про вла́сний дім і вели́ку роди́ну. = Saját házról és nagy családról álmodom. | дім ; роди́ну
+P: О, це вже серйо́зно. Ти про Оле́ну? = Ó, ez már komoly. Olenára gondolsz?
+M: Mondd, hogy igen, és kérdezd meg, mit tanácsolna! => Так. Що б ви мені́ пора́дили? = Igen. Mit tanácsolna nekem? | пора́дили
+P: На твоє́му мі́сці я б спе́ршу навчи́вся вари́ти борщ. = A helyedben előbb megtanulnék borscsot főzni.
+M: Mondd, hogy szívesen! => Я б із задово́ленням. = Szívesen. | задово́ленням
+O: Mondd, hogy igyekszel, de nehéz! => Я намага́юся, але́ це ва́жко. = Igyekszem, de nehéz. | намага́юся ; ва́жко
+P: Тоді́ все бу́де до́бре. За твою́ мрі́ю! = Akkor minden rendben lesz. Az álmodra!
+M: Koccints, és mondd, hogy csodás lenne! => Було́ б чудо́во! = Csodás lenne! | чудо́во
+
+## story | A lottószelvény | m
+У п’я́тницю дід Степа́н купи́в лотере́йний квито́к. = Pénteken Sztepan nagypapa vett egy lottószelvényt.
+Уве́чері вся роди́на мрі́є. = Este az egész család ábrándozik.
+«Я б купи́в нову́ маши́ну», — ка́же Васи́ль. = „Én vennék egy új autót”, mondja Vaszil.
+«А я б пої́хала на мо́ре», — ка́же Марі́я. = „Én meg elmennék a tengerhez”, mondja Marija.
+Богда́н хо́че вла́сну фі́рму. = Bohdan saját céget akar.
+Ба́ба Га́нна хо́че ті́льки нову́ коро́ву. = Hanna nagymama csak egy új tehenet akar.
+Вони́ до́вго спереча́ються, аж до пі́вночі. = Sokáig vitatkoznak, egészen éjfélig.
+Вра́нці Оле́на пита́є: «Ді́ду, а де квито́к?» = Reggel Olena megkérdezi: „Nagypapa, hol a szelvény?”
+Дід ду́має, ду́має і блі́дне. = A nagypapa gondolkodik, gondolkodik, és elsápad.
+Він розпали́в ним піч. = Azzal gyújtott be a kemencébe.
+«Якби́ я знав!» — ка́же дід, а ба́ба сміє́ться: «Коро́ва все одно́ є». = „Ha tudtam volna!”, mondja a nagypapa, a nagyi meg nevet: „Tehenünk azért van.”
+q: Mit szeretne Marija? | elmenni a tengerhez | új autót | új tehenet
+q: Mi lett a szelvénnyel? | a nagypapa begyújtott vele | Bohdan elvesztette | a tehén megette
+q: Ki nevet a végén? | Hanna nagymama | Vaszil | Olena

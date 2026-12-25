@@ -1,0 +1,87 @@
+# s01 | Ki vagyok? | u05
+Мене́ зва́ти {Марк}. = {Márknak} hívnak. | Пе́тер = Péternek ; Та́маш = Tamásnak ; Ґа́бор = Gábornak ; Да́вид = Dávidnak
+Мені́ {три́дцять два ро́ки}. = {Harminckét} éves vagyok. | два́дцять ві́сім ро́ків = Huszonnyolc ; три́дцять п’ять ро́ків = Harmincöt ; со́рок оди́н рік = Negyvenegy ; со́рок сім ро́ків = Negyvenhét ; п’ятдеся́т ро́ків = Ötven
+Я живу́ {в Будапе́шті}. = {Budapesten} élek. | в Де́брецені = Debrecenben ; в Се́геді = Szegeden ; в Мі́школьці = Miskolcon ; в Е́гері = Egerben ; в невели́кому мі́сті = Egy kisvárosban
+Я народи́вся {в мі́сті}. = {Városban} születtem. | в селі́ = Faluban ; у столи́ці = A fővárosban ; на пі́вдні Уго́рщини = Dél-Magyarországon ; на пі́вночі Уго́рщини = Észak-Magyarországon
+Я {програмі́ст}. = {Programozó} vagyok. | інжене́р = Mérnök ; воді́й = Sofőr ; ку́хар = Szakács ; вчи́тель = Tanár ; підприє́мець = Vállalkozó
+Я говорю́ {уго́рською й англі́йською}. = {Magyarul és angolul} beszélek. | уго́рською й німе́цькою = Magyarul és németül ; ті́льки уго́рською = Csak magyarul ; уго́рською й тро́хи украї́нською = Magyarul és egy kicsit ukránul ; трьома́ мо́вами = Három nyelven
+Я {ма́ю ді́вчину}. = {Van barátnőm}. | ма́ю нарече́ну = Van menyasszonyom ; одру́жений = Nős vagyok ; неодру́жений = Nőtlen vagyok ; розлу́чений = Elvált vagyok
+Я люблю́ {спорт}. = Szeretem {a sportot}. | му́зику = a zenét ; приро́ду = a természetet ; кіно́ = a filmeket ; смачну́ ї́жу = a finom ételeket ; по́дорожі = az utazást
+На Закарпа́тті я {впе́рше}. = {Először} vagyok Kárpátalján. | вдру́ге = Másodszor ; втре́тє = Harmadszor ; вже не впе́рше = Már nem először ; ча́сто бува́ю = Gyakran
+
+# s02 | Hogyan ismerkedtünk meg? | u19
+Моя́ ді́вчина {з У́жгорода}. = A barátnőm {ungvári}. | з Мука́чева = munkácsi ; з Ху́ста = huszti ; з Виногра́дова = nagyszőlősi ; з Ра́хова = rahói ; з села́ бі́ля Ху́ста = egy Huszt melletti faluból való
+Ми познайо́милися {в Будапе́шті}. = {Budapesten} ismerkedtünk meg. | в У́жгороді = Ungváron ; в інтерне́ті = Az interneten ; на робо́ті = A munkahelyen ; у дру́зів = Barátoknál ; на весі́ллі = Egy esküvőn
+Це було́ {рік тому́}. = {Egy éve} történt. | два ро́ки тому́ = Két éve ; пів ро́ку тому́ = Fél éve ; три мі́сяці тому́ = Három hónapja ; мину́лого лі́та = Tavaly nyáron ; мину́лої зими́ = Tavaly télen
+Споча́тку ми {бага́то перепи́сувалися}. = Eleinte {sokat írtunk egymásnak}. | говори́ли англі́йською = angolul beszéltünk ; говори́ли по відеозв’язку́ = videóhívásban beszéltünk ; бага́то гуля́ли = sokat sétáltunk ; були́ про́сто дру́зями = csak barátok voltunk
+На́ше пе́рше поба́чення було́ {в кафе́}. = Az első randink {egy kávézóban} volt. | в па́рку = egy parkban ; в кіно́ = moziban ; в рестора́ні = egy étteremben ; в за́мку = egy várban ; на мо́рі = a tengernél
+Мені́ одра́зу сподо́балася {її́ у́смішка}. = Rögtön megtetszett {a mosolya}. | її́ доброта́ = a kedvessége ; її́ відкри́тість = a nyíltsága ; її́ ене́ргія = az energiája ; її́ спокі́йна вда́ча = a nyugodt természete
+По́тім я впе́рше приї́хав {в У́жгород}. = Aztán eljöttem először {Ungvárra}. | в Мука́чево = Munkácsra ; в Украї́ну = Ukrajnába ; до її́ батькі́в = a szüleihez ; до її́ бабу́сі = a nagymamájához
+Тепе́р ми ба́чимося {щоти́жня}. = Most {hetente} találkozunk. | раз на мі́сяць = havonta egyszer ; два ра́зи на мі́сяць = havonta kétszer ; на вихідни́х = hétvégente ; щодня́ = minden nap
+Вона́ вчить мене́ {говори́ти украї́нською}. = Ő tanít engem {ukránul beszélni}. | вари́ти борщ = borscsot főzni ; співа́ти коля́дки = karácsonyi énekeket énekelni ; танцюва́ти = táncolni ; гра́ти на гіта́рі = gitározni
+
+# s03 | A munkám | u29
+Я працю́ю {в о́фісі}. = {Irodában} dolgozom. | на заво́ді = Gyárban ; в магази́ні = Boltban ; в рестора́ні = Étteremben ; на будівни́цтві = Építkezésen ; вдо́ма = Otthonról
+Я працю́ю {програмі́стом}. = {Programozóként} dolgozom. | інжене́ром = Mérnökként ; водіє́м = Sofőrként ; ку́харем = Szakácsként ; ме́неджером = Menedzserként ; будіве́льником = Építőmunkásként
+Я працю́ю там уже́ {п’ять ро́ків}. = Már {öt éve} dolgozom ott. | рік = egy éve ; два ро́ки = két éve ; де́сять ро́ків = tíz éve ; пів ро́ку = fél éve
+Робо́та почина́ється {о во́сьмій}. = {Nyolckor} kezdődik a munka. | о шо́стій = Hatkor ; о сьо́мій = Hétkor ; о пів на дев’я́ту = Fél kilenckor ; о дев’я́тій = Kilenckor
+На робо́ті я бага́то {говорю́ по телефо́ну}. = A munkahelyemen sokat {telefonálok}. | сиджу́ за комп’ю́тером = ülök a gép előtt ; працю́ю рука́ми = dolgozom a kezemmel ; ї́жджу маши́ною = autózom ; спілку́юся з кліє́нтами = beszélek ügyfelekkel
+Мої́ коле́ги {ду́же приє́мні}. = A kollégáim {nagyon kedvesek}. | весе́лі = vidámak ; молоді́ = fiatalok ; серйо́зні = komolyak ; з усьо́го сві́ту = a világ minden tájáról jöttek
+Моя́ робо́та {ціка́ва}. = A munkám {érdekes}. | важка́ = nehéz ; спокі́йна = nyugodt ; ціка́ва, але́ важка́ = érdekes, de nehéz ; ко́жного дня і́нша = minden nap más
+Пі́сля робо́ти я {йду додо́му}. = Munka után {hazamegyek}. | йду в спортза́л = edzeni megyek ; готу́ю вече́рю = vacsorát főzök ; зустріча́юся з дру́зями = a barátaimmal találkozom ; вчу украї́нську = ukránul tanulok
+У майбу́тньому я хо́чу {працюва́ти ме́нше}. = A jövőben {kevesebbet szeretnék dolgozni}. | бі́льше заробля́ти = többet szeretnék keresni ; ма́ти свою́ фі́рму = saját céget szeretnék ; знайти́ нову́ робо́ту = új munkát szeretnék találni ; працюва́ти з до́му = otthonról szeretnék dolgozni
+
+# s04 | A családom | u10
+У ме́не {вели́ка} сім’я́. = {Nagy} családom van. | мале́нька = Kicsi ; дру́жна = Összetartó ; весе́ла = Vidám ; звича́йна = Átlagos
+У ме́не є {ста́рший брат}. = Van {egy bátyám}. | моло́дший брат = egy öcsém ; ста́рша сестра́ = egy nővérem ; моло́дша сестра́ = egy húgom ; два брати́ = két fiútestvérem ; брат і сестра́ = egy fiú- és egy lánytestvérem
+Мої́ батьки́ живу́ть {в Де́брецені}. = A szüleim {Debrecenben} élnek. | в Будапе́шті = Budapesten ; в селі́ = falun ; зі мно́ю = velem ; недале́ко від ме́не = a közelemben ; за кордо́ном = külföldön
+Мій та́то {на пе́нсії}. = Az apukám {nyugdíjas}. | воді́й = sofőr ; інжене́р = mérnök ; вчи́тель = tanár ; лі́кар = orvos ; будіве́льник = építőmunkás
+Моя́ ма́ма лю́бить {готува́ти}. = Az anyukám szeret {főzni}. | чита́ти = olvasni ; працюва́ти в саду́ = kertészkedni ; співа́ти = énekelni ; подорожува́ти = utazni
+Моя́ бабу́ся живе́ {в селі́}. = A nagymamám {falun} él. | в мі́сті = városban ; з батька́ми = a szüleimmel ; сама́ = egyedül ; бі́ля нас = a közelünkben
+Удо́ма в ме́не є {соба́ка}. = Otthon van {egy kutyám}. | кіт = egy macskám ; син = egy fiam ; до́нька = egy lányom ; дво́є діте́й = két gyerekem
+Ми збира́ємося ра́зом {на Різдво́}. = {Karácsonykor} összejön az egész család. | на Вели́кдень = Húsvétkor ; щонеді́лі = Minden vasárnap ; раз на мі́сяць = Havonta egyszer ; на дні наро́дження = Születésnapokon
+Мої́ батьки́ {вже зна́ють Оле́ну}. = A szüleim {már ismerik Olenát}. | ще не зна́ють Оле́ни = még nem ismerik Olenát ; ду́же лю́блять Оле́ну = nagyon szeretik Olenát ; хо́чуть познайо́митися з ва́ми = szeretnék megismerni önöket ; передаю́ть вам віта́ння = üdvözletüket küldik önöknek
+
+# s05 | Egy napom | u14
+Я прокида́юся {о сьо́мій}. = {Hétkor} ébredek. | о шо́стій = Hatkor ; о пів на сьо́му = Fél hétkor ; о во́сьмій = Nyolckor ; ду́же ра́но = Nagyon korán ; пі́зно = Későn
+Споча́тку я {п’ю ка́ву}. = Először {kávét iszom}. | іду́ в душ = lezuhanyozom ; гуля́ю з соба́кою = sétálok a kutyával ; чита́ю нови́ни = híreket olvasok ; роблю́ заря́дку = tornázom
+На сніда́нок я їм {хліб із си́ром}. = Reggelire {sajtos kenyeret} eszem. | яє́чню = rántottát ; ка́шу = kását ; йо́гурт = joghurtot ; хліб із ковбасо́ю = kolbászos kenyeret
+На робо́ту я ї́жджу {маши́ною}. = {Autóval} járok dolgozni. | авто́бусом = Busszal ; трамва́єм = Villamossal ; велосипе́дом = Biciklivel ; метро́ = Metróval
+Я працю́ю {до п’я́тої}. = {Ötig} dolgozom. | до четве́ртої = Négyig ; до шо́стої = Hatig ; до обі́ду = Délig ; до ве́чора = Estig
+Я обі́даю {в о́фісі}. = {Az irodában} ebédelek. | вдо́ма = Otthon ; в їда́льні = Menzán ; в кафе́ = Egy kávézóban ; з коле́гами = A kollégáimmal
+Уве́чері я {дивлю́ся серіа́ли}. = Este {sorozatot nézek}. | чита́ю = olvasok ; займа́юся спо́ртом = sportolok ; слу́хаю му́зику = zenét hallgatok ; готу́ю вече́рю = vacsorát főzök ; зустріча́юся з дру́зями = a barátaimmal találkozom
+Щове́чора я {дзвоню́ Оле́ні}. = Minden este {felhívom Olenát}. | пишу́ Оле́ні = írok Olenának ; дзвоню́ батька́м = felhívom a szüleimet ; вчу нові́ слова́ = új szavakat tanulok ; гуля́ю пів годи́ни = sétálok fél órát
+Я ляга́ю спа́ти {об одина́дцятій}. = {Tizenegykor} fekszem le. | о деся́тій = Tízkor ; опі́вночі = Éjfélkor ; ра́но = Korán ; ду́же пі́зно = Nagyon későn
+
+# s06 | Miért tanulok ukránul? | u26
+Я вчу украї́нську {три мі́сяці}. = {Három hónapja} tanulok ukránul. | мі́сяць = Egy hónapja ; пів ро́ку = Fél éve ; рік = Egy éve ; зо́всім неда́вно = Nagyon rövid ideje
+Я вчу мо́ву {зара́ди Оле́ни}. = {Olena kedvéért} tanulom a nyelvet. | зара́ди роди́ни Оле́ни = Olena családja kedvéért ; для робо́ти = A munkámhoz ; для по́дорожей = Az utazásaimhoz ; для се́бе = Saját magamért
+Я хо́чу розмовля́ти {з батька́ми Оле́ни}. = {Olena szüleivel} szeretnék beszélgetni. | з бабу́сею Оле́ни = Olena nagymamájával ; з усіє́ю роди́ною = Az egész családdal ; з сусі́дами = A szomszédokkal ; з людьми́ на ри́нку = Az emberekkel a piacon
+Я вчу́ся {вра́нці}. = {Reggel} tanulok. | вве́чері = Este ; в авто́бусі = A buszon ; під час обі́ду = Ebédszünetben ; на вихідни́х = Hétvégén
+Щодня́ я вчу {де́сять} нови́х слів. = Minden nap {tíz} új szót tanulok. | п’ять = öt ; сім = hét ; п’ятна́дцять = tizenöt ; два́дцять = húsz
+Найва́жче для ме́не – {вимо́ва}. = Nekem {a kiejtés} a legnehezebb. | грама́тика = a nyelvtan ; на́голос = a hangsúly ; чита́ння = az olvasás ; розмо́ва по телефо́ну = a telefonálás
+Мені́ ду́же подо́бається {ця мо́ва}. = Nagyon tetszik {ez a nyelv}. | украї́нська му́зика = az ukrán zene ; ва́ша ку́хня = az önök konyhája ; ва́ша гости́нність = az önök vendégszeretete ; цей край = ez a vidék
+Я вже мо́жу {замо́вити ка́ву}. = Már tudok {kávét rendelni}. | купи́ти квито́к = jegyet venni ; розпові́сти про се́бе = mesélni magamról ; чита́ти меню́ = étlapot olvasni ; жартува́ти = viccelni
+За рік я хо́чу {ві́льно говори́ти}. = Egy év múlva {folyékonyan szeretnék beszélni}. | розумі́ти все за столо́м = mindent szeretnék érteni az asztalnál ; чита́ти книжки́ = könyveket szeretnék olvasni ; сказа́ти тост без папірця́ = papír nélkül szeretnék tósztot mondani ; диви́тися фі́льми без субти́трів = felirat nélkül szeretnék filmet nézni
+
+# s07 | Mit szeretek? | u09
+Я ду́же люблю́ {борщ}. = Nagyon szeretem {a borscsot}. | варе́ники = a derelyét ; голубці́ = a töltött káposztát ; шашли́к = a saslikot ; дома́шній хліб = a házi kenyeret ; соло́дке = az édességet
+Зра́нку я п’ю {міцну́ ка́ву}. = Reggel {erős kávét} iszom. | ка́ву з молоко́м = tejeskávét ; зеле́ний чай = zöld teát ; апельси́новий сік = narancslevet ; ті́льки во́ду = csak vizet
+У ві́льний час я {гра́ю у футбо́л}. = Szabadidőmben {focizom}. | слу́хаю му́зику = zenét hallgatok ; ката́юся на велосипе́ді = biciklizem ; ходжу́ в спортза́л = edzeni járok ; готу́ю = főzök ; фотографу́ю = fotózom
+Я слу́хаю {рок}. = {Rockot} hallgatok. | поп-му́зику = Popzenét ; джаз = Dzsesszt ; наро́дну му́зику = Népzenét ; украї́нські пісні́ = Ukrán dalokat
+Моя́ улю́блена пора́ ро́ку – {лі́то}. = A kedvenc évszakom {a nyár}. | весна́ = a tavasz ; о́сінь = az ősz ; зима́ = a tél ; поча́ток о́сені = az ősz eleje
+На вихідни́х я люблю́ {гуля́ти в го́рах}. = Hétvégén szeretek {a hegyekben túrázni}. | до́вго спа́ти = sokáig aludni ; зустріча́тися з дру́зями = a barátaimmal találkozni ; ї́здити на риба́лку = horgászni járni ; нічо́го не роби́ти = semmit sem csinálni
+Мені́ ду́же подо́баються {Карпа́ти}. = Nagyon tetszenek {a Kárpátok}. | ва́ші тради́ції = a hagyományaik ; украї́нські пісні́ = az ukrán dalok ; старі́ церкви́ = a régi templomok ; старі́ за́мки = a régi várak
+Я не люблю́ {ра́но встава́ти}. = Nem szeretek {korán kelni}. | чека́ти = várni ; запі́знюватися = elkésni ; ми́ти по́суд = mosogatni ; до́вго ї́хати = sokáig utazni
+Я люблю́ диви́тися {коме́дії}. = Szeretek {vígjátékokat} nézni. | бойовики́ = akciófilmeket ; документа́льні фі́льми = dokumentumfilmeket ; серіа́ли = sorozatokat ; футбо́л = focit
+
+# s08 | A terveim | u21
+Цього́ ро́ку я хо́чу {до́бре ви́вчити украї́нську}. = Idén {jól meg szeretnék tanulni ukránul}. | бі́льше подорожува́ти = többet szeretnék utazni ; ме́нше працюва́ти = kevesebbet szeretnék dolgozni ; знайти́ нову́ робо́ту = új munkát szeretnék találni ; купи́ти кварти́ру = lakást szeretnék venni
+Я зно́ву приї́ду {в бе́резні}. = {Márciusban} jövök újra. | в лю́тому = Februárban ; у тра́вні = Májusban ; на Вели́кдень = Húsvétkor ; влі́тку = Nyáron ; на Різдво́ = Karácsonykor
+Я бу́ду тут {ти́ждень}. = {Egy hétig} leszek itt. | три дні = Három napig ; п’ять днів = Öt napig ; два ти́жні = Két hétig ; до неді́лі = Vasárnapig
+За́втра ми пої́демо {в го́ри}. = Holnap {a hegyekbe} megyünk. | в Мука́чево = Munkácsra ; до бабу́сі = a nagymamához ; на ри́нок = a piacra ; на о́зеро = a tóhoz
+На вихідни́х ми бу́демо {відпочива́ти}. = Hétvégén {pihenni} fogunk. | готува́ти шашли́к = saslikot sütni ; працюва́ти в саду́ = a kertben dolgozni ; гуля́ти мі́стом = a városban sétálni ; святкува́ти день наро́дження = születésnapot ünnepelni
+Влі́тку ми хо́чемо пої́хати {на мо́ре}. = Nyáron {a tengerhez} szeretnénk utazni. | в Карпа́ти = a Kárpátokba ; до Льво́ва = Lvivbe ; на Балато́н = a Balatonra ; до Іта́лії = Olaszországba
+Оле́на хо́че показа́ти мені́ {Ки́їв}. = Olena meg akarja mutatni nekem {Kijevet}. | Львів = Lvivet ; своє́ село́ = a faluját ; Мука́чівський за́мок = a munkácsi várat ; свою́ шко́лу = az iskoláját
+Мої́ батьки́ приї́дуть сюди́ {на Вели́кдень}. = A szüleim {húsvétkor} jönnek ide. | влі́тку = nyáron ; восени́ = ősszel ; на весі́лля = az esküvőre ; насту́пного ро́ку = jövőre
+Ми хо́чемо жи́ти {в Будапе́шті}. = {Budapesten} szeretnénk élni. | в У́жгороді = Ungváron ; в селі́ = Falun ; бі́ля мо́ря = A tenger mellett ; бли́зько до роди́ни = A család közelében

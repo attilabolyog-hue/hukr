@@ -1,0 +1,108 @@
+# u19 | Hogyan ismerkedtetek meg? | A1 | 10
+goal: Elmeséled, hogyan ismerkedtetek meg Olenával, és megkérdezed mások történetét.
+
+## grammar
+title: A -ся végű igék múlt ideje
+rule: A -ся végű igék is nem és szám szerint változnak, a -ся a végére kerül: férfi -вся, nő -лася, semleges -лося, többes -лися. Történetet ezekkel fűzöl össze: коли́ (amikor), по́тім (aztán), тоді́ (akkor).
+table: ki | megismerkedett
+row: я (férfi), він | познайо́мився
+row: я (nő), вона́ | познайо́милася
+row: воно́ | познайо́милося
+row: ми, ви, вони́ | познайо́милися
+ex: Я народи́вся в Уго́рщині. = Magyarországon születtem.
+ex: Вона́ посміхну́лася. = Elmosolyodott.
+ex: Коли́ ви одружи́лися? = Mikor házasodtak össze?
+trap: A -ся nem marad el és nem vándorol: egy szót alkot az igével (ми зустрі́лися).
+
+## items
+Як ви познайо́милися? | Hogy ismerkedtetek meg? | phr | | Ну, розкажі́ть, як ви познайо́милися? | Na, meséljétek el, hogy ismerkedtetek meg! | 🤝 | ezt biztosan megkérdezik tőletek
+знайо́митися | ismerkedni ; megismerkedni | v | я знайо́млюся, ти знайо́мишся, вони́ знайо́мляться; док. познайо́митися | Я люблю́ знайо́митися з людьми́. | Szeretek emberekkel ismerkedni. | 🤝 |
+Ми познайо́милися в інтерне́ті. | Az interneten ismerkedtünk meg. | phr | | Ми познайо́милися в інтерне́ті два ро́ки тому́. | Két éve a neten ismerkedtünk meg. | 💻 |
+два ро́ки тому́ | két éve | phr | | Це було́ два ро́ки тому́. | Ez két éve volt. | 📅 | a тому́ a végén: „ezelőtt”
+зустріча́тися | találkozni ; együtt járni | v | я зустріча́юся, ти зустріча́єшся, вони́ зустріча́ються; док. зустрі́тися | Вони́ почали́ зустріча́тися влі́тку. | Nyáron kezdtek járni. | 💑 | „járnak” is ez az ige
+Де ви зустрі́лися? | Hol találkoztatok? | phr | | А де ви зустрі́лися впе́рше? | És hol találkoztatok először? | 📍 |
+пе́рший | első | adj | пе́рша, пе́рше, пе́рші | Це був пе́рший день. | Ez volt az első nap. | 🥇 |
+поба́чення | randi | n.n | мн. поба́чення | У ме́не сього́дні поба́чення. | Ma randim van. | 🌹 | До поба́чення is ebből van
+на́ше пе́рше поба́чення | az első randink | phr | | На́ше пе́рше поба́чення було́ у Льво́ві. | Az első randink Lvivben volt. | 🌹 |
+Я ду́же хвилюва́вся. | Nagyon izgultam. | phr | | Тоді́ я ду́же хвилюва́вся. | Akkor nagyon izgultam. | 😰 | nő: хвилюва́лася
+тоді́ | akkor | adv | | Тоді́ я ще не говори́в украї́нською. | Akkor még nem beszéltem ukránul. | |
+посміха́тися | mosolyogni | v | я посміха́юся, ти посміха́єшся, вони́ посміха́ються; док. посміхну́тися | Вона́ лю́бить посміха́тися. | Szeret mosolyogni. | 😊 |
+Вона́ посміхну́лася мені́. | Rám mosolygott. (nő) | phr | | І тоді́ вона́ посміхну́лася мені́. | És akkor rám mosolygott. | 😊 | ukránul „nekem” mosolyog
+Вона́ мені́ одра́зу сподо́балася. | Rögtön megtetszett nekem. (nő) | phr | | Че́сно, вона́ мені́ одра́зу сподо́балася. | Őszintén, rögtön megtetszett. | 😍 | férfiról: Він мені́ сподо́бався.
+одра́зу | rögtön ; azonnal | adv | | Я одра́зу все зрозумі́в. | Rögtön mindent megértettem. | ⚡ |
+зако́хуватися | beleszeretni | v | я зако́хуюся, ти зако́хуєшся, вони́ зако́хуються; док. закоха́тися | Він закоха́вся в Оле́ну. | Beleszeretett Olenába. | 🥰 | закоха́тися в + tárgyeset
+коха́ння | szerelem | n.n | | Це спра́вжнє коха́ння. | Ez igazi szerelem. | ❤️ |
+коха́ння з пе́ршого по́гляду | szerelem első látásra | phr | | Це було́ коха́ння з пе́ршого по́гляду. | Szerelem volt első látásra. | 💘 |
+по́тім | aztán ; utána | adv | | Споча́тку ми писа́ли, по́тім говори́ли. | Először írtunk, aztán beszéltünk. | ➡️ |
+почина́ти | kezdeni | v | я почина́ю, ти почина́єш, вони́ почина́ють; док. поча́ти | Тре́ба почина́ти працюва́ти. | El kell kezdeni dolgozni. | ▶️ | múlt: поча́в, почала́, почали́
+По́тім ми почали́ зустріча́тися. | Aztán elkezdtünk járni. | phr | | Він писа́в щодня́. По́тім ми почали́ зустріча́тися. | Mindennap írt. Aztán járni kezdtünk. | 💑 |
+А що було́ по́тім? | És aztán mi történt? | phr | | Ой, як ціка́во! А що було́ по́тім? | Jaj, de érdekes! És aztán mi lett? | 👀 |
+розмовля́ти | beszélgetni | v | я розмовля́ю, ти розмовля́єш, вони́ розмовля́ють; док. порозмовля́ти | Ми лю́бимо розмовля́ти вве́чері. | Este szeretünk beszélgetni. | 💬 |
+про | -ról, -ről | prep | | Розкажі́ть про свою́ сім’ю́. | Meséljen a családjáról! | | tárgyeset jön utána
+танцюва́ти | táncolni | v | я танцю́ю, ти танцю́єш, вони́ танцю́ють; док. потанцюва́ти | Ми танцюва́ли всю ніч. | Egész éjjel táncoltunk. | 💃 |
+наре́шті | végre | adv | | Наре́шті ми ра́зом! | Végre együtt vagyunk! | 😮‍💨 |
+ра́птом | hirtelen ; egyszer csak | adv | | Ра́птом вона́ засмія́лася. | Hirtelen elnevette magát. | ❗ |
+одру́жуватися | házasodni | v | я одру́жуюся, ти одру́жуєшся, вони́ одру́жуються; док. одружи́тися | Богда́н не хо́че одру́жуватися. | Bohdan nem akar nősülni. | 💍 |
+Коли́ ви одружи́лися? | Mikor házasodtak össze? | phr | | Ба́бо Га́нно, коли́ ви одружи́лися? | Hanna nagymama, mikor házasodtak össze? | 💒 |
+наро́джуватися | születni | v | я наро́джуюся, ти наро́джуєшся, вони́ наро́джуються; док. народи́тися | Тут щоро́ку наро́джуються ді́ти. | Itt minden évben születnek gyerekek. | 👶 |
+Де ви народи́лися? | Hol született? ; Hol születtetek? | phr | | Діду́сю, а де ви народи́лися? | Nagypapa, és maga hol született? | 👶 |
+Я народи́вся в Уго́рщині. | Magyarországon születtem. | phr | | Я народи́вся в Уго́рщині, у мале́нькому мі́сті. | Magyarországon születtem, egy kisvárosban. | 🇭🇺 | nő: народи́лася
+коли́ я був мали́й | amikor kicsi voltam | phr | | Коли́ я був мали́й, я люби́в футбо́л. | Kiskoromban szerettem a focit. | 🧒 |
+коли́сь | régen ; egyszer (valamikor) | adv | | Коли́сь тут була́ шко́ла. | Régen itt iskola volt. | 🕰️ |
+Відто́ді ми ра́зом. | Azóta együtt vagyunk. | phr | | Це було́ влі́тку. Відто́ді ми ра́зом. | Nyáron történt. Azóta együtt vagyunk. | 👫 |
+У нас бага́то спі́льного. | Sok közös van bennünk. | phr | | Виявля́ється, у нас бага́то спі́льного. | Kiderült, hogy sok közös van bennünk. | 🔗 |
+істо́рія | történet | n.f | мн. істо́рії | Ба́ба зна́є бага́то істо́рій. | A nagyi sok történetet tud. | 📜 |
+Розкажі́ть, як це було́! | Mesélje el, hogy volt! | phr | | Ну, розкажі́ть, як це було́! | Na, mesélje el, hogy történt! | 👂 |
+Це до́вга істо́рія. | Ez hosszú történet. | phr | | Ой, це до́вга істо́рія. | Jaj, ez hosszú történet. | 📜 |
+Як романти́чно! | De romantikus! | phr | | Кві́ти в по́тязі? Як романти́чно! | Virág a vonaton? De romantikus! | 🌹 |
+Не мо́же бу́ти! | Nem létezik! ; Ez nem lehet igaz! | phr | | Ви з одного́ мі́ста? Не мо́же бу́ти! | Egy városból valók? Nem létezik! | 😲 |
+
+## patterns
+Я {народи́вся в Уго́рщині}. = {Magyarországon születtem}. | закоха́вся в Оле́ну = Beleszerettem Olenába ; ду́же хвилюва́вся = Nagyon izgultam ; одра́зу посміхну́вся = Rögtön elmosolyodtam ; тоді́ вчи́вся в мі́сті = Akkor a városban tanultam
+Вона́ {посміхну́лася мені́}. = {Rám mosolygott}. (nő) | народи́лася в Мука́чеві = Munkácson született ; ду́же хвилюва́лася = Nagyon izgult ; закоха́лася в ме́не = Belém szeretett ; до́вго смія́лася = Sokáig nevetett
+Ми {познайо́милися} два ро́ки тому́. = Két éve {ismerkedtünk meg}. | зустрі́лися = találkoztunk ; одружи́лися = házasodtunk össze ; почали́ зустріча́тися = kezdtünk járni ; були́ у Льво́ві = voltunk Lvivben
+Коли́ ви {одружи́лися}? = Mikor {házasodtak össze}? | познайо́милися = ismerkedtek meg ; народи́лися = született ; зустрі́лися = találkoztak ; поверну́лися = jött vissza
+По́тім ми {танцюва́ли}. = Aztán {táncoltunk}. | до́вго розмовля́ли = sokáig beszélgettünk ; гуля́ли в мі́сті = sétáltunk a városban ; пили́ ка́ву = kávéztunk ; диви́лися фільм = filmet néztünk
+
+## drills
+Я {народи́вся} в Уго́рщині. = Magyarországon születtem. | народи́лася ; народи́лися | férfiként: -вся
+Оле́на {народи́лася} в У́жгороді. = Olena Ungváron született. | народи́вся ; народи́лися | nőről: -лася
+Ми {познайо́милися} в інтерне́ті. = A neten ismerkedtünk meg. | познайо́мився ; познайо́милася | többes: -лися
+Богда́н {закоха́вся}. = Bohdan szerelmes lett. | закоха́лася ; закоха́лися | Bohdan férfi: -вся
+Ба́ба Га́нна {одружи́лася} ра́но. = Hanna nagymama korán ment férjhez. | одружи́вся ; одружи́лися | egy nőről: -лася
+Марі́йка {смія́лася}. = Marijka nevetett. | смія́вся ; смія́лися | kislány: -лася
+Де ви {зустрі́лися}? = Hol találkoztatok? | зустрі́вся ; зустрі́лася | ви mellett mindig -лися
+{Коли́} я був мали́й, я жив у селі́. = Amikor kicsi voltam, falun éltem. | По́тім ; Тоді́ | „amikor”: коли́
+
+## dialog | Hanna nagymama kíváncsi | Vasárnapi ebéd után Hanna nagymama leültet maga mellé. | Meséld el, hogyan jöttetek össze! | f
+P: Ну, Ма́рку, сіда́й. Як ви познайо́милися? = Na, Márk, ülj le! Hogy ismerkedtetek meg?
+M: Mondd, hogy az interneten ismerkedtetek meg. => Ми познайо́милися в інтерне́ті. = Az interneten ismerkedtünk meg. | інтерне́ті
+P: В інтерне́ті? Бо́же мій! Коли́ це було́? = Az interneten? Istenem! Mikor volt ez?
+M: Mondd, hogy két éve. => Два ро́ки тому́. = Két éve. | два ; тому́
+P: А де ви зустрі́лися впе́рше? = És hol találkoztatok először?
+M: Mondd, hogy Lvivben, egy kávézóban. => Ми зустрі́лися у Льво́ві, в кафе́. = Lvivben találkoztunk, egy kávézóban. | льво́ві ; кафе́ >> У Льво́ві! Га́рне мі́сто. = Lvivben! Szép város.
+P: І що, вона́ тобі́ сподо́балася? = És mi volt, megtetszett neked?
+M: Mondd, hogy rögtön megtetszett. => Так, вона́ мені́ одра́зу сподо́балася. = Igen, rögtön megtetszett. | одра́зу ; сподо́балася >> От і до́бре! = Na, ez jó!
+O: Mondd, hogy szerelem volt első látásra. => Це було́ коха́ння з пе́ршого по́гляду. = Szerelem volt első látásra. | коха́ння ; по́гляду >> От і до́бре! = Na, ez jó!
+P: А ти хвилюва́вся? = És te izgultál?
+M: Mondd, hogy nagyon izgultál. => Так, я ду́же хвилюва́вся. = Igen, nagyon izgultam. | хвилюва́вся
+O: Mondd, hogy egy kicsit, de ő rád mosolygott. => Тро́хи, але́ вона́ посміхну́лася мені́. = Egy kicsit, de rám mosolygott. | посміхну́лася
+P: Ми з ді́дом теж познайо́милися ціка́во: я наступи́ла йому́ на но́гу. = Mi is érdekesen ismerkedtünk meg a nagyapával: ráléptem a lábára.
+M: Nem értetted a végét: kérd meg, hogy mondja lassabban! => Говорі́ть пові́льніше, будь ла́ска. = Beszéljen lassabban, kérem! | пові́льніше
+P: Я танцюва́ла і наступи́ла ді́дові на но́гу. = Táncoltam, és ráléptem a nagyapa lábára.
+M: Csodálkozz rá, hogy ez milyen romantikus! => Як романти́чно! = De romantikus! | романти́чно >> Йому́ так не здава́лося! = Ő nem így gondolta!
+
+## story | A rossz asztal | m
+Це було́ два ро́ки тому́ у Льво́ві. = Két éve történt Lvivben.
+Марк прийшо́в у кафе́ на пе́рше поба́чення. = Márk egy kávézóba ment az első randira.
+Він ду́же хвилюва́вся. = Nagyon izgult.
+За столо́м сиді́ла га́рна ді́вчина. = Az egyik asztalnál ült egy szép lány.
+Марк сів і до́вго говори́в про се́бе. = Márk leült, és sokáig beszélt magáról.
+Ді́вчина лише́ посміха́лася. = A lány csak mosolygott.
+Ра́птом вона́ сказа́ла: «Я не Оле́на». = Hirtelen megszólalt: „Én nem Olena vagyok.”
+Спра́вжня Оле́на сиді́ла за сусі́днім сто́ликом. = Az igazi Olena a szomszéd asztalnál ült.
+Вона́ все чу́ла і ду́же смія́лася. = Mindent hallott, és nagyon nevetett.
+Відто́ді вони́ ра́зом. = Azóta együtt vannak.
+q: Hová ment Márk? | egy kávézóba | moziba | Olena szüleihez
+q: Mit mondott az első lány? | hogy ő nem Olena | hogy rögtön megtetszett neki Márk | hogy sietnie kell
+q: Mit csinált az igazi Olena? | nagyon nevetett | megsértődött | hazament

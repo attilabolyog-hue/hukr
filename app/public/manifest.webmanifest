@@ -1,0 +1,18 @@
+{
+  "id": "/hukr/",
+  "name": "Hukr",
+  "short_name": "Hukr",
+  "description": "Ukrán nyelv magyaroknak",
+  "lang": "hu",
+  "start_url": "/hukr/",
+  "scope": "/hukr/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFC629",
+  "theme_color": "#FFC629",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
