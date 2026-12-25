@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hukr</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hukr">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFC629">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/favicon-48.png">
+<style>
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:17px/1.45 -apple-system,system-ui,"Segoe UI",sans-serif;background:#FFC629;color:#14254A;min-height:100dvh;padding:calc(env(safe-area-inset-top) + 20px) 20px calc(env(safe-area-inset-bottom) + 24px);display:flex;flex-direction:column}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;margin-bottom:8px}
+p{margin-bottom:12px;max-width:34em}
+.card{background:#fff;border-radius:22px;padding:20px;margin-top:16px}
+.card h2{font-size:21px;line-height:1.25;margin-bottom:8px}
+.say{font-size:30px;font-weight:700;margin:6px 0 2px}
+button{font:inherit;font-weight:700;border:0;border-radius:16px;min-height:56px;padding:0 20px;background:#14254A;color:#fff;width:100%;margin-top:12px;touch-action:manipulation}
+button.alt{background:#E7ECF6;color:#14254A}
+button:disabled{opacity:.45}
+.row{display:flex;gap:10px}
+.msg{min-height:24px;margin-top:12px;font-weight:600}
+ol{padding-left:22px;margin-bottom:8px}li{margin:6px 0}
+.dots{display:flex;gap:6px;margin:14px 0 0}.dots i{flex:1;height:6px;border-radius:3px;background:rgba(20,37,74,.2)}.dots i.on{background:#14254A}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<h1 id="title">Telefonos próba</h1>
+<p id="lead">Egy perc az egész. Az eredményt automatikusan megkapom, nem kell semmit másolnod.</p>
+<div class="dots" id="dots" hidden><i></i><i></i><i></i><i></i></div>
+<div class="card" id="card"></div>
+<script>
+const API='https://hxdwlzduowwbbriuidqu.supabase.co/functions/v1/api';
+const KEY='sb_publishable_k-ttBRLwCBY8YRHZ3-1dDw_kTno5qb8';
+const VAPID='BCGVHkStdidRr35H74F7vCvLDn8ssL0x0RrJpr3nF7_RUQhtkThrPzK23KVf3xV0HUSdIKqxsVlTmMQ0fGcTVBE';
+const standalone=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
+const card=document.getElementById('card');
+function ident(){let d=localStorage.getItem('hukr.device');if(!d){d=JSON.stringify({id:crypto.randomUUID(),secret:[...crypto.getRandomValues(new Uint8Array(24))].map(x=>x.toString(16).padStart(2,'0')).join('')});localStorage.setItem('hukr.device',d)}return JSON.parse(d)}
+const dev=ident();
+async function call(o){const r=await fetch(API,{method:'POST',headers:{'content-type':'application/json',apikey:KEY},body:JSON.stringify({...dev,...o})});return r.json()}
+const log=(step,data)=>call({action:'probe',step:(standalone?'app:':'tab:')+step,data}).catch(()=>{});
+async function env(){
+  const o={ua:navigator.userAgent,standalone,lang:navigator.languages,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,w:innerWidth,h:innerHeight,sw:screen.width,sh:screen.height,dpr:devicePixelRatio,cores:navigator.hardwareConcurrency};
+  try{o.audioSession='audioSession'in navigator?navigator.audioSession.type:null}catch(e){}
+  try{o.rec=['audio/mp4','audio/webm','audio/webm;codecs=opus','audio/mp4;codecs=mp4a.40.2'].filter(t=>MediaRecorder.isTypeSupported(t))}catch(e){o.rec=String(e)}
+  const a=document.createElement('audio');o.play={mp3:a.canPlayType('audio/mpeg'),m4a:a.canPlayType('audio/mp4;codecs=mp4a.40.2'),opus:a.canPlayType('audio/ogg;codecs=opus'),webm:a.canPlayType('audio/webm;codecs=opus')};
+  o.sr=!!(window.SpeechRecognition||window.webkitSpeechRecognition);o.push='PushManager'in window;o.notif='Notification'in window?Notification.permission:null;o.declPush='pushManager'in window;
+  try{o.gpu=!!(navigator.gpu&&await navigator.gpu.requestAdapter())}catch(e){o.gpu=String(e)}
+  try{o.store=await navigator.storage.estimate();o.persisted=await navigator.storage.persisted()}catch(e){o.store=String(e)}
+  o.safe=getComputedStyle(document.body).padding;
+  return o}
+function voices(){return new Promise(r=>{const g=()=>speechSynthesis.getVoices();if(g().length)return r(g());speechSynthesis.onvoiceschanged=()=>r(g());setTimeout(()=>r(g()),1500)})}
+function show(html){card.innerHTML=html}
+function yesno(q,step,extra,next){show(`<h2>${q}</h2><div class="row"><button class="alt" id="n">Nem</button><button id="y">Igen</button></div>`);const f=v=>()=>{log(step,{ok:v,...extra});next()};y.onclick=f(true);n.onclick=f(false)}
+function dot(n){document.getElementById('dots').hidden=false;[...document.querySelectorAll('.dots i')].forEach((e,i)=>e.className=i<n?'on':'')}
+let warm;
+function s1(){dot(1);show('<h2>1. Hang</h2><p>Kapcsold fel a hangerőt, aztán nyomd meg.</p><button id="b">Lejátszás</button><p class="msg" id="m"></p>');
+  b.onclick=async()=>{b.disabled=true;const info={};try{const v=warm||speechSynthesis.getVoices();info.uk=v.filter(x=>/^uk/i.test(x.lang)).map(x=>x.name+'|'+x.voiceURI+'|'+x.localService);info.hu=v.filter(x=>/^hu/i.test(x.lang)).map(x=>x.name);info.n=v.length;
+    const u=new SpeechSynthesisUtterance('Добрий день! Дуже приємно познайомитися.');u.lang='uk-UA';const uv=v.find(x=>/^uk/i.test(x.lang));if(uv)u.voice=uv;u.rate=.9;const t=performance.now();u.onstart=()=>info.start=Math.round(performance.now()-t);u.onend=()=>info.end=Math.round(performance.now()-t);u.onerror=e=>info.err=e.error;speechSynthesis.speak(u)}catch(e){info.ex=String(e)}
+    setTimeout(()=>yesno('Hallottál ukrán mondatot?','tts',info,s2),4200)}}
+function s2(){dot(2);show('<h2>2. Mikrofon</h2><p>Nyomd meg, engedélyezd a mikrofont, és mondj valamit 3 másodpercig. Utána visszajátszom.</p><button id="b">Felvétel</button><p class="msg" id="m"></p>');
+  b.onclick=async()=>{b.disabled=true;const info={};try{const t0=performance.now();const st=await navigator.mediaDevices.getUserMedia({audio:true});info.grant=Math.round(performance.now()-t0);const mt=MediaRecorder.isTypeSupported('audio/mp4')?'audio/mp4':'';const mr=new MediaRecorder(st,mt?{mimeType:mt}:{});info.mime=mr.mimeType;const ch=[];mr.ondataavailable=e=>ch.push(e.data);
+    mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());const bl=new Blob(ch,{type:mr.mimeType});info.size=bl.size;const a=new Audio(URL.createObjectURL(bl));m.textContent='Visszajátszás…';a.onended=()=>yesno('Visszahallottad magad?','mic',info,s3);a.onerror=()=>{info.perr=a.error&&a.error.message;yesno('Visszahallottad magad?','mic',info,s3)};a.play().then(()=>info.play=true).catch(e=>{info.pex=String(e);yesno('Visszahallottad magad?','mic',info,s3)})};
+    mr.start();m.textContent='Felvétel… beszélj!';setTimeout(()=>mr.stop(),3000)}catch(e){info.ex=e.name+': '+e.message;await log('mic',{ok:false,...info});m.textContent='Nem sikerült: '+e.name;setTimeout(s3,1500)}}}
+function sr(step,next){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  show(`<h2>${standalone?'3. ':''}Beszédfelismerés</h2><p>Nyomd meg a gombot, és mondd hangosan:</p><p class="say">Добрий день</p><p>(dobri deny)</p><button id="b">Indítás</button><p class="msg" id="m"></p>`);
+  b.onclick=()=>{b.disabled=true;const info={ev:[]};if(!SR){log(step,{none:true});return next()}
+    const r=new SR();r.lang='uk-UA';r.interimResults=true;r.maxAlternatives=3;r.continuous=false;const t=performance.now();const mark=n=>info.ev.push(n+'@'+Math.round(performance.now()-t));let done=false;const fin=()=>{if(done)return;done=true;log(step,info);setTimeout(next,info.text?1800:1200)};
+    ['start','audiostart','speechstart','speechend','audioend','nomatch'].forEach(n=>r.addEventListener(n,()=>mark(n)));
+    r.onresult=e=>{const x=e.results[e.results.length-1];info.text=x[0].transcript;info.conf=x[0].confidence;info.alts=[...x].map(a=>a.transcript);info.final=x.isFinal;mark(x.isFinal?'final':'interim');m.textContent='Ezt értettem: '+x[0].transcript;if(x.isFinal){try{r.stop()}catch(e){}}};
+    r.onerror=e=>{info.err=e.error;info.emsg=e.message;mark('error');m.textContent='Hiba: '+e.error};r.onend=()=>{mark('end');fin()};
+    try{r.start();m.textContent='Hallgatlak…'}catch(e){info.ex=String(e);fin()}
+    setTimeout(()=>{try{r.stop()}catch(e){}},7000);setTimeout(fin,10000)}}
+const s3=()=>{dot(3);sr('sr',s4)};
+function b64(s){const p='='.repeat((4-s.length%4)%4);const r=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from([...r].map(c=>c.charCodeAt(0)))}
+function s4(){dot(4);show('<h2>4. Értesítés</h2><p>Nyomd meg, aztán válaszd az „Engedélyezés” gombot.</p><button id="b">Értesítés bekapcsolása</button><p class="msg" id="m"></p>');
+  b.onclick=async()=>{b.disabled=true;const info={};try{const p=await Notification.requestPermission();info.perm=p;if(p!=='granted')throw new Error('denied');const reg=await navigator.serviceWorker.ready;const s=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(VAPID)});info.host=new URL(s.endpoint).host;info.reg=await call({action:'register',subscription:s.toJSON(),tz:Intl.DateTimeFormat().resolvedOptions().timeZone});m.textContent='Küldöm…';info.push=await call({action:'test_push'})}catch(e){info.ex=e.name+': '+e.message}
+    setTimeout(()=>yesno('Megjött az értesítés?','push',info,done),4500)}}
+function done(){document.getElementById('dots').hidden=true;document.getElementById('title').textContent='Kész, köszönöm!';document.getElementById('lead').textContent='';show('<h2>Mehetsz nyugodtan</h2><p>Ezt az ikont hagyd a főképernyőn. Ugyaninnen nyílik majd a kész alkalmazás is, és értesítést kapsz, amikor elkészült.</p>')}
+function install(){document.getElementById('title').textContent='Tedd a főképernyőre';document.getElementById('lead').textContent='';show('<ol><li>Koppints a <b>Megosztás</b> gombra (négyzet, felfelé nyíllal). Ha nem látod, előbb a <b>…</b> gombra.</li><li>Válaszd a <b>Főképernyőhöz adás</b> lehetőséget. Ha van „Megnyitás webalkalmazásként” kapcsoló, legyen bekapcsolva.</li><li>Nyisd meg a <b>Hukr</b> ikont a főképernyőről. Ott folytatjuk, négy rövid lépéssel.</li></ol>')}
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(e=>log('sw',{ex:String(e)}));
+env().then(async o=>{try{warm=await voices();o.voices=warm.filter(v=>/^(uk|ru|hu)/i.test(v.lang)).map(v=>v.lang+':'+v.name)}catch(e){}log('env',o)});
+if(standalone)s1();else sr('sr',install);
+</script>
+</body>
+</html>
