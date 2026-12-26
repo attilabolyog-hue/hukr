@@ -40,7 +40,7 @@ trap: A magyar név nem változik, az ukrán igen: ne azt mondd, hogy Дя́ку
 Хвили́нку ува́ги, будь ла́ска! | Egy percnyi figyelmet kérek! | phr | | Хвили́нку ува́ги, будь ла́ска! Та́то хо́че сказа́ти тост. | Egy kis figyelmet! Apa köszöntőt akar mondani. | 🔔 |
 тост | pohárköszöntő | n.m | мн. то́сти, род. то́сту | Дід Степа́н ка́же до́вгий тост. | Sztepan nagypapa hosszú pohárköszöntőt mond. | 🥂 |
 горі́лка | vodka ; pálinka | n.f | | Горі́лка вже на столі́. | A vodka már az asztalon van. | |
-ча́рка | kupica ; pálinkáspohár | n.f | мн. ча́рки | Ще одна́ ча́рка для Ма́рка! | Még egy kupicát Márknak! | 🥃 |
+ча́рка | kupica ; pálinkáspohár | n.f | мн. чарки́ | Ще одна́ ча́рка для Ма́рка! | Még egy kupicát Márknak! | 🥃 |
 ке́лих | talpas pohár | n.m | мн. ке́лихи, род. ке́лиха | Оле́на бере́ ке́лих вина́. | Olena elvesz egy pohár bort. | 🍷 |
 налива́ти | tölteni (italt) | v | я налива́ю, ти налива́єш, вони́ налива́ють; док. нали́ти | Та́то налива́є всім вино́. | Apa mindenkinek bort tölt. | |
 Мені́ не налива́йте, дя́кую. | Nekem ne töltsön, köszönöm. | phr | | Я за кермо́м, мені́ не налива́йте, дя́кую. | Vezetek, nekem ne töltsön, köszönöm. | ✋ |

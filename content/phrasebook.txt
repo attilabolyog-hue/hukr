@@ -96,6 +96,7 @@ say: Дя́кую, ви мені́ ду́же допомогли́. = Köszönö
 say: Ви ду́же до́брі. = Ön nagyon kedves. |
 hear: Яки́й ви ува́жний! = Milyen figyelmes! |
 hear: Приє́мно чу́ти! = Jó ezt hallani! |
+say: Наві́що так бага́то? Дя́кую! = Minek ennyi? Köszönöm! | ha elhalmoznak étellel vagy ajándékkal
 
 # p06 | Segítség a ház körül | 🧹
 say: Вам допомогти́? = Segíthetek? |
@@ -456,6 +457,7 @@ say: Проба́ч, я був непра́вий. = Bocsáss meg, nem volt igaz
 hear: Я не се́рджуся. = Nem haragszom. |
 say: Соло́дких снів, коха́на! = Szép álmokat, szerelmem! |
 say: Ви́йдеш за ме́не? = Hozzám jössz feleségül? | a nagy kérdés
+say: Мені́ ду́же пощасти́ло з тобо́ю. = Nagy szerencsém van veled. |
 
 # p24 | Templom és ünnepek | ⛪
 hear: Сла́ва Ісу́су Христу́! = Dicsértessék a Jézus Krisztus! | templomban, paptól, falun köszönésként

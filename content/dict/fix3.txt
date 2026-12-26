@@ -1,0 +1,61 @@
+3921	belefoglalni, tartalmazni; bekapcsolni (köznyelvi, szebben: вмика́ти)		bekapcsolni értelemben oroszos
+3931	elhengeríteni (követ); lelépni, lekopni (durva)		nem ledönteni; felszólításként durva
+3935	beleszeretni (köznyelvi, szebben: закоха́тися)		oroszos szó
+3946	papucs; vége, annyi (szleng, így: капе́ць)		a szleng szó hangsúlya más
+3961	lakhatás, tartózkodás; szállás		a lakás szó félrevezető
+4054	lengyel nyelv		a lengyel nő: по́лька
+4067	válni vmivé; odaállni (köznyelvi, szebben: става́ти)		oroszos szó
+4118	pohár (köznyelvi, szebben: скля́нка)		oroszos szó
+4125	megragadni; elegendőnek lenni (köznyelvi, szebben: ви́стачити)		elég értelemben oroszos
+4148	unalmas, idegesítő alak		a nyafka mást jelent
+4168	kérés (köznyelvi, szebben: проха́ння)		oroszos szó
+4251	feltartóztatni, visszatartani (köznyelvi, szebben: затри́мати)		oroszos szó
+4276	kelleni, kényszerülni; rokona lenni vkinek (köznyelvi, szebben: дово́дитися)		oroszos, az adódni pontatlan
+4303	koporsó, sír (köznyelvi, szebben: труна́)		oroszos szó
+4344	megvendégelni, megkínálni (köznyelvi, szebben: пригости́ти)		oroszos szó
+4345	bőrönd (köznyelvi, szebben: валі́за)		oroszos szó
+4389	követni, figyelni (köznyelvi, szebben: сте́жити)		oroszos szó
+4433	anyáé, anyukáé		az anyu- előtag magyartalan
+4446	származni; hasonlítani	похо́дити	походи́ти: járkálni egyet
+4469	megtudni (köznyelvi, szebben: дізна́тися)		köznyelvi szó
+4487	pofa (állaté); arc (durva)		emberre mondva durva
+4504	kapa	сапа́	са́па: katonai futóárok
+4505	malacka; mumpsz		gyakori jelentés elöl
+4588	kiöltözni, felöltözni; eltakarodni (köznyelvi, szebben: забра́тися)		fő jelentés elöl, másik oroszos
+4592	célozni	ці́литися	ціли́тися: gyógyulni
+4597	álldogálni, állni egy ideig	постоя́ти	rossz hangsúly ehhez a jelentéshez
+4598	etetni (köznyelvi, szebben: годува́ти)		oroszos szó
+4666	korcs, szörnyszülött (durva)		sértő szó, nem látszott
+4706	orosz nyelv		az orosz nő: росія́нка
+4725	hőség (köznyelvi, szebben: спе́ка)		oroszos szó
+4731	emlékoszlop, sztélé		a mennyezet: сте́ля
+4752	elragadtatott, lelkes; elfoglalt (terület)		nem elfoglalt ember (за́йнятий)
+4778	menteni (köznyelvi, szebben: рятува́ти)		oroszos szó
+4811	cipelni (nehezet); mozgatni, tolni (köznyelvi, szebben: ру́хати)		mozgatni értelemben oroszos
+4812	valahol, bárhol		az itt-ott: де-не-де
+4849	jel, ismérv (köznyelvi, szebben: озна́ка)		oroszos szó
+4875	nyíl	стріла́	hangsúly a végén
+4884	kétszeresen, kétszer annyira		a kétszer: дві́чі
+4889	kizárni; kikapcsolni (köznyelvi, szebben: ви́мкнути)		kikapcsolni értelemben oroszos
+4905	késni, tovább maradni		feltartják: nem főnévi igenév
+4934	kézi; szelíd		gyakori jelentés elöl
+4964	súly, nehezék; emelőkar		fő jelentés hiányzott
+4969	az Úré, isteni		az úri félrevezető
+4975	messzire küldeni, száműzni		nem egyszerűen elküldeni
+4988	havi; hold-, holdfényes		gyakori jelentés elöl
+4990	német nyelv		a német nő: німке́ня
+5007	poén, vicc, menő dolog	прико́л	hiányzott a hangsúly
+5025	megtartani, visszatartani (köznyelvi, szebben: утри́мати)		oroszos szó
+5073	szeretkezni; szeretni egymást		mai fő jelentés hiányzott
+5101	elismerni (köznyelvi, szebben: визнава́ти)		oroszos szó
+5135	hengergetni (валя́ти ду́рня: bolondozni)		a heverni hagyni téves
+5138	francia nyelv		a francia nő: францу́женка
+5162	rajongani, lelkesedni vmiért		az elragadtatni így magyartalan
+5182	vese	ни́рка	hangsúly az elején
+5275	költözés; vasúti átjáró		gyakori jelentés elöl
+5276	pofa (állaté); száj, arc (durva)		emberre mondva durva
+5299	hajó; ágytál (су́дно)		a másik jelentés hangsúlya más
+5328	sikoltás, visítás		a csarab: ве́рес
+5349	dühíteni, mérgesíteni		folyamatos igeként dühíteni
+5359	festék (köznyelvi, szebben: фа́рба)		oroszos szó
+5446	előétel, harapnivaló (italhoz)		a falatozó egy hely

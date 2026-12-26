@@ -1,0 +1,61 @@
+8528	újraalkotni, felidézni; lejátszani		a visszaadni félrevezető
+8545	tompítani, elnyomni (hangot); leállítani (motort)		gyakori jelentés hiányzott
+8551	tízparancsolat	декало́г	rossz hangsúly
+8570	késni, ott ragadni (köznyelvi, szebben: затри́матися)		oroszos szó
+8599	halom, köteg (papír); kipa (zsidó sapka)		fő jelentés hiányzott
+8620	méret, mérték (köznyelvi, szebben: мі́рка)		oroszos szó
+8626	összeszedni (erőt, bátorságot); berúgni		fő jelentés hiányzott
+8658	dög; szemétláda (durva)		durva szó jelölése
+8662	Pentagon (amerikai hadügyminisztérium)	Пентаго́н	tulajdonnév
+8705	megfázás (köznyelvi, szebben: засту́да)		oroszos szó
+8737	letörölni, kitörölni; mosni (köznyelvi, szebben: пра́ти)		mosni jelentésben oroszos
+8746	szövőmadár; kis takács		fő jelentés hiányzott
+8772	csodásan, remekül; furcsán (чудно́)		a furcsán hangsúlya чудно́
+8788	-		idegen szótöredék
+8809	fehérje, tojásfehérje; szemfehérje	біло́к	rossz hangsúly
+8838	hazug alak (durva)		sértő szó jelölése
+8898	tartozni (vkinek); vétkezni		fő jelentés hiányzott
+8909	fellelkesülni, rákapni (vmire); elragadtatni magát		magyartalan volt
+8949	Merkúr (bolygó)	Мерку́рій	tulajdonnév
+8950	szó esni (vmiről)		a mondatni magyartalan
+8964	-		berúgni = напи́тися, hibás alak
+9071	hasonlítani (vmire); összedobni (pénzt)		fő jelentés hiányzott
+9101	elbocsátott (köznyelvi, szebben: зві́льнений)		oroszos szó
+9112	bab (köznyelvi, szebben: квасо́ля)		oroszos szó
+9115	-		név (Франко́)
+9145	vacakság, butaság	мура́	rossz hangsúly
+9152	négykézláb (durva)		durva felhangú szó
+9154	bátrabban	сміливі́ше	rossz hangsúly
+9199	tízszeresen, tízszer annyira		téves jelentés
+9202	vidra-, vidraprém		vidra, nem vödör
+9209	visszautasítani, nemet mondani; lebeszélni		fő jelentés elöl
+9212	kiszívni, leszívni; leszopni (durva)		durva jelentés jelölése
+9221	tanáré		egyes szám, nem többes
+9233	serke (tetűpete); szemétláda (durva)		gyakori sértő jelentés hiányzott
+9236	kékleni, kékülni		becézgetni = голу́бити
+9346	-		düh = лють, hibás alak
+9364	szemtelenség (köznyelvi, szebben: наха́бство)		oroszos szó
+9375	teljesen, végképp; letisztázva		fő jelentés hiányzott
+9434	bekerülni (vhova); eltalálni		hullani = па́дати
+9444	elfogadhatóan		kellemesen = приє́мно
+9488	szikla (köznyelvi, szebben: ске́ля)	скала́	rossz hangsúly
+9520	tompítani (kést); bambulni, értetlenkedni (szleng)		mindennapi jelentés hiányzott
+9528	elkövetni (csínyt, butaságot); levágni		téves jelentés
+9530	-		döntő = фіна́л, hibás alak
+9545	padlás (köznyelvi, szebben: гори́ще)		oroszos szó
+9547	apáca		áfonya = чорни́ця
+9559	védőoltás; oltás (növényé)		fő jelentés hiányzott
+9581	igazgatóé		egyes szám, nem többes
+9586	-		nyári = лі́тній, hibás alak
+9588	üledék	о́сад	rossz hangsúly
+9633	hajléktalan, csöves (durva)		lenéző szó jelölése
+9648	folyni, zajlani; bedőlni (vminek)		fő jelentés hiányzott
+9658	villásdugó; villa (köznyelvi, szebben: виде́лка)		villa jelentésben oroszos
+9660	eldőlni, megoldódni		rászánni magát = зва́житися
+9692	csóka (madár)		téves jelentés
+9701	holokauszt	Голоко́ст	tulajdonnév
+9751	ráhagyni (végrendeletben); meghagyni, megparancsolni		fő jelentés hiányzott
+9765	meghatott	звору́шений	rossz hangsúly
+9955	hasmenés (köznyelvi, szebben: проно́с)		oroszos szó
+9985	zaklatni, nyaggatni; odatapadni; ráállni (vmire)		fő jelentés hiányzott
+9995	megfázni (köznyelvi, szebben: застуди́тися)		oroszos szó

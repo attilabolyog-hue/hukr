@@ -12,6 +12,7 @@ import type { LessonSpec } from '../ui/nav.ts';
 import { back, sheet } from '../ui/nav.ts';
 import { Btn, Hear, Icon, Translit, Uk } from '../ui/base.tsx';
 import { StitchBar } from '../ui/stitch.tsx';
+import { FlagBtn } from '../ui/flag.tsx';
 import { Build, Choose, Fill, Gap, Intro, Letters, Note, Pairs, Read, Say, Swap, Type, type Answer } from './exercises.tsx';
 import { HeardWords } from './speak.tsx';
 import { Finish, type Summary } from './finish.tsx';
@@ -106,7 +107,7 @@ export function Lesson({ spec }: { spec: LessonSpec }) {
           {r && <><Uk as="p" t={r[0]} tap={ex.pack} class="fbu" /><Translit t={r[0]} />{(ex.t !== 'say' && ex.t !== 'type' && ex.t !== 'build') || ('heard' in ex && ex.heard) ? <small>{r[1]}</small> : null}</>}
           {ans.note && <p class="fbn">{ans.note}</p>}
           {ans.g === 1 && <p class="fbn">Mondd ki egyszer hangosan. Mindjárt visszajön.</p>}
-          <Btn onClick={() => next()}>Tovább</Btn>
+          <div class="fbgo">{r && <FlagBtn uk={r[0]} hu={r[1]} />}<Btn onClick={() => next()}>Tovább</Btn></div>
         </div>
       )}
     </div>

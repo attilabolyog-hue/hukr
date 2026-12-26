@@ -1,0 +1,50 @@
+49	akarni (köznyelvi, szebben: хоті́ти)		köznyelvi alak
+109	rendben, jól van (köznyelvi, szebben: гара́зд)		oroszos szó
+160	-kor (об одина́дцятій: tizenegykor); vminek (ütközni)		időpontos fő jelentés hiányzott
+178	semmi, semmit (ні́чого: nincs mit)	нічо́го	rossz hangsúly ehhez a jelentéshez
+218	persze, hogyne (köznyelvi, szebben: звича́йно)		oroszos szó
+319	megtalálni (köznyelvi, szebben: знайти́); rátörni (érzés)		köznyelvi alak
+325	-		rossz nem, duplum (818)
+357	pápa; apu (köznyelvi, szebben: та́то)		apu jelentésben oroszos
+392	maradni (köznyelvi, szebben: залиши́тися)		köznyelvi alak
+405	az Úr, Isten	Госпо́дь	tulajdonnév, nagybetű
+457	megengedni (köznyelvi, szebben: дозво́лити)		oroszos szó
+474	otthon, ház, hajlék		téves, a háziasszony: господи́ня
+487	megtudni; felismerni (köznyelvi, szebben: дізна́тися, впізна́ти)		oroszos szó
+492	hogy, azért hogy; csak (legyen)		fő jelentés (hogy) hiányzott
+515	főzni, készíteni (köznyelvi, szebben: готува́ти)		oroszos alak
+725	férfi (köznyelvi, szebben: чолові́к)		oroszos szó
+737	befogni a száját (durva)		durva szó
+853	esküdni, fogadkozni		fő jelentés: esküdni
+890	maradni (köznyelvi, szebben: залиша́тися)		köznyelvi alak
+1078	kényszeríteni, rávenni (köznyelvi, szebben: зму́сити)		ebben a jelentésben oroszos
+1213	némelyek, egyesek; valaki		gyakori jelentés elöl
+1246	elvinni (járművel); szerencséje lenni (köznyelvi, szebben: пощасти́ти)		szerencse jelentésben oroszos
+1274	sehogy, semmiképp	нія́к	rossz hangsúly, ні́як: nincs mód
+1281	kedvesen, szívélyesen (ласка́во про́симо: isten hozta)		a szívesen félrevezető
+1284	barátnő (barátság; a szerelmes: ді́вчина)		szerelmi értelemben félrevezető
+1285	magától; ugyan- (так са́мо: ugyanúgy)		так са́мо hiányzott
+1288	eljárni, cselekedni; felvételt nyerni (köznyelvi, szebben: вчини́ти, вступи́ти)		oroszos használat
+1326	mozogni, mozdulni (köznyelvi, szebben: ру́хатися)		oroszos szó
+1414	pópa, pap (köznyelvi, szebben: свяще́нник)		tiszteletlenül hangozhat
+1495	hang, hangnem; színárnyalat		a tonna: то́нна
+1641	rossz (köznyelvi, szebben: пога́ний); szelíd, félénk		gyakori jelentés hiányzott
+1655	behajtani (ajtót); okozni (köznyelvi, szebben: завда́ти)		fő jelentés hiányzott
+1661	bebizonyítani (köznyelvi, szebben: довести́)		oroszos használat
+1682	bonyolultan, nehezen; nehéz (vmit tenni)		határozószó melléknévi jelentéssel
+1740	bácsi, nagybácsi (köznyelvi, szebben: дя́дько)		oroszos szó
+1793	nyelv (testrész; a beszélt nyelv: мо́ва)		beszélt nyelvként félrevezető
+1824	belevenni, beiktatni; bekapcsolni (köznyelvi, szebben: увімкну́ти)		fő jelentés hiányzott, oroszos használat
+1835	csaj, lány (durva)		lekezelő szó
+1862	felöltöztetni; eltakarítani (köznyelvi, szebben: прибра́ти)		eltakarítani jelentésben oroszos
+1912	elkészíteni, megfőzni (köznyelvi, szebben: приготува́ти)		oroszos alak
+1927	bádog; tepsi; a francba! (durva)		indulatszóként durva
+1930	Mars (bolygó)	Марс	tulajdonnév, nagybetű
+1939	fölfelé (köznyelvi, szebben: вго́ру)		oroszos szó
+1992	káromkodás, trágár beszéd; matt (sakk)		mindennapi fő jelentés hiányzott
+2008	öregember, öreg (köznyelvi, szebben: стари́й)		oroszos szó
+2024	nyomógomb (ruhán: ґу́дзик)		ruhagombként félrevezető
+2074	szülő (köznyelvi, szebben: батьки́)		oroszos szó
+2082	átvezetni, átutalni; lefordítani (köznyelvi, szebben: перекла́сти)		lefordítani jelentésben oroszos
+2147	bosszantóan; sajnálatos, kár (мені́ при́кро: sajnálom)		határozószó melléknévi jelentéssel
+2151	ok, ürügy; alkalom		téves, a kísértet: при́вид

@@ -9,6 +9,7 @@ import { push, sheet, toast } from '../ui/nav.ts';
 import { Bar, Btn, Hear, Icon, Row, Seg, Uk, nf } from '../ui/base.tsx';
 import { GTable } from '../ex/exercises.tsx';
 import { keep } from '../ex/scenes.tsx';
+import { openFlag } from '../ui/flag.tsx';
 
 const fold = (s: string) => plain(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u0305\u0307-\u036f]/g, '');
 interface Hit { uk: string; hu: string; pack: string; sub?: string; rank: number }
@@ -42,10 +43,10 @@ export function Dict() {
 }
 function Entry({ h }: { h: Hit }) {
   const mine = allItems().find((i) => i.uk === h.uk)?.id, inSrs = (mine && cards.has(mine)) || prog.value.custom.some((c) => c.uk === h.uk);
-  return <li><div><Uk t={h.uk} /><small>{h.hu}</small>{h.sub && <small class="sub uk">{h.sub}</small>}</div><button type="button" class={'snd add' + (inSrs ? ' in' : '')} aria-label={inSrs ? 'Már tanulod' : 'Meg akarom tanulni'} disabled={inSrs} onClick={() => { keep([[h.uk, h.hu]], h.pack); toast('Holnap jön az ismétlésben'); }}><Icon n={inSrs ? 'check' : 'plus'} s={20} /></button><Hear t={h.uk} pack={h.pack} slow={false} /></li>;
+  return <li><div><Uk t={h.uk} tap={h.pack} /><small>{h.hu}</small>{h.sub && <small class="sub uk">{h.sub}</small>}</div><button type="button" class={'snd add' + (inSrs ? ' in' : '')} aria-label={inSrs ? 'Már tanulod' : 'Meg akarom tanulni'} disabled={inSrs} onClick={() => { keep([[h.uk, h.hu]], h.pack); toast('Holnap jön az ismétlésben'); }}><Icon n={inSrs ? 'check' : 'plus'} s={20} /></button><Hear t={h.uk} pack={h.pack} slow={false} /></li>;
 }
 /** Nagy betűs nézet: ezt lehet megmutatni valakinek. */
-const Show = ({ l }: { l: Phrase }) => <div class="col show"><Uk as="h1" t={plain(l.uk)} /><p class="hu">{l.hu}</p><Hear t={l.uk} pack="phr" big /><Btn kind="quiet" onClick={() => (sheet.value = null)}>Bezárom</Btn></div>;
+const Show = ({ l }: { l: Phrase }) => <div class="col show"><Uk as="h1" t={plain(l.uk)} /><p class="hu">{l.hu}</p><Hear t={l.uk} pack="phr" big /><Btn kind="quiet" icon="flag" onClick={() => openFlag(l.uk, l.hu)}>Hibát találtam</Btn><Btn kind="quiet" onClick={() => (sheet.value = null)}>Bezárom</Btn></div>;
 export function PhrasePages({ id }: { id?: string }) {
   const s = extras.phrasebook.find((x) => x.id === id), [side, setSide] = useState<'say' | 'hear'>('say');
   useEffect(() => { void loadPack('phr'); }, []);

@@ -13,6 +13,7 @@ import { Practice, SoundsPage, StressPage, AlphabetPage, LettersPage, PartnerPag
 import { Dict, GrammarPages, PhrasePages, WordsPage, ZakPage } from './screens/dict.tsx';
 import { BackupPage, Me, MethodPage, RemindersPage, SettingsPage } from './screens/me.tsx';
 import { Bingo, Cross, Rush, Search } from './games/games.tsx';
+import { FlagsPage, openFlag } from './ui/flag.tsx';
 import { fx, unlock } from './audio/player.ts';
 
 export const updateReady = signal(false);
@@ -43,6 +44,7 @@ function View({ p }: { p: Page }) {
     case 'aiprompt': return <AiPage />;
     case 'method': return <MethodPage />;
     case 'words': return <WordsPage />;
+    case 'flags': return <FlagsPage />;
     default: return null;
   }
 }
@@ -54,7 +56,8 @@ function WordCard({ w, pack }: { w: string; pack: string }) {
       {r?.info && <p class="inf"><Uk t={w} as="b" />: {r.info}</p>}
       {r ? <p class="hu">{r.hu}</p> : <p>Ehhez a szóhoz még nincs fordításom. A mondat jelentése segít.</p>}
       {r?.item?.forms && <p class="forms uk" lang="uk">{r.item.forms}</p>}
-      {r && !mine && <Btn kind="soft" icon="plus" onClick={() => { keep([[r.uk, r.hu]], pack); toast('Holnap jön az ismétlésben'); sheet.value = null; }}>Meg akarom tanulni</Btn>}</div>
+      {r && !mine && <Btn kind="soft" icon="plus" onClick={() => { keep([[r.uk, r.hu]], pack); toast('Holnap jön az ismétlésben'); sheet.value = null; }}>Meg akarom tanulni</Btn>}
+      <Btn kind="quiet" icon="flag" onClick={() => openFlag(uk, r?.hu ?? '')}>Hibát találtam</Btn></div>
   );
 }
 export function App() {

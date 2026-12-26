@@ -1,0 +1,50 @@
+7020	les, rajtaütés; alapelv		alapelv jelentés hiányzott
+7039	vásárolni, venni (köznyelvi, szebben: купува́ти)		nem irodalmi alak
+7051	kijelölt, kinevezett (köznyelvi, szebben: призна́чений)		oroszos szó
+7054	találni (köznyelvi, szebben: знахо́дити); rátörni (érzés)		fő jelentés hiányzott
+7070	ön szerint, szerintetek; az önök módján		fő jelentés hiányzott
+7102	sebesség (köznyelvi, szebben: шви́дкість)		oroszos szó
+7116	nagynéni, néni (köznyelvi, szebben: ті́тка)		nagynéni hiányzott, oroszos szó
+7118	alaposan megnézni, szemügyre venni		eleget nézni: надиви́тися
+7177	csengő, csengettyű; iskolai csengetés		téves; harangozó: дзвона́р
+7244	kifújni magát, megpihenni	передохну́ти	csak a ritka jelentés szerepelt
+7270	rider (fellépési feltételek)	ра́йдер	hiányzó hangsúly
+7395	lebilincselően, izgalmasan		lelkesen: захо́плено
+7455	megtekintés (filmé); átnézés, felülvizsgálat		fő jelentés hiányzott
+7472	törülköző (köznyelvi, szebben: рушни́к)		oroszos szó
+7477	kitakarítani, rendet rakni; kicsinosítani magát		fő jelentés hiányzott
+7510	megállás (без упи́ну: megállás nélkül)		félrevezető magyarázat
+7514	Facebook	Фейсбу́к	tulajdonnév, hiányzó hangsúly
+7527	bánat, sóvárgás	ту́га	туга́: feszes (melléknév)
+7549	sütni, pirítani (köznyelvi, szebben: сма́жити)		oroszos szó
+7552	iPhone	айфо́н	hiányzó hangsúly
+7564	Buddha	Бу́дда	tulajdonnév
+7576	hír, értesülés, adat		jegyzék: ві́домість
+7616	megőrzés; mentés (fájlé); megtakarítás		gyakori jelentés előre
+7651	megnyomni (köznyelvi, szebben: нати́снути)		oroszos szó
+7656	könnyen, nem nehezen		határozószó, nem melléknév
+7680	megetetni (köznyelvi, szebben: нагодува́ти)		oroszos szó
+7747	játszott, eljátszott		csiszolt: гране́ний
+7848	végtag; befejezés (filmé)		végtag jelentés hiányzott
+7904	vétek, bűnös szokás; szívhiba		fő jelentés hiányzott
+7987	fizetség, fizetés; folt (ruhán)		fő jelentés hiányzott
+8002	előszoba (köznyelvi, szebben: передпо́кій)		oroszos szó
+8007	señora (spanyol asszony)		hibás magyar írásmód
+8053	kiskert, veteményes; városka (köznyelvi, szebben: місте́чко)		kiskert jelentés hiányzott
+8075	túl öreg, túl régi		elavult: застарі́лий
+8113	készpénz (köznyelvi, szebben: готі́вка)		oroszos szó
+8118	helytelenül (köznyelvi, szebben: непра́вильно)		hibásnak tartott szó
+8155	kivilágosodni, kiderülni (ég); felderülni (arc)		elmagyarázni: поясни́ти
+8165	ricin (méreg)		ricinus: рици́на
+8173	görkorcsolyás (ember)		személy, nem tárgy
+8190	cipelni, vonszolni (köznyelvi, szebben: тяга́ти)		oroszos szó
+8240	búcsúztatás; halottak napja húsvét után		a temetés félrevezető
+8244	újonc (nő)	нова́чка	новачка́: a новачо́к birtokos esete
+8266	mázlista (köznyelvi, szebben: щасли́вчик)		oroszos szó
+8317	indián nő		indiai nő: інді́йка
+8319	cseppecske (köznyelvi, szebben: кра́пелька)		oroszos szó
+8320	csepp (köznyelvi, szebben: кра́пля)		oroszos szó
+8374	kérdezni, kérdezősködni		folyamatos ige
+8442	alig várni (не те́рпиться: alig várja)		magyartalan volt
+8464	sisak (köznyelvi, szebben: шоло́м)		oroszos szó
+8474	fejecske; fej (hagymáé, káposztáé)		gombfej: érthetetlen

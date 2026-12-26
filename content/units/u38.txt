@@ -40,10 +40,10 @@ trap: Magyarul „sok sikert” tárgyeset, ukránul birtokos: у́спіхів,
 З Вели́коднем! | Boldog húsvétot! | phr | | З Вели́коднем, па́ні Ната́лко! | Boldog húsvétot, Natalka asszony! | 🐰 |
 Христо́с воскре́с! | Krisztus feltámadt! | phr | | Христо́с воскре́с, ді́ду Степа́не! | Krisztus feltámadt, Sztepan papa! | | húsvéti köszönés; válasz: Воі́стину воскре́с!
 Воі́стину воскре́с! | Valóban feltámadt! | phr | | Христо́с воскре́с! – Воі́стину воскре́с! | Krisztus feltámadt! – Valóban feltámadt! | 🙏 |
-па́ска | húsvéti kalács | n.f | мн. па́ски | Ба́ба пече́ смачну́ па́ску. | A nagyi finom húsvéti kalácsot süt. | 🍞 |
+па́ска | húsvéti kalács | n.f | мн. паски́ | Ба́ба пече́ смачну́ па́ску. | A nagyi finom húsvéti kalácsot süt. | 🍞 |
 святи́ти па́ску | húsvéti kalácsot szenteltetni | phr | | Вра́нці йдемо́ святи́ти па́ску. | Reggel megyünk kalácsot szenteltetni. | ⛪ |
 ко́шик | kosár | n.m | мн. ко́шики, род. ко́шика | У ко́шику па́ска, я́йця й ковбаса́. | A kosárban kalács, tojás és kolbász van. | 🧺 |
-пи́санка | hímes tojás | n.f | мн. пи́санки | Яка́ га́рна пи́санка! | De szép hímes tojás! | 🥚 |
+пи́санка | hímes tojás | n.f | мн. писанки́ | Яка́ га́рна пи́санка! | De szép hímes tojás! | 🥚 |
 фарбува́ти я́йця | tojást festeni | phr | | Уве́чері ми бу́демо фарбува́ти я́йця. | Este tojást fogunk festeni. | 🎨 |
 весі́лля | esküvő ; lakodalom | n.n | | У Богда́на ско́ро весі́лля. | Bohdannak hamarosan lesz az esküvője. | 💒 |
 Запро́шуємо вас на весі́лля. | Meghívjuk önöket az esküvőre. | phr | | Па́не Іва́не, запро́шуємо вас на весі́лля. | Ivan bácsi, meghívjuk az esküvőre. | 💌 |

@@ -24,7 +24,8 @@ export function Me() {
         <Row icon="bolt" title="Nehézség és napi idő" sub={`${LV[settings.value.level]}, napi ${settings.value.goal} perc`} onClick={() => push({ p: 'settings' })} />
         <Row icon="bell" title="Emlékeztetők" sub={settings.value.push ? settings.value.reminders.join(', ') || 'Nincs időpont' : 'Kikapcsolva'} onClick={() => push({ p: 'reminders' })} />
         <Row icon="cloud" title="Mentés és új telefon" sub={prog.value.backup ? `Utolsó mentés: ${new Date(prog.value.backup).toLocaleDateString('hu-HU', { month: 'long', day: 'numeric' })}` : 'Az első lecke után magától ment'} onClick={() => push({ p: 'backup' })} />
-        <Row icon="bulb" title="Hogyan tanulj vele" sub="Két perc olvasás, sokat számít" onClick={() => push({ p: 'method' })} /></section>
+        <Row icon="bulb" title="Hogyan tanulj vele" sub="Két perc olvasás, sokat számít" onClick={() => push({ p: 'method' })} />
+        <Row icon="flag" title="Jelzett hibák" sub={prog.value.flags.length ? `${prog.value.flags.length} feljegyzés` : 'Ha valami rosszul hangzik, jelöld meg'} onClick={() => push({ p: 'flags' })} /></section>
     </div>
   );
 }

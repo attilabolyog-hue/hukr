@@ -21,7 +21,7 @@ export type Page =
   | { p: 'zak' }
   | { p: 'mystory'; id?: string }
   | { p: 'bingo' } | { p: 'cross' } | { p: 'search' } | { p: 'rush' }
-  | { p: 'settings' } | { p: 'backup' } | { p: 'partner' } | { p: 'aiprompt' } | { p: 'method' } | { p: 'words' } | { p: 'reminders' };
+  | { p: 'settings' } | { p: 'backup' } | { p: 'partner' } | { p: 'aiprompt' } | { p: 'method' } | { p: 'words' } | { p: 'reminders' } | { p: 'flags' };
 
 export const tab = signal<Tab>('ma');
 /** Minden megnyitott lapnak saját kulcsa van, így két egymás utáni lecke sosem örökli egymás állapotát. */

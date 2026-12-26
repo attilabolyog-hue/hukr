@@ -48,7 +48,7 @@ trap: Egy egyszeri lépésre ne mondd, hogy додава́й: a recept lépése 
 дві скля́нки бо́рошна | két pohár liszt | phr | | Для ті́ста тре́ба дві скля́нки бо́рошна. | A tésztához két pohár liszt kell. | |
 столо́ва ло́жка | evőkanál | phr | | Потрі́бна одна́ столо́ва ло́жка цу́кру. | Egy evőkanál cukor kell. | 🥄 |
 ті́сто | tészta (nyers, gyúrt) | n.n | | Ма́ма ро́бить ті́сто на пироги́. | Anya tésztát gyúr a pirogokhoz. | | a kifőtt tészta: макаро́ни
-ми́ска | tál | n.f | мн. ми́ски | Ті́сто поклади́ у вели́ку ми́ску. | Tedd a tésztát egy nagy tálba. | 🥣 |
+ми́ска | tál | n.f | мн. миски́ | Ті́сто поклади́ у вели́ку ми́ску. | Tedd a tésztát egy nagy tálba. | 🥣 |
 шмато́к | darab ; szelet | n.m | род. шматка́, мн. шматки́ | Дай мені́ шмато́к пирога́. | Adj egy szelet pitét. | 🍰 |
 пекти́ | sütni (sütőben) | v | я печу́, ти пече́ш, вони́ печу́ть; док. спекти́ | Яри́на пече́ я́блучний пирі́г. | Jarina almás pitét süt. | 🥧 |
 духо́вка | sütő | n.f | | Духо́вка вже гаря́ча. | A sütő már forró. | |

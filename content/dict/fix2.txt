@@ -1,0 +1,67 @@
+2257	látszani, tűnni (köznyelvi, szebben: здава́тися)		oroszos szó
+2259	darab, falat (köznyelvi, szebben: шмато́к)		oroszosnak tartott szó
+2270	elvezetni, elvinni (vkit)		a „levezetni” téves
+2287	találkozni, látni egymást; látszani		a gyakori jelentés legyen elöl
+2360	kapkodni, megragadni; elég lenni (köznyelvi, szebben: хапа́ти, вистача́ти)		oroszos szó
+2386	aligha (köznyelvi, szebben: навря́д)		oroszos szó
+2404	feltenni (kérdést); feladni (leckét)		kérdést feltenni, nem feladni
+2413	prostituált, szajha (durva)		sértő szó, nem látszott
+2442	parancs (házkutatási, elfogató); utalvány		az érdemrend о́рден, nem о́рдер
+2484	tenni, cselekedni; javítani		a gyakori jelentés legyen elöl
+2498	távolság	ві́дстань	a főnév hangsúlya ві́дстань
+2541	falugyűlés (a kelet: схід)		a kelet схід, nem сход
+2544	barátság (nőnemű); vőfély (hímnemű)		a barátság nőnemű, hímneműként vőfély
+2550	pornó	по́рно	hiányzott a hangsúlyjel
+2580	megrendelni (köznyelvi, szebben: замо́вити)		oroszos szó
+2611	készülék, eszköz	при́стрій	helyes hangsúly: при́стрій
+2625	elragadtatás, lelkesedés	за́хват	elragadtatás jelentésben за́хват
+2649	Oscar-díj	О́скар	tulajdonnév, nagybetű
+2664	vágni, levágni	відріза́ти	folyamatos ige hangsúlya: відріза́ти
+2698	felébredni (köznyelvi, szebben: проки́нутися)		oroszos szó
+2715	kormány, kormánykerék (köznyelvi, szebben: кермо́)		oroszos szó
+2736	fél éjszaka (az éjfél: пі́вніч)	півно́чі	az éjfél szótári alakja пі́вніч
+2763	napirend; üzemmód; rezsim		a „kúra” téves, főjelentések hiányoztak
+2795	fél óra	півгоди́ни	hiányzott a hangsúlyjel
+2796	cselekedni; iskolába jelentkezni (köznyelvi, szebben: чини́ти, вступа́ти)		oroszos szó
+2819	időben odaérni; időben elkészülni		a „sikerülni” szava вда́тися
+2831	meleg van; forrón		a gyakori jelentés legyen elöl
+2890	kényszeríteni (köznyelvi, szebben: зму́шувати)		oroszos szó
+2899	megtanulni (köznyelvi, szebben: навчи́тися)		irodalmi alakja навчи́тися
+2925	megtanítani (köznyelvi, szebben: навчи́ти)		irodalmi alakja навчи́ти
+2951	bolond, hülye (durva; köznyelvi, szebben: ду́рень)		oroszos és sértő szó
+2998	titok (köznyelvi, szebben: таємни́ця)		oroszosnak tartott szó
+3025	kecskebak; szemétláda (durva)		emberre mondva durva sértés
+3027	mell (köznyelvi, szebben: гру́ди)		irodalmi alakja гру́ди
+3122	rendőrőrs; részleg		fő jelentése rendőrőrs, nem kórházi osztály
+3136	meleg, melegség	тепло́	те́пло határozó, a főnév тепло́
+3146	férjnél (köznyelvi, szebben: замі́жня)		oroszosnak tartott szó
+3155	perzsa férfi		a mell пе́рса, nem перс
+3168	hozzá hasonló, egyenrangú	рівня́	рі́вня a рі́вень birtokos esete
+3187	cserben hagyni; felemelni; odavezetni		autóval elvinni: підвезти́
+3196	kockázat (köznyelvi, szebben: ри́зик)		oroszos szó
+3204	legfontosabb	найважливі́ший	helyes hangsúly: найважливі́ший
+3231	unalmas, unatkozva (köznyelvi, szebben: ну́дно)		oroszos szó
+3246	haszon, értelem (köznyelvi, szebben: сенс)		oroszos szó
+3254	venni, vásárolni (köznyelvi, szebben: купува́ти); megfürdetni		hiányzott a mindennapi jelentés
+3339	megengedni (köznyelvi, szebben: дозволя́ти)		oroszos szó
+3370	hányingere van (vkinek); untatni		a gyakori jelentés legyen elöl
+3414	összesen; csupán	усього́	határozóként усього́ a hangsúly
+3467	odahívni (köznyelvi, szebben: покли́кати)		oroszos szó
+3474	söpredék, szemétláda (durva)		durva szó, nem látszott
+3482	cigány	ци́ган	egyes számban ци́ган
+3489	tál; fogás (köznyelvi, szebben: стра́ва)		étel jelentésben oroszos
+3496	hozzátenni, hozzáadni (köznyelvi, szebben: дода́ти)		oroszosnak tartott szó
+3584	mászni; verekedni (köznyelvi, szebben: би́тися)		verekedni jelentésben oroszos
+3620	derengeni, halványan látszani (álmodozni: мрі́яти)		álmodozni: мрі́яти, nem мрі́ти
+3653	Szpasz (augusztusi ünnep)	Спас	ünnepnév, nagybetű
+3672	túl későn		nem későn, hanem túl későn
+3680	fél év	півро́ку	hiányzott a hangsúlyjel
+3688	követni (köznyelvi, szebben: іти́ слі́дом)		oroszos szó
+3696	huzat	про́тяг	a főnév hangsúlya про́тяг
+3716	kijelölni, kitűzni (köznyelvi, szebben: призна́чити)		oroszos szó
+3737	felismerni; megtudni (köznyelvi, szebben: впізнава́ти, дізнава́тися)		oroszos szó
+3742	Biblia	Бі́блія	tulajdonnév, nagybetű
+3822	titkos (köznyelvi, szebben: тає́мний)		oroszosnak tartott szó
+3863	munkás (köznyelvi, szebben: робітни́к)		főnévként oroszos
+3866	Allah	Алла́х	tulajdonnév, nagybetű
+3873	sikerülni; folyamodni vmihez		hiányzott a gyakori „sikerülni”

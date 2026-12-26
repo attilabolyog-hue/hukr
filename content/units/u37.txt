@@ -18,7 +18,7 @@ trap: Magyarul „boldog karácsonyt” tárgyesetben van, ukránul viszont з �
 Різдво́ | karácsony | n.n | род. Різдва́ | Ми святку́ємо Різдво́ в селі́. | Faluban ünnepeljük a karácsonyt. | 🎄 |
 Христо́с народи́вся! | Krisztus megszületett! | phr | | Христо́с народи́вся, ді́ду! | Krisztus megszületett, nagypapa! | | karácsonyi köszönés; a válasz: Сла́вимо Його́!
 Сла́вимо Його́! | Dicsőítjük őt! | phr | | Христо́с народи́вся! – Сла́вимо Його́! | Krisztus megszületett! – Dicsőítjük őt! | 🙏 | csak erre a köszönésre válasz
-свя́то | ünnep | n.n | мн. свята́ | Сього́дні вели́ке свя́то. | Ma nagy ünnep van. | 🎉 |
+свя́то | ünnep | n.n | мн. свя́та | Сього́дні вели́ке свя́то. | Ma nagy ünnep van. | 🎉 |
 Віта́ю вас зі свя́том! | Boldog ünnepet kívánok! | phr | | До́брий день! Віта́ю вас зі свя́том! | Jó napot! Boldog ünnepet kívánok! | 🎊 | szinte bármelyik ünnepre jó
 віта́ти | köszönteni ; gratulálni | v | я віта́ю, ти віта́єш, вони́ віта́ють; док. привіта́ти | Хо́чу привіта́ти ба́бу зі свя́том. | Szeretném felköszönteni a nagyit. | |
 святкува́ти | ünnepelni | v | я святку́ю, ти святку́єш, вони́ святку́ють; док. відсвяткува́ти | Ми святку́ємо всі ра́зом. | Mind együtt ünnepelünk. | 🥳 |
@@ -39,7 +39,7 @@ trap: Magyarul „boldog karácsonyt” tárgyesetben van, ukránul viszont з �
 а́нгел | angyal | n.m | мн. а́нгели | На яли́нці виси́ть а́нгел. | Angyal lóg a karácsonyfán. | 👼 |
 Бог | Isten | n.m | род. Бо́га | Сла́ва Бо́гу, всі вдо́ма. | Hála Istennek, mindenki itthon van. | |
 святи́й | szent | adj | свята́, святе́, святі́ | Сього́дні Святи́й ве́чір. | Ma szenteste van. | 😇 |
-моли́тва | ima | n.f | мн. моли́тви | Спе́ршу моли́тва, а тоді́ вече́ря. | Először ima, aztán vacsora. | 🙏 |
+моли́тва | ima | n.f | мн. молитви́ | Спе́ршу моли́тва, а тоді́ вече́ря. | Először ima, aztán vacsora. | 🙏 |
 коля́дка | karácsonyi ének | n.f | мн. коля́дки | Ба́ба зна́є бага́то коля́док. | A nagyi sok karácsonyi éneket tud. | 🎶 |
 колядува́ти | karácsonyi énekkel házról házra járni ; kántálni | v | я коляду́ю, ти коляду́єш, вони́ коляду́ють; док. заколядува́ти | Ді́ти йдуть колядува́ти до сусі́дів. | A gyerekek a szomszédokhoz mennek kántálni. | |
 Заспіва́ймо коля́дку! | Énekeljünk el egy karácsonyi éneket! | phr | | Всі за стіл, заспіва́ймо коля́дку! | Mindenki asztalhoz, énekeljünk egyet! | 🎵 |

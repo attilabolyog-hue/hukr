@@ -25,13 +25,15 @@ export interface Prog {
   fav: string[]; custom: Item[];
   /** az utolsó önálló válaszok eredménye a nehézségi javaslathoz */
   recent: number[]; checks: { at: number; score: number; n: number }[]; backup: number; packs: string[]; games: Record<string, number>;
+  /** amit a tanuló hibásnak jelölt */
+  flags: { at: number; uk: string; hu: string; why: string; note: string }[];
 }
 export const DEFAULTS: Settings = {
   goal: 30, level: 'normal', voice: 'mix', rate: 1, translit: true, speak: true, sounds: true, theme: 'auto',
   reminders: ['19:00'], push: false, retention: 0.9, stress: true, adviceAt: 0,
 };
 export const emptyProg = (): Prog => ({
-  v: 1, started: Date.now(), onboarded: false, nodes: {}, days: {}, letters: [], ear: {}, scenes: {}, my: {}, fav: [], custom: [], recent: [], checks: [], backup: 0, packs: [], games: {},
+  v: 1, started: Date.now(), onboarded: false, nodes: {}, days: {}, letters: [], ear: {}, scenes: {}, my: {}, fav: [], custom: [], recent: [], checks: [], backup: 0, packs: [], games: {}, flags: [],
 });
 
 export const settings = signal<Settings>(DEFAULTS);

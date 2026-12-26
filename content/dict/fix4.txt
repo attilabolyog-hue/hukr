@@ -1,0 +1,66 @@
+5495	Tóra	То́ра	tulajdonnév, nagybetűvel
+5500	kórház; katonakórház		a fő jelentés hiányzott
+5522	öltözet, ruha	вбрання́	rossz hangsúly
+5548	megmaradni, megőrződni; elállni (étel)		nem főnévi igenév volt
+5596	ülve	си́дячи	határozóként az első szótag hangsúlyos
+5600	hangolni (hangszert); építeni (köznyelvi, szebben: будува́ти)		a köznapi jelentés hiányzott
+5601	vigyázz! (vezényszó); egyenesen, karcsún		a gyakori jelentés hiányzott
+5606	bevinni, behozni (járművel)		befelé visz, nem el
+5628	szarka	соро́ка	сорока́ a negyven birtokos esete
+5643	lemaradni; késni (óra)		nem főnévi igenév volt
+5661	teherbe esni	завагітні́ти	rossz hangsúly
+5667	hév, lelkesedés; gyújtószerkezet (запа́л)	за́пал	a hangsúly a gyújtóé volt
+5680	egérke; egér (számítógépes)		a maci orosz jelentés
+5728	úgy tenni, mintha; megjátszani		téves jelentés
+5743	szépen, jól	хо́роше	határozóként az első szótag hangsúlyos
+5766	irigyelni (köznyelvi, szebben: за́здрити)		oroszos szó
+5769	őrizetbe vétel; visszatartás		a késés затри́мка
+5781	tábor, fogolytábor (köznyelvi, szebben: та́бір)		oroszos szó
+5849	zöldfűszerek; lomb, növényzet		a zöldellő melléknév, nem főnév
+5852	függőón; halánték (köznyelvi, szebben: скро́ня)		a köznapi jelentés hiányzott
+5857	villanyszerelő	еле́ктрик	електри́к a szín neve
+5897	belerúgni, megrúgni; ásni egyet		a gyakori jelentés hiányzott
+5931	felkészülni (köznyelvi, szebben: приготува́тися)		oroszos alak
+5981	szépíteni; festeni (köznyelvi, szebben: фарбува́ти)		a köznapi jelentés hiányzott
+6012	készülni (köznyelvi, szebben: готува́тися)		oroszos alak
+6021	visszajáró pénz (köznyelvi, szebben: ре́шта)		oroszos szó
+6083	öltöztetni, díszíteni; takarítani (köznyelvi, szebben: прибира́ти)		a köznapi jelentés hiányzott
+6105	autó, kocsi	авті́вка	hiányzó hangsúlyjel
+6119	leönteni, kiönteni (egy keveset); pisálni (durva)		durva jelentése nem látszott
+6141	bedőlni (csalásnak)	купи́тися	rossz hangsúly, másik szóé
+6165	kénytelen lenni (köznyelvi, szebben: довести́ся)		oroszos szó
+6170	hiányzás, kihagyás; belépő (köznyelvi, szebben: пере́пустка)		a fő jelentés hiányzott
+6213	gránátalma; gránátkő		félreérthető, a fegyver грана́та
+6242	jedi	джеда́й	hiányzó hangsúlyjel
+6246	egyenlőnek lenni (vmivel)		nem főnévi igenév volt
+6253	hajlat, hajtás; kanyar		az osztag загі́н, másik szó
+6268	unokatestvér (nő)		az unokahúg mást jelent
+6373	-		álszó a геро́й alakjaiból
+6417	vki előtt, vkit megelőzve		téves jelentés
+6423	cipőorr; zokni (köznyelvi, szebben: шкарпе́тка)		zokniként oroszos
+6428	pecsét (köznyelvi, szebben: печа́тка)		oroszos szó
+6460	ukrán nyelv		az ukrán nő украї́нка
+6566	gazember, szemét alak (durva)		durva sértés, nem látszott
+6595	vetkőzni		folyamatos ige
+6597	szenteste	Святве́чір	ünnepnév, nagybetűvel
+6606	venni az ételből, falatozni (köznyelvi, szebben: пригоща́тися)		magyartalan volt, oroszos szó
+6611	-		személynév
+6625	a végén	наприкінці́	rossz hangsúly
+6626	vminek a vége felé	наприкінці́	rossz hangsúly
+6642	Istenanya	Богоро́диця	tulajdonnév, nagybetűvel
+6687	befejezni; elélvezni (durva)		durva mellékjelentése nem látszott
+6721	számítani vkire, rábízni magát; lefeküdni		a fő jelentés hiányzott
+6725	gondoskodni vkiről, vmiről; fáradni vmivel		a fő jelentés hiányzott
+6731	külváros (köznyelvi, szebben: передмі́стя)		oroszos szó
+6839	befejezni; elélvezni (durva)		durva mellékjelentése nem látszott
+6845	kung-fu	кунг-фу́	rossz hangsúly
+6852	kényszer, muszáj; hab (mousse)		a köznapi jelentés hiányzott
+6856	hááát, nos		a na-a magyarul tagadás
+6881	megzavarni		befejezett ige
+6907	állvány; függőleges cső; merevedés (durva)		durva jelentése nem látszott
+6917	kínálni, vendégelni (köznyelvi, szebben: пригоща́ти)		oroszos szó
+6929	vízforraló, teáskanna		a fő jelentés hiányzott
+6967	nagyi	бабу́ля	hiányzó hangsúlyjel
+6972	bárhol	будь-де́	rossz hangsúly
+6979	kizárás; kivétel (köznyelvi, szebben: ви́няток)		kivételként oroszos
+6984	viszonyulni; tartozni vmihez (köznyelvi, szebben: ста́витися, нале́жати)		oroszos szó

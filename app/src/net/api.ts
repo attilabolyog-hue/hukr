@@ -30,6 +30,12 @@ const manager = async (): Promise<PushManager | undefined> => (window as any).pu
 export const isStandalone = () => matchMedia('(display-mode: standalone)').matches || (navigator as any).standalone === true;
 export const canPush = () => 'Notification' in window && ('PushManager' in window || 'pushManager' in window);
 
+/** A legutóbbi hibajelzések, amennyi a szerver 2000 karakteres keretébe belefér. */
+function lastFlags() {
+  const out: string[][] = [];
+  for (const f of [...prog.value.flags].reverse()) { const r = [plain(f.uk), f.hu, f.why, f.note]; if (JSON.stringify([...out, r]).length > 1700) break; out.push(r); }
+  return out;
+}
 /** Amit az emlékeztetőhöz tudni kell: esedékes kártyák holnap, a következő mondatok, beállított idők. */
 function status() {
   const tomorrow = dayStart(Date.now(), 1) + 36e5, list = [...cards.values()];
@@ -37,7 +43,7 @@ function status() {
   const phrases = list.filter((c) => c.k === 'i' && c.st === 'p').sort((a, b) => a.due - b.due).map((c) => itemOf(c.id)).filter((i) => i && i.uk.length < 60).slice(0, 14).map((i) => [plain(i!.uk), i!.hu[0]]);
   return {
     tz: Intl.DateTimeFormat().resolvedOptions().timeZone, reminders: settings.value.reminders, enabled: settings.value.push,
-    stats: { due }, phrases, ...((prog.value.days[dayKey()]?.les ?? 0) > 0 ? { doneOn: dayKey() } : {}),
+    stats: { due, ...(prog.value.flags.length ? { flags: lastFlags() } : {}) }, phrases, ...((prog.value.days[dayKey()]?.les ?? 0) > 0 ? { doneOn: dayKey() } : {}),
   };
 }
 
