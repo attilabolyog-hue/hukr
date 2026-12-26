@@ -1,6 +1,6 @@
 // Hukr service worker: offline működés és értesítések. A listát a build tölti ki.
-const VERSION = 'd53fdf9d7f';
-const FILES = ["assets/fsrs-3-DLWoyV7M.js","assets/fsrs-4-Cr2MfpEW.js","assets/fsrs-4dot5-C-VBgdAi.js","assets/fsrs-5-D-xv9Ujs.js","assets/fsrs-6-BoXXSYsW.js","assets/fsrs-7-okkfcUAt.js","assets/index-D4ukNkGK.css","assets/index-KXe9qlUL.js","data/course.json","data/dict.json","data/extras.json","data/glosses.json","fonts/hukr-500.woff2","fonts/hukr-700.woff2","fonts/hukr-850.woff2","icons/favicon-48.png","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
+const VERSION = 'f96ec8a521';
+const FILES = ["assets/fsrs-3-Cr47oAbv.js","assets/fsrs-4-CaHUntNR.js","assets/fsrs-4dot5-BDmKPZij.js","assets/fsrs-5-aFmebql0.js","assets/fsrs-6-C9U154fu.js","assets/fsrs-7-BTqN4yE0.js","assets/index-BYbBVvTR.js","assets/index-D9Ycq5aY.css","data/course.json","data/dict.json","data/extras.json","data/glosses.json","fonts/hukr-500.woff2","fonts/hukr-700.woff2","fonts/hukr-850.woff2","icons/favicon-48.png","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","index.html","manifest.webmanifest"];
 const SHELL = 'hukr-' + VERSION;
 
 self.addEventListener('install', (e) => {
