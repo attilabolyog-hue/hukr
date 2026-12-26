@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { chunks, easier, formIndex, grammarLesson, reviewEx, unitCheck, wordLesson } from '../src/engine/compose.ts';
-import { compareSpeech, compareTyped, plain, strict } from '../src/engine/text.ts';
+import { compareSpeech, compareTyped, plain, spell, strict } from '../src/engine/text.ts';
 
 const course = JSON.parse(readFileSync(new URL('../public/data/course.json', import.meta.url), 'utf8'));
 for (const u of course.units) { u.items.forEach((i) => (i.unit = u.id)); u.patterns.forEach((p) => (p.unit = u.id)); u.drills.forEach((d) => (d.unit = u.id)); }
@@ -20,7 +20,7 @@ function check(ex, where) {
   if (ex.t === 'fill') { assert.ok(ex.opts.some((o) => strict(o) === strict(ex.word)), at); assert.ok(ex.opts.length >= 3, at); assert.equal(new Set(ex.opts.map(strict)).size, ex.opts.length, at); }
   if (ex.t === 'gap') { assert.ok(ex.opts.includes(ex.drill.ok), at); assert.equal(new Set(ex.opts).size, ex.opts.length, at); }
   if (ex.t === 'build') { const need = plain(ex.uk).toLowerCase().replace(/[«»„”"]/g, '').split(/\s+/).map((w) => strict(w)).filter(Boolean); const have = ex.tiles.map(strict); for (const w of need) assert.ok(have.includes(w), `${at} hiányzó csempe: ${w}`); }
-  if (ex.t === 'letters') { const have = [...ex.tiles]; for (const l of plain(ex.uk).toLowerCase().replace(/ /g, '')) { const k = have.indexOf(l); assert.ok(k >= 0, `${at} hiányzó betű: ${l}`); have.splice(k, 1); } }
+  if (ex.t === 'letters') { const have = [...ex.tiles]; assert.ok(!have.some((x) => /[.!?…,]/.test(x)), at + ' írásjel a betűk között'); for (const l of spell(ex.uk).replace(/ /g, '')) { const k = have.indexOf(l); assert.ok(k >= 0, `${at} hiányzó betű: ${l}`); have.splice(k, 1); } }
   if (ex.t === 'say' || ex.t === 'read') { const r = compareSpeech([plain(ex.accept[0]).toLowerCase().replace(/[.,!?…–—:;«»„”"]/g, '')], ex.accept); assert.equal(r.result, 'ok', `${at} a saját szövegét nem fogadja el`); assert.ok(ex.hu, at); }
   if (ex.t === 'type') assert.equal(compareTyped(plain(ex.accept[0]), ex.accept).ok, true, at);
   if (ex.t === 'pairs') { assert.equal(ex.items.length, 5, at); assert.equal(new Set(ex.items.map((x) => x[1])).size, 5, at + ' azonos magyar oldal: ' + ex.items.map((x) => x[1])); }

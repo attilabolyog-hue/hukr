@@ -16,6 +16,20 @@ def add(pack, text, *voices):
     if not text or not UK.search(text): return
     for v in voices: packs.setdefault(pack, {}).setdefault((text, v), 1)
 alt = lambda k: "fm"[k % 2]
+SCORE, DROPPED = {}, []
+def load_scores():
+    """Mennyire értette a felismerő a felvételt (0–1). Az újravett rövid szónál az új pont számít, ha az új felvétel került be."""
+    T = Path(__file__).parent
+    for name, k in (("audio_report.jsonl", 2), ("audio_short.jsonl", 3)):
+        if (T / name).exists():
+            for l in (T / name).open(encoding="utf-8"):
+                r = json.loads(l)
+                if k == 2 or (r[3] or 0) >= 0.6: SCORE[(r[0], r[1])] = r[k]
+def voice_for(t, v):
+    """Ha ez a hang elkente a szót, a másik viszont tisztán mondja, a másikat adjuk."""
+    o = "m" if v == "f" else "f"
+    return o if SCORE.get((t, v), 1) < 0.6 and SCORE.get((t, o), 0) >= 0.75 else v
+heard = lambda t: max(SCORE.get((t, v), 1) for v in "fm") >= 0.6
 
 def units():
     out, seen = [], {}
@@ -71,7 +85,10 @@ def sounds():
         if l.startswith("# stresswords"): mode = 2; continue
         c = [x for x in cols(l) if " = " in x]; pr = [pair(x) for x in c]
         for e in pr: add("letters", e[0], "f", "m")
-        if mode == 0: cur["pairs"].append(pr[:2])
+        if mode == 0:
+            # Hasonló hangokat csak tisztán hallható felvétellel gyakoroltatunk.
+            if all(heard(e[0]) for e in pr[:2]): cur["pairs"].append(pr[:2])
+            else: DROPPED.append(" – ".join(e[0] for e in pr[:2]))
         elif mode == 1: sp.append(pr[:2])
         else: sw += pr
     return ps, sp, sw
@@ -149,11 +166,13 @@ def pack_all(us):
     import make_audio as M
     d = OUT / "audio"; d.mkdir(parents=True, exist_ok=True); info, keep, miss = {}, set(), 0
     for pid, clips in packs.items():
-        ix, blobs, at = {"f": {}, "m": {}}, [], 0
+        ix, blobs, at, put = {"f": {}, "m": {}}, [], 0, {}
         for (t, v) in clips:
-            f = M.path(t, v)
+            f = M.path(t, voice_for(t, v))
+            if not f.exists(): f = M.path(t, v)
             if not f.exists(): miss += 1; continue
-            b = f.read_bytes(); ix[v][t] = [at, len(b)]; at += len(b); blobs.append(b)
+            if f not in put: b = f.read_bytes(); put[f] = [at, len(b)]; at += len(b); blobs.append(b)
+            ix[v][t] = put[f]
         if not blobs: continue
         head = json.dumps(ix, ensure_ascii=False, separators=(",", ":")).encode(); data = struct.pack(">I", len(head)) + head + b"".join(blobs)
         name = f"{pid}-{hashlib.sha1(data).hexdigest()[:8]}.bin"; keep.add(name); info[pid] = dict(f=name, n=len(data))
@@ -164,7 +183,9 @@ def pack_all(us):
     return info
 
 if __name__ == "__main__":
-    us = units(); ps, sp, sw = sounds()
+    load_scores(); us = units(); ps, sp, sw = sounds()
+    if DROPPED: print(f"kihagyott hangpár: {len(DROPPED)}, marad: {[len(x['pairs']) for x in ps]}")
+    (ROOT / "cook/pairs_dropped.txt").write_text("\n".join(DROPPED), encoding="utf-8")
     ex = dict(alphabet=alphabet(), sounds=ps, stressPairs=sp, stressWords=sw, numbers=numbers(), grammar=grammar(), phrasebook=phrasebook(), stories=mystory(), zak=zak())
     if sys.argv[1:2] == ["audio"]:
         import make_audio as M

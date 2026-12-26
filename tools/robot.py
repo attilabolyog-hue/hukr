@@ -46,7 +46,7 @@ class Robot(Phone):
               for(const x of w){const i=e.tiles.findIndex((t,k)=>!used.has(k)&&n(t)===n(x)); if(i<0) throw new Error('nincs csempe: '+x+' | '+e.uk+' | '+e.tiles.join(',')); used.add(i);T[i].click();await new Promise(r=>setTimeout(r,8));}}""")
             s.snap("build-kesz"); p.locator(".ex > .btn").click()
         elif t == "letters":
-            s.js("""async()=>{const e=window.hukrEx;const w=[...e.uk.replace(/\\u0301/g,'').toLowerCase()].filter(c=>c!==' ');const T=()=>[...document.querySelectorAll('.tiles .tile')];const used=new Set();
+            s.js("""async()=>{const e=window.hukrEx;const w=[...e.uk.replace(/\\u0301/g,'').toLowerCase().replace(/[.!?…,:;«»„”"]/g,'')].filter(c=>c!==' ');const T=()=>[...document.querySelectorAll('.tiles .tile')];const used=new Set();
               for(const x of w){const i=e.tiles.findIndex((t,k)=>!used.has(k)&&t===x); if(i<0) throw new Error('nincs betű: '+x+' | '+e.uk); used.add(i);T()[i].click();await new Promise(r=>setTimeout(r,8));}}"""); p.wait_for_timeout(260)
         elif t == "type":
             txt = ex["uk"].replace("\u0301", "").lower().rstrip(".!?…")

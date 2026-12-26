@@ -1,7 +1,7 @@
 /** A leckék feladattípusai. Mindegyik egyszer hívja az onAnswer-t, a visszajelzést a lejátszó mutatja. */
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import type { Ex } from '../engine/compose.ts';
-import { ACUTE, UK_WORD, compareTyped, lowerFirst, plain, strict, syllables } from '../engine/text.ts';
+import { ACUTE, UK_WORD, compareTyped, lowerFirst, plain, spell, strict, syllables } from '../engine/text.ts';
 import { fx, say } from '../audio/player.ts';
 import { cards, settings } from '../data/state.ts';
 import { Btn, Hear, Icon, Translit, Uk } from '../ui/base.tsx';
@@ -105,7 +105,7 @@ const low = (t: string, s: string, ws: string[]) => (t === ws[0] && s.startsWith
 
 export function Letters({ ex, onAnswer, done }: ExProps<'letters'>) {
   const [got, setGot] = useState<number[]>([]);
-  const goal = plain(ex.uk).toLowerCase(), need = [...goal].filter((c) => c !== ' ').length;
+  const goal = spell(ex.uk), need = [...goal].filter((c) => c !== ' ').length;
   let k = 0;
   const cells = [...goal].map((c) => (c === ' ' ? ' ' : (ex.tiles[got[k++]!] ?? '')));
   const add = (i: number) => {

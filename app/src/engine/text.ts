@@ -3,6 +3,8 @@ export const ACUTE = '\u0301';
 const VOWELS = 'аеєиіїоуюя';
 export const isVowel = (c: string) => VOWELS.includes(c.toLowerCase());
 export const plain = (s: string) => s.replaceAll(ACUTE, '');
+/** Betűzéshez: hangsúly, nagybetű és írásjel nélkül. */
+export const spell = (s: string) => plain(s).toLowerCase().replace(/[.!?…,:;«»„”"]/g, '').replace(/\s+/g, ' ').trim();
 /** Tulajdonnevek: a tananyagban mondat közben is nagybetűvel állnak. */
 const names = new Set<string>();
 export const isName = (w: string) => names.has(plain(w).toLowerCase());

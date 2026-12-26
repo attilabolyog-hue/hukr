@@ -1,7 +1,7 @@
 /** Leckék összeállítása: melyik elemhez milyen feladat jön, és milyen sorrendben. */
 import type { Drill, Item, Pattern, Unit, Pair, SoundPair } from '../data/types.ts';
 import type { Card } from './srs.ts';
-import { UK_WORD, plain, strict, isVowel, ACUTE, learnNames, lowerFirst } from './text.ts';
+import { UK_WORD, plain, spell, strict, isVowel, ACUTE, learnNames, lowerFirst } from './text.ts';
 
 export type ExBody =
   | { t: 'intro'; item: Item }
@@ -97,7 +97,7 @@ export const mk = {
     return { t: 'build', uk, hu, heard, tiles: shuffle([...ws, ...extra], c.rnd) };
   },
   letters(i: Item, c: Ctx): ExBody {
-    const ls = [...plain(i.uk).toLowerCase()].filter((x) => x !== ' ');
+    const ls = [...spell(i.uk)].filter((x) => x !== ' ');
     const v = 'аеиіоуяюєї', k = 'бвгґдзклмнпрстхцчшщжйь', extra = c.level === 'easy' ? 0 : c.level === 'hard' ? 4 : 2;
     const pick = Array.from({ length: extra }, (_, n) => { const s = n % 2 ? k : v; return s[Math.floor(c.rnd() * s.length)]!; });
     return { t: 'letters', uk: i.uk, hu: i.hu[0]!, tiles: shuffle([...ls, ...pick], c.rnd), emoji: i.emoji };
